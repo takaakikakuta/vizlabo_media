@@ -389,10 +389,11 @@
           "products": [
             "JAPAN AI AGENT"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-11-30 #054: 未送付（AI製品の紹介メディアで提供元ではない可能性。要確認）"
     },
     {
       "domain": "alibaba.co.jp",
@@ -1856,7 +1857,8 @@
           "products": [
             "Google Cloud Agent Development Kit / Vertex AI / Cloud Run"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3683,7 +3685,8 @@
           "products": [
             "freee会計、freee人事労務、freeeカード Unlimited"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4364,8 +4367,8 @@
     {
       "domain": "hrbase.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "HRbase"
@@ -4382,7 +4385,8 @@
           "products": [
             "HRbase"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
@@ -8220,7 +8224,8 @@
           "products": [
             "保険査定AIエージェント"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
