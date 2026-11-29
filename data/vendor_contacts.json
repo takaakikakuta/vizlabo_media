@@ -344,8 +344,8 @@
     {
       "domain": "ags.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "Neuro Watcher"
@@ -362,7 +362,8 @@
           "products": [
             "Neuro Watcher"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
@@ -1526,7 +1527,8 @@
           "products": [
             "Cashmo"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -2593,8 +2595,8 @@
     {
       "domain": "dsk-ec.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "コンビニ収納代行サービス、ゆうちょ振替MT代行サービス"
@@ -2611,7 +2613,8 @@
           "products": [
             "コンビニ収納代行サービス、ゆうちょ振替MT代行サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
@@ -7570,8 +7573,8 @@
     {
       "domain": "mitsys.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "QuickCRM"
@@ -7588,7 +7591,8 @@
           "products": [
             "QuickCRM"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
@@ -8927,8 +8931,8 @@
     {
       "domain": "olta.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "OLTAクラウドファクタリング"
@@ -8945,7 +8949,8 @@
           "products": [
             "OLTAクラウドファクタリング"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
