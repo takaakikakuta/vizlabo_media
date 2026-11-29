@@ -167,8 +167,9 @@ export type SenArticle = {
   lead: string;
   items: {
     caseId: string;
+    label?: string;       // 事例の一言ラベル（4〜8字。仕事の名前。例: 請求書の読み取り）。技術用語の label と同じで、読者が本文を読まずに自分に近い事例を選べるように。見出しの下の行に枠付きで出る
     headline: string;     // 見出し
-    body: string;         // 読みどころ2〜3文
+    body: string;         // 選んだ理由と、ほかの項目との違い（2〜3文・80〜130字）
     linkOnly?: {          // 事例が linkOnly（取り下げ依頼でリンクのみ）になったときの差し替え。企業名・規模など会社が分かる情報は書かない
       headline?: string;  // 見出しに会社が分かる情報があるときだけ（無ければ headline をそのまま使う）
       body: string;       // 事例の中身を1〜2文で。未設定なら紹介文は出さない
@@ -201,15 +202,17 @@ export type YougoArticle = {
   lead: string;         // 2〜3文。検索した人の疑問に最初の3行で答える
   description: string;  // meta description（120字以内）
   thumbLine: string;    // サムネ用の一行要約（SNS・一覧の補助。表には出さない）
-  definition: string;   // 「{用語}とは」本文（150字程度。専門用語を使わず、何を解決するためのものかを中心に）
+  definition: string;   // 「{用語}とは」本文（300字程度・1段落。専門用語を使わず、何を解決するためのものかを中心に）
   fitNote: string;      // 向いている仕事・向かない仕事を1〜2文で（箇条書きにしない）
+  figure?: { src: string; alt: string; width: number; height: number };  // 「一」の末尾に置く解説図（public/terms/yougo-<no>.webp）。alt には図の要点を文で書く
   items: {
     caseId: string;
     label: string;      // 事例の一言ラベル（4〜8字。例: 店舗の棚卸）。読者が本文を読まずに自分に近い事例を選べるように
-    service?: string;   // 見出しの「× サービス名」を製品名から短くしたいときの上書き
-    body: string;       // 何に困り、何をして、どうなったかを1段落（2〜3文）。詳細は事例ページに任せる
-    hitokoto: string;   // 読者が自社に当てはめられる一言（言い切り）
-    linkOnly?: { body: string };  // 事例が linkOnly になったときの差し替え（企業名・規模・数字を書かない）
+    headline: string;   // 見出し。事例セレクションと同じく、数字か出来事の文（2026-11-28 までは「社名 × サービス名」が自動で出ていた）
+    service?: string;   // 旧: 見出しの「× サービス名」の上書き。見出しが headline になったので表示には使わない（互換のため残す）
+    body: string;       // 用語の中でのこの事例の位置づけと、ほかの項目との違い（2〜3文・80〜130字）
+    hitokoto: string;   // 読者が自社に当てはめられる一言（言い切り）。2026-11-28 から試験的に非表示
+    linkOnly?: { headline?: string; body: string };  // 事例が linkOnly になったときの差し替え（企業名・規模・数字を書かない。headline は見出しに会社が分かる情報があるときだけ）
   }[];
   relatedTerms: { label: string; href: string }[];  // 関連する用語（用語記事があればそのURL、無ければ困りごとタグ・製品カテゴリのページ）
   relatedSlugs?: string[];  // 関連する事例セレクション
