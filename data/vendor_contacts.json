@@ -316,6 +316,32 @@
       "memo": ""
     },
     {
+      "domain": "agri-note.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "アグリノート"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-05",
+          "label": "記念日12/5",
+          "title": "世界土壌デー（記念日ポスト 12/5）",
+          "publishedAt": "2026-12-05",
+          "customers": [
+            "株式会社若狭の恵"
+          ],
+          "products": [
+            "アグリノート"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ags.co.jp",
       "company": "",
       "status": "pending",
@@ -680,6 +706,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "平松建築株式会社"
+          ],
+          "products": [
+            "ANDPAD遠隔臨場"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -740,6 +779,20 @@
           ],
           "notified": true,
           "skipped": "以前の事例セレクションで連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "トヨタコネクティッド株式会社",
+            "清原株式会社"
+          ],
+          "products": [
+            "アドバンテッジ ピディカ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1073,6 +1126,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "bluememe.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "OutSystems"
+      ],
+      "articles": [
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "株式会社AOI Pro."
+          ],
+          "products": [
+            "OutSystems"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1532,6 +1611,20 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-27"
+        },
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "GAライフケア株式会社",
+            "株式会社H4"
+          ],
+          "products": [
+            "CastingONE"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1570,7 +1663,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "デジタルマーケティングコンサルティング",
-        "採用特化型ホームページ制作・Indeedの新規整備"
+        "採用特化型ホームページ制作・Indeedの新規整備",
+        "サイボウズoffice"
       ],
       "articles": [
         {
@@ -1600,6 +1694,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "YAMAZAKIグループ（株式会社山﨑組、山﨑商事株式会社）"
+          ],
+          "products": [
+            "サイボウズoffice"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1953,7 +2060,8 @@
         "In-Sight 8000",
         "コグネックス マシンビジョンシステム",
         "In-Sight 5000シリーズ ビジョンシステム",
-        "VisionPro"
+        "VisionPro",
+        "In-Sight マシンビジョンシステム"
       ],
       "articles": [
         {
@@ -2010,6 +2118,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-04",
+          "label": "記念日12/4",
+          "title": "血清療法の日（記念日ポスト 12/4）",
+          "publishedAt": "2026-12-04",
+          "customers": [
+            "Eli Lilly and Company"
+          ],
+          "products": [
+            "In-Sight マシンビジョンシステム"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2272,6 +2393,19 @@
           "customers": [
             "株式会社中村建設",
             "株式会社四葉建装"
+          ],
+          "products": [
+            "ALTA"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "アイランド株式会社"
           ],
           "products": [
             "ALTA"
@@ -2654,6 +2788,19 @@
             "業務用チャット、スマートフォン"
           ],
           "notified": false
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "社会医療法人石川記念会HITO病院"
+          ],
+          "products": [
+            "業務用チャット、スマートフォン"
+          ],
+          "notified": false
         }
       ],
       "memo": "",
@@ -2666,7 +2813,8 @@
       "notifiedAt": "2026-10-27",
       "notifiedAtEstimated": true,
       "products": [
-        "AVシステム"
+        "AVシステム",
+        "プロジェクションマッピングシステム・映像音響設備"
       ],
       "articles": [
         {
@@ -2681,6 +2829,19 @@
             "AVシステム"
           ],
           "notified": true
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "株式会社リトルユニバース"
+          ],
+          "products": [
+            "プロジェクションマッピングシステム・映像音響設備"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2722,6 +2883,19 @@
           ],
           "notified": true,
           "skipped": "以前の事例セレクションで連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "株式会社北國銀行（株式会社CCIグループ傘下）"
+          ],
+          "products": [
+            "EmotionTech"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2978,6 +3152,19 @@
             "EXPOLINE"
           ],
           "notified": true
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "株式会社大塚商会"
+          ],
+          "products": [
+            "EXPOLINE"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2995,7 +3182,8 @@
         "高速CT型X線自動検査装置",
         "オムロン協調ロボット TMシリーズ",
         "VT-S730",
-        "溶接工程向け近接センサ E2EW-Q"
+        "溶接工程向け近接センサ E2EW-Q",
+        "工程管理トレーサビリティシステム"
       ],
       "articles": [
         {
@@ -3135,6 +3323,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "オムロン綾部工場"
+          ],
+          "products": [
+            "工程管理トレーサビリティシステム"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -3544,6 +3745,19 @@
             "formrun"
           ],
           "notified": true
+        },
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "株式会社うるる"
+          ],
+          "products": [
+            "formrun"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -3564,7 +3778,8 @@
         "freee会計、freee人事労務、freeeカード Unlimited",
         "freee会計、freee人事労務、freee申告",
         "freee人事労務、freee勤怠管理Plus",
-        "freee人事労務アウトソース"
+        "freee人事労務アウトソース",
+        "freee人事評価、freeeサーベイ、freee Eラーニング"
       ],
       "articles": [
         {
@@ -3687,6 +3902,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "株式会社ダイナモアミューズメント"
+          ],
+          "products": [
+            "freee人事評価、freeeサーベイ、freee Eラーニング"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -3726,6 +3954,19 @@
             "検品君"
           ],
           "notified": true
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "株式会社久慈食品"
+          ],
+          "products": [
+            "検品君"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -3821,6 +4062,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-16"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "funfo.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "funfo"
+      ],
+      "articles": [
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "ELLE WORLD"
+          ],
+          "products": [
+            "funfo"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4360,6 +4627,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "日本赤十字社愛知医療センター名古屋第二病院"
+          ],
+          "products": [
+            "HR PRIME"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4429,6 +4709,46 @@
           ],
           "notified": true,
           "skipped": "以前の事例セレクションで連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "JA三井リース株式会社",
+            "株式会社日比谷花壇"
+          ],
+          "products": [
+            "HRBrain"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "hrmos.co",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "HRMOSシリーズ"
+      ],
+      "articles": [
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "株式会社豊四季不動産"
+          ],
+          "products": [
+            "HRMOSシリーズ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4623,6 +4943,19 @@
           "label": "#024",
           "title": "高いシステムはいらなかった。道具を替えただけで成果が出た現場10選",
           "publishedAt": "2026-10-29",
+          "customers": [
+            "コーナン商事株式会社"
+          ],
+          "products": [
+            "Dolphin CT30XP"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
           "customers": [
             "コーナン商事株式会社"
           ],
@@ -4976,6 +5309,32 @@
             "intra-mart"
           ],
           "notified": false
+        },
+        {
+          "slug": "day-2026-12-04",
+          "label": "記念日12/4",
+          "title": "血清療法の日（記念日ポスト 12/4）",
+          "publishedAt": "2026-12-04",
+          "customers": [
+            "大鵬薬品工業株式会社"
+          ],
+          "products": [
+            "intra-mart Accel Platform / IM-BPM"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "東レ・メディカル株式会社"
+          ],
+          "products": [
+            "intra-mart"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5244,7 +5603,8 @@
         "Microsoft Power Platform",
         "マネージドバックアップ for Microsoft 365",
         "Microsoft Dynamics 365",
-        "Microsoft Dynamics 365 for Finance & Operations"
+        "Microsoft Dynamics 365 for Finance & Operations",
+        "Microsoft 365"
       ],
       "articles": [
         {
@@ -5329,6 +5689,20 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "UBE三菱セメント株式会社",
+            "愛媛県西予市"
+          ],
+          "products": [
+            "Microsoft 365"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5395,7 +5769,8 @@
         "校務支援システム、ICT支援員",
         "and.T学校Webライター",
         "しずおかバーチャルスクール",
-        "タブレット端末活用支援"
+        "タブレット端末活用支援",
+        "バーチャル・ラーニング・プラットフォーム"
       ],
       "articles": [
         {
@@ -5427,6 +5802,45 @@
             "タブレット端末活用支援"
           ],
           "notified": true
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "品川区教育委員会"
+          ],
+          "products": [
+            "バーチャル・ラーニング・プラットフォーム"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "jobsuite.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "ジョブスイート キャリア"
+      ],
+      "articles": [
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "味の素株式会社"
+          ],
+          "products": [
+            "ジョブスイート キャリア"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5574,7 +5988,8 @@
       "notifiedAt": "2026-11-19",
       "notifiedAtEstimated": false,
       "products": [
-        "Forguncyプラン"
+        "Forguncyプラン",
+        "desknet's NEO専用サーバー"
       ],
       "articles": [
         {
@@ -5590,6 +6005,46 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-19"
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "穴吹カレッジグループ",
+            "株式会社大垣書店"
+          ],
+          "products": [
+            "desknet's NEO専用サーバー"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "kajitsudotech.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "アグリカルチャーソリューション"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-05",
+          "label": "記念日12/5",
+          "title": "世界土壌デー（記念日ポスト 12/5）",
+          "publishedAt": "2026-12-05",
+          "customers": [
+            "株式会社麻生園芸"
+          ],
+          "products": [
+            "アグリカルチャーソリューション"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5878,6 +6333,32 @@
       "memo": ""
     },
     {
+      "domain": "kumahira.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "チケット発券システム、QRリーダー、セキュリティシステムGG-2"
+      ],
+      "articles": [
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "行橋市室内型子ども遊び場「あそぼっちゃ」"
+          ],
+          "products": [
+            "チケット発券システム、QRリーダー、セキュリティシステムGG-2"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "kurabo.co.jp",
       "company": "",
       "status": "no-objection",
@@ -5951,6 +6432,20 @@
             "ラフールサーベイ"
           ],
           "notified": true
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "株式会社共同テレビジョン",
+            "日本プラスト株式会社"
+          ],
+          "products": [
+            "ラフールサーベイ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -6183,6 +6678,20 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "三重県伊賀市 上下水道部",
+            "三菱重工冷熱株式会社"
+          ],
+          "products": [
+            "LiveOn Wearable"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -6373,6 +6882,32 @@
           ],
           "products": [
             "リアルトレース"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "macareux.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "concrete5"
+      ],
+      "articles": [
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "セイコーインスツル株式会社"
+          ],
+          "products": [
+            "concrete5"
           ],
           "notified": false
         }
@@ -6675,6 +7210,19 @@
             "MMS"
           ],
           "notified": true
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "伊賀市立上野総合市民病院"
+          ],
+          "products": [
+            "MMS"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -6821,6 +7369,19 @@
           ],
           "notified": true,
           "skipped": "以前の事例セレクションで連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "株式会社シンニチ"
+          ],
+          "products": [
+            "ミイダス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7291,9 +7852,23 @@
       "notifiedAt": "2026-11-27",
       "notifiedAtEstimated": false,
       "products": [
-        "プランジャポンプ方式ディスペンサー、スクリュー方式ディスペンサー"
+        "プランジャポンプ方式ディスペンサー、スクリュー方式ディスペンサー",
+        "自動メスアップシステム"
       ],
       "articles": [
+        {
+          "slug": "day-2026-12-04",
+          "label": "記念日12/4",
+          "title": "血清療法の日（記念日ポスト 12/4）",
+          "publishedAt": "2026-12-04",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "自動メスアップシステム"
+          ],
+          "notified": false
+        },
         {
           "slug": "af46a79e-1d6d-49c7-b4a5-e644cdb67b58",
           "label": "#053",
@@ -8030,7 +8605,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "ELNO"
+        "ELNO",
+        "VR"
       ],
       "articles": [
         {
@@ -8043,6 +8619,19 @@
           ],
           "products": [
             "ELNO"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "台東区社会福祉協議会"
+          ],
+          "products": [
+            "VR"
           ],
           "notified": false
         }
@@ -8610,6 +9199,19 @@
             "タレントパレット"
           ],
           "notified": false
+        },
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "株式会社マルハン"
+          ],
+          "products": [
+            "タレントパレット"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -9167,7 +9769,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "recipe.learning"
+        "recipe.learning",
+        "recipe.office"
       ],
       "articles": [
         {
@@ -9180,6 +9783,19 @@
           ],
           "products": [
             "recipe.learning"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "イフジ産業株式会社"
+          ],
+          "products": [
+            "recipe.office"
           ],
           "notified": false
         }
@@ -9221,6 +9837,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-09"
+        },
+        {
+          "slug": "f58c90af-b58b-4720-ab36-6a6eeb5ab4bf",
+          "label": "用語#018",
+          "title": "エンゲージメントサーベイとは｜10の事例でわかる",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "京王電鉄株式会社"
+          ],
+          "products": [
+            "エンゲージメント・ドライブ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10408,6 +11037,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "株式会社誠工社"
+          ],
+          "products": [
+            "EGB-6020ATCe"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10756,6 +11398,21 @@
             "sonar ATS by HRMOS"
           ],
           "notified": true
+        },
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "オーエスジー株式会社",
+            "株式会社大創産業"
+          ],
+          "products": [
+            "sonar ATS",
+            "sonar ATS by HRMOS"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11427,7 +12084,8 @@
       "products": [
         "ソフトウェアテストサービス",
         "Okta、Extic",
-        "GMOトラスト・ログイン"
+        "GMOトラスト・ログイン",
+        "Microsoft 365 -ワクコレ-"
       ],
       "articles": [
         {
@@ -11456,6 +12114,19 @@
           ],
           "products": [
             "ソフトウェアテストサービス"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+          "label": "用語#016",
+          "title": "グループウェアとは｜10の事例でわかる",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "エコー電子工業株式会社"
+          ],
+          "products": [
+            "Microsoft 365 -ワクコレ-"
           ],
           "notified": false
         }
@@ -11983,6 +12654,19 @@
             "TransFax"
           ],
           "notified": false
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "株式会社セルメスタ"
+          ],
+          "products": [
+            "TransFax"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12289,6 +12973,19 @@
           "publishedAt": "2026-12-14",
           "customers": [
             "株式会社利久"
+          ],
+          "products": [
+            "Unifinity"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "株式会社エースパック"
           ],
           "products": [
             "Unifinity"
@@ -12675,6 +13372,32 @@
       "memo": ""
     },
     {
+      "domain": "xarvio-japan.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "xarvio"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-05",
+          "label": "記念日12/5",
+          "title": "世界土壌デー（記念日ポスト 12/5）",
+          "publishedAt": "2026-12-05",
+          "customers": [
+            "しみずファーム"
+          ],
+          "products": [
+            "xarvio"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "xcat.co.jp",
       "company": "",
       "status": "pending",
@@ -12744,6 +13467,19 @@
           "publishedAt": "2026-12-09",
           "customers": [
             "株式会社HondaCars横浜 藤沢センター"
+          ],
+          "products": [
+            "Xeye"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
+          "label": "用語#017",
+          "title": "QRコード・バーコードとは｜10の事例でわかる",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "有限会社エムズ"
           ],
           "products": [
             "Xeye"
@@ -12846,6 +13582,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "川田工業株式会社（四国工場）"
+          ],
+          "products": [
+            "溶接伝承マスター"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12872,6 +13621,32 @@
             "YouMark"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "zeku.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "RPM"
+      ],
+      "articles": [
+        {
+          "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+          "label": "用語#020",
+          "title": "ATS（採用管理システム）とは｜10の事例でわかる",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "日研トータルソーシング株式会社"
+          ],
+          "products": [
+            "RPM"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
