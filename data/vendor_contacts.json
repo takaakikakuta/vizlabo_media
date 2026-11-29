@@ -4878,8 +4878,8 @@
     {
       "domain": "ikekin.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "ノルトロックワッシャー"
@@ -4896,7 +4896,8 @@
           "products": [
             "ノルトロックワッシャー"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
@@ -8101,7 +8102,8 @@
           "products": [
             "パズル充填機 RD703+RU01 粘体仕様"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "ad1e63df-35fb-4c41-b5da-013ddb7fed91",
@@ -8228,8 +8230,8 @@
     {
       "domain": "newcom07.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-11-30",
       "notifiedAtEstimated": false,
       "products": [
         "dbSheet"
@@ -8246,7 +8248,8 @@
           "products": [
             "dbSheet"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-11-30"
         }
       ],
       "memo": ""
