@@ -1,7 +1,10 @@
 import { defineBackend } from "@aws-amplify/backend";
-import { RemovalPolicy, CfnOutput } from "aws-cdk-lib";
+import { RemovalPolicy, CfnOutput, Duration } from "aws-cdk-lib";
 import { AttributeType, BillingMode, Table } from "aws-cdk-lib/aws-dynamodb";
+import { Rule, Schedule } from "aws-cdk-lib/aws-events";
+import { LambdaFunction } from "aws-cdk-lib/aws-events-targets";
 import { ManagedPolicy, PolicyStatement, User } from "aws-cdk-lib/aws-iam";
+import { Code, Function as LambdaFn, Runtime } from "aws-cdk-lib/aws-lambda";
 
 /* Amplify Gen2 バックエンド定義。
    フォーム送信は lib/notify.ts（メール）、事例データは data/*.json のまま。
@@ -102,6 +105,44 @@ const policy = new ManagedPolicy(stack, "CaseViewsAccess", {
 
 const iamUser = process.env.VIEWS_IAM_USER;
 if (iamUser) policy.attachToUser(User.fromUserName(stack, "SsrUser", iamUser));
+
+/* 前日のまとめメール（lib/dailyReport.ts）。毎朝6時（JST）に本番サイトの POST /api/daily-report を叩く小さな Lambda と、
+   その時刻の EventBridge ルール。集計と送信はサイト側（SSR）がやるので、Lambda は URL を1回呼ぶだけ。
+   - 本番ブランチ（main）だけに作る。他のブランチの環境から毎朝メールが飛ばないようにするため
+   - 認証トークンは掲載通知 API と同じ NOTIFY_API_TOKEN（Amplify コンソールの環境変数。未設定なら作らない）。
+     Lambda の環境変数に入るので CloudFormation 上は平文になる。運営専用 API を叩くだけのトークンなので許容している
+   - 6時に SSR のコールドスタートが重なることがあるので、タイムアウトは長めにし、失敗時は EventBridge が1回だけやり直す */
+const reportToken = process.env.NOTIFY_API_TOKEN;
+if (branch === "main" && reportToken) {
+  const reporter = new LambdaFn(stack, "DailyReport", {
+    functionName: `jirei-mania-daily-report-${branch}`,
+    runtime: Runtime.NODEJS_22_X,
+    handler: "index.handler",
+    timeout: Duration.seconds(90),
+    memorySize: 128,
+    environment: { REPORT_URL: "https://vizlabo.com/api/daily-report", REPORT_TOKEN: reportToken },
+    code: Code.fromInline(`
+exports.handler = async () => {
+  const res = await fetch(process.env.REPORT_URL, {
+    method: "POST",
+    headers: { authorization: "Bearer " + process.env.REPORT_TOKEN, "content-type": "application/json" },
+    body: "{}",
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error("daily-report " + res.status + ": " + text.slice(0, 500));
+  console.log(text.slice(0, 500));
+  return text.slice(0, 500);
+};
+`),
+  });
+  new Rule(stack, "DailyReportSchedule", {
+    ruleName: `jirei-mania-daily-report-${branch}`,
+    description: "事例マニア 前日のまとめメール（毎朝6:00 JST = 21:00 UTC）",
+    schedule: Schedule.cron({ minute: "0", hour: "21" }),
+    targets: [new LambdaFunction(reporter, { retryAttempts: 1, maxEventAge: Duration.minutes(30) })],
+  });
+  new CfnOutput(stack, "DailyReportFunctionName", { value: reporter.functionName });
+}
 
 new CfnOutput(stack, "CaseViewsTableName", { value: table.tableName });
 new CfnOutput(stack, "VendorAccountsTableName", { value: accounts.tableName });
