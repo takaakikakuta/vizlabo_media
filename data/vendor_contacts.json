@@ -2238,8 +2238,8 @@
     {
       "domain": "connecty.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "CMS on Demand"
@@ -2256,7 +2256,8 @@
           "products": [
             "CMS on Demand"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -4252,8 +4253,8 @@
     {
       "domain": "future-shop.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "futureshop omni-channel"
@@ -4270,7 +4271,8 @@
           "products": [
             "futureshop omni-channel"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -4332,7 +4334,8 @@
           "products": [
             "skylaa"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -8958,8 +8961,8 @@
     {
       "domain": "nttdata-bizsys.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "PentaSenser®"
@@ -8976,7 +8979,8 @@
           "products": [
             "PentaSenser®"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -9978,8 +9982,8 @@
     {
       "domain": "power-pos.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "パワクラ"
@@ -9996,7 +10000,8 @@
           "products": [
             "パワクラ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
