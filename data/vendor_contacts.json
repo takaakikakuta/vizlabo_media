@@ -827,8 +827,8 @@
     {
       "domain": "assemble.rolanddg.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Roland DG Assemble"
@@ -845,7 +845,8 @@
           "products": [
             "Roland DG Assemble"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -979,7 +980,8 @@
           "products": [
             "建物被害モニタリングシステム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -2009,7 +2011,8 @@
           "products": [
             "AWS"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "32335b1c-d2d3-47c7-8b6b-0add7a96ccb1",
@@ -3399,7 +3402,8 @@
           "products": [
             "i-BELT"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "af46a79e-1d6d-49c7-b4a5-e644cdb67b58",
@@ -8578,8 +8582,8 @@
     {
       "domain": "necolico.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Airoco"
@@ -8596,7 +8600,8 @@
           "products": [
             "Airoco"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -9500,7 +9505,8 @@
           "products": [
             "冠水クイック・モニタリング"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -12836,7 +12842,8 @@
             "MODEのIoTプラットフォーム",
             "MODE BizStack"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13022,7 +13029,8 @@
           "products": [
             "見守りライフ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -14087,7 +14095,8 @@
           "products": [
             "Xeye"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
