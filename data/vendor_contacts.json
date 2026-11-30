@@ -318,8 +318,8 @@
     {
       "domain": "agri-note.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "アグリノート"
@@ -336,7 +336,8 @@
           "products": [
             "アグリノート"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -6287,8 +6288,8 @@
     {
       "domain": "kajitsudotech.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "アグリカルチャーソリューション"
@@ -6305,7 +6306,8 @@
           "products": [
             "アグリカルチャーソリューション"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -13984,8 +13986,8 @@
     {
       "domain": "xarvio-japan.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "xarvio"
@@ -14002,7 +14004,8 @@
           "products": [
             "xarvio"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         },
         {
           "slug": "5ca28356-6788-48d9-8111-740fa0434494",
