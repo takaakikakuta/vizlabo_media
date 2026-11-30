@@ -2202,7 +2202,8 @@
           "products": [
             "In-Sight マシンビジョンシステム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -5518,7 +5519,8 @@
           "products": [
             "intra-mart Accel Platform / IM-BPM"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -8230,7 +8232,8 @@
           "products": [
             "自動メスアップシステム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "af46a79e-1d6d-49c7-b4a5-e644cdb67b58",
