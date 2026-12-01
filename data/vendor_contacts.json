@@ -318,8 +318,8 @@
     {
       "domain": "agri-note.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "アグリノート"
@@ -336,7 +336,8 @@
           "products": [
             "アグリノート"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -801,8 +802,8 @@
     {
       "domain": "ascendlogi.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "ロジックス"
@@ -819,7 +820,8 @@
           "products": [
             "ロジックス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -827,8 +829,8 @@
     {
       "domain": "assemble.rolanddg.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Roland DG Assemble"
@@ -845,7 +847,8 @@
           "products": [
             "Roland DG Assemble"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -979,7 +982,8 @@
           "products": [
             "建物被害モニタリングシステム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -1841,7 +1845,8 @@
           "products": [
             "パワフルアーム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",
@@ -2008,7 +2013,8 @@
           "products": [
             "AWS"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "32335b1c-d2d3-47c7-8b6b-0add7a96ccb1",
@@ -2238,8 +2244,8 @@
     {
       "domain": "connecty.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "CMS on Demand"
@@ -2256,7 +2262,8 @@
           "products": [
             "CMS on Demand"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -3397,7 +3404,8 @@
           "products": [
             "i-BELT"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "af46a79e-1d6d-49c7-b4a5-e644cdb67b58",
@@ -4252,8 +4260,8 @@
     {
       "domain": "future-shop.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "futureshop omni-channel"
@@ -4270,7 +4278,8 @@
           "products": [
             "futureshop omni-channel"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -4332,7 +4341,8 @@
           "products": [
             "skylaa"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -4457,8 +4467,8 @@
     {
       "domain": "goriki.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "ポストパレット"
@@ -4475,7 +4485,8 @@
           "products": [
             "ポストパレット"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -5067,7 +5078,8 @@
           "products": [
             "いえらぶCLOUD"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -5611,8 +5623,8 @@
     {
       "domain": "isz.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "AIR"
@@ -5629,7 +5641,8 @@
           "products": [
             "AIR"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -6277,8 +6290,8 @@
     {
       "domain": "kajitsudotech.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "アグリカルチャーソリューション"
@@ -6295,7 +6308,8 @@
           "products": [
             "アグリカルチャーソリューション"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -6594,10 +6608,11 @@
           "products": [
             "統合輸配送管理システム、車載端末"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-01 #057: 問い合わせフォーム停止中"
     },
     {
       "domain": "kpmg.com",
@@ -7101,8 +7116,8 @@
     {
       "domain": "loogia.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Loogia"
@@ -7119,7 +7134,8 @@
           "products": [
             "Loogia"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -7203,7 +7219,8 @@
           "products": [
             "リアルトレース"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -7576,8 +7593,8 @@
     {
       "domain": "meikoshokai.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "MSボイスコールNEO Ver.2"
@@ -7594,7 +7611,8 @@
           "products": [
             "MSボイスコールNEO Ver.2"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -8481,7 +8499,8 @@
           "products": [
             "チューブ充填機 6DTZ-T"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -8569,8 +8588,8 @@
     {
       "domain": "necolico.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Airoco"
@@ -8587,7 +8606,8 @@
           "products": [
             "Airoco"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -8937,7 +8957,8 @@
           "products": [
             "CTBASE/Connect Cloud"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",
@@ -8958,8 +8979,8 @@
     {
       "domain": "nttdata-bizsys.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "PentaSenser®"
@@ -8976,7 +8997,8 @@
           "products": [
             "PentaSenser®"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -9489,7 +9511,8 @@
           "products": [
             "冠水クイック・モニタリング"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -9596,7 +9619,8 @@
           "products": [
             "お助けマンDay"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -9978,8 +10002,8 @@
     {
       "domain": "power-pos.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "パワクラ"
@@ -9996,7 +10020,8 @@
           "products": [
             "パワクラ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -10115,7 +10140,8 @@
           "products": [
             "WinActor"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -12674,7 +12700,8 @@
           "products": [
             "ソフトウェアテストサービス"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -12822,7 +12849,8 @@
             "MODEのIoTプラットフォーム",
             "MODE BizStack"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13008,7 +13036,8 @@
           "products": [
             "見守りライフ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13538,7 +13567,8 @@
           "products": [
             "Unifinity"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
@@ -13961,8 +13991,8 @@
     {
       "domain": "xarvio-japan.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "xarvio"
@@ -13979,7 +14009,8 @@
           "products": [
             "xarvio"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         },
         {
           "slug": "5ca28356-6788-48d9-8111-740fa0434494",
@@ -14072,7 +14103,8 @@
           "products": [
             "Xeye"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
