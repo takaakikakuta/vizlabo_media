@@ -1,0 +1,26 @@
+{
+  "_note": "この号の手書き欄。空欄の枠はメールに出さない（note の2本は必ず埋める）。書いたら build.mjs をもう一度実行する。",
+  "subject": "",
+  "preheader": "",
+  "intro": "今週も、事例の集積から読み解いた記事をお届けします。",
+  "sugoi": {
+    "title": "【この事例がスゴイ！ #016】横河電機 ×「ENEOSマテリアル」編",
+    "url": "https://note.com/vizlabo/n/nce7c5912d196",
+    "desc": "横河電機のプラント自律制御AI「FKDPP」をENEOSマテリアルの四日市工場ブタジエン生産プラントに導入した事例を取り上げました。前半は三人称のプロジェクト史として経緯・技術・成果を記録し、後半のQ&A 8問で現場の不安から「信頼度は100%」までの心理の変化を語らせる二部構成です。スチーム使用量40%削減より効いている35日間→約1年間の運転期間の伸びや、「世界初」に調査時点と条件の脚注を付けて限定する誠実さを読み解きます。",
+    "image": "https://assets.st-note.com/production/uploads/images/308453086/rectangle_large_type_2_e62e0a215edc7b032fb33d7d35aaface.png?fit=bounds&quality=85&width=1280"
+  },
+  "column": {
+    "title": "",
+    "url": "",
+    "desc": ""
+  },
+  "selectionNotes": {},
+  "notice": {
+    "label": "AI事例サジェスト（無料）",
+    "title": "今週の事例に、貴社に近いものはありましたか？",
+    "desc": "なければ、貴社のURLを入れるだけで、AIが同じ業界・同じ困りごとの事例を選んでメールでお送りします。",
+    "url": "https://vizlabo.com/suggest",
+    "cta": "近い事例を送ってもらう"
+  },
+  "afterword": ""
+}
