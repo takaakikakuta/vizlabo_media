@@ -3394,6 +3394,20 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
+          "slug": "day-2026-12-06",
+          "label": "記念日12/6",
+          "title": "日本規格協会（JSA）設立日（記念日ポスト 12/6）",
+          "publishedAt": "2026-12-06",
+          "customers": [
+            "Omron Microscan Systems（オムロン マイクロスキャンシステムズ、OCR）"
+          ],
+          "products": [
+            "i-BELT"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
           "slug": "9b92efe6-d3cd-45b0-b549-be50e8b1bf00",
           "label": "用語#013",
           "title": "IoTとは｜10の事例でわかる",
@@ -5029,6 +5043,32 @@
       "removedReason": "掲載先の企業から許可を得ていないとして、ベンダーから掲載削除の依頼を受けた"
     },
     {
+      "domain": "ichou-system.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "IchouSystemの製品"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-08",
+          "label": "記念日12/8",
+          "title": "針供養（事八日・事納め）（記念日ポスト 12/8）",
+          "publishedAt": "2026-12-08",
+          "customers": [
+            "航空宇宙部品加工業を手掛ける企業"
+          ],
+          "products": [
+            "IchouSystemの製品"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ielove-cloud.jp",
       "company": "",
       "status": "no-objection",
@@ -5557,7 +5597,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "RPA"
+        "RPA",
+        "リコー クラウドOCR"
       ],
       "articles": [
         {
@@ -5573,6 +5614,19 @@
           ],
           "notified": false,
           "held": true
+        },
+        {
+          "slug": "day-2026-12-07",
+          "label": "記念日12/7",
+          "title": "国際民間航空デー（記念日ポスト 12/7）",
+          "publishedAt": "2026-12-07",
+          "customers": [
+            "株式会社由紀精密"
+          ],
+          "products": [
+            "リコー クラウドOCR"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
@@ -8089,6 +8143,32 @@
       "memo": ""
     },
     {
+      "domain": "mmeg.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "TSフィルタ"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-08",
+          "label": "記念日12/8",
+          "title": "針供養（事八日・事納め）（記念日ポスト 12/8）",
+          "publishedAt": "2026-12-08",
+          "customers": [
+            "ミック工業株式会社"
+          ],
+          "products": [
+            "TSフィルタ"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "mobilus.co.jp",
       "company": "",
       "status": "no-objection",
@@ -10548,8 +10628,8 @@
     {
       "domain": "rolanddg.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Roland DG Assemble"
@@ -10567,6 +10647,20 @@
             "Roland DG Assemble"
           ],
           "notified": false
+        },
+        {
+          "slug": "day-2026-12-06",
+          "label": "記念日12/6",
+          "title": "日本規格協会（JSA）設立日（記念日ポスト 12/6）",
+          "publishedAt": "2026-12-06",
+          "customers": [
+            "三和ロボティクス株式会社"
+          ],
+          "products": [
+            "Roland DG Assemble"
+          ],
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -11849,6 +11943,32 @@
       "memo": ""
     },
     {
+      "domain": "smk-web.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "精密濾過装置 MTR、FWC"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-08",
+          "label": "記念日12/8",
+          "title": "針供養（事八日・事納め）（記念日ポスト 12/8）",
+          "publishedAt": "2026-12-08",
+          "customers": [
+            "有限会社 伸光製作所"
+          ],
+          "products": [
+            "精密濾過装置 MTR、FWC"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "softes.co.jp",
       "company": "",
       "status": "pending",
@@ -12143,6 +12263,32 @@
             "Staple"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "stratasys.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Stratasys F370、Fortus 450mc"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-07",
+          "label": "記念日12/7",
+          "title": "国際民間航空デー（記念日ポスト 12/7）",
+          "publishedAt": "2026-12-07",
+          "customers": [
+            "Marshall Aerospace and Defence Group"
+          ],
+          "products": [
+            "Stratasys F370、Fortus 450mc"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -13054,7 +13200,8 @@
         "ASTERIA Warp、MotionBoard",
         "ポストモダンTOTEC ERP",
         "Asprova",
-        "MotionBoard"
+        "MotionBoard",
+        "i-Reporter"
       ],
       "articles": [
         {
@@ -13135,6 +13282,20 @@
           ],
           "products": [
             "ASTERIA Warp、MotionBoard"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-06",
+          "label": "記念日12/6",
+          "title": "日本規格協会（JSA）設立日（記念日ポスト 12/6）",
+          "publishedAt": "2026-12-06",
+          "customers": [
+            "株式会社さんわコーポレーション"
+          ],
+          "products": [
+            "i-Reporter"
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
@@ -13759,6 +13920,32 @@
           "products": [
             "VideoTouch",
             "VideoTouch AIロープレ"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "visioneng.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Hawk非接触測定システム"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-07",
+          "label": "記念日12/7",
+          "title": "国際民間航空デー（記念日ポスト 12/7）",
+          "publishedAt": "2026-12-07",
+          "customers": [
+            "STAG Group"
+          ],
+          "products": [
+            "Hawk非接触測定システム"
           ],
           "notified": false
         }

@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 290 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 58 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 291 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 62 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 13 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
@@ -57,10 +57,11 @@
 | hrmos.co | HRMOSシリーズ | 用語#020（株式会社豊四季不動産） |
 | humanage.co.jp | TG-WEB | #041（株式会社DTS） |
 | i-team.co.jp | 生成AI | #058（（非公開）） |
+| ichou-system.jp | IchouSystemの製品 | 記念日12/8（航空宇宙部品加工業を手掛ける企業） |
 | imagers.co.jp | Dolphin CT30XP | #024（コーナン商事株式会社）<br>用語#017（コーナン商事株式会社） |
 | improve.co.jp | Zoho CRM、Zoho Social | 用語#010（有限会社前田鉄工所） |
 | intra-mart.jp | intra-mart | 用語#008（中部国際空港株式会社）<br>用語#009（東レ・メディカル株式会社）<br>用語#016（東レ・メディカル株式会社） |
-| iot-robot.jp | RPA | #034（社会保険労務士法人 アジア経営革新等支援機関） |
+| iot-robot.jp | RPA・リコー クラウドOCR | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>記念日12/7（株式会社由紀精密） |
 | itohdenki.co.jp | 直角・30°分岐コンベア | 記念日11/22（日本農業協同組合（JA）） |
 | jbs.co.jp | Microsoft Power Platform・Microsoft 365 | #031（西日本旅客鉄道株式会社）<br>用語#016（UBE三菱セメント株式会社、愛媛県西予市） |
 | jmc-edu.co.jp | バーチャル・ラーニング・プラットフォーム | 用語#019（品川区教育委員会） |
@@ -84,6 +85,7 @@
 | microtechnica.co.jp | サーモグラフィ検査装置 | #059（（非公開）） |
 | miidas.jp | ミイダス | 用語#018（株式会社シンニチ） |
 | mitani-corp.co.jp | Cosmo Finder | #007（進工業株式会社） |
+| mmeg.co.jp | TSフィルタ | 記念日12/8（ミック工業株式会社） |
 | mr-m.co.jp | ミスターマーケティングのコンサルティング | #017（三和ロボティクス株式会社） |
 | mujin.co.jp | 通い箱パレタイズロボット、AGV、WCS・MujinOS搭載通い箱デパレタイズロボット・MujinRobotデパレタイザー・MujinRCP | #033（トヨタ紡織株式会社）<br>#037（株式会社松田電機工業所）<br>#060（株式会社カインズ、株式会社PALTAC、東電物流株式会社） |
 | narikoma-group.co.jp | ナリコマ | #031（特別養護老人ホーム アルテイル宮町） |
@@ -112,10 +114,12 @@
 | sios.jp | DataKeeper、Windows Server Failover Clustering | 用語#009（長野県厚生農業協同組合連合会（JA長野厚生連）） |
 | sizsan.co.jp | BellaBot | #033（株式会社五味八珍） |
 | smbc-cloudsign.co.jp | SMBCクラウドサイン | #049（株式会社伊予銀行） |
+| smk-web.co.jp | 精密濾過装置 MTR、FWC | 記念日12/8（有限会社 伸光製作所） |
 | softes.co.jp | SAP S/4HANA、SAP Analytics Cloud・SAP S/4HANA・SAP ERP | 用語#003（株式会社ニチリン）<br>用語#002（日研フード株式会社、社会福祉法人 聖隷福祉事業団）<br>用語#009（社会福祉法人 聖隷福祉事業団） |
 | sonar-ats.jp | sonar ATS・sonar ATS by HRMOS | 用語#020（オーエスジー株式会社、株式会社大創産業） |
 | sparkresearch.jp | Spark Research | #058（アサヒビール株式会社） |
 | spokes-online.jp | SPOKES | 用語#015（株式会社M&A DX） |
+| stratasys.co.jp | Stratasys F370、Fortus 450mc | 記念日12/7（Marshall Aerospace and Defence Group） |
 | sunnyltd.co.jp | STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | #060（大手化学メーカー） |
 | takachiho-kk.co.jp | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
@@ -127,6 +131,7 @@
 | unifinity.co.jp | Unifinity | 用語#017（株式会社エースパック） |
 | upr-net.co.jp | 遠隔監視ソリューション | #031（（非公開）） |
 | videotouch.jp | VideoTouch・VideoTouch AIロープレ | 用語#015（ベルシステム24（通信系企業C社）、イオンフィナンシャルサービス株式会社） |
+| visioneng.jp | Hawk非接触測定システム | 記念日12/7（STAG Group） |
 | wisora.jp | Wisora | #058（株式会社ミソラコネクト） |
 | xarvio-japan.jp | xarvio | #059（しみずファーム） |
 | xeye.jp | Xeye | 用語#001（戸田建設株式会社 成田工場）<br>用語#017（有限会社エムズ） |
@@ -202,7 +207,7 @@
 | erecta.co.jp | 2026-11-04（推定） | マルチサーブ | #028（医療法人慈風会 あつち葛飾クリニック） |
 | exawizards.com | 2026-09-29（推定） | exaBase FAQ・AIを活用した水力発電計画最適化システム | #002（住友ファーマ株式会社）<br>#020（中国電力株式会社） |
 | expoline.jp | 2026-11-03（推定） | EXPOLINE | #027（株式会社大塚商会） |
-| fa.omron.co.jp | 2026-11-10 | 現場データ活用サービス i-BELT、マシンオートメーションコントローラ・i-BELT・高速CT型X線自動検査装置・オムロン協調ロボット TMシリーズ・現場データ活用サービス i-BELT・VT-S730・溶接工程向け近接センサ E2EW-Q | #040（オムロン株式会社）<br>記念日11/20（YKK AP株式会社）<br>記念日11/21（株式会社ホックス）<br>記念日11/24（株式会社有川製作所）<br>#046（オムロン野洲工場）<br>記念日11/30（ジャパン・イーエム・ソリューションズ株式会社）<br>記念日12/1（株式会社アルバック）<br>記念日12/3（オムロン株式会社）<br>用語#013（株式会社アルバック）<br>#053（（非公開）） |
+| fa.omron.co.jp | 2026-11-10 | 現場データ活用サービス i-BELT、マシンオートメーションコントローラ・i-BELT・高速CT型X線自動検査装置・オムロン協調ロボット TMシリーズ・現場データ活用サービス i-BELT・VT-S730・溶接工程向け近接センサ E2EW-Q | #040（オムロン株式会社）<br>記念日11/20（YKK AP株式会社）<br>記念日11/21（株式会社ホックス）<br>記念日11/24（株式会社有川製作所）<br>#046（オムロン野洲工場）<br>記念日11/30（ジャパン・イーエム・ソリューションズ株式会社）<br>記念日12/1（株式会社アルバック）<br>記念日12/3（オムロン株式会社）<br>記念日12/6（Omron Microscan Systems（オムロン マイクロスキャンシステムズ、OCR））<br>用語#013（株式会社アルバック）<br>#053（（非公開）） |
 | fastaccounting.co.jp | 2026-09-28（推定） | Remota・Remota、Robota | #001（日清食品ホールディングス株式会社）<br>#003（味の素フィナンシャル・ソリューションズ株式会社、株式会社阪急アクトフォー（エイチ・ツー・オー リテイリングのグループ企業向けシェアードサービス提供）、BIPROGY株式会社）<br>用語#004（味の素フィナンシャル・ソリューションズ株式会社） |
 | fastaccounting.jp | 2026-09-28（推定） | 領収書Robota | #001（株式会社エフアンドエム） |
 | fastseries.jp | 2026-09-29（推定） | FastHelp、FastAnswer・FastHelp, FastAnswer・FastHelp | #002（日本コープ共済生活協同組合連合会、株式会社日立システムズ）<br>用語#006（株式会社ジェイエイシーリクルートメント、セック株式会社）<br>用語#010（株式会社日立システムズ） |
@@ -353,6 +358,7 @@
 | rescuenow.co.jp | 2026-11-18 | 安否確認サービス | #044（株式会社片山化学工業研究所） |
 | riveting-mcn.co.jp | 2026-10-29（推定） | 空圧式リベッティング・マシン US-66M | #024（川村義肢株式会社） |
 | rocketsoftware.co.jp | 2026-10-19（推定） | Micro Focus Visual COBOL・Rocket® Visual COBOL、Rocket® COBOL Server・Micro Focus Visual COBOL / Micro Focus COBOL Server | #016（株式会社北陸電機商会）<br>用語#006（ＳＯＭＰＯひまわり生命保険株式会社）<br>用語#002（日建レンタコム株式会社） |
+| rolanddg.co.jp | 2026-12-01 | Roland DG Assemble | 記念日12/6（三和ロボティクス株式会社） |
 | rpa-technologies.com | 2026-10-09（推定） | BizRobo! mini | #010（浅川学園台在宅クリニック） |
 | ryobi.co.jp | 2026-11-26 | ARCACLAVIS Ways | 用語#008（共立蒲原総合病院） |
 | saeilo.co.jp | 2026-11-09 | Cimatron、Pform・GO2cam、NCSIMUL | #040（株式会社伊吹機械）<br>記念日11/24（株式会社オオツカハイテック） |
@@ -402,7 +408,7 @@
 | tokouav.jp | 2026-10-29（推定） | 東光鉄工製農業用ドローン | #024（髙橋 和久） |
 | top-seller.jp | 2026-10-13（推定） | TopSeller | #012（（非公開）） |
 | totec-mlife.jp | 2026-11-09 | 見守りライフ | #035（医療法人カワムラメディカル 介護老人保健施設けんこう・ふらの）<br>#052（社会福祉法人末広会 特別養護老人ホーム春香苑・第２春香苑）<br>用語#013（社会福祉法人杜の村 特別養護老人ホームかむりの里翔裕園） |
-| totec-sangyo.jp | 2026-11-06（推定） | ASTERIA Warp・ASTERIA Warp、MotionBoard・ポストモダンTOTEC ERP・Asprova・MotionBoard | #030（東海模型株式会社）<br>#038（宇部エクシモ株式会社）<br>用語#005（東海模型株式会社）<br>記念日11/20（芝浦機械株式会社）<br>用語#003（宇部エクシモ株式会社）<br>用語#011（芝浦機械株式会社） |
+| totec-sangyo.jp | 2026-11-06（推定） | ASTERIA Warp・ASTERIA Warp、MotionBoard・ポストモダンTOTEC ERP・Asprova・i-Reporter・MotionBoard | #030（東海模型株式会社）<br>#038（宇部エクシモ株式会社）<br>用語#005（東海模型株式会社）<br>記念日11/20（芝浦機械株式会社）<br>用語#003（宇部エクシモ株式会社）<br>記念日12/6（株式会社さんわコーポレーション）<br>用語#011（芝浦機械株式会社） |
 | towaeng.co.jp | 2026-10-28（推定） | 会議・同時通訳システム、音響・映像システム、ICTシステム | #023（日鉄興和不動産株式会社） |
 | toyota-lf-okayama.jp | 2026-11-09 | 垂直搬送機、ドックレベラー、充電式フォークリフト | #039（岡山土地倉庫株式会社） |
 | transact.ne.jp | 2026-11-03（推定） | TransFax | #027（株式会社セルメスタ） |
