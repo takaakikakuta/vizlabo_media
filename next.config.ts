@@ -27,7 +27,8 @@ const nextConfig: NextConfig = {
     VENDOR_SECRET: process.env.VENDOR_SECRET ?? "",
     // 事例プランナーのプラン保存（lib/plannerStore.ts）。テーブル名は amplify/backend.ts と同じ規則
     PLANS_TABLE: process.env.PLANS_TABLE || (process.env.AWS_BRANCH ? `jirei-mania-plans-${process.env.AWS_BRANCH}` : ""),
-    // 掲載通知（scripts/vendors/notify.mjs）が招待の発行・会員への通知に使う API のトークン（app/api/vendor-notify）
+    // 掲載通知（scripts/vendors/notify.mjs）が招待の発行・会員への通知に使う API のトークン（app/api/vendor-notify）。
+    // 前日のまとめメール（app/api/daily-report）を毎朝叩く Lambda（amplify/backend.ts）も同じトークンを使う
     NOTIFY_API_TOKEN: process.env.NOTIFY_API_TOKEN ?? "",
     // 運営用ページ（/admin/*）のログインパスワード（lib/admin.ts）
     ADMIN_PASSWORD: process.env.ADMIN_PASSWORD ?? "",
