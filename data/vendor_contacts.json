@@ -802,8 +802,8 @@
     {
       "domain": "ascendlogi.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "ロジックス"
@@ -820,7 +820,8 @@
           "products": [
             "ロジックス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -5622,8 +5623,8 @@
     {
       "domain": "isz.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "AIR"
@@ -5640,7 +5641,8 @@
           "products": [
             "AIR"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -6606,10 +6608,11 @@
           "products": [
             "統合輸配送管理システム、車載端末"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-01 #057: 問い合わせフォーム停止中"
     },
     {
       "domain": "kpmg.com",
@@ -7113,8 +7116,8 @@
     {
       "domain": "loogia.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-01",
       "notifiedAtEstimated": false,
       "products": [
         "Loogia"
@@ -7131,7 +7134,8 @@
           "products": [
             "Loogia"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
@@ -9615,7 +9619,8 @@
           "products": [
             "お助けマンDay"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
       "memo": ""
