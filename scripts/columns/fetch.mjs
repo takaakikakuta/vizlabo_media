@@ -1,19 +1,24 @@
 #!/usr/bin/env node
-/* note（note.com/vizlabo）の「事例コラム」本文を取ってきて content/columns/ に Markdown で保存する。
-   新しいコラムを書く前に、過去回と論点がかぶらないか確認するための控え。
-   「今週の事例マニア／事例ナビ」と「この事例がスゴイ！」は除く（コラムだけ）。
-   使い方: node scripts/columns/fetch.mjs        … 未保存の回だけ取る
-           node scripts/columns/fetch.mjs --all  … 全回を取り直す（note 側で本文を直したとき）
-   書き出すもの: content/columns/YYYY-MM-DD-<key>.md（本文） と content/columns/index.json（一覧）。
-   論点の要約（content/columns/INDEX.md）は手で書く。新しい回を取ったら INDEX.md にも1行足す。 */
+/* note（note.com/vizlabo）の連載本文を取ってきて Markdown で保存する。
+   新しい回を書く前に、過去回と論点・事例がかぶらないか確認するための控え。
+     column … 「事例コラム」→ content/columns/（「今週の事例マニア／事例ナビ」と「この事例がスゴイ！」を除いた回）
+     sugoi  … 「この事例がスゴイ！」→ content/sugoi/
+   使い方: node scripts/columns/fetch.mjs [column|sugoi]   … 未保存の回だけ取る（省略時は両方）
+           --all を付けると全回を取り直す（note 側で本文を直したとき）
+   書き出すもの: <dir>/YYYY-MM-DD-<key>.md（本文） と <dir>/index.json（一覧）。
+   要約（<dir>/INDEX.md）は手で書く。新しい回を取ったら INDEX.md にも1行足す。 */
 import fs from "node:fs";
 import path from "node:path";
 
 const USER = "vizlabo";
-const OUT = path.join(process.cwd(), "content", "columns");
 const ALL = process.argv.includes("--all");
+const SERIES = {
+  column: { dir: "columns", label: "事例コラム", match: (name) => !/今週の事例|この事例がスゴイ/.test(name) },
+  sugoi: { dir: "sugoi", label: "この事例がスゴイ！", match: (name) => /この事例がスゴイ/.test(name) },
+};
+const want = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+for (const w of want) if (!SERIES[w]) { console.error(`不明な連載: ${w}（column か sugoi）`); process.exit(1); }
 const UA = { "User-Agent": "Mozilla/5.0 (compatible; vizlabo-site/1.0)" };
-const isColumn = (name) => !/今週の事例|この事例がスゴイ/.test(name);
 
 async function json(url) {
   const res = await fetch(url, { headers: UA });
@@ -56,27 +61,30 @@ for (let page = 1; page < 100; page++) {
   list.push(...d.contents);
   if (d.isLastPage) break;
 }
-const cols = list.filter((n) => isColumn(n.name)).sort((a, b) => a.publishAt.localeCompare(b.publishAt));
-
-fs.mkdirSync(OUT, { recursive: true });
-const index = [];
-let fetched = 0;
-for (const n of cols) {
-  const date = n.publishAt.slice(0, 10);
-  const file = `${date}-${n.key}.md`;
-  const title = n.name.trim();
-  const url = `https://note.com/${USER}/n/${n.key}`;
-  index.push({ date, key: n.key, title, url, file });
-  if (!ALL && fs.existsSync(path.join(OUT, file))) continue;
-  const d = (await json(`https://note.com/api/v3/notes/${n.key}`)).data;
-  const tags = (d.hashtag_notes ?? []).map((h) => h.hashtag?.name).filter(Boolean).join(" ");
-  const md = `# ${title}\n\n- 公開日: ${date}\n- URL: ${url}\n${tags ? `- ハッシュタグ: ${tags}\n` : ""}\n---\n\n${toMarkdown(d.body ?? "")}\n`;
-  fs.writeFileSync(path.join(OUT, file), md);
-  fetched++;
-  console.log(`取得 ${file}  ${title}`);
+for (const [id, se] of Object.entries(SERIES)) {
+  if (want.length && !want.includes(id)) continue;
+  const OUT = path.join(process.cwd(), "content", se.dir);
+  const cols = list.filter((n) => se.match(n.name)).sort((a, b) => a.publishAt.localeCompare(b.publishAt));
+  fs.mkdirSync(OUT, { recursive: true });
+  const index = [];
+  let fetched = 0;
+  for (const n of cols) {
+    const date = n.publishAt.slice(0, 10);
+    const file = `${date}-${n.key}.md`;
+    const title = n.name.trim();
+    const url = `https://note.com/${USER}/n/${n.key}`;
+    index.push({ date, key: n.key, title, url, file });
+    if (!ALL && fs.existsSync(path.join(OUT, file))) continue;
+    const d = (await json(`https://note.com/api/v3/notes/${n.key}`)).data;
+    const tags = (d.hashtag_notes ?? []).map((h) => h.hashtag?.name).filter(Boolean).join(" ");
+    const md = `# ${title}\n\n- 公開日: ${date}\n- URL: ${url}\n${tags ? `- ハッシュタグ: ${tags}\n` : ""}\n---\n\n${toMarkdown(d.body ?? "")}\n`;
+    fs.writeFileSync(path.join(OUT, file), md);
+    fetched++;
+    console.log(`取得 ${se.dir}/${file}  ${title}`);
+  }
+  fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify({
+    _note: `note の「${se.label}」一覧（scripts/columns/fetch.mjs が生成）。本文は file の Markdown。要約は INDEX.md。`,
+    posts: index,
+  }, null, 2) + "\n");
+  console.log(`${se.label} ${cols.length} 本（今回取得 ${fetched} 本）`);
 }
-fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify({
-  _note: "note の事例コラム一覧（scripts/columns/fetch.mjs が生成）。本文は file の Markdown。論点の要約は INDEX.md。",
-  columns: index,
-}, null, 2) + "\n");
-console.log(`コラム ${cols.length} 本（今回取得 ${fetched} 本）`);

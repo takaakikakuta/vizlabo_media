@@ -1,0 +1,117 @@
+{
+  "_note": "note の「この事例がスゴイ！」一覧（scripts/columns/fetch.mjs が生成）。本文は file の Markdown。要約は INDEX.md。",
+  "posts": [
+    {
+      "date": "2026-08-15",
+      "key": "n518319672dc4",
+      "title": "【この事例がスゴイ！ #001】キーエンス ×「高松青果」編",
+      "url": "https://note.com/vizlabo/n/n518319672dc4",
+      "file": "2026-08-15-n518319672dc4.md"
+    },
+    {
+      "date": "2026-08-15",
+      "key": "nce86d33a6bb3",
+      "title": "【この事例がスゴイ！ #002】マネーフォワード ×「キューサイ」編",
+      "url": "https://note.com/vizlabo/n/nce86d33a6bb3",
+      "file": "2026-08-15-nce86d33a6bb3.md"
+    },
+    {
+      "date": "2026-08-16",
+      "key": "nfc25844befb8",
+      "title": "【この事例がスゴイ！ #003】freee ×「ハートウエル」編",
+      "url": "https://note.com/vizlabo/n/nfc25844befb8",
+      "file": "2026-08-16-nfc25844befb8.md"
+    },
+    {
+      "date": "2026-08-16",
+      "key": "nb606613873d7",
+      "title": "【この事例がスゴイ！ #004】Mujin ×「アドヴィックス」編",
+      "url": "https://note.com/vizlabo/n/nb606613873d7",
+      "file": "2026-08-16-nb606613873d7.md"
+    },
+    {
+      "date": "2026-08-16",
+      "key": "n0a8a40a17c4d",
+      "title": "【この事例がスゴイ！ #005】ミスミ「meviy」×「谷野製作所」編",
+      "url": "https://note.com/vizlabo/n/n0a8a40a17c4d",
+      "file": "2026-08-16-n0a8a40a17c4d.md"
+    },
+    {
+      "date": "2026-08-16",
+      "key": "n973be09094d4",
+      "title": "【この事例がスゴイ！ #006】ミスミ「meviy」×「モノリクス」編",
+      "url": "https://note.com/vizlabo/n/n973be09094d4",
+      "file": "2026-08-16-n973be09094d4.md"
+    },
+    {
+      "date": "2026-08-16",
+      "key": "n3f59c280d041",
+      "title": "【この事例がスゴイ！ #007】オムロン制御機器 ×「部品の外観検査と高速整列」編",
+      "url": "https://note.com/vizlabo/n/n3f59c280d041",
+      "file": "2026-08-16-n3f59c280d041.md"
+    },
+    {
+      "date": "2026-08-21",
+      "key": "n0ecb928f87de",
+      "title": "【この事例がスゴイ！ #008】コグネックス ×「Soft Robotics」編",
+      "url": "https://note.com/vizlabo/n/n0ecb928f87de",
+      "file": "2026-08-21-n0ecb928f87de.md"
+    },
+    {
+      "date": "2026-08-21",
+      "key": "na55dee9d61f8",
+      "title": "【この事例がスゴイ！ #009】ユニバーサルロボット ×「大久保歯車工業」編",
+      "url": "https://note.com/vizlabo/n/na55dee9d61f8",
+      "file": "2026-08-21-na55dee9d61f8.md"
+    },
+    {
+      "date": "2026-08-22",
+      "key": "n928fddf49adc",
+      "title": "【この事例がスゴイ！ #010】川崎重工 ×「カネニニシ」編",
+      "url": "https://note.com/vizlabo/n/n928fddf49adc",
+      "file": "2026-08-22-n928fddf49adc.md"
+    },
+    {
+      "date": "2026-08-22",
+      "key": "n543a22f67c2b",
+      "title": "【この事例がスゴイ！ #011】サイボウズ「kintone」×「星野リゾート」編",
+      "url": "https://note.com/vizlabo/n/n543a22f67c2b",
+      "file": "2026-08-22-n543a22f67c2b.md"
+    },
+    {
+      "date": "2026-08-27",
+      "key": "n54cbdd00aab8",
+      "title": "【この事例がスゴイ！ #012】ラピュタロボティクス ×「アスクル」編",
+      "url": "https://note.com/vizlabo/n/n54cbdd00aab8",
+      "file": "2026-08-27-n54cbdd00aab8.md"
+    },
+    {
+      "date": "2026-08-27",
+      "key": "n3bde365a39e4",
+      "title": "【この事例がスゴイ！ #013】アンドパッド ×「大成建設」編",
+      "url": "https://note.com/vizlabo/n/n3bde365a39e4",
+      "file": "2026-08-27-n3bde365a39e4.md"
+    },
+    {
+      "date": "2026-08-27",
+      "key": "n6f8328de0032",
+      "title": "【この事例がスゴイ！ #014】クボタ「KSAS」×「岩手県 K様(営農組合)」編",
+      "url": "https://note.com/vizlabo/n/n6f8328de0032",
+      "file": "2026-08-27-n6f8328de0032.md"
+    },
+    {
+      "date": "2026-08-30",
+      "key": "n0209f9b3ee7e",
+      "title": "【この事例がスゴイ！ #015】キャディ「CADDi」×「川崎重工業」編",
+      "url": "https://note.com/vizlabo/n/n0209f9b3ee7e",
+      "file": "2026-08-30-n0209f9b3ee7e.md"
+    },
+    {
+      "date": "2026-08-30",
+      "key": "nce7c5912d196",
+      "title": "【この事例がスゴイ！ #016】横河電機 ×「ENEOSマテリアル」編",
+      "url": "https://note.com/vizlabo/n/nce7c5912d196",
+      "file": "2026-08-30-nce7c5912d196.md"
+    }
+  ]
+}

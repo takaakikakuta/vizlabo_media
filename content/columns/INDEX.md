@@ -3,7 +3,7 @@
 note（note.com/vizlabo）で出した「事例コラム」の控え。**新しいコラムを書く前に、ここで論点と例がかぶっていないかを見る。**
 本文は同じフォルダの `YYYY-MM-DD-<key>.md`。一覧は `index.json`。
 
-- 本文の取り込み：`node scripts/columns/fetch.mjs`（未保存の回だけ取る。`--all` で全回を取り直す）
+- 本文の取り込み：`node scripts/columns/fetch.mjs column`（未保存の回だけ取る。`--all` で全回を取り直す）
 - 新しい回を取り込んだら、この INDEX.md の「各回」と「重なりマップ」に手で1行ずつ足す
 - 対象外：「今週の事例マニア／事例ナビ」（週次まとめ）と「この事例がスゴイ！」（別連載）
 

@@ -1,6 +1,6 @@
 {
-  "_note": "note の事例コラム一覧（scripts/columns/fetch.mjs が生成）。本文は file の Markdown。論点の要約は INDEX.md。",
-  "columns": [
+  "_note": "note の「事例コラム」一覧（scripts/columns/fetch.mjs が生成）。本文は file の Markdown。要約は INDEX.md。",
+  "posts": [
     {
       "date": "2026-09-08",
       "key": "ncadb872a119d",
