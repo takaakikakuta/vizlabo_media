@@ -827,33 +827,6 @@
       "memo": ""
     },
     {
-      "domain": "assemble.rolanddg.co.jp",
-      "company": "",
-      "status": "no-objection",
-      "notifiedAt": "2026-12-01",
-      "notifiedAtEstimated": false,
-      "products": [
-        "Roland DG Assemble"
-      ],
-      "articles": [
-        {
-          "slug": "9b92efe6-d3cd-45b0-b549-be50e8b1bf00",
-          "label": "用語#013",
-          "title": "IoTとは｜10の事例でわかる",
-          "publishedAt": "2026-12-09",
-          "customers": [
-            "株式会社浜松パルス"
-          ],
-          "products": [
-            "Roland DG Assemble"
-          ],
-          "notified": true,
-          "notifiedAt": "2026-12-01"
-        }
-      ],
-      "memo": ""
-    },
-    {
       "domain": "awapaper.co.jp",
       "company": "",
       "status": "no-objection",
@@ -10661,9 +10634,23 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-01"
+        },
+        {
+          "slug": "9b92efe6-d3cd-45b0-b549-be50e8b1bf00",
+          "label": "用語#013",
+          "title": "IoTとは｜10の事例でわかる",
+          "publishedAt": "2026-12-09",
+          "customers": [
+            "株式会社浜松パルス"
+          ],
+          "products": [
+            "Roland DG Assemble"
+          ],
+          "notified": true,
+          "notifiedAt": "2026-12-01"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-01 assemble.rolanddg.co.jp（Roland DG Assemble の事例サイト）の記録をこちらにまとめた。事例の提供元を親ドメインにそろえたため"
     },
     {
       "domain": "rpa-technologies.com",

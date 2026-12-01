@@ -90337,7 +90337,7 @@
     "id": "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--474c5807",
     "title": "IoT連携による生産管理システムで生産能率が80%→100%超へ改善",
     "summary": "製品組立製造の株式会社浜松パルスは、チェックシート記入や日報作成などの現場作業が煩雑で管理工数がかかっていた。Roland DG Assembleを導入しIoT連携で自動化、ペーパーレス化を実現。生産能率が100%を超え、スタッフと作業者の自信につながった。",
-    "vendor": "assemble.rolanddg.co.jp",
+    "vendor": "rolanddg.co.jp",
     "product": "Roland DG Assemble",
     "productCategory": "other-product",
     "sourceUrl": "https://assemble.rolanddg.co.jp/voice/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e6%b5%9c%e6%9d%be%e3%83%91%e3%83%ab%e3%82%b9/",
@@ -90390,7 +90390,7 @@
     "id": "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--ab76cc2a",
     "title": "紙の進捗管理をデジタル化、月間工数を95%削減",
     "summary": "ハーネス加工メーカーが、紙の生産計画表と手書き検査記録をデジタル化。進捗管理ダッシュボードと自動検査記録により、月50時間の管理工数を3時間に削減した。",
-    "vendor": "assemble.rolanddg.co.jp",
+    "vendor": "rolanddg.co.jp",
     "product": "Roland DG Assemble",
     "productCategory": "saas",
     "sourceUrl": "https://assemble.rolanddg.co.jp/voice/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e6%b2%b3%e5%90%88%e5%85%89%e6%a9%9f/",
@@ -90484,7 +90484,8 @@
       "検査の目視頼み",
       "業務の属人化",
       "数字の集計に時間"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "atsumel-jp-case-sumarch",
