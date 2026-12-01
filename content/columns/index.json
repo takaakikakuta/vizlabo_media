@@ -1,0 +1,89 @@
+{
+  "_note": "note の事例コラム一覧（scripts/columns/fetch.mjs が生成）。本文は file の Markdown。論点の要約は INDEX.md。",
+  "columns": [
+    {
+      "date": "2026-09-08",
+      "key": "ncadb872a119d",
+      "title": "導入事例は「会社サイトの墓場」で眠っている — 作って終わりにしない二次利用の設計図",
+      "url": "https://note.com/vizlabo/n/ncadb872a119d",
+      "file": "2026-09-08-ncadb872a119d.md"
+    },
+    {
+      "date": "2026-09-09",
+      "key": "nab3e028ccc7f",
+      "title": "古い事例は捨てるべきか、直すべきか。リニューアル判断の基準を整理する",
+      "url": "https://note.com/vizlabo/n/nab3e028ccc7f",
+      "file": "2026-09-09-nab3e028ccc7f.md"
+    },
+    {
+      "date": "2026-09-09",
+      "key": "n3e75d69c87bd",
+      "title": "ホームページしかデジタル露出がない製造業こそ事例が効く理由",
+      "url": "https://note.com/vizlabo/n/n3e75d69c87bd",
+      "file": "2026-09-09-n3e75d69c87bd.md"
+    },
+    {
+      "date": "2026-09-09",
+      "key": "n715b657a6fbd",
+      "title": "導入事例は認知ではなく比較検討の瞬間に効く",
+      "url": "https://note.com/vizlabo/n/n715b657a6fbd",
+      "file": "2026-09-09-n715b657a6fbd.md"
+    },
+    {
+      "date": "2026-09-30",
+      "key": "n3a5ca4b17973",
+      "title": "導入事例が書けない会社ほど、実はもう書いている——採用インタビューという名の「事例」",
+      "url": "https://note.com/vizlabo/n/n3a5ca4b17973",
+      "file": "2026-09-30-n3a5ca4b17973.md"
+    },
+    {
+      "date": "2026-10-15",
+      "key": "n580f040230f5",
+      "title": "事例に顧客の顔写真は必要か？「顔出しNG」で止まっている事例を動かす4つの代替策",
+      "url": "https://note.com/vizlabo/n/n580f040230f5",
+      "file": "2026-10-15-n580f040230f5.md"
+    },
+    {
+      "date": "2026-10-21",
+      "key": "n46aa5f8285b5",
+      "title": "事例は「商談の鋳型」である。営業トークが人によってバラバラな会社ほど効く4つの理由",
+      "url": "https://note.com/vizlabo/n/n46aa5f8285b5",
+      "file": "2026-10-21-n46aa5f8285b5.md"
+    },
+    {
+      "date": "2026-10-29",
+      "key": "n015f6f8ccaf4",
+      "title": "1人目の顧客は、売上ではなく「1本目の事例」である",
+      "url": "https://note.com/vizlabo/n/n015f6f8ccaf4",
+      "file": "2026-10-29-n015f6f8ccaf4.md"
+    },
+    {
+      "date": "2026-11-05",
+      "key": "n78cae72eeae4",
+      "title": "カタログは「できること」、事例は「起きたこと」。お客さん主語で書くと変わる4つのこと",
+      "url": "https://note.com/vizlabo/n/n78cae72eeae4",
+      "file": "2026-11-05-n78cae72eeae4.md"
+    },
+    {
+      "date": "2026-11-12",
+      "key": "n5cf1130dfadf",
+      "title": "事例の読者は、成功の経緯を読んでいない",
+      "url": "https://note.com/vizlabo/n/n5cf1130dfadf",
+      "file": "2026-11-12-n5cf1130dfadf.md"
+    },
+    {
+      "date": "2026-11-19",
+      "key": "n226da8c6f484",
+      "title": "事例が営業で使われない3つの理由 ― 「作りっぱなし」は出来の問題ではない",
+      "url": "https://note.com/vizlabo/n/n226da8c6f484",
+      "file": "2026-11-19-n226da8c6f484.md"
+    },
+    {
+      "date": "2026-11-26",
+      "key": "n91c555c9a5c8",
+      "title": "事例制作はライティングではなくマーケティングである",
+      "url": "https://note.com/vizlabo/n/n91c555c9a5c8",
+      "file": "2026-11-26-n91c555c9a5c8.md"
+    }
+  ]
+}
