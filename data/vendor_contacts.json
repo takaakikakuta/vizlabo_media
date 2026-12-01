@@ -1902,7 +1902,8 @@
           "products": [
             "Vertex AI"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -2016,7 +2017,8 @@
           "products": [
             "Google Cloud"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3588,7 +3590,8 @@
           "products": [
             "FastHelp / FastAnswer / FastGenie"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3730,8 +3733,8 @@
     {
       "domain": "flywheel.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Conata®"
@@ -3748,7 +3751,8 @@
           "products": [
             "Conata®"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -4980,8 +4984,8 @@
     {
       "domain": "i-team.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "生成AI"
@@ -4998,7 +5002,8 @@
           "products": [
             "生成AI"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9476,8 +9481,8 @@
     {
       "domain": "opt.ne.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "CRAIS+"
@@ -9494,7 +9499,8 @@
           "products": [
             "CRAIS+"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -12138,8 +12144,8 @@
     {
       "domain": "sparkresearch.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Spark Research"
@@ -12156,7 +12162,8 @@
           "products": [
             "Spark Research"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -14024,8 +14031,8 @@
     {
       "domain": "wisora.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Wisora"
@@ -14042,7 +14049,8 @@
           "products": [
             "Wisora"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
