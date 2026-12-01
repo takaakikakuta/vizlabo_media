@@ -12,7 +12,9 @@ backend:
         # npm ci はローカルとAmplifyのnpmバージョン差（バンドル依存の解釈差）で
         # 誤検知の不整合エラーを出すため、npm install を使う
         - npm install --cache .npm --prefer-offline --no-audit --no-fund
-        - npx ampx pipeline-deploy --branch $AWS_BRANCH --app-id $AWS_APP_ID
+        # amplify/ に変更がなければ CDK のデプロイを飛ばす（ビルド時間＝Amplify の費用を減らすため）。
+        # 判定と強制デプロイの方法は scripts/amplify-backend-deploy.sh を参照
+        - bash scripts/amplify-backend-deploy.sh
 frontend:
   phases:
     build:
@@ -31,3 +33,5 @@ frontend:
     paths:
       - .npm/**/*
       - node_modules/**/*
+      # 前回バックエンドをデプロイしたときの指紋（scripts/amplify-backend-deploy.sh）
+      - .backend-deploy/**/*
