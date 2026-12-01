@@ -62,3 +62,6 @@ data/*.tagbak
 
 # 掲載元ページとの照合（scripts/verify/source-check.mjs）の取得キャッシュと結果。誤った社名の一覧を含むのでリポジトリに残さない
 /.source-check/
+
+# Amplify ビルドでバックエンドの前回デプロイ指紋を置く場所（scripts/amplify-backend-deploy.sh）
+/.backend-deploy/
