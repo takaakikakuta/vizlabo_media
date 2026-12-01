@@ -11515,7 +11515,7 @@
     "id": "energy-management-koden-kk-co-jp-article-casestudy--092506cf",
     "title": "食肉加工施設がリース方式の自家消費型太陽光で冷凍冷蔵電力を削減",
     "summary": "食肉処理・加工を行う県北食肉センター協業組合は、電気料金高騰による経営圧迫を受け、自家消費型太陽光発電システムをリース方式で導入。日中の発電電力をほぼ自家消費でき、電気代削減とCO₂排出抑制を実現した。",
-    "vendor": "energy-management.koden-kk.co.jp",
+    "vendor": "koden-kk.co.jp",
     "product": "自家消費型太陽光発電システム",
     "productCategory": "other-product",
     "sourceUrl": "https://energy-management.koden-kk.co.jp/article/casestudy/saitama-meat-wholesale",
@@ -11573,7 +11573,7 @@
     "id": "energy-management-koden-kk-co-jp-article-casestudy--9aa31596",
     "title": "食品製造・配食業の株式会社シルバーライフが自家消費型太陽光発電を導入、電気使用量約10%改善",
     "summary": "高齢者向け配食サービスを展開する上場企業が、ランニングコスト削減と環境負荷軽減を目的に自家消費型太陽光発電を導入。導入後、電気使用量が約10%改善し、コストダウンとサステナビリティの両立を実現した。",
-    "vendor": "energy-management.koden-kk.co.jp",
+    "vendor": "koden-kk.co.jp",
     "product": "自家消費型太陽光発電システム",
     "productCategory": "other-product",
     "sourceUrl": "https://energy-management.koden-kk.co.jp/article/casestudy/saitama-food-manufacturing-delivery-industry",
@@ -32235,7 +32235,7 @@
     "id": "quiq-peernist-co-jp-voice-naika-e3-81-be-e3-81-84-e-691f73be",
     "title": "診療予約システムで患者待ち時間を30分以内に短縮",
     "summary": "まいづる内科クリニックは予約電話の殺到と患者待ち時間の課題を抱えていた。診療予約システムQuiQを導入し、スマートフォンでのネット予約を実現。患者待ち時間が30分以内で診療可能になり、問診機能による患者振り分けも実現した。",
-    "vendor": "quiq.peernist.co.jp",
+    "vendor": "peernist.co.jp",
     "product": "QuiQ（診療予約システム）",
     "productCategory": "saas",
     "sourceUrl": "https://quiq.peernist.co.jp/voice/naika/%e3%81%be%e3%81%84%e3%81%a5%e3%82%8b%e5%86%85%e7%a7%91%e3%82%af%e3%83%aa%e3%83%8b%e3%83%83%e3%82%af%e6%a7%98/",
@@ -32266,7 +32266,8 @@
       "電話・FAX中心",
       "問い合わせ対応の負荷",
       "進捗が見えない"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "raksul-com-magazine-voice-belltree",
@@ -90337,7 +90338,7 @@
     "id": "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--474c5807",
     "title": "IoT連携による生産管理システムで生産能率が80%→100%超へ改善",
     "summary": "製品組立製造の株式会社浜松パルスは、チェックシート記入や日報作成などの現場作業が煩雑で管理工数がかかっていた。Roland DG Assembleを導入しIoT連携で自動化、ペーパーレス化を実現。生産能率が100%を超え、スタッフと作業者の自信につながった。",
-    "vendor": "assemble.rolanddg.co.jp",
+    "vendor": "rolanddg.co.jp",
     "product": "Roland DG Assemble",
     "productCategory": "other-product",
     "sourceUrl": "https://assemble.rolanddg.co.jp/voice/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e6%b5%9c%e6%9d%be%e3%83%91%e3%83%ab%e3%82%b9/",
@@ -90390,7 +90391,7 @@
     "id": "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--ab76cc2a",
     "title": "紙の進捗管理をデジタル化、月間工数を95%削減",
     "summary": "ハーネス加工メーカーが、紙の生産計画表と手書き検査記録をデジタル化。進捗管理ダッシュボードと自動検査記録により、月50時間の管理工数を3時間に削減した。",
-    "vendor": "assemble.rolanddg.co.jp",
+    "vendor": "rolanddg.co.jp",
     "product": "Roland DG Assemble",
     "productCategory": "saas",
     "sourceUrl": "https://assemble.rolanddg.co.jp/voice/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e6%b2%b3%e5%90%88%e5%85%89%e6%a9%9f/",
@@ -90484,7 +90485,8 @@
       "検査の目視頼み",
       "業務の属人化",
       "数字の集計に時間"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "atsumel-jp-case-sumarch",
@@ -217796,7 +217798,7 @@
     "id": "energy-management-koden-kk-co-jp-article-casestudy--2e5be16e",
     "title": "鉄筋工事業の国井興業、本社工場の電気料金増加に対応し自家消費型太陽光発電を導入",
     "summary": "本社工場移転後の電気使用量と電気料金の増加に直面した国井興業が、自家消費型太陽光発電設備を導入。代表取締役社長の太陽光発電に関する知識と新工場の屋根条件が合致し、スムーズに導入が実現した。",
-    "vendor": "energy-management.koden-kk.co.jp",
+    "vendor": "koden-kk.co.jp",
     "product": "自家消費型太陽光発電設備",
     "productCategory": "other-product",
     "sourceUrl": "https://energy-management.koden-kk.co.jp/article/casestudy/saitama-reinforcement-steel",
@@ -217835,7 +217837,7 @@
     "id": "energy-management-koden-kk-co-jp-article-casestudy--6894c1b1",
     "title": "製麺工場が自家消費型太陽光発電を導入し、電気代削減と職場環境を改善",
     "summary": "埼玉の麺類製造企業・岩崎食品工業は、電気代削減と職場環境改善を目的に2020年10月から自家消費型太陽光発電を導入。屋根への太陽光パネル設置により遮熱効果が得られ、従業員の作業環境が改善され、同時に再生可能エネルギーで製造した製品として企業イメージの向上を実現。",
-    "vendor": "energy-management.koden-kk.co.jp",
+    "vendor": "koden-kk.co.jp",
     "product": "自家消費型太陽光発電設備",
     "productCategory": "other-product",
     "sourceUrl": "https://energy-management.koden-kk.co.jp/article/casestudy/saitama-food-manufacturer-solar/",
@@ -217876,7 +217878,7 @@
     "id": "energy-management-koden-kk-co-jp-article-casestudy--b6bb5241",
     "title": "小売店舗の電気料金高騰対策：自家消費型太陽光発電導入で年4,000万円の負担増加に対応",
     "summary": "電気料金が年4,000万円上昇し、新規電力契約ができない状況に直面したリサイクルショップチェーンが、LED化やデマンド管理など省エネ対策を尽くした後のステップとして自家消費型太陽光発電を導入。シミュレーション以上の発電量を達成し、電気代削減と脱炭素を同時に実現。",
-    "vendor": "energy-management.koden-kk.co.jp",
+    "vendor": "koden-kk.co.jp",
     "product": "自家消費型太陽光発電システム",
     "productCategory": "other-product",
     "sourceUrl": "https://energy-management.koden-kk.co.jp/article/casestudy/saitama-recycle-shop",
@@ -244252,7 +244254,7 @@
     "id": "package-maruai-co-jp-case-e3-82-a2-e3-83-ab-e3-83-9-18457d5a",
     "title": "キャリアテープ用アルミ防湿バッグの共同開発・提供",
     "summary": "電子部品ディーラーからキャリアテープサイズに合ったアルミ防湿規格袋の要望を受け、マルアイが共同開発。180φ・330φ用2種類の製品を開発し、ディーラー在庫販売と直売で提供開始。",
-    "vendor": "package.maruai.co.jp",
+    "vendor": "maruai.co.jp",
     "product": "アルミ防湿バッグ",
     "productCategory": "other-product",
     "sourceUrl": "https://package.maruai.co.jp/case/%e3%82%a2%e3%83%ab%e3%83%9f%e9%98%b2%e6%b9%bf%e3%83%90%e3%83%83%e3%82%b0/p1785/",
@@ -244289,7 +244291,7 @@
     "id": "package-maruai-co-jp-case-e3-82-a2-e3-83-ab-e3-83-9-1b3e45b9",
     "title": "小ロット・短納期対応のアルミ規格袋を共同開発し、ディーラー在庫販売を実現",
     "summary": "電子部品業界の顧客が、在庫負担と数ヶ月の納期課題を抱えていた。マルアイはディーラーと共同で小ロット・短納期対応の規格袋を開発し、ディーラー在庫販売および直販を可能にした。",
-    "vendor": "package.maruai.co.jp",
+    "vendor": "maruai.co.jp",
     "product": "アルミ規格袋シリーズ",
     "productCategory": "other-product",
     "sourceUrl": "https://package.maruai.co.jp/case/%e3%82%a2%e3%83%ab%e3%83%9f%e9%98%b2%e6%b9%bf%e3%83%90%e3%83%83%e3%82%b0/p1783/",
@@ -244321,7 +244323,7 @@
     "id": "package-maruai-co-jp-case-e3-82-a2-e3-83-ab-e3-83-9-219c2a59",
     "title": "シリコンウエハー用防湿包装袋の共同開発・納入",
     "summary": "電子部品業界の顧客がシリコンウエハーの防湿保護を求めており、マルアイが12インチ用ウエハーボックス対応の大型四方ガゼット袋を共同開発。規格原反シリーズの小ロット対応で定期納入を実現した。",
-    "vendor": "package.maruai.co.jp",
+    "vendor": "maruai.co.jp",
     "product": "アルミ防湿バッグ（大型四方ガゼット袋）",
     "productCategory": "other-product",
     "sourceUrl": "https://package.maruai.co.jp/case/%e3%82%a2%e3%83%ab%e3%83%9f%e9%98%b2%e6%b9%bf%e3%83%90%e3%83%83%e3%82%b0/p1789/",
@@ -328391,7 +328393,7 @@
     "id": "energy-management-koden-kk-co-jp-article-casestudy--c3d69aed",
     "title": "釣具製造業マルキユーが環境配慮で自家消費型太陽光発電を導入",
     "summary": "創業112年の釣具メーカーが、自然に依存する事業の持続性を考慮し、自家消費型太陽光発電を導入。過去のコスト課題から10年を経て、他社事例と信頼できるベンダーとの関係構築により2022年11月に実現した。",
-    "vendor": "energy-management.koden-kk.co.jp",
+    "vendor": "koden-kk.co.jp",
     "product": "自家消費型太陽光発電システム",
     "productCategory": "other-product",
     "sourceUrl": "https://energy-management.koden-kk.co.jp/article/casestudy/saitama-marukyu-solar",
@@ -328465,7 +328467,8 @@
     "tags": [
       "電気代の増加",
       "環境への対応課題"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "ethics-co-jp-case",
@@ -354319,7 +354322,7 @@
     "id": "package-maruai-co-jp-case-e3-82-a2-e3-83-ab-e3-83-9-40e46d7c",
     "title": "ICトレイ用カスタム防湿バッグ開発で採用件数が年々上昇",
     "summary": "ICトレイメーカーから、トレイサイズに合った防湿袋の要望を受けた。ピンホール防止のため厚手構成とし、トレイ10枚がぴったり入るサイズをディーラーと共同開発。ディーラーの販売数が年々増加。",
-    "vendor": "package.maruai.co.jp",
+    "vendor": "maruai.co.jp",
     "product": "アルミ防湿バッグ",
     "productCategory": "other-product",
     "sourceUrl": "https://package.maruai.co.jp/case/%e3%82%a2%e3%83%ab%e3%83%9f%e9%98%b2%e6%b9%bf%e3%83%90%e3%83%83%e3%82%b0/p1787/",
@@ -354381,7 +354384,8 @@
       "在庫の把握不足",
       "納期の遅延",
       "品質のばらつき"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "package-maruai-co-jp-case-e3-82-ac-e3-82-b9-e3-83-90-e3-83-a",
@@ -359672,7 +359676,7 @@
     "id": "quiq-peernist-co-jp-voice-shinryonaika-e5-9f-bc-e7--9ee31e3b",
     "title": "心療内科クリニック、予約システムQuiQ導入で待ち時間短縮と業務効率を向上",
     "summary": "埼玉県の心療内科クリニックが、使いにくい旧予約システムと日々の空き枠調整の負担軽減を目的に診療予約システムQuiQを導入。患者ニーズに対応した予約枠グループ振り分け機能と表示板のカスタマイズにより、待ち時間短縮と業務効率の総合的な向上を実現した。",
-    "vendor": "quiq.peernist.co.jp",
+    "vendor": "peernist.co.jp",
     "product": "診療予約システムQuiQ",
     "productCategory": "saas",
     "sourceUrl": "https://quiq.peernist.co.jp/voice/shinryonaika/%e5%9f%bc%e7%8e%89%e7%9c%8c-%e5%bf%83%e7%99%82%e5%86%85%e7%a7%91%e3%82%af%e3%83%aa%e3%83%8b%e3%83%83%e3%82%af%e6%a7%98/",
@@ -374452,7 +374456,7 @@
     "id": "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-593335df",
     "title": "保険代理店システムの基盤移行でVisual COBOLを採用、スムーズな老朽化対応を実現",
     "summary": "SOMPOシステムズは35,000超の代理店向けシステム「SJNK-NET」のハードウェア・OS環境を最新化する必要があった。安定性と上位互換性を備えたMicro Focus Visual COBOLを選択し、既存プログラムの再コンパイルで移行することで、トラブル最小限でのスムーズな基盤更改を実現した。",
-    "vendor": "amc.rocketsoftware.co.jp",
+    "vendor": "rocketsoftware.co.jp",
     "product": "Micro Focus Visual COBOL",
     "productCategory": "dev",
     "sourceUrl": "https://www.amc.rocketsoftware.co.jp/mfproducts/COBOL/cases/sompo-systems/",
