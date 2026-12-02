@@ -59,23 +59,24 @@ $ARGUMENTS に番組名と放送日を渡す（例: カンブリア宮殿 2026-1
 リプ
 - 1行目: 本体のつなぎ言葉を受ける結果（数字があれば数字）
 - 2行目: 導入企業名×ベンダー名・製品名
-- 事例ページURL（複数事例のときは、絵文字＋1行要約＋URLを並べる）
+- 事例ページURL（1件のとき）
+- リプ1本に事例を2件以上並べるときは、URLを1件ずつ貼らない。絵文字＋1行要約を事例ごとに1行ずつ並べ、そのあとに「まとめ一覧」のリンクを1本だけ置く: https://vizlabo.com/cases?ids=<事例id>,<事例id>,<事例id>（カンマ区切り。指定した順に並ぶ。最大20件。公開対象でない事例は一覧に出ない）
 - 最後に、事例マニアの検索リンク（https://vizlabo.com/cases?q=<企業名または課題キーワード>）
 テーマ型の本体ポスト
 - 1行目: 番組名と放送日時、テーマ
 - つなぎの一文のあと、絵文字付きで事例3件を1行ずつ（導入企業名と結果）
-- この形ではつなぎ言葉で切らなくてよい。リプには各事例のURLと検索リンクを置く。
+- この形ではつなぎ言葉で切らなくてよい。リプには、絵文字＋導入企業名×製品名を1行ずつ、まとめ一覧のリンク（?ids=）、検索リンクを置く。
 UTM
 - vizlabo.com へのリンクには、すべて次のパラメータを付ける:
   utm_source=x&utm_medium=social&utm_campaign=tv_<UTM名>&utm_content=<放送日YYYYMMDD>
 - 例: https://vizlabo.com/cases/xxx?utm_source=x&utm_medium=social&utm_campaign=tv_cambria&utm_content=20261119
-- 検索リンクは ?q= のあとに & でつなぐ。
+- 検索リンクは ?q= のあとに、まとめ一覧のリンクは ?ids= のあとに & でつなぐ。
 Threads用のリンク
 - リプは X用と Threads用の2つを出す。Threads用は文面を変えず、vizlabo.com へのリンクの utm_source=x を utm_source=threads に替える（utm_medium・utm_campaign・utm_content は同じ）。
 - 例: https://vizlabo.com/cases/xxx?utm_source=threads&utm_medium=social&utm_campaign=tv_cambria&utm_content=20261119
 - 本体ポストはURLがないので、X と Threads で同じものを使う。
-- Threads は1投稿500字までで、URLもそのままの長さで字数に数える（Xのような23字換算はない）。UTM付きのリンクは1本150字ほどあるので、Threads用のリプは1本にリンク1つまでにする。
-- 事例が複数あるときは、Threads用のリプを事例ごとに分ける（絵文字＋1行要約＋URLで1本）。検索リンクは最後のリプに単独で置く。X用のリプはまとめたままでよい。
+- Threads は1投稿500字までで、URLもそのままの長さで字数に数える（Xのような23字換算はない）。UTM付きのリンクは1本150〜220字ほどある。
+- Threads用のリプが1本で500字を超えるときは、検索リンクを次のリプに分ける。
 - Threads用のリプは、URLを含めた字数が1本ごとに500字以内か数えて確かめる。
 
 【手順4】守ること
