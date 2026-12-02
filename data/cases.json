@@ -83888,7 +83888,8 @@
       "工程管理の難しさ",
       "外注依存"
     ],
-    "image": "https://www.stratasys.com/contentassets/309c4f2798c347a2ab9be8ba9004a08d/img_8518.png?v=48faca&amp;width=1200&amp;height=630&amp;mode=crop"
+    "image": "https://www.stratasys.com/contentassets/309c4f2798c347a2ab9be8ba9004a08d/img_8518.png?v=48faca&amp;width=1200&amp;height=630&amp;mode=crop",
+    "hidden": true
   },
   {
     "id": "www-stylishidea-co-jp-case-case-2",

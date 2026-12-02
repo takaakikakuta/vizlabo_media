@@ -12295,7 +12295,7 @@
           "notifiedAt": "2026-12-02"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-02 記念日12/7: 事前連絡を送ったあと、Marshall Aerospace の事例ページが404になったため記念日ポストから外した（事例は非表示）"
     },
     {
       "domain": "subline.jp",
@@ -13001,6 +13001,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "tisi.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "生産管理システム"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-07",
+          "label": "記念日12/7",
+          "title": "国際民間航空デー（記念日ポスト 12/7）",
+          "publishedAt": "2026-12-07",
+          "customers": [
+            "株式会社IHI"
+          ],
+          "products": [
+            "生産管理システム"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
