@@ -70,6 +70,10 @@ UTM
   utm_source=x&utm_medium=social&utm_campaign=tv_<UTM名>&utm_content=<放送日YYYYMMDD>
 - 例: https://vizlabo.com/cases/xxx?utm_source=x&utm_medium=social&utm_campaign=tv_cambria&utm_content=20261119
 - 検索リンクは ?q= のあとに & でつなぐ。
+Threads用のリンク
+- リプは X用と Threads用の2つを出す。Threads用は文面を変えず、vizlabo.com へのリンクの utm_source=x を utm_source=threads に替える（utm_medium・utm_campaign・utm_content は同じ）。
+- 例: https://vizlabo.com/cases/xxx?utm_source=threads&utm_medium=social&utm_campaign=tv_cambria&utm_content=20261119
+- 本体ポストはURLがないので、X と Threads で同じものを使う。
 
 【手順4】守ること
 - 番組ロゴ・放送画面・番組の画像は使わない。番組の内容は公式ページの紹介文の範囲で、一言の要約にとどめる。
@@ -90,6 +94,7 @@ tv-posts/YYYY-MM-DD_番組名.md に次の項目で保存する。
 - 使った事例（事例タイトル｜事例ページURL を件数分）
 - 予約投稿の目安: 放送開始の5分前
 - 本体ポスト
-- リプ
+- リプ（X用）
+- リプ（Threads用）
 - メモ（表記ゆれで照合したもの、見送った候補とその理由など）
 最後に、作ったファイルのパス、回のタイプ、どの優先度で事例が見つかったかを1行で報告する。
