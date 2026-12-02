@@ -3103,7 +3103,8 @@
           "products": [
             "エアリークビューアー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3434,7 +3435,8 @@
           "products": [
             "高速CT型X線自動検査装置"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4691,10 +4693,11 @@
           "products": [
             "DJI Dock 3、DJI Matrice 4TD"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-02 #059: 問い合わせフォームで文面がはじかれて送れない"
     },
     {
       "domain": "hitachi-ies.co.jp",
@@ -6349,8 +6352,8 @@
     {
       "domain": "karumoa.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "臭気調査・侵入経路調査",
@@ -6369,7 +6372,8 @@
             "臭気調査・侵入経路調査",
             "臭気アセスメント"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -7678,8 +7682,8 @@
     {
       "domain": "microtechnica.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "サーモグラフィ検査装置"
@@ -7696,7 +7700,8 @@
           "products": [
             "サーモグラフィ検査装置"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9687,8 +9692,8 @@
     {
       "domain": "oxinst.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Dragonfly共焦点顕微鏡システム、iXon Life 888 EMCCDカメラ、Imaris画像解析ソフトウェア"
@@ -9705,7 +9710,8 @@
           "products": [
             "Dragonfly共焦点顕微鏡システム、iXon Life 888 EMCCDカメラ、Imaris画像解析ソフトウェア"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9901,8 +9907,8 @@
     {
       "domain": "photronmandesolutions.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "kadaシリーズ"
@@ -9919,7 +9925,8 @@
           "products": [
             "kadaシリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -11768,8 +11775,8 @@
     {
       "domain": "sigma-ls.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "ANALYZER3 Φ6"
@@ -11786,7 +11793,8 @@
           "products": [
             "ANALYZER3 Φ6"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -14205,7 +14213,8 @@
           "products": [
             "xarvio"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
