@@ -13008,8 +13008,8 @@
     {
       "domain": "tisi.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "生産管理システム"
@@ -13026,7 +13026,8 @@
           "products": [
             "生産管理システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
