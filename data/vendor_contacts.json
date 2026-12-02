@@ -853,6 +853,32 @@
       "memo": ""
     },
     {
+      "domain": "atsumel.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Salesforce"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社sumarch"
+          ],
+          "products": [
+            "Salesforce"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "awapaper.co.jp",
       "company": "",
       "status": "no-objection",
@@ -2466,6 +2492,32 @@
           "products": [
             "魅力発掘プロジェクト・インナーブランディング支援",
             "魅力発掘プロジェクト"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "creativehope.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "HubSpot"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "HubSpot"
           ],
           "notified": false
         }
@@ -5508,7 +5560,8 @@
         "imforce/経費精算ソリューション",
         "intra-mart、Biz∫",
         "intra-mart®",
-        "intra-mart"
+        "intra-mart",
+        "DPS for Sales"
       ],
       "articles": [
         {
@@ -5701,6 +5754,20 @@
           ],
           "products": [
             "intra-mart"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社ライフドリンク カンパニー",
+            "Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社）"
+          ],
+          "products": [
+            "DPS for Sales"
           ],
           "notified": false
         }
@@ -7418,6 +7485,32 @@
           ],
           "products": [
             "concrete5"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "magicmoment.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Magic Moment Playbook"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社NTTデータCCS"
+          ],
+          "products": [
+            "Magic Moment Playbook"
           ],
           "notified": false
         }
@@ -9622,6 +9715,32 @@
       "memo": ""
     },
     {
+      "domain": "openpage.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "openpage"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社ジャパンコンピューターサービス"
+          ],
+          "products": [
+            "openpage"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "opt.ne.jp",
       "company": "",
       "status": "no-objection",
@@ -10309,6 +10428,32 @@
       "memo": ""
     },
     {
+      "domain": "quanz.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Salesforce Sales Cloud / Pardot / SVFCloud"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "Salesforce Sales Cloud / Pardot / SVFCloud"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "quest.co.jp",
       "company": "",
       "status": "no-objection",
@@ -10907,7 +11052,8 @@
           "products": [
             "Cimatron、GO2cam、Moldex3D"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "day-2026-12-10",
@@ -10919,6 +11065,32 @@
           ],
           "products": [
             "GO2cam、NCSIMUL"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "salesforce-assistant.com",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Sales Force Assistant"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社三井三池製作所"
+          ],
+          "products": [
+            "Sales Force Assistant"
           ],
           "notified": false
         }
@@ -11853,7 +12025,8 @@
           "products": [
             "HG-1003ATC"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -14076,6 +14249,32 @@
       "memo": ""
     },
     {
+      "domain": "upward.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "UPWARD"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "日本リカー株式会社"
+          ],
+          "products": [
+            "UPWARD"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "userlocal.jp",
       "company": "",
       "status": "no-objection",
@@ -14149,7 +14348,8 @@
       "notifiedAtEstimated": true,
       "products": [
         "ユーソナー",
-        "プランソナー"
+        "プランソナー",
+        "kintone × ユーソナー"
       ],
       "articles": [
         {
@@ -14167,6 +14367,19 @@
             "プランソナー"
           ],
           "notified": true
+        },
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社久世"
+          ],
+          "products": [
+            "kintone × ユーソナー"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -14733,7 +14946,8 @@
           "products": [
             "溶接伝承マスター"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
