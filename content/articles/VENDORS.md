@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 305 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 48 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 308 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 51 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 13 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
@@ -13,6 +13,7 @@
 | 提供元 | サービス | 記事（導入企業） |
 |---|---|---|
 | 4on.jp | TOUGH | #033（株式会社ビサン） |
+| aand.co.jp | 新入社員研修 | 用語#021（昭和西川株式会社） |
 | achievement-hrs.co.jp | 若手女性営業研修 | 用語#015（積水ハウス株式会社） |
 | afrel-robotics.jp | ネコボット-F1 | #033（株式会社シャルマン） |
 | aismiley.co.jp | JAPAN AI AGENT | #054（イーモジャパン株式会社） |
@@ -22,16 +23,20 @@
 | biztel.jp | BIZTEL コールセンター・BIZTEL コールセンター / BIZTEL モバイル | #031（株式会社池田模範堂、寺田倉庫株式会社） |
 | bluememe.jp | OutSystems | 用語#019（株式会社AOI Pro.） |
 | businessbridge.jp | Business b-ridge | #032（日本ジェネリック株式会社） |
-| businesscoach.co.jp | クラウドコーチング・マイコ・1on1ミーティング導入プログラム・クラウドコーチング | #035（株式会社百十四銀行）<br>#036（クオリサイトテクノロジーズ株式会社）<br>#041（三谷セキサン株式会社、サンヨーエアポートサービス株式会社、藤田観光株式会社（東京ベイ有明ワシントンホテル）） |
+| businesscoach.co.jp | クラウドコーチング・マイコ・1on1ミーティング導入プログラム・クラウドコーチング・イネーブラー | #035（株式会社百十四銀行）<br>#036（クオリサイトテクノロジーズ株式会社）<br>#041（三谷セキサン株式会社、サンヨーエアポートサービス株式会社、藤田観光株式会社（東京ベイ有明ワシントンホテル））<br>用語#021（ソニーネットワークコミュニケーションズ株式会社） |
 | cammacs.jp | クラウドERP キャムマックス・キャムマックス | 用語#003（武田レッグウェアー株式会社）<br>用語#004（株式会社ガリレオ）<br>用語#005（株式会社イーストボーイ）<br>用語#002（株式会社八天堂、武田レッグウェアー株式会社） |
 | canon-its.co.jp | Moodle2.0系 | 用語#014（東京理科大学） |
 | casting-one.jp | CastingONE | 用語#020（GAライフケア株式会社、株式会社H4） |
-| ccinnovation.co.jp | サイボウズoffice | 用語#016（YAMAZAKIグループ（株式会社山﨑組、山﨑商事株式会社）） |
+| ccinnovation.co.jp | M&Aアドバイザリー・サイボウズoffice | 記念日12/10（A社（譲渡会社））<br>用語#016（YAMAZAKIグループ（株式会社山﨑組、山﨑商事株式会社）） |
 | ckd.co.jp | パワフルアーム PAW | #060（岐阜キャビネット株式会社） |
 | cognex.com | コグネックス マシンビジョンシステム | #007（BorgWarner） |
 | correos.co.jp | 債権書類管理システム | #008（多摩信用金庫）<br>用語#001（多摩信用金庫） |
+| coteam.jp | コチーム | 用語#021（株式会社Merone） |
+| crack-inc.co.jp | 魅力発掘プロジェクト・インナーブランディング支援・魅力発掘プロジェクト | 用語#021（有限会社裕進運輸、株式会社トラストファーマシー） |
 | cstnet.co.jp | ALTA | 用語#015（株式会社中村建設、株式会社四葉建装）<br>用語#019（アイランド株式会社） |
+| ctcs.co.jp | 新生産管理システム | 記念日12/10（タキロンシーアイ株式会社） |
 | cybozu.co.jp | kintone | #032（株式会社京都紋付、株式会社京屋染物店）<br>用語#003（株式会社京都紋付、株式会社京屋染物店） |
+| dexi.jp | オフィスデザイン・空間設計サービス | 用語#021（テガラ株式会社） |
 | eizo-system.co.jp | プロジェクションマッピングシステム・映像音響設備 | 用語#019（株式会社リトルユニバース） |
 | emotion-tech.co.jp | EmotionTech | 用語#018（株式会社北國銀行（株式会社CCIグループ傘下）） |
 | ev-charge-enechange.jp | EV充電エネチェンジ | #031（株式会社アスター（盛岡つなぎ温泉 ホテル紫苑）） |
@@ -51,7 +56,6 @@
 | hrbrain.jp | HRBrain | 用語#018（JA三井リース株式会社、株式会社日比谷花壇） |
 | hrmos.co | HRMOSシリーズ | 用語#020（株式会社豊四季不動産） |
 | humanage.co.jp | TG-WEB | #041（株式会社DTS） |
-| ichou-system.jp | IchouSystemの製品 | 記念日12/8（航空宇宙部品加工業を手掛ける企業） |
 | imagers.co.jp | Dolphin CT30XP | #024（コーナン商事株式会社）<br>用語#017（コーナン商事株式会社） |
 | improve.co.jp | Zoho CRM、Zoho Social | 用語#010（有限会社前田鉄工所） |
 | intra-mart.jp | intra-mart | 用語#008（中部国際空港株式会社）<br>用語#009（東レ・メディカル株式会社）<br>用語#016（東レ・メディカル株式会社） |
@@ -77,7 +81,6 @@
 | medikiki.co.jp | MMS | 用語#017（伊賀市立上野総合市民病院） |
 | miidas.jp | ミイダス | 用語#018（株式会社シンニチ） |
 | mitani-corp.co.jp | Cosmo Finder | #007（進工業株式会社） |
-| mmeg.co.jp | TSフィルタ | 記念日12/8（ミック工業株式会社） |
 | mr-m.co.jp | ミスターマーケティングのコンサルティング | #017（三和ロボティクス株式会社） |
 | mujin.co.jp | 通い箱パレタイズロボット、AGV、WCS・MujinOS搭載通い箱デパレタイズロボット・MujinRobotデパレタイザー・MujinRCP | #033（トヨタ紡織株式会社）<br>#037（株式会社松田電機工業所）<br>#060（株式会社カインズ、株式会社PALTAC、東電物流株式会社） |
 | narikoma-group.co.jp | ナリコマ | #031（特別養護老人ホーム アルテイル宮町） |
@@ -94,32 +97,35 @@
 | recruit-ms.co.jp | エンゲージメント・ドライブ | 用語#018（京王電鉄株式会社） |
 | rocketsoftware.co.jp | Micro Focus Visual COBOL / Micro Focus COBOL Server | 用語#008（日建レンタコム株式会社） |
 | rolanddg.co.jp | Roland DG Assemble | #032（合資会社菅沼製作所） |
+| saeilo.co.jp | Cimatron、GO2cam、Moldex3D・GO2cam、NCSIMUL | 記念日12/9（株式会社シマファインプレス）<br>記念日12/10（タイコーテクニクス株式会社） |
+| selects.jp | SELECTS | 用語#021（株式会社i-plug） |
 | senoh.jp | BIG ASS FANS | #031（グラン・スポール 八幡） |
 | sg-systems.co.jp | Biz-Fleet | 用語#008（JPロジスティクス） |
-| sheetmetal.amada.co.jp | EGB-6020ATCe | 用語#019（株式会社誠工社） |
+| sheetmetal.amada.co.jp | HG-1003ATC・EGB-6020ATCe | 記念日12/9（株式会社フジサキ、田中産業株式会社、株式会社佐藤電機製作所、株式会社内田製作所）<br>用語#019（株式会社誠工社） |
 | shi.co.jp（住友重機械工業株式会社） | KeiganALI | #033（株式会社ホリゾン） |
 | shinwart.co.jp | S-PAYCIAL with 電子給与明細 | 用語#007（ヤマトサカナ株式会社） |
 | sios.jp | DataKeeper、Windows Server Failover Clustering | 用語#009（長野県厚生農業協同組合連合会（JA長野厚生連）） |
 | sizsan.co.jp | BellaBot | #033（株式会社五味八珍） |
 | smbc-cloudsign.co.jp | SMBCクラウドサイン | #049（株式会社伊予銀行） |
-| smk-web.co.jp | 精密濾過装置 MTR、FWC | 記念日12/8（有限会社 伸光製作所） |
 | softes.co.jp | SAP S/4HANA、SAP Analytics Cloud・SAP S/4HANA・SAP ERP | 用語#003（株式会社ニチリン）<br>用語#002（日研フード株式会社、社会福祉法人 聖隷福祉事業団）<br>用語#009（社会福祉法人 聖隷福祉事業団） |
 | sonar-ats.jp | sonar ATS・sonar ATS by HRMOS | 用語#020（オーエスジー株式会社、株式会社大創産業） |
 | spokes-online.jp | SPOKES | 用語#015（株式会社M&A DX） |
 | sunnyltd.co.jp | STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | #060（大手化学メーカー） |
 | takachiho-kk.co.jp | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
+| tds-g.co.jp | Hyper Island Japan 企業向け人材開発プログラム | 用語#021（オリンパスメディカルシステムズ株式会社） |
 | techsword.co.jp | TechSword Vision | 記念日11/22（株式会社榮太樓總本鋪） |
 | techvan.co.jp | Microsoft 365 -ワクコレ- | 用語#016（エコー電子工業株式会社） |
-| toma.co.jp | 勤怠管理システム | 用語#009（宮川電気通信工業株式会社） |
+| toma.co.jp | 勤怠管理システム・MVV策定コンサルティングサービス | 用語#009（宮川電気通信工業株式会社）<br>用語#021（ライフサポート株式会社） |
 | totec-sangyo.jp | Asprova APS | #032（共和薬品工業株式会社） |
 | transact.ne.jp | TransFax | 用語#009（株式会社モレーンコーポレーション）<br>用語#017（株式会社セルメスタ） |
 | unifinity.co.jp | Unifinity | 用語#017（株式会社エースパック） |
+| uniform-net.jp | オリジナルユニフォーム | 用語#021（神谷建設株式会社） |
 | upr-net.co.jp | 遠隔監視ソリューション | #031（（非公開）） |
 | videotouch.jp | VideoTouch・VideoTouch AIロープレ | 用語#015（ベルシステム24（通信系企業C社）、イオンフィナンシャルサービス株式会社） |
 | xeye.jp | Xeye | 用語#001（戸田建設株式会社 成田工場）<br>用語#017（有限会社エムズ） |
 | yamamoto-ss.co.jp | 破袋機 RBB-240 | #060（（非公開）） |
-| yk-yamamoto.co.jp | 溶接伝承マスター | 用語#019（川田工業株式会社（四国工場）） |
+| yk-yamamoto.co.jp | 溶接伝承マスター | 記念日12/9（川田工業株式会社（四国工場））<br>用語#019（川田工業株式会社（四国工場）） |
 | zeku.co.jp | RPM | 用語#020（日研トータルソーシング株式会社） |
 
 ## 連絡済み・削除依頼なし
@@ -225,6 +231,7 @@
 | hrbrain.jp | 2026-10-05（推定） | HRBrain | #006（天白信用農業協同組合）<br>#036（株式会社日比谷花壇、株式会社ヒューマンアジャスト、株式会社デルタインターナショナル） |
 | i-abs.co.jp | 2026-11-18 | CYBER XEED | #045（オーシャル オーシャン シーピング (Japan) 株式会社、（リンクのみ）） |
 | i-team.co.jp | 2026-12-02 | 生成AI | #058（（非公開）） |
+| ichou-system.jp | 2026-12-02 | IchouSystemの製品 | 記念日12/8（航空宇宙部品加工業を手掛ける企業） |
 | ielove-cloud.jp | 2026-11-18 | いえらぶCLOUD | #048（HKホーム株式会社）<br>用語#010（株式会社アークス、都市住建株式会社）<br>#056（都市住建株式会社） |
 | ikekin.co.jp | 2026-11-30 | ノルトロックワッシャー | 記念日12/2（キユーピー株式会社） |
 | imagemagic.co.jp | 2026-11-26 | ODPS | 記念日11/29（株式会社和光プロセス） |
@@ -290,6 +297,7 @@
 | mitsys.co.jp | 2026-11-30 | QuickCRM | #055（株式会社ベルーナ） |
 | mjs.co.jp | 2026-11-09 | MJSお金の管理、ACELINK NX-Pro・ACELINK NX-Pro・Galileopt DX・ACELINK NX-CE・ACELINK NX-CE 給与・ACELINK NX-CE 販売 | #034（東京港税理士法人、税理士法人近代経営&Kinkei Farm）<br>用語#006（税理士法人近代経営&Kinkei Farm）<br>用語#002（福留ハム株式会社、税理士法人近代経営&Kinkei Farm）<br>#045（株式会社キムラ電機）<br>用語#007（株式会社AZU）<br>#052（株式会社中尾商会） |
 | mks.jp | 2026-11-10 | eNEN | #034（（非公開）） |
+| mmeg.co.jp | 2026-12-02 | TSフィルタ | 記念日12/8（ミック工業株式会社） |
 | mobilus.co.jp | 2026-09-29（推定） | MOBI VOICE | #002（株式会社マイアクア） |
 | mr-m.co.jp | 2026-11-16 | カテゴリーキラーづくりコンサルティング、展示会・新規販路開拓コンサルティング、ブランディングツール制作・ブランディング・マーケティングコンサルティング | #042（ミズタニバルブ工業株式会社）<br>記念日11/24（株式会社石崎電機製作所） |
 | musashi-engineering.co.jp | 2026-11-27 | 自動メスアップシステム・プランジャポンプ方式ディスペンサー、スクリュー方式ディスペンサー | 記念日12/4（（非公開））<br>#053（（非公開）） |
@@ -373,6 +381,7 @@
 | sigma-ls.jp | 2026-12-02 | ANALYZER3 Φ6 | #059（（非公開）） |
 | sinclo.jp | 2026-09-29（推定） | sinclo・チャットボットsinclo | #002（DNA先端医療株式会社）<br>#014（株式会社モード・プランニング・ジャパン） |
 | smart-stage.jp | 2026-10-21（推定） | SmartStage ServiceDesk | #018（株式会社アイネス） |
+| smk-web.co.jp | 2026-12-02 | 精密濾過装置 MTR、FWC | 記念日12/8（有限会社 伸光製作所） |
 | sonar-ats.jp | 2026-10-08（推定） | sonar ATS・sonar ATS by HRMOS | #009（オーエスジー株式会社）<br>#014（株式会社大創産業） |
 | sony.jp | 2026-10-09（推定） | デジタルペーパー | #010（大阪大学 歯学部附属病院）<br>#049（立命館大学 経済学部） |
 | soukei-lab.jp | 2026-11-09 | 経理アウトソーシング | #034（医療法人社団 さんごの海） |

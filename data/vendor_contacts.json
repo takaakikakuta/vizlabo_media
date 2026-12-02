@@ -121,6 +121,32 @@
       "memo": ""
     },
     {
+      "domain": "aand.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "新入社員研修"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "昭和西川株式会社"
+          ],
+          "products": [
+            "新入社員研修"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ababa.co.jp",
       "company": "",
       "status": "no-objection",
@@ -1302,7 +1328,8 @@
       "products": [
         "クラウドコーチング・マイコ",
         "1on1ミーティング導入プログラム",
-        "クラウドコーチング"
+        "クラウドコーチング",
+        "イネーブラー"
       ],
       "articles": [
         {
@@ -1349,6 +1376,19 @@
           ],
           "notified": false,
           "held": true
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "ソニーネットワークコミュニケーションズ株式会社"
+          ],
+          "products": [
+            "イネーブラー"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-11 #041: 問い合わせフォーム停止中のため未送付（#035・#036 と同じ）。復旧したら3本まとめて送る ／ 2026-11-09 問い合わせフォーム停止中のため #035・#036 の掲載連絡を送れず。復旧したら送る"
@@ -1669,7 +1709,8 @@
       "products": [
         "デジタルマーケティングコンサルティング",
         "採用特化型ホームページ制作・Indeedの新規整備",
-        "サイボウズoffice"
+        "サイボウズoffice",
+        "M&Aアドバイザリー"
       ],
       "articles": [
         {
@@ -1699,6 +1740,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "A社（譲渡会社）"
+          ],
+          "products": [
+            "M&Aアドバイザリー"
+          ],
+          "notified": false
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -2358,6 +2412,19 @@
             "1on1・マネジメント研修"
           ],
           "notified": true
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "株式会社Merone"
+          ],
+          "products": [
+            "コチーム"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2369,7 +2436,8 @@
       "notifiedAt": "2026-11-27",
       "notifiedAtEstimated": false,
       "products": [
-        "魅力発掘プロジェクト・インナーブランディング支援"
+        "魅力発掘プロジェクト・インナーブランディング支援",
+        "魅力発掘プロジェクト"
       ],
       "articles": [
         {
@@ -2385,6 +2453,21 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-27"
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "有限会社裕進運輸",
+            "株式会社トラストファーマシー"
+          ],
+          "products": [
+            "魅力発掘プロジェクト・インナーブランディング支援",
+            "魅力発掘プロジェクト"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2464,6 +2547,32 @@
           ],
           "products": [
             "ALTA"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "ctcs.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "新生産管理システム"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "タキロンシーアイ株式会社"
+          ],
+          "products": [
+            "新生産管理システム"
           ],
           "notified": false
         }
@@ -2589,6 +2698,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-18"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "dexi.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "オフィスデザイン・空間設計サービス"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "テガラ株式会社"
+          ],
+          "products": [
+            "オフィスデザイン・空間設計サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5026,8 +5161,8 @@
     {
       "domain": "ichou-system.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "IchouSystemの製品"
@@ -5044,7 +5179,8 @@
           "products": [
             "IchouSystemの製品"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -8129,8 +8265,8 @@
     {
       "domain": "mmeg.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "TSフィルタ"
@@ -8147,7 +8283,8 @@
           "products": [
             "TSフィルタ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -10727,7 +10864,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "Cimatron、Pform",
-        "GO2cam、NCSIMUL"
+        "GO2cam、NCSIMUL",
+        "Cimatron、GO2cam、Moldex3D"
       ],
       "articles": [
         {
@@ -10757,6 +10895,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-09",
+          "label": "記念日12/9",
+          "title": "マウスの誕生日（記念日ポスト 12/9）",
+          "publishedAt": "2026-12-09",
+          "customers": [
+            "株式会社シマファインプレス"
+          ],
+          "products": [
+            "Cimatron、GO2cam、Moldex3D"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "タイコーテクニクス株式会社"
+          ],
+          "products": [
+            "GO2cam、NCSIMUL"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11379,6 +11543,32 @@
       "memo": ""
     },
     {
+      "domain": "selects.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "SELECTS"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "株式会社i-plug"
+          ],
+          "products": [
+            "SELECTS"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "senoh.jp",
       "company": "",
       "status": "pending",
@@ -11620,7 +11810,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "LC-VALSTER-6225AJ",
-        "EGB-6020ATCe"
+        "EGB-6020ATCe",
+        "HG-1003ATC"
       ],
       "articles": [
         {
@@ -11650,6 +11841,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-09",
+          "label": "記念日12/9",
+          "title": "マウスの誕生日（記念日ポスト 12/9）",
+          "publishedAt": "2026-12-09",
+          "customers": [
+            "株式会社フジサキ、田中産業株式会社、株式会社佐藤電機製作所、株式会社内田製作所"
+          ],
+          "products": [
+            "HG-1003ATC"
+          ],
+          "notified": false
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -11947,8 +12151,8 @@
     {
       "domain": "smk-web.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "精密濾過装置 MTR、FWC"
@@ -11965,7 +12169,8 @@
           "products": [
             "精密濾過装置 MTR、FWC"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -12717,6 +12922,32 @@
       "memo": ""
     },
     {
+      "domain": "tds-g.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Hyper Island Japan 企業向け人材開発プログラム"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "オリンパスメディカルシステムズ株式会社"
+          ],
+          "products": [
+            "Hyper Island Japan 企業向け人材開発プログラム"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "teachme.jp",
       "company": "",
       "status": "no-objection",
@@ -13118,7 +13349,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "勤怠管理システム"
+        "勤怠管理システム",
+        "MVV策定コンサルティングサービス"
       ],
       "articles": [
         {
@@ -13134,6 +13366,19 @@
           ],
           "notified": false,
           "held": true
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "ライフサポート株式会社"
+          ],
+          "products": [
+            "MVV策定コンサルティングサービス"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-26 用語#009: サイト停止中"
@@ -13772,6 +14017,32 @@
           ],
           "products": [
             "Unifinity"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "uniform-net.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "オリジナルユニフォーム"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "神谷建設株式会社"
+          ],
+          "products": [
+            "オリジナルユニフォーム"
           ],
           "notified": false
         }
@@ -14450,6 +14721,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-09",
+          "label": "記念日12/9",
+          "title": "マウスの誕生日（記念日ポスト 12/9）",
+          "publishedAt": "2026-12-09",
+          "customers": [
+            "川田工業株式会社（四国工場）"
+          ],
+          "products": [
+            "溶接伝承マスター"
+          ],
+          "notified": false
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
