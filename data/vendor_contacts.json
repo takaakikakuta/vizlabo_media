@@ -5574,8 +5574,8 @@
     {
       "domain": "iot-robot.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "RPA",
@@ -5607,7 +5607,8 @@
           "products": [
             "リコー クラウドOCR"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
@@ -12272,8 +12273,8 @@
     {
       "domain": "stratasys.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Stratasys F370、Fortus 450mc"
@@ -12290,7 +12291,8 @@
           "products": [
             "Stratasys F370、Fortus 450mc"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -13931,8 +13933,8 @@
     {
       "domain": "visioneng.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Hawk非接触測定システム"
@@ -13949,7 +13951,8 @@
           "products": [
             "Hawk非接触測定システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
