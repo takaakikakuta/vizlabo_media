@@ -1902,7 +1902,8 @@
           "products": [
             "Vertex AI"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -2016,7 +2017,8 @@
           "products": [
             "Google Cloud"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3101,7 +3103,8 @@
           "products": [
             "エアリークビューアー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3432,7 +3435,8 @@
           "products": [
             "高速CT型X線自動検査装置"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3588,7 +3592,8 @@
           "products": [
             "FastHelp / FastAnswer / FastGenie"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3730,8 +3735,8 @@
     {
       "domain": "flywheel.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Conata®"
@@ -3748,7 +3753,8 @@
           "products": [
             "Conata®"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -4655,8 +4661,8 @@
     {
       "domain": "helicam.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Matrice 350 RTK + SABOT-3",
@@ -4687,10 +4693,11 @@
           "products": [
             "DJI Dock 3、DJI Matrice 4TD"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-02 #059: 問い合わせフォームで文面がはじかれたため、記号・URL・メールアドレスを抜いた短い文面で送付"
     },
     {
       "domain": "hitachi-ies.co.jp",
@@ -4980,8 +4987,8 @@
     {
       "domain": "i-team.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "生成AI"
@@ -4998,7 +5005,8 @@
           "products": [
             "生成AI"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -5566,8 +5574,8 @@
     {
       "domain": "iot-robot.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "RPA",
@@ -5599,7 +5607,8 @@
           "products": [
             "リコー クラウドOCR"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
@@ -6344,8 +6353,8 @@
     {
       "domain": "karumoa.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "臭気調査・侵入経路調査",
@@ -6364,7 +6373,8 @@
             "臭気調査・侵入経路調査",
             "臭気アセスメント"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -7673,8 +7683,8 @@
     {
       "domain": "microtechnica.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "サーモグラフィ検査装置"
@@ -7691,7 +7701,8 @@
           "products": [
             "サーモグラフィ検査装置"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9476,8 +9487,8 @@
     {
       "domain": "opt.ne.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "CRAIS+"
@@ -9494,7 +9505,8 @@
           "products": [
             "CRAIS+"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9681,8 +9693,8 @@
     {
       "domain": "oxinst.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Dragonfly共焦点顕微鏡システム、iXon Life 888 EMCCDカメラ、Imaris画像解析ソフトウェア"
@@ -9699,7 +9711,8 @@
           "products": [
             "Dragonfly共焦点顕微鏡システム、iXon Life 888 EMCCDカメラ、Imaris画像解析ソフトウェア"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9895,8 +9908,8 @@
     {
       "domain": "photronmandesolutions.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "kadaシリーズ"
@@ -9913,7 +9926,8 @@
           "products": [
             "kadaシリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -11762,8 +11776,8 @@
     {
       "domain": "sigma-ls.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "ANALYZER3 Φ6"
@@ -11780,7 +11794,8 @@
           "products": [
             "ANALYZER3 Φ6"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -12138,8 +12153,8 @@
     {
       "domain": "sparkresearch.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Spark Research"
@@ -12156,7 +12171,8 @@
           "products": [
             "Spark Research"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -12257,8 +12273,8 @@
     {
       "domain": "stratasys.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Stratasys F370、Fortus 450mc"
@@ -12275,10 +12291,11 @@
           "products": [
             "Stratasys F370、Fortus 450mc"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-02 記念日12/7: 事前連絡を送ったあと、Marshall Aerospace の事例ページが404になったため記念日ポストから外した（事例は非表示）"
     },
     {
       "domain": "subline.jp",
@@ -12984,6 +13001,33 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "tisi.jp",
+      "company": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
+      "notifiedAtEstimated": false,
+      "products": [
+        "生産管理システム"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-07",
+          "label": "記念日12/7",
+          "title": "国際民間航空デー（記念日ポスト 12/7）",
+          "publishedAt": "2026-12-07",
+          "customers": [
+            "株式会社IHI"
+          ],
+          "products": [
+            "生産管理システム"
+          ],
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -13916,8 +13960,8 @@
     {
       "domain": "visioneng.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Hawk非接触測定システム"
@@ -13934,7 +13978,8 @@
           "products": [
             "Hawk非接触測定システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -14024,8 +14069,8 @@
     {
       "domain": "wisora.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Wisora"
@@ -14042,7 +14087,8 @@
           "products": [
             "Wisora"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -14197,7 +14243,8 @@
           "products": [
             "xarvio"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
