@@ -74,6 +74,9 @@ Threads用のリンク
 - リプは X用と Threads用の2つを出す。Threads用は文面を変えず、vizlabo.com へのリンクの utm_source=x を utm_source=threads に替える（utm_medium・utm_campaign・utm_content は同じ）。
 - 例: https://vizlabo.com/cases/xxx?utm_source=threads&utm_medium=social&utm_campaign=tv_cambria&utm_content=20261119
 - 本体ポストはURLがないので、X と Threads で同じものを使う。
+- Threads は1投稿500字までで、URLもそのままの長さで字数に数える（Xのような23字換算はない）。UTM付きのリンクは1本150字ほどあるので、Threads用のリプは1本にリンク1つまでにする。
+- 事例が複数あるときは、Threads用のリプを事例ごとに分ける（絵文字＋1行要約＋URLで1本）。検索リンクは最後のリプに単独で置く。X用のリプはまとめたままでよい。
+- Threads用のリプは、URLを含めた字数が1本ごとに500字以内か数えて確かめる。
 
 【手順4】守ること
 - 番組ロゴ・放送画面・番組の画像は使わない。番組の内容は公式ページの紹介文の範囲で、一言の要約にとどめる。
