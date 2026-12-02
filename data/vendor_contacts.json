@@ -4661,8 +4661,8 @@
     {
       "domain": "helicam.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "Matrice 350 RTK + SABOT-3",
@@ -4693,11 +4693,11 @@
           "products": [
             "DJI Dock 3、DJI Matrice 4TD"
           ],
-          "notified": false,
-          "held": true
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
-      "memo": "2026-12-02 #059: 問い合わせフォームで文面がはじかれて送れない"
+      "memo": "2026-12-02 #059: 問い合わせフォームで文面がはじかれたため、記号・URL・メールアドレスを抜いた短い文面で送付"
     },
     {
       "domain": "hitachi-ies.co.jp",

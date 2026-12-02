@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 300 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 52 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 301 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 51 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 13 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
@@ -46,7 +46,7 @@
 | gsx.co.jp | Mina Secure for Medical | 用語#014（独立行政法人地域医療機能推進機構（JCHO）） |
 | hakuou.co.jp | AutoFork | #033（日本トランスシティ株式会社） |
 | handbook.jp | Handbook | 用語#015（三和シヤッター工業株式会社、日本ミシュランタイヤ） |
-| helicam.jp | Matrice 350 RTK + SABOT-3・DJI Dock 3、DJI Matrice 4TD | #031（留萌市）<br>#059（滝野スズラン公園） |
+| helicam.jp | Matrice 350 RTK + SABOT-3 | #031（留萌市） |
 | hr-prime.jp | HR PRIME | 用語#020（日本赤十字社愛知医療センター名古屋第二病院） |
 | hrbrain.jp | HRBrain | 用語#018（JA三井リース株式会社、株式会社日比谷花壇） |
 | hrmos.co | HRMOSシリーズ | 用語#020（株式会社豊四季不動産） |
@@ -219,6 +219,7 @@
 | guidablejobs.jp | 2026-11-02（推定） | ガイダブル | #026（林土木建設株式会社） |
 | hammock.jp | 2026-10-14（推定） | AssetView | #013（市原市） |
 | handbook.jp | 2026-10-27（推定） | Handbook | #022（F・O・インターナショナル） |
+| helicam.jp | 2026-12-02 | DJI Dock 3、DJI Matrice 4TD | #059（滝野スズラン公園） |
 | hitachi-ies.co.jp | 2026-10-23（推定） | DSP-NEXT®・日立産機システム | #020（B社（食品製造業））<br>#046（J社） |
 | hitachi-systems-es.co.jp | 2026-11-09 | 物品管理システム | 用語#001（JCOM株式会社） |
 | hr-prime.jp | 2026-10-15（推定） | HR PRIME | #014（株式会社カスタマーリレーションテレマーケティング）<br>#051（税理士法人 総合経営サービス） |
