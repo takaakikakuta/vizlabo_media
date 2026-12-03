@@ -130953,7 +130953,8 @@
       "システムの乱立",
       "老朽化したシステム",
       "サーバ運用の負担"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-canon-its-co-jp-case-detail-education-15-html",
@@ -131005,7 +131006,8 @@
       "手作業の転記",
       "システムの乱立",
       "サーバ運用の負担"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-casio-human-sys-co-jp-hr-case-dk",

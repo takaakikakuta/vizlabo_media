@@ -1547,7 +1547,7 @@
           "notifiedAt": "2026-12-03"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-04 事例ページ・用語#014: 提供元（森下氏）から、東京理科大学の導入事例は諸事情により現在は積極的な紹介を控えているとして掲載削除の依頼を受けた。東京理科大学の2事例（www-canon-its-co-jp-case-detail-education-11-html、同 education-15-html）を hidden にし、用語#014 の09は glexa.jp の事例（glexa-jp-case-07）に差し替えた。対応は東京理科大学の事例に限り、掲載禁止ベンダーには登録していない（提供元のほかの事例は今後も掲載できる）"
     },
     {
       "domain": "cashmo.jp",
@@ -1954,7 +1954,8 @@
       "products": [
         "BigQuery、Looker Studio",
         "Google Cloud",
-        "Vertex AI"
+        "Vertex AI",
+        "RAG Accelerator Kit"
       ],
       "articles": [
         {
@@ -1986,6 +1987,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
+          "label": "用語#024",
+          "title": "RAGとは｜5つの事例でわかる",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "東邦ガス株式会社"
+          ],
+          "products": [
+            "RAG Accelerator Kit"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1997,7 +2011,8 @@
       "notifiedAt": "2026-11-26",
       "notifiedAtEstimated": false,
       "products": [
-        "CloudGate UNO"
+        "CloudGate UNO",
+        "Box / CloudGate UNO"
       ],
       "articles": [
         {
@@ -2013,6 +2028,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-26"
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社ソフィアプロモーション"
+          ],
+          "products": [
+            "Box / CloudGate UNO"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2027,7 +2055,8 @@
         "AWS",
         "Gemini Enterprise Agent Platform",
         "Google Cloud Agent Development Kit / Vertex AI / Cloud Run",
-        "Google Cloud"
+        "Google Cloud",
+        "Amazon Bedrock、GenU"
       ],
       "articles": [
         {
@@ -2101,6 +2130,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
+          "label": "用語#024",
+          "title": "RAGとは｜5つの事例でわかる",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "株式会社サニックスエンジニアリング"
+          ],
+          "products": [
+            "Amazon Bedrock、GenU"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2207,6 +2249,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社find"
+          ],
+          "products": [
+            "クラウドサイン カンリ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2320,6 +2375,32 @@
             "CO-NECT"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "connected-base.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Connected Base"
+      ],
+      "articles": [
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "ユミックス株式会社"
+          ],
+          "products": [
+            "Connected Base"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2477,6 +2558,32 @@
           ],
           "products": [
             "コチーム"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "cp-info.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "RagChat"
+      ],
+      "articles": [
+        {
+          "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
+          "label": "用語#024",
+          "title": "RAGとは｜5つの事例でわかる",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "鹿島建設株式会社"
+          ],
+          "products": [
+            "RagChat"
           ],
           "notified": false
         }
@@ -4621,6 +4728,32 @@
       "memo": ""
     },
     {
+      "domain": "glexa.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "GLEXA"
+      ],
+      "articles": [
+        {
+          "slug": "022f8f74-8a8a-45e9-bf41-627d5dae9b97",
+          "label": "用語#014",
+          "title": "LMS・eラーニングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "ELICビジネス＆公務員専門学校"
+          ],
+          "products": [
+            "GLEXA"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "glory.co.jp",
       "company": "",
       "status": "no-objection",
@@ -5812,6 +5945,19 @@
             "DPS for Sales"
           ],
           "notified": false
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "伊藤超短波株式会社"
+          ],
+          "products": [
+            "intra-mart"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -6136,7 +6282,8 @@
         "マネージドバックアップ for Microsoft 365",
         "Microsoft Dynamics 365",
         "Microsoft Dynamics 365 for Finance & Operations",
-        "Microsoft 365"
+        "Microsoft 365",
+        "文書管理・電子決裁システム"
       ],
       "articles": [
         {
@@ -6233,6 +6380,19 @@
           ],
           "products": [
             "Microsoft 365"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "北海道伊達市"
+          ],
+          "products": [
+            "文書管理・電子決裁システム"
           ],
           "notified": false
         }
@@ -7188,6 +7348,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-09"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "layers.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "PDM"
+      ],
+      "articles": [
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社ヨコオ"
+          ],
+          "products": [
+            "PDM"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -8190,7 +8376,8 @@
       "products": [
         "e2-movE",
         "SHIELDEX",
-        "Cosmo Finder"
+        "Cosmo Finder",
+        "e-決裁plus"
       ],
       "articles": [
         {
@@ -8261,6 +8448,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "国立大学法人金沢大学"
+          ],
+          "products": [
+            "e-決裁plus"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -8304,7 +8504,8 @@
         "Galileopt DX",
         "ACELINK NX-CE",
         "ACELINK NX-CE 給与",
-        "ACELINK NX-CE 販売"
+        "ACELINK NX-CE 販売",
+        "DocuCentre-IV、DocuWorks8"
       ],
       "articles": [
         {
@@ -8394,6 +8595,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "梶税理士事務所"
+          ],
+          "products": [
+            "DocuCentre-IV、DocuWorks8"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -8725,6 +8939,20 @@
             "MyQuickクラウド"
           ],
           "notified": true
+        },
+        {
+          "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+          "label": "用語#025",
+          "title": "文書管理システムとは｜10の事例でわかる",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "コーア商事ホールディングス株式会社",
+            "株式会社スコープ"
+          ],
+          "products": [
+            "MyQuickクラウド"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -8945,6 +9173,32 @@
             "NaU Rulebook"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "ncdc.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Amazon Bedrockを用いたRAGアプリケーション"
+      ],
+      "articles": [
+        {
+          "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
+          "label": "用語#024",
+          "title": "RAGとは｜5つの事例でわかる",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "三菱電機株式会社"
+          ],
+          "products": [
+            "Amazon Bedrockを用いたRAGアプリケーション"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11895,7 +12149,8 @@
         "Amazon Connect、Amazon Bedrock",
         "クラウドコンタクトセンターパッケージ",
         "OneLogin",
-        "AWS構築・移行支援"
+        "AWS構築・移行支援",
+        "Generative AI Use Cases"
       ],
       "articles": [
         {
@@ -11985,6 +12240,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
+          "label": "用語#024",
+          "title": "RAGとは｜5つの事例でわかる",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "ZACROS株式会社"
+          ],
+          "products": [
+            "Generative AI Use Cases"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
