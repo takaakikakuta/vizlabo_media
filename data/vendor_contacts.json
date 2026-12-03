@@ -478,8 +478,8 @@
     {
       "domain": "all-e-support.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "GRONIA plus",
@@ -499,7 +499,8 @@
             "GRONIA plus",
             "GRONIA plus ハラスメント防止シリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -1524,8 +1525,8 @@
     {
       "domain": "canon-its.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "Moodle2.0系"
@@ -1542,7 +1543,8 @@
           "products": [
             "Moodle2.0系"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -2099,6 +2101,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "cloudpark.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "自治体向けRPA配信サービス"
+      ],
+      "articles": [
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "愛知県岡崎市"
+          ],
+          "products": [
+            "自治体向けRPA配信サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4704,8 +4732,8 @@
     {
       "domain": "gsx.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "Mina Secure for Medical"
@@ -4722,7 +4750,8 @@
           "products": [
             "Mina Secure for Medical"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -5289,6 +5318,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社FT-ハウス"
+          ],
+          "products": [
+            "いえらぶCLOUD"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5812,6 +5854,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-02"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "社会保険労務士法人 アジア経営革新等支援機関"
+          ],
+          "products": [
+            "RPA"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
@@ -6325,8 +6380,8 @@
     {
       "domain": "jrc.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "VTS管制官育成Eラーニングシステム・VTS System導入支援システム"
@@ -6343,7 +6398,8 @@
           "products": [
             "VTS管制官育成Eラーニングシステム・VTS System導入支援システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -6876,6 +6932,19 @@
             "UiPath"
           ],
           "notified": true
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "学校法人 早稲田大学"
+          ],
+          "products": [
+            "UiPath"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7608,7 +7677,8 @@
           "products": [
             "manebi eラーニング"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -9300,8 +9370,8 @@
     {
       "domain": "nttexc.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "ELNO",
@@ -9319,7 +9389,8 @@
           "products": [
             "ELNO"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -9976,8 +10047,8 @@
     {
       "domain": "pa-consul.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "タレントパレット"
@@ -10008,7 +10079,8 @@
           "products": [
             "タレントパレット"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         },
         {
           "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
@@ -10131,6 +10203,19 @@
             "robostein"
           ],
           "notified": true
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社つうけんアドバンスシステムズ"
+          ],
+          "products": [
+            "robostein"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10631,8 +10716,8 @@
     {
       "domain": "recipe.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "recipe.learning",
@@ -10650,7 +10735,8 @@
           "products": [
             "recipe.learning"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -10955,7 +11041,8 @@
       "notifiedAt": "2026-10-09",
       "notifiedAtEstimated": true,
       "products": [
-        "BizRobo! mini"
+        "BizRobo! mini",
+        "BizRobo! DX Cloud"
       ],
       "articles": [
         {
@@ -10970,6 +11057,21 @@
             "BizRobo! mini"
           ],
           "notified": true
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社フェリシモ",
+            "浅川学園台在宅クリニック"
+          ],
+          "products": [
+            "BizRobo! DX Cloud",
+            "BizRobo! mini"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11598,7 +11700,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "SCSKサービスウェア",
-        "BPO"
+        "BPO",
+        "RPA教育サービス"
       ],
       "articles": [
         {
@@ -11616,6 +11719,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-19"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社ドコモCS"
+          ],
+          "products": [
+            "RPA教育サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12069,6 +12185,32 @@
         }
       ],
       "memo": "2026-11-11 住友重機械工業（佐藤様）より連絡。年内でKeiganALIの取り扱いを終了するため、#033の事例リンクをKeigan社YouTubeへ変更できないかとの依頼。元の事例ページが年内でなくなるため、#033の02をアイシン（mujin.co.jp）に差し替え、shi.co.jpの2事例（ホリゾン・菊屋美粧堂）をhiddenにした。。同日、Keigan社の動画（https://youtu.be/Kw1y5PRC2s8）がホリゾンの改善事例そのものだとして、現状のまま掲載してほしいと再度の連絡。動画の文字起こしで内容を確認し、ホリゾンの事例を出典=動画・提供元=keigan-motor.com に変えて#033の02に戻した（アイシンは外した。菊屋美粧堂は hidden のまま）"
+    },
+    {
+      "domain": "shiftinc.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "RPAワンストップサービス"
+      ],
+      "articles": [
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社日立ハイテクフィールディング"
+          ],
+          "products": [
+            "RPAワンストップサービス"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "shinwart.co.jp",
@@ -12866,6 +13008,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "カルビー株式会社"
+          ],
+          "products": [
+            "UiPath"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -14708,7 +14863,8 @@
           "title": "世界土壌デー（記念日ポスト 12/5）",
           "publishedAt": "2026-12-05",
           "customers": [
-            "しみずファーム"
+            "しみずファーム",
+            "（リンクのみ）"
           ],
           "products": [
             "xarvio"
@@ -14722,7 +14878,8 @@
           "title": "まるで超能力。見えないものを見ようとした事例10選",
           "publishedAt": "2026-12-17",
           "customers": [
-            "しみずファーム"
+            "しみずファーム",
+            "（リンクのみ）"
           ],
           "products": [
             "xarvio"
