@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  /* サーバー側のソースマップを作らない。data/cases.json を丸ごと含むので約67MBになり、
+     Amplify の Next.js アダプターがビルド直後に測る実行環境の上限（250MB）を超えるため
+     （amplify.yml でビルド後に消すのでは間に合わない）。実行には不要で、失うのはエラー時のスタックトレースの元ソース位置だけ。 */
+  experimental: {
+    serverSourceMaps: false,
+  },
   /* AmplifyコンソールのENVはビルドにしか届かない（SSR実行時の process.env は空）。
      サーバー専用の値はここでビルド時に焼き込む。値を変えたら再ビルドが必要。 */
   env: {
