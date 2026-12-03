@@ -121,6 +121,32 @@
       "memo": ""
     },
     {
+      "domain": "aand.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "新入社員研修"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "昭和西川株式会社"
+          ],
+          "products": [
+            "新入社員研修"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ababa.co.jp",
       "company": "",
       "status": "no-objection",
@@ -452,8 +478,8 @@
     {
       "domain": "all-e-support.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "GRONIA plus",
@@ -473,7 +499,8 @@
             "GRONIA plus",
             "GRONIA plus ハラスメント防止シリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -822,6 +849,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-01"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "atsumel.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Salesforce"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社sumarch"
+          ],
+          "products": [
+            "Salesforce"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1302,7 +1355,8 @@
       "products": [
         "クラウドコーチング・マイコ",
         "1on1ミーティング導入プログラム",
-        "クラウドコーチング"
+        "クラウドコーチング",
+        "イネーブラー"
       ],
       "articles": [
         {
@@ -1349,6 +1403,19 @@
           ],
           "notified": false,
           "held": true
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "ソニーネットワークコミュニケーションズ株式会社"
+          ],
+          "products": [
+            "イネーブラー"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-11 #041: 問い合わせフォーム停止中のため未送付（#035・#036 と同じ）。復旧したら3本まとめて送る ／ 2026-11-09 問い合わせフォーム停止中のため #035・#036 の掲載連絡を送れず。復旧したら送る"
@@ -1458,8 +1525,8 @@
     {
       "domain": "canon-its.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "Moodle2.0系"
@@ -1476,7 +1543,8 @@
           "products": [
             "Moodle2.0系"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -1669,7 +1737,8 @@
       "products": [
         "デジタルマーケティングコンサルティング",
         "採用特化型ホームページ制作・Indeedの新規整備",
-        "サイボウズoffice"
+        "サイボウズoffice",
+        "M&Aアドバイザリー"
       ],
       "articles": [
         {
@@ -1699,6 +1768,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "A社（譲渡会社）"
+          ],
+          "products": [
+            "M&Aアドバイザリー"
+          ],
+          "notified": false
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -2019,6 +2101,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "cloudpark.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "自治体向けRPA配信サービス"
+      ],
+      "articles": [
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "愛知県岡崎市"
+          ],
+          "products": [
+            "自治体向けRPA配信サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2358,6 +2466,19 @@
             "1on1・マネジメント研修"
           ],
           "notified": true
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "株式会社Merone"
+          ],
+          "products": [
+            "コチーム"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2369,7 +2490,8 @@
       "notifiedAt": "2026-11-27",
       "notifiedAtEstimated": false,
       "products": [
-        "魅力発掘プロジェクト・インナーブランディング支援"
+        "魅力発掘プロジェクト・インナーブランディング支援",
+        "魅力発掘プロジェクト"
       ],
       "articles": [
         {
@@ -2385,6 +2507,47 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-27"
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "有限会社裕進運輸",
+            "株式会社トラストファーマシー"
+          ],
+          "products": [
+            "魅力発掘プロジェクト・インナーブランディング支援",
+            "魅力発掘プロジェクト"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "creativehope.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "HubSpot"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "HubSpot"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -2464,6 +2627,32 @@
           ],
           "products": [
             "ALTA"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "ctcs.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "新生産管理システム"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "タキロンシーアイ株式会社"
+          ],
+          "products": [
+            "新生産管理システム"
           ],
           "notified": false
         }
@@ -2589,6 +2778,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-18"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "dexi.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "オフィスデザイン・空間設計サービス"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "テガラ株式会社"
+          ],
+          "products": [
+            "オフィスデザイン・空間設計サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4517,8 +4732,8 @@
     {
       "domain": "gsx.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "Mina Secure for Medical"
@@ -4535,7 +4750,8 @@
           "products": [
             "Mina Secure for Medical"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -5026,8 +5242,8 @@
     {
       "domain": "ichou-system.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "IchouSystemの製品"
@@ -5044,7 +5260,8 @@
           "products": [
             "IchouSystemの製品"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -5101,6 +5318,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社FT-ハウス"
+          ],
+          "products": [
+            "いえらぶCLOUD"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5372,7 +5602,8 @@
         "imforce/経費精算ソリューション",
         "intra-mart、Biz∫",
         "intra-mart®",
-        "intra-mart"
+        "intra-mart",
+        "DPS for Sales"
       ],
       "articles": [
         {
@@ -5567,6 +5798,20 @@
             "intra-mart"
           ],
           "notified": false
+        },
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社ライフドリンク カンパニー",
+            "Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社）"
+          ],
+          "products": [
+            "DPS for Sales"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5609,6 +5854,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-02"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "社会保険労務士法人 アジア経営革新等支援機関"
+          ],
+          "products": [
+            "RPA"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
@@ -6122,8 +6380,8 @@
     {
       "domain": "jrc.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "VTS管制官育成Eラーニングシステム・VTS System導入支援システム"
@@ -6140,7 +6398,8 @@
           "products": [
             "VTS管制官育成Eラーニングシステム・VTS System導入支援システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         }
       ],
       "memo": ""
@@ -6673,6 +6932,19 @@
             "UiPath"
           ],
           "notified": true
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "学校法人 早稲田大学"
+          ],
+          "products": [
+            "UiPath"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7289,6 +7561,32 @@
       "memo": ""
     },
     {
+      "domain": "magicmoment.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Magic Moment Playbook"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社NTTデータCCS"
+          ],
+          "products": [
+            "Magic Moment Playbook"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "magicshields.co.jp",
       "company": "",
       "status": "no-objection",
@@ -7379,7 +7677,8 @@
           "products": [
             "manebi eラーニング"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -8129,8 +8428,8 @@
     {
       "domain": "mmeg.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "TSフィルタ"
@@ -8147,7 +8446,8 @@
           "products": [
             "TSフィルタ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -9070,8 +9370,8 @@
     {
       "domain": "nttexc.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "ELNO",
@@ -9089,7 +9389,8 @@
           "products": [
             "ELNO"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -9485,6 +9786,32 @@
       "memo": ""
     },
     {
+      "domain": "openpage.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "openpage"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社ジャパンコンピューターサービス"
+          ],
+          "products": [
+            "openpage"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "opt.ne.jp",
       "company": "",
       "status": "no-objection",
@@ -9720,8 +10047,8 @@
     {
       "domain": "pa-consul.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "タレントパレット"
@@ -9752,7 +10079,8 @@
           "products": [
             "タレントパレット"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         },
         {
           "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
@@ -9875,6 +10203,19 @@
             "robostein"
           ],
           "notified": true
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社つうけんアドバンスシステムズ"
+          ],
+          "products": [
+            "robostein"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10172,6 +10513,32 @@
       "memo": ""
     },
     {
+      "domain": "quanz.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Salesforce Sales Cloud / Pardot / SVFCloud"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "Salesforce Sales Cloud / Pardot / SVFCloud"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "quest.co.jp",
       "company": "",
       "status": "no-objection",
@@ -10349,8 +10716,8 @@
     {
       "domain": "recipe.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-03",
       "notifiedAtEstimated": false,
       "products": [
         "recipe.learning",
@@ -10368,7 +10735,8 @@
           "products": [
             "recipe.learning"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-03"
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -10673,7 +11041,8 @@
       "notifiedAt": "2026-10-09",
       "notifiedAtEstimated": true,
       "products": [
-        "BizRobo! mini"
+        "BizRobo! mini",
+        "BizRobo! DX Cloud"
       ],
       "articles": [
         {
@@ -10688,6 +11057,21 @@
             "BizRobo! mini"
           ],
           "notified": true
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社フェリシモ",
+            "浅川学園台在宅クリニック"
+          ],
+          "products": [
+            "BizRobo! DX Cloud",
+            "BizRobo! mini"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10727,7 +11111,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "Cimatron、Pform",
-        "GO2cam、NCSIMUL"
+        "GO2cam、NCSIMUL",
+        "Cimatron、GO2cam、Moldex3D"
       ],
       "articles": [
         {
@@ -10757,6 +11142,59 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-09",
+          "label": "記念日12/9",
+          "title": "マウスの誕生日（記念日ポスト 12/9）",
+          "publishedAt": "2026-12-09",
+          "customers": [
+            "株式会社シマファインプレス"
+          ],
+          "products": [
+            "Cimatron、GO2cam、Moldex3D"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "タイコーテクニクス株式会社"
+          ],
+          "products": [
+            "GO2cam、NCSIMUL"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "salesforce-assistant.com",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Sales Force Assistant"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社三井三池製作所"
+          ],
+          "products": [
+            "Sales Force Assistant"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11262,7 +11700,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "SCSKサービスウェア",
-        "BPO"
+        "BPO",
+        "RPA教育サービス"
       ],
       "articles": [
         {
@@ -11280,6 +11719,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-19"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社ドコモCS"
+          ],
+          "products": [
+            "RPA教育サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11374,6 +11826,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "selects.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "SELECTS"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "株式会社i-plug"
+          ],
+          "products": [
+            "SELECTS"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11620,7 +12098,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "LC-VALSTER-6225AJ",
-        "EGB-6020ATCe"
+        "EGB-6020ATCe",
+        "HG-1003ATC"
       ],
       "articles": [
         {
@@ -11647,6 +12126,20 @@
           ],
           "products": [
             "EGB-6020ATCe"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-09",
+          "label": "記念日12/9",
+          "title": "マウスの誕生日（記念日ポスト 12/9）",
+          "publishedAt": "2026-12-09",
+          "customers": [
+            "株式会社フジサキ、田中産業株式会社、株式会社佐藤電機製作所、株式会社内田製作所"
+          ],
+          "products": [
+            "HG-1003ATC"
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
@@ -11692,6 +12185,32 @@
         }
       ],
       "memo": "2026-11-11 住友重機械工業（佐藤様）より連絡。年内でKeiganALIの取り扱いを終了するため、#033の事例リンクをKeigan社YouTubeへ変更できないかとの依頼。元の事例ページが年内でなくなるため、#033の02をアイシン（mujin.co.jp）に差し替え、shi.co.jpの2事例（ホリゾン・菊屋美粧堂）をhiddenにした。。同日、Keigan社の動画（https://youtu.be/Kw1y5PRC2s8）がホリゾンの改善事例そのものだとして、現状のまま掲載してほしいと再度の連絡。動画の文字起こしで内容を確認し、ホリゾンの事例を出典=動画・提供元=keigan-motor.com に変えて#033の02に戻した（アイシンは外した。菊屋美粧堂は hidden のまま）"
+    },
+    {
+      "domain": "shiftinc.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "RPAワンストップサービス"
+      ],
+      "articles": [
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社日立ハイテクフィールディング"
+          ],
+          "products": [
+            "RPAワンストップサービス"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "shinwart.co.jp",
@@ -11947,8 +12466,8 @@
     {
       "domain": "smk-web.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
         "精密濾過装置 MTR、FWC"
@@ -11965,7 +12484,8 @@
           "products": [
             "精密濾過装置 MTR、FWC"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-02"
         }
       ],
       "memo": ""
@@ -12488,6 +13008,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
+          "label": "用語#023",
+          "title": "RPAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "カルビー株式会社"
+          ],
+          "products": [
+            "UiPath"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12712,6 +13245,32 @@
           "products": [],
           "notified": true,
           "notifiedAt": "2026-11-09"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "tds-g.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Hyper Island Japan 企業向け人材開発プログラム"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "オリンパスメディカルシステムズ株式会社"
+          ],
+          "products": [
+            "Hyper Island Japan 企業向け人材開発プログラム"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -13118,7 +13677,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "勤怠管理システム"
+        "勤怠管理システム",
+        "MVV策定コンサルティングサービス"
       ],
       "articles": [
         {
@@ -13134,6 +13694,19 @@
           ],
           "notified": false,
           "held": true
+        },
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "ライフサポート株式会社"
+          ],
+          "products": [
+            "MVV策定コンサルティングサービス"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-11-26 用語#009: サイト停止中"
@@ -13779,6 +14352,32 @@
       "memo": ""
     },
     {
+      "domain": "uniform-net.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "オリジナルユニフォーム"
+      ],
+      "articles": [
+        {
+          "slug": "326796fe-5ae0-4d30-89c9-1e0e75b8524b",
+          "label": "用語#021",
+          "title": "インナーブランディングとは｜10の事例でわかる",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "神谷建設株式会社"
+          ],
+          "products": [
+            "オリジナルユニフォーム"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "upr-net.co.jp",
       "company": "",
       "status": "pending",
@@ -13798,6 +14397,32 @@
           ],
           "products": [
             "遠隔監視ソリューション"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "upward.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "UPWARD"
+      ],
+      "articles": [
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "日本リカー株式会社"
+          ],
+          "products": [
+            "UPWARD"
           ],
           "notified": false
         }
@@ -13878,7 +14503,8 @@
       "notifiedAtEstimated": true,
       "products": [
         "ユーソナー",
-        "プランソナー"
+        "プランソナー",
+        "kintone × ユーソナー"
       ],
       "articles": [
         {
@@ -13896,6 +14522,19 @@
             "プランソナー"
           ],
           "notified": true
+        },
+        {
+          "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+          "label": "用語#022",
+          "title": "SFAとは｜10の事例でわかる",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社久世"
+          ],
+          "products": [
+            "kintone × ユーソナー"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -14224,7 +14863,8 @@
           "title": "世界土壌デー（記念日ポスト 12/5）",
           "publishedAt": "2026-12-05",
           "customers": [
-            "しみずファーム"
+            "しみずファーム",
+            "（リンクのみ）"
           ],
           "products": [
             "xarvio"
@@ -14238,7 +14878,8 @@
           "title": "まるで超能力。見えないものを見ようとした事例10選",
           "publishedAt": "2026-12-17",
           "customers": [
-            "しみずファーム"
+            "しみずファーム",
+            "（リンクのみ）"
           ],
           "products": [
             "xarvio"
@@ -14442,6 +15083,20 @@
           "label": "#050",
           "title": "新人の育て方、それで合っていますか？入社1年目の新人育成を変えた事例5選",
           "publishedAt": "2026-12-04",
+          "customers": [
+            "川田工業株式会社（四国工場）"
+          ],
+          "products": [
+            "溶接伝承マスター"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-09",
+          "label": "記念日12/9",
+          "title": "マウスの誕生日（記念日ポスト 12/9）",
+          "publishedAt": "2026-12-09",
           "customers": [
             "川田工業株式会社（四国工場）"
           ],
