@@ -1432,48 +1432,6 @@
       ],
       "articles": [
         {
-          "slug": "85809744-6e1f-4e1d-89f7-b9a54b2cecfc",
-          "label": "用語#003",
-          "title": "ERP・基幹システムとは｜製造業の5つの事例でわかる",
-          "publishedAt": "2026-11-18",
-          "customers": [
-            "武田レッグウェアー株式会社"
-          ],
-          "products": [
-            "クラウドERP キャムマックス"
-          ],
-          "notified": false,
-          "held": true
-        },
-        {
-          "slug": "26c9394a-cfa3-42dc-8b8f-272a0aec6462",
-          "label": "用語#004",
-          "title": "ERP・基幹システムとは｜IT・ソフトウェアの5つの事例でわかる",
-          "publishedAt": "2026-11-19",
-          "customers": [
-            "株式会社ガリレオ"
-          ],
-          "products": [
-            "キャムマックス"
-          ],
-          "notified": false,
-          "held": true
-        },
-        {
-          "slug": "40b83808-8f84-4bb6-88c7-d2e5b2b4c196",
-          "label": "用語#005",
-          "title": "ERP・基幹システムとは｜小売・ECの5つの事例でわかる",
-          "publishedAt": "2026-11-20",
-          "customers": [
-            "株式会社イーストボーイ"
-          ],
-          "products": [
-            "クラウドERP キャムマックス"
-          ],
-          "notified": false,
-          "held": true
-        },
-        {
           "slug": "4a98fa83-62e9-43ea-b70c-33a3dee7d78f",
           "label": "用語#002",
           "title": "ERP・基幹システムとは｜10の事例でわかる",
@@ -1780,7 +1738,8 @@
           "products": [
             "M&Aアドバイザリー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -1914,7 +1873,8 @@
           "products": [
             "パワフルアーム PAW"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
@@ -2743,8 +2703,8 @@
     {
       "domain": "ctcs.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-04",
       "notifiedAtEstimated": false,
       "products": [
         "新生産管理システム"
@@ -2761,7 +2721,8 @@
           "products": [
             "新生産管理システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
@@ -3764,6 +3725,32 @@
       "memo": ""
     },
     {
+      "domain": "factoria.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "工場建築・建設設計施工サービス"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-12",
+          "label": "記念日12/12",
+          "title": "明太子の日（記念日ポスト 12/12）",
+          "publishedAt": "2026-12-12",
+          "customers": [
+            "安岡蒲鉾店"
+          ],
+          "products": [
+            "工場建築・建設設計施工サービス"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "fastaccounting.co.jp",
       "company": "",
       "status": "no-objection",
@@ -4311,20 +4298,6 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
-          "slug": "609d5441-ee0b-4406-8d7b-e3a0353e78d3",
-          "label": "用語#008",
-          "title": "ERP・基幹システムとは｜物流・運輸の5つの事例でわかる",
-          "publishedAt": "2026-11-25",
-          "customers": [
-            "株式会社ダイナミック物流",
-            "（リンクのみ）"
-          ],
-          "products": [
-            "freee"
-          ],
-          "notified": false
-        },
-        {
           "slug": "a9004895-5907-41b9-8925-a3505d5f7722",
           "label": "#045",
           "title": "年に一度の仕事ほど、毎年やり方を忘れている。年末調整の手間を減らした事例5選",
@@ -4486,10 +4459,11 @@
           "products": [
             "ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
     },
     {
       "domain": "fukudaco.co.jp",
@@ -5880,32 +5854,6 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
-          "slug": "609d5441-ee0b-4406-8d7b-e3a0353e78d3",
-          "label": "用語#008",
-          "title": "ERP・基幹システムとは｜物流・運輸の5つの事例でわかる",
-          "publishedAt": "2026-11-25",
-          "customers": [
-            "中部国際空港株式会社"
-          ],
-          "products": [
-            "intra-mart"
-          ],
-          "notified": false
-        },
-        {
-          "slug": "d004fc2a-ea0f-4ed0-a324-c2a6bcb7e5d1",
-          "label": "用語#009",
-          "title": "ERP・基幹システムとは｜医療・介護の5つの事例でわかる",
-          "publishedAt": "2026-11-26",
-          "customers": [
-            "東レ・メディカル株式会社"
-          ],
-          "products": [
-            "intra-mart"
-          ],
-          "notified": false
-        },
-        {
           "slug": "day-2026-12-04",
           "label": "記念日12/4",
           "title": "血清療法の日（記念日ポスト 12/4）",
@@ -6668,10 +6616,11 @@
           "products": [
             "ハイブリッドガスゆで麺機 GS-1R、ラーメンスープ釜 RS-200"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
     },
     {
       "domain": "kacoms.co.jp",
@@ -6862,19 +6811,6 @@
         "藤原輸出自動車管理システムFACES"
       ],
       "articles": [
-        {
-          "slug": "609d5441-ee0b-4406-8d7b-e3a0353e78d3",
-          "label": "用語#008",
-          "title": "ERP・基幹システムとは｜物流・運輸の5つの事例でわかる",
-          "publishedAt": "2026-11-25",
-          "customers": [
-            "西久大運輸倉庫株式会社"
-          ],
-          "products": [
-            "Forwarder-PRO"
-          ],
-          "notified": false
-        },
         {
           "slug": "day-2026-11-28",
           "label": "記念日11/28",
@@ -8751,8 +8687,8 @@
     {
       "domain": "mujin.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-04",
       "notifiedAtEstimated": false,
       "products": [
         "通い箱パレタイズロボット、AGV、WCS",
@@ -8801,7 +8737,8 @@
             "MujinRobotデパレタイザー",
             "MujinRCP"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
@@ -9258,32 +9195,6 @@
       "memo": ""
     },
     {
-      "domain": "nhs.co.jp",
-      "company": "",
-      "status": "pending",
-      "notifiedAt": "",
-      "notifiedAtEstimated": false,
-      "products": [
-        "Paples"
-      ],
-      "articles": [
-        {
-          "slug": "d004fc2a-ea0f-4ed0-a324-c2a6bcb7e5d1",
-          "label": "用語#009",
-          "title": "ERP・基幹システムとは｜医療・介護の5つの事例でわかる",
-          "publishedAt": "2026-11-26",
-          "customers": [
-            "キョーリン製薬ホールディングス株式会社"
-          ],
-          "products": [
-            "Paples"
-          ],
-          "notified": false
-        }
-      ],
-      "memo": ""
-    },
-    {
       "domain": "nicnet.co.jp",
       "company": "",
       "status": "no-objection",
@@ -9589,7 +9500,8 @@
           "products": [
             "BUJIDAS"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -10225,7 +10137,8 @@
           "products": [
             "大型圧縮減容機3820"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -11217,19 +11130,6 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
-        },
-        {
-          "slug": "609d5441-ee0b-4406-8d7b-e3a0353e78d3",
-          "label": "用語#008",
-          "title": "ERP・基幹システムとは｜物流・運輸の5つの事例でわかる",
-          "publishedAt": "2026-11-25",
-          "customers": [
-            "日建レンタコム株式会社"
-          ],
-          "products": [
-            "Micro Focus Visual COBOL / Micro Focus COBOL Server"
-          ],
-          "notified": false
         }
       ],
       "memo": ""
@@ -11421,6 +11321,33 @@
           ],
           "products": [
             "GO2cam、NCSIMUL"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "sagawa-exp.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "GOAL®"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-12",
+          "label": "記念日12/12",
+          "title": "明太子の日（記念日ポスト 12/12）",
+          "publishedAt": "2026-12-12",
+          "customers": [
+            "野見漁協協同組合"
+          ],
+          "products": [
+            "GOAL®"
           ],
           "notified": false
         }
@@ -12311,19 +12238,6 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
-        },
-        {
-          "slug": "609d5441-ee0b-4406-8d7b-e3a0353e78d3",
-          "label": "用語#008",
-          "title": "ERP・基幹システムとは｜物流・運輸の5つの事例でわかる",
-          "publishedAt": "2026-11-25",
-          "customers": [
-            "JPロジスティクス"
-          ],
-          "products": [
-            "Biz-Fleet"
-          ],
-          "notified": false
         }
       ],
       "memo": ""
@@ -12628,32 +12542,6 @@
       "memo": ""
     },
     {
-      "domain": "sios.jp",
-      "company": "",
-      "status": "pending",
-      "notifiedAt": "",
-      "notifiedAtEstimated": false,
-      "products": [
-        "DataKeeper、Windows Server Failover Clustering"
-      ],
-      "articles": [
-        {
-          "slug": "d004fc2a-ea0f-4ed0-a324-c2a6bcb7e5d1",
-          "label": "用語#009",
-          "title": "ERP・基幹システムとは｜医療・介護の5つの事例でわかる",
-          "publishedAt": "2026-11-26",
-          "customers": [
-            "長野県厚生農業協同組合連合会（JA長野厚生連）"
-          ],
-          "products": [
-            "DataKeeper、Windows Server Failover Clustering"
-          ],
-          "notified": false
-        }
-      ],
-      "memo": ""
-    },
-    {
       "domain": "sizsan.co.jp",
       "company": "",
       "status": "pending",
@@ -12771,20 +12659,6 @@
       ],
       "articles": [
         {
-          "slug": "85809744-6e1f-4e1d-89f7-b9a54b2cecfc",
-          "label": "用語#003",
-          "title": "ERP・基幹システムとは｜製造業の5つの事例でわかる",
-          "publishedAt": "2026-11-18",
-          "customers": [
-            "株式会社ニチリン"
-          ],
-          "products": [
-            "SAP S/4HANA、SAP Analytics Cloud"
-          ],
-          "notified": false,
-          "held": true
-        },
-        {
           "slug": "4a98fa83-62e9-43ea-b70c-33a3dee7d78f",
           "label": "用語#002",
           "title": "ERP・基幹システムとは｜10の事例でわかる",
@@ -12799,19 +12673,6 @@
           ],
           "notified": false,
           "held": true
-        },
-        {
-          "slug": "d004fc2a-ea0f-4ed0-a324-c2a6bcb7e5d1",
-          "label": "用語#009",
-          "title": "ERP・基幹システムとは｜医療・介護の5つの事例でわかる",
-          "publishedAt": "2026-11-26",
-          "customers": [
-            "社会福祉法人 聖隷福祉事業団"
-          ],
-          "products": [
-            "SAP ERP"
-          ],
-          "notified": false
         }
       ],
       "memo": "2026-11-11 用語#003: 用語#002 と同じく問い合わせフォームのメンテナンス中で未送付。復旧したら2本まとめて送る ／ 2026-11-10 用語#002: 問い合わせフォームがメンテナンス中のため送れず。復旧したら送る"
@@ -13193,7 +13054,8 @@
           "products": [
             "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13607,6 +13469,32 @@
             "CTO booster"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "technican.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "凍眠"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-12",
+          "label": "記念日12/12",
+          "title": "明太子の日（記念日ポスト 12/12）",
+          "publishedAt": "2026-12-12",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "凍眠"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -14264,19 +14152,6 @@
             "TransFax"
           ],
           "notified": true
-        },
-        {
-          "slug": "d004fc2a-ea0f-4ed0-a324-c2a6bcb7e5d1",
-          "label": "用語#009",
-          "title": "ERP・基幹システムとは｜医療・介護の5つの事例でわかる",
-          "publishedAt": "2026-11-26",
-          "customers": [
-            "株式会社モレーンコーポレーション"
-          ],
-          "products": [
-            "TransFax"
-          ],
-          "notified": false
         },
         {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
@@ -15289,7 +15164,8 @@
           "products": [
             "破袋機 RBB-240"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""

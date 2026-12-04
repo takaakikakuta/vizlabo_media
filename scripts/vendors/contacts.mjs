@@ -151,6 +151,15 @@ if (flag("--pending")) {
   console.log(`${seriesTag(a)} の提供元を未連絡に戻した`);
 }
 
+/* 2b. もう公開していない記事（統合・削除した記事）の未連絡分は消す。送る先がないので「未連絡」に残さない。
+       連絡済み・省略済みの分は連絡の履歴なので残す。記事が残らず未連絡のままの提供元も消す（メモがあれば残す） */
+{
+  const live = new Set(articles.map(({ a }) => a.slug));
+  for (const v of data.vendors) v.articles = v.articles.filter((x) => live.has(x.slug) || x.notified);
+  data.vendors = data.vendors.filter((v) => v.articles.length || v.status !== "pending" || v.memo || blockedMap.has(v.domain) || intro.has(v.domain));
+  vmap.clear(); for (const v of data.vendors) vmap.set(v.domain, v);
+}
+
 /* 3a. 紹介元（intro_sources.json）は提供元ではないので掲載連絡の対象から外す */
 for (const v of data.vendors) {
   const s = intro.get(v.domain);
