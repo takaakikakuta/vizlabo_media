@@ -1738,7 +1738,8 @@
           "products": [
             "M&Aアドバイザリー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
@@ -2702,8 +2703,8 @@
     {
       "domain": "ctcs.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-04",
       "notifiedAtEstimated": false,
       "products": [
         "新生産管理システム"
@@ -2720,7 +2721,8 @@
           "products": [
             "新生産管理システム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
@@ -3718,6 +3720,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "factoria.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "工場建築・建設設計施工サービス"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-12",
+          "label": "記念日12/12",
+          "title": "明太子の日（記念日ポスト 12/12）",
+          "publishedAt": "2026-12-12",
+          "customers": [
+            "安岡蒲鉾店"
+          ],
+          "products": [
+            "工場建築・建設設計施工サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11294,6 +11322,33 @@
           "products": [
             "GO2cam、NCSIMUL"
           ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "sagawa-exp.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "GOAL®"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-12",
+          "label": "記念日12/12",
+          "title": "明太子の日（記念日ポスト 12/12）",
+          "publishedAt": "2026-12-12",
+          "customers": [
+            "野見漁協協同組合"
+          ],
+          "products": [
+            "GOAL®"
+          ],
           "notified": false
         }
       ],
@@ -13414,6 +13469,32 @@
             "CTO booster"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "technican.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "凍眠"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-12",
+          "label": "記念日12/12",
+          "title": "明太子の日（記念日ポスト 12/12）",
+          "publishedAt": "2026-12-12",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "凍眠"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
