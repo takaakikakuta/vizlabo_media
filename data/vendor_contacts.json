@@ -1,5 +1,5 @@
 {
-  "note": "提供元への掲載連絡の記録。scripts/vendors/contacts.mjs が公開中の記事から提供元と記事を足す（手で書いた status・notifiedAt・company・memo は上書きしない）。status: pending＝未連絡 / no-objection＝連絡済みで削除依頼なし / removed＝削除依頼あり（blocked_vendors.json から自動）。notifiedAtEstimated が true の日付は記事の公開日からの推定なので、分かれば直す。",
+  "note": "提供元への掲載連絡の記録。scripts/vendors/contacts.mjs が公開中の記事から提供元と記事を足す（手で書いた status・notifiedAt・company・memo は上書きしない）。status: pending＝未連絡 / no-objection＝連絡済みで削除依頼なし / removed＝削除依頼あり（blocked_vendors.json から自動）。notifiedAtEstimated が true の日付は記事の公開日からの推定なので、分かれば直す。eachTime: true は都度連絡が必要な提供元（掲載のたびに事前連絡して承諾を待つ。省略しない）。記事の awaiting は連絡したが提供元が掲載可否を確認中で承諾待ち（返事が来るまで出さない）。",
   "vendors": [
     {
       "domain": "100inc.co.jp",
@@ -5964,7 +5964,7 @@
     },
     {
       "domain": "iot-robot.jp",
-      "company": "",
+      "company": "東京都中小企業振興公社（DX推進トータルサポート事業）",
       "status": "no-objection",
       "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
@@ -5999,7 +5999,8 @@
             "リコー クラウドOCR"
           ],
           "notified": true,
-          "notifiedAt": "2026-12-02"
+          "notifiedAt": "2026-12-02",
+          "awaiting": "2026-12-04"
         },
         {
           "slug": "f9eadbbf-f39c-4d0d-a2b4-0f48a2a22f42",
@@ -6015,7 +6016,10 @@
           "notified": false
         }
       ],
-      "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
+      "memo": "2026-12-04 記念日12/7: 事務局から「由紀精密に掲載可否を確認中。確認が取れるまで掲載を控えて」とメール。確認が取れたら改めて連絡が来る。12/7 ポストからは由紀精密の事例を外し Peach Aviation（recipe.co.jp）に差し替えた。承諾が来たら戻すか判断 ／ 2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る",
+      "eachTime": true,
+      "eachTimeSince": "2026-12-04",
+      "eachTimeMemo": "2026-12-04 事務局（東京都中小企業振興公社 DX推進トータルサポート事業）から、事例紹介は対象企業に掲載可否を確認してから、との返事。掲載のたびに事前連絡し、承諾を待つ"
     },
     {
       "domain": "ip3.co.jp",
@@ -10978,6 +10982,20 @@
         "recipe.office"
       ],
       "articles": [
+        {
+          "slug": "day-2026-12-07",
+          "label": "記念日12/7",
+          "title": "国際民間航空デー（記念日ポスト 12/7）",
+          "publishedAt": "2026-12-07",
+          "customers": [
+            "Peach Aviation株式会社"
+          ],
+          "products": [
+            "recipe.learning"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
         {
           "slug": "022f8f74-8a8a-45e9-bf41-627d5dae9b97",
           "label": "用語#014",

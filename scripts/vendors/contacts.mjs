@@ -11,6 +11,13 @@
  *       --only a,b      その記事のうち、この提供元だけを連絡済みにする（保留していた先を後から送ったとき）
  *   記念日ポスト（content/days。scripts/vendors/days.mjs の DAYS_FROM 以降）も記事と同じく記録する。指定は「記念日11/20」「11/20」「2026-11-20」
  *   node scripts/vendors/contacts.mjs --pending <記事slug|no>                → その記事の提供元を未連絡に戻す
+ *   node scripts/vendors/contacts.mjs --awaiting <記事slug|no> --only a,b [--memo 理由]
+ *                                                                            → 連絡はしたが、提供元から「掲載可否を確認中なので掲載を控えて」と返事があった先を承諾待ちにする
+ *                                                                              （連絡済みのまま記事に awaiting（返事の日付）が付く。承諾が来るまでその記事・ポストに出さない）
+ *   node scripts/vendors/contacts.mjs --approved <記事slug|no> --only a,b [YYYY-MM-DD]  → 承諾の返事が来たら承諾待ちを外す（approvedAt が付く）
+ *   node scripts/vendors/contacts.mjs --each-time <domain> [--memo 理由]     → 都度連絡が必要な提供元にする（eachTime: true）。掲載のたびに事前に連絡して承諾を待つ。
+ *                                                                              以前の記事で連絡済みでも --skip で省略できない。notify.mjs が要確認に出す
+ *   node scripts/vendors/contacts.mjs --each-time-off <domain>                → 都度連絡の印を外す
  *   node scripts/vendors/contacts.mjs --list                                 → 未連絡の提供元と記事を表示する
  *   node scripts/vendors/contacts.mjs --init-assume-notified                 → 初回だけ。今ある記事をすべて連絡済み（日付は記事の公開日・推定）にして作る
  *
@@ -62,7 +69,7 @@ const articles = fs.readdirSync(path.join(ROOT, "content/articles")).filter((f) 
   .sort((x, y) => x.a.publishedAt.localeCompare(y.a.publishedAt) || String(x.a.no).localeCompare(String(y.a.no), undefined, { numeric: true }));
 
 const data = fs.existsSync(path.join(ROOT, FILE)) ? read(FILE) : { note: "", vendors: [] };
-data.note = "提供元への掲載連絡の記録。scripts/vendors/contacts.mjs が公開中の記事から提供元と記事を足す（手で書いた status・notifiedAt・company・memo は上書きしない）。status: pending＝未連絡 / no-objection＝連絡済みで削除依頼なし / removed＝削除依頼あり（blocked_vendors.json から自動）。notifiedAtEstimated が true の日付は記事の公開日からの推定なので、分かれば直す。";
+data.note = "提供元への掲載連絡の記録。scripts/vendors/contacts.mjs が公開中の記事から提供元と記事を足す（手で書いた status・notifiedAt・company・memo は上書きしない）。status: pending＝未連絡 / no-objection＝連絡済みで削除依頼なし / removed＝削除依頼あり（blocked_vendors.json から自動）。notifiedAtEstimated が true の日付は記事の公開日からの推定なので、分かれば直す。eachTime: true は都度連絡が必要な提供元（掲載のたびに事前連絡して承諾を待つ。省略しない）。記事の awaiting は連絡したが提供元が掲載可否を確認中で承諾待ち（返事が来るまで出さない）。";
 const vmap = new Map(data.vendors.map((v) => [v.domain, v]));
 const init = args.includes("--init-assume-notified");
 const assumeNotified = (a) => init && a.publishedAt <= today;  // 予約公開（公開日が未来）の記事は初回でも未連絡のまま
@@ -113,6 +120,7 @@ if (flag("--notified")) {
   const skip = new Set(list("--skip")), hold = new Set(list("--hold")), only = new Set(list("--only"));
   const memo = typeof flag("--memo") === "string" ? flag("--memo") : "";
   for (const d of [...skip, ...hold, ...only]) if (!data.vendors.some((v) => v.domain === d && v.articles.some((x) => x.slug === a.slug))) { console.error(`この記事の提供元にない: ${d}`); process.exit(1); }
+  for (const d of skip) if (vmap.get(d)?.eachTime) { console.error(`${d} は都度連絡が必要な提供元なので省略できない（--skip から外し、事前連絡を送って承諾を待つ）`); process.exit(1); }
   for (const v of data.vendors) {
     const art = v.articles.find((x) => x.slug === a.slug);
     if (!art) continue;
@@ -150,6 +158,36 @@ if (flag("--pending")) {
   }
   console.log(`${seriesTag(a)} の提供元を未連絡に戻した`);
 }
+if (flag("--awaiting") || flag("--approved")) {
+  const approving = Boolean(flag("--approved"));
+  const a = findArticle(flag(approving ? "--approved" : "--awaiting"));
+  if (!a) { console.error("記事が見つからない:", flag(approving ? "--approved" : "--awaiting")); process.exit(1); }
+  const only = list("--only");
+  if (!only.length) { console.error("--only で提供元（domain）を指定する"); process.exit(1); }
+  const date = approving && flagArg2("--approved") && /^\d{4}-\d{2}-\d{2}$/.test(flagArg2("--approved")) ? flagArg2("--approved") : today;
+  const memo = typeof flag("--memo") === "string" ? flag("--memo") : "";
+  for (const d of only) {
+    const v = vmap.get(d);
+    const art = v?.articles.find((x) => x.slug === a.slug);
+    if (!art) { console.error(`この記事の提供元にない: ${d}`); process.exit(1); }
+    if (approving) { delete art.awaiting; art.approvedAt = date; }
+    else { art.awaiting = date; delete art.approvedAt; }
+    if (memo) v.memo = `${date} ${seriesTag(a)}: ${memo}${v.memo ? ` ／ ${v.memo}` : ""}`;
+  }
+  console.log(`${seriesTag(a)} の ${only.join(", ")} を${approving ? "承諾済み（承諾待ちを外した）" : "承諾待ち"}にした（${date}）`);
+}
+if (flag("--each-time") || flag("--each-time-off")) {
+  const on = Boolean(flag("--each-time"));
+  const d = flag(on ? "--each-time" : "--each-time-off");
+  const v = vmap.get(d);
+  if (!v) { console.error("提供元が見つからない:", d); process.exit(1); }
+  if (on) {
+    v.eachTime = true; v.eachTimeSince ??= today;
+    const memo = typeof flag("--memo") === "string" ? flag("--memo") : "";
+    if (memo) v.eachTimeMemo = memo;
+  } else { delete v.eachTime; delete v.eachTimeSince; delete v.eachTimeMemo; }
+  console.log(`${d} を都度連絡${on ? "が必要な提供元にした" : "の対象から外した"}`);
+}
 
 /* 3a. 紹介元（intro_sources.json）は提供元ではないので掲載連絡の対象から外す */
 for (const v of data.vendors) {
@@ -177,7 +215,11 @@ fs.writeFileSync(path.join(ROOT, FILE), JSON.stringify(data, null, 2) + "\n");
 const by = (s) => data.vendors.filter((v) => v.status === s);
 const pendingArticles = (v) => v.articles.filter((x) => !x.notified);
 const prods = (arts) => [...new Set(arts.flatMap((x) => x.products ?? []))].join("・") || "—";
-const row = (v, arts) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${prods(arts)} | ${arts.map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`;
+const name = (v) => `${v.domain}${v.company ? `（${v.company}）` : ""}${v.eachTime ? "【都度連絡】" : ""}`;
+const awaitingArticles = (v) => v.articles.filter((x) => x.awaiting);
+const awaiting = data.vendors.filter((v) => awaitingArticles(v).length);
+const eachTime = data.vendors.filter((v) => v.eachTime);
+const row = (v, arts) => `| ${name(v)} | ${prods(arts)} | ${arts.map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`;
 const md = [
   `# 提供元への掲載連絡の記録（${today} 時点）`, "",
   "`node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。",
@@ -185,19 +227,32 @@ const md = [
   `- 連絡済み・削除依頼なし: ${by("no-objection").length} 社（うち連絡日が推定のもの ${by("no-objection").filter((v) => v.notifiedAtEstimated).length} 社）`,
   `- 未連絡: ${by("pending").length} 社（記事単位で未連絡のものは下の表）`,
   `- 削除依頼あり: ${by("removed").length} 社`,
-  `- 紹介元（提供元ではないので掲載連絡はしない）: ${by("intro").length} 社`, "",
+  `- 紹介元（提供元ではないので掲載連絡はしない）: ${by("intro").length} 社`,
+  `- 承諾待ち（連絡したが、提供元が掲載可否を確認中）: ${awaiting.length} 社`,
+  `- 都度連絡が必要（掲載のたびに事前連絡して承諾を待つ）: ${eachTime.length} 社`, "",
+  ...(awaiting.length ? [
+    "## 承諾待ち（連絡はしたが、提供元が掲載可否を確認中。返事が来るまで、その記事・ポストに出さない）", "",
+    "承諾が来たら `node scripts/vendors/contacts.mjs --approved <記事slug|no> --only <domain>`。", "",
+    "| 提供元 | 連絡日 | 返事の日 | 記事（導入企業） | メモ |", "|---|---|---|---|---|",
+    ...awaiting.map((v) => `| ${name(v)} | ${v.notifiedAt} | ${awaitingArticles(v).map((x) => x.awaiting).join("<br>")} | ${awaitingArticles(v).map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>")} | ${v.memo} |`),
+    "",
+  ] : []),
   "## 未連絡（これから掲載連絡する）", "",
   "| 提供元 | サービス | 記事（導入企業） |", "|---|---|---|",
   ...data.vendors.filter((v) => !["removed", "intro"].includes(v.status) && pendingArticles(v).length).map((v) => row(v, pendingArticles(v))),
   "", "## 連絡済み・削除依頼なし", "",
   "| 提供元 | 連絡日 | サービス | 記事（導入企業） |", "|---|---|---|---|",
-  ...by("no-objection").map((v) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${v.notifiedAt}${v.notifiedAtEstimated ? "（推定）" : ""} | ${prods(v.articles.filter((x) => x.notified))} | ${v.articles.filter((x) => x.notified).map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`),
+  ...by("no-objection").map((v) => `| ${name(v)} | ${v.notifiedAt}${v.notifiedAtEstimated ? "（推定）" : ""} | ${prods(v.articles.filter((x) => x.notified))} | ${v.articles.filter((x) => x.notified).map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`),
   "", "## 削除依頼あり（掲載しない）", "",
   "| 提供元 | 依頼日 | 理由 |", "|---|---|---|",
-  ...by("removed").map((v) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${v.removedAt ?? ""} | ${v.removedReason ?? ""} |`),
+  ...by("removed").map((v) => `| ${name(v)} | ${v.removedAt ?? ""} | ${v.removedReason ?? ""} |`),
   "", "## 紹介元（提供元ではない。事例は残し、提供元としては出さない）", "",
   "| 掲載元 | 記事 | 理由 |", "|---|---|---|",
-  ...by("intro").map((v) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${v.articles.map((x) => x.label).join(" ") || "—"} | ${v.introReason ?? ""} |`),
+  ...by("intro").map((v) => `| ${name(v)} | ${v.articles.map((x) => x.label).join(" ") || "—"} | ${v.introReason ?? ""} |`),
+  "", "## 都度連絡が必要な提供元（掲載のたびに事前に連絡し、承諾を待つ。以前の記事で連絡済みでも省略しない）", "",
+  "`node scripts/vendors/contacts.mjs --each-time <domain> --memo 理由` で足す。notify.mjs の要確認にも出る。", "",
+  "| 提供元 | いつから | 理由 |", "|---|---|---|",
+  ...eachTime.map((v) => `| ${name(v)} | ${v.eachTimeSince ?? ""} | ${v.eachTimeMemo ?? ""} |`),
   "",
 ];
 fs.writeFileSync(path.join(ROOT, MD), md.join("\n"));
@@ -207,5 +262,6 @@ if (args.includes("--list")) {
     const p = pendingArticles(v);
     if (!["removed", "intro"].includes(v.status) && p.length) console.log(`${v.domain}: ${p.map((x) => x.label).join(" ")}`);
   }
+  for (const v of awaiting) console.log(`${v.domain}: 承諾待ち ${awaitingArticles(v).map((x) => `${x.label}（${x.awaiting}〜）`).join(" ")}`);
 }
-console.log(`${FILE} と ${MD} を書き出した（提供元 ${data.vendors.length}：連絡済み ${by("no-objection").length}、未連絡 ${by("pending").length}、削除依頼 ${by("removed").length}、紹介元 ${by("intro").length}）`);
+console.log(`${FILE} と ${MD} を書き出した（提供元 ${data.vendors.length}：連絡済み ${by("no-objection").length}、未連絡 ${by("pending").length}、削除依頼 ${by("removed").length}、紹介元 ${by("intro").length}、承諾待ち ${awaiting.length}、都度連絡 ${eachTime.length}）`);

@@ -19,6 +19,8 @@
  *
  * 文面はテンプレート固定。差し込むのは記事タイトル・記事URL・提供元の事例（導入企業名）だけで、数字や事例は記事データから足さない。
  * 提供元の会社名は data/vendor_contacts.json の company を使う（空ならドメインで見出しを作り、末尾の「要確認」に出す）。
+ * 都度連絡が必要な提供元（vendor_contacts.json の eachTime）と、承諾待ちの記事（articles[].awaiting）は末尾の「要確認」に出す。
+ *   都度連絡の先は、以前の記事で連絡済みでも --skip で省略せず送り、承諾の返事を待ってから出す。
  * 連絡済みの提供元には、これまでの記事ごとの連絡日と前回からの日数を出す（60日以上空いていたら再送の目安として印を付ける）。
  * 出力は標準出力と content/articles/notify/<記事ラベル>.md（git には入れない）。
  * 送ったら node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付] で連絡済みにする。 */
@@ -128,6 +130,8 @@ for (const g of [...groups.values()].sort((x, y) => x.domain.localeCompare(y.dom
   if (intro.has(g.domain)) { needCheck.push(`${g.domain}：紹介元（${intro.get(g.domain)}）で提供元ではないので文面を作っていない`); continue; }
   const v = contact(g.domain);
   const art = v?.articles.find((x) => x.slug === a.slug);
+  if (v?.eachTime) needCheck.push(`${g.domain}：都度連絡が必要な提供元（${v.eachTimeSince ?? ""}〜${v.eachTimeMemo ? `。${v.eachTimeMemo}` : ""}）。以前の記事で連絡済みでも省略せず、承諾の返事が来るまで出さない`);
+  if (art?.awaiting) needCheck.push(`${g.domain}：${art.awaiting} から承諾待ち（提供元が導入企業に掲載可否を確認中）。返事が来るまで出さない。承諾が来たら contacts.mjs --approved`);
   if (!opt.all && art?.notified) continue;
   targets.push({ g, v, cust: custText(g) });
 }
