@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 315 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 56 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 316 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 55 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 13 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
@@ -27,7 +27,6 @@
 | cammacs.jp | キャムマックス・クラウドERP キャムマックス | 用語#002（株式会社八天堂、武田レッグウェアー株式会社） |
 | casting-one.jp | CastingONE | 用語#020（GAライフケア株式会社、株式会社H4） |
 | ccinnovation.co.jp | M&Aアドバイザリー・サイボウズoffice | 記念日12/10（A社（譲渡会社））<br>用語#016（YAMAZAKIグループ（株式会社山﨑組、山﨑商事株式会社）） |
-| ckd.co.jp | パワフルアーム PAW | #060（岐阜キャビネット株式会社） |
 | cloud-ace.jp | RAG Accelerator Kit | 用語#024（東邦ガス株式会社） |
 | cloudgate.jp | Box / CloudGate UNO | 用語#025（株式会社ソフィアプロモーション） |
 | cloudpack.jp | Amazon Bedrock、GenU | 用語#024（株式会社サニックスエンジニアリング） |
@@ -91,16 +90,14 @@
 | mitani-corp.co.jp | Cosmo Finder・e-決裁plus | #007（進工業株式会社）<br>用語#025（国立大学法人金沢大学） |
 | mjs.co.jp | DocuCentre-IV、DocuWorks8 | 用語#025（梶税理士事務所） |
 | mr-m.co.jp | ミスターマーケティングのコンサルティング | #017（三和ロボティクス株式会社） |
-| mujin.co.jp | 通い箱パレタイズロボット、AGV、WCS・MujinOS搭載通い箱デパレタイズロボット・MujinRobotデパレタイザー・MujinRCP | #033（トヨタ紡織株式会社）<br>#037（株式会社松田電機工業所）<br>#060（株式会社カインズ、株式会社PALTAC、東電物流株式会社） |
+| mujin.co.jp | 通い箱パレタイズロボット、AGV、WCS・MujinOS搭載通い箱デパレタイズロボット | #033（トヨタ紡織株式会社）<br>#037（株式会社松田電機工業所） |
 | myquick.jp | MyQuickクラウド | 用語#025（コーア商事ホールディングス株式会社、株式会社スコープ） |
 | narikoma-group.co.jp | ナリコマ | #031（特別養護老人ホーム アルテイル宮町） |
 | ncdc.co.jp | Amazon Bedrockを用いたRAGアプリケーション | 用語#024（三菱電機株式会社） |
-| ntt-tx.co.jp | BUJIDAS | #060（合同会社きたやつファーム） |
 | nttexc.co.jp | VR | 用語#019（台東区社会福祉協議会） |
 | okuma.co.jp（オークマ株式会社） | MULTUS | #031（株式会社しらかわ、（リンクのみ）） |
 | openpage.jp | openpage | 用語#022（株式会社ジャパンコンピューターサービス） |
 | optex.co.jp | OAM-EXPLORER J、LINK-BT2 | #033（（非公開）） |
-| orwak.co.jp | 大型圧縮減容機3820 | #060（トラスコ中山株式会社） |
 | pa-consul.co.jp | タレントパレット | #041（株式会社松屋フーズホールディングス）<br>用語#020（株式会社マルハン） |
 | patme.co.jp | 営業資料制作サービス | 用語#015（一般社団法人日本礼法道協会） |
 | patrolclarice.jp | robostein | 用語#023（株式会社つうけんアドバンスシステムズ） |
@@ -125,7 +122,6 @@
 | softes.co.jp | SAP S/4HANA・SAP ERP | 用語#002（日研フード株式会社、社会福祉法人 聖隷福祉事業団） |
 | sonar-ats.jp | sonar ATS・sonar ATS by HRMOS | 用語#020（オーエスジー株式会社、株式会社大創産業） |
 | spokes-online.jp | SPOKES | 用語#015（株式会社M&A DX） |
-| sunnyltd.co.jp | STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | #060（大手化学メーカー） |
 | sunplanning.co.jp | UiPath | 用語#023（カルビー株式会社） |
 | takachiho-kk.co.jp | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
@@ -142,7 +138,6 @@
 | usonar.co.jp | kintone × ユーソナー | 用語#022（株式会社久世） |
 | videotouch.jp | VideoTouch・VideoTouch AIロープレ | 用語#015（ベルシステム24（通信系企業C社）、イオンフィナンシャルサービス株式会社） |
 | xeye.jp | Xeye | 用語#001（戸田建設株式会社 成田工場）<br>用語#017（有限会社エムズ） |
-| yamamoto-ss.co.jp | 破袋機 RBB-240 | #060（（非公開）） |
 | yk-yamamoto.co.jp | 溶接伝承マスター | 用語#019（川田工業株式会社（四国工場）） |
 | zeku.co.jp | RPM | 用語#020（日研トータルソーシング株式会社） |
 
@@ -186,7 +181,7 @@
 | ccinnovation.co.jp | 2026-11-16 | デジタルマーケティングコンサルティング・採用特化型ホームページ制作・Indeedの新規整備 | #042（城西運輸機工株式会社）<br>#051（株式会社髙田鉄工） |
 | ccs1981.jp | 2026-10-26（推定） | 大学の時間割編成ソリューション・大学の時間割 | #021（創価大学） |
 | ciftr.jp | 2026-11-09 | シフター | #035（溶岩焼肉 牛楽 鶴田町店） |
-| ckd.co.jp | 2026-10-29（推定） | パワフルアーム PAW・パワフルアーム | #024（髙藏工業株式会社）<br>#056（因幡電機産業） |
+| ckd.co.jp | 2026-10-29（推定） | パワフルアーム PAW・パワフルアーム | #024（髙藏工業株式会社）<br>#056（因幡電機産業）<br>#060（岐阜キャビネット株式会社） |
 | classi.jp | 2026-10-26（推定） | Classi | #021（東海大学付属高輪台高等学校・中等部） |
 | cloud-ace.jp | 2026-11-30 | BigQuery、Looker Studio・Google Cloud・Vertex AI | 用語#011（株式会社有隣堂、関西エアポート株式会社）<br>#058（大東建託パートナーズ株式会社） |
 | cloudgate.jp | 2026-11-26 | CloudGate UNO | 用語#008（株式会社AOB慧央グループ（現：株式会社アルソア慧央グループ）） |
@@ -322,6 +317,7 @@
 | mmeg.co.jp | 2026-12-02 | TSフィルタ | 記念日12/8（ミック工業株式会社） |
 | mobilus.co.jp | 2026-09-29（推定） | MOBI VOICE | #002（株式会社マイアクア） |
 | mr-m.co.jp | 2026-11-16 | カテゴリーキラーづくりコンサルティング、展示会・新規販路開拓コンサルティング、ブランディングツール制作・ブランディング・マーケティングコンサルティング | #042（ミズタニバルブ工業株式会社）<br>記念日11/24（株式会社石崎電機製作所） |
+| mujin.co.jp | 2026-12-04 | MujinRobotデパレタイザー・MujinRCP | #060（株式会社カインズ、株式会社PALTAC、東電物流株式会社） |
 | musashi-engineering.co.jp | 2026-11-27 | 自動メスアップシステム・プランジャポンプ方式ディスペンサー、スクリュー方式ディスペンサー | 記念日12/4（（非公開））<br>#053（（非公開）） |
 | mutumi.co.jp | 2026-11-20 | むつみの販売、むつみのCTI、むつみの営業日報 | 用語#006（ホームケルン株式会社） |
 | mxmobiling.co.jp | 2026-11-19 | itsmoBPO・itsmoBPO キッティング | 用語#004（株式会社クラフティア）<br>#050（M社） |
@@ -338,7 +334,7 @@
 | noc-net.co.jp | 2026-11-19 | 給与計算・人事アウトソーシングサービス・経理アウトソーシングサービス | 用語#004（アメアスポーツジャパン株式会社、株式会社viviON） |
 | nock-design.com |  | TikTok運用代行「ニチヨウビ」 | #051（製造業の工場（社名非公開）） |
 | nr1.co.jp | 2026-11-19 | NR-1100 | 記念日11/25（株式会社メガロ静岡） |
-| ntt-tx.co.jp | 2026-10-06（推定） | BizFront/SmartUI・データブリッジ・Yellowfin・ProgOffice Enterprise・CTBASE/Connect Cloud・Salesforce、CTBASE/JointPro、DataSpider Servista・Salesforce / SkyOnDemand・Yellowfin、Amazon Redshift | #007（株式会社TMJ）<br>#010（医療法人篠原湘南クリニック　クローバーホスピタル）<br>#016（株式会社デンソー）<br>#018（日本航空株式会社）<br>#029（株式会社NTT ExCパートナー）<br>用語#005（パナソニック保険サービス株式会社、株式会社博報堂コネクト）<br>用語#006（日新火災海上保険株式会社）<br>用語#010（旭化成不動産レジデンス株式会社）<br>用語#011（株式会社NTTドコモ）<br>#056（パナソニック保険サービス株式会社） |
+| ntt-tx.co.jp | 2026-10-06（推定） | BizFront/SmartUI・データブリッジ・Yellowfin・ProgOffice Enterprise・CTBASE/Connect Cloud・Salesforce、CTBASE/JointPro、DataSpider Servista・Salesforce / SkyOnDemand・Yellowfin、Amazon Redshift・BUJIDAS | #007（株式会社TMJ）<br>#010（医療法人篠原湘南クリニック　クローバーホスピタル）<br>#016（株式会社デンソー）<br>#018（日本航空株式会社）<br>#029（株式会社NTT ExCパートナー）<br>用語#005（パナソニック保険サービス株式会社、株式会社博報堂コネクト）<br>用語#006（日新火災海上保険株式会社）<br>用語#010（旭化成不動産レジデンス株式会社）<br>用語#011（株式会社NTTドコモ）<br>#056（パナソニック保険サービス株式会社）<br>#060（合同会社きたやつファーム） |
 | nttdata-bizsys.co.jp | 2026-12-01 | PentaSenser® | 用語#012（株式会社ツルハホールディングス） |
 | nttexc.co.jp | 2026-12-03 | ELNO | 用語#014（倉敷市） |
 | oaland.jp | 2026-10-28（推定） | オフィス移転・設計・施工サービス | #023（株式会社ジェイシーエス） |
@@ -354,7 +350,7 @@
 | opt.ne.jp | 2026-12-02 | CRAIS+ | #058（株式会社ワンモア） |
 | optex.co.jp | 2026-10-14（推定） | WATER it データマネジメントサービス・冠水クイック・モニタリング | #013（高速道路事業者、某高速道路事務所）<br>記念日11/19（高速道路事業者、某高速道路事務所）<br>用語#013（大阪府八尾市） |
 | orikane.co.jp | 2026-11-16 | 型替え不要の蓋かぶせ機、L型包装機 | #043（（非公開）） |
-| orwak.co.jp | 2026-10-23（推定） | 小型圧縮減容機5010E | #020（株式会社キトー） |
+| orwak.co.jp | 2026-10-23（推定） | 小型圧縮減容機5010E・大型圧縮減容機3820 | #020（株式会社キトー）<br>#060（トラスコ中山株式会社） |
 | otasukeman.jp | 2026-10-08（推定） | お助けマン・お助けマンDay | #009（株式会社ジャックス）<br>#057（鞆鉄道株式会社） |
 | oxinst.jp | 2026-12-02 | Dragonfly共焦点顕微鏡システム、iXon Life 888 EMCCDカメラ、Imaris画像解析ソフトウェア | #059（医療法人社団煌の会 山下湘南夢クリニック） |
 | pa-consul.co.jp | 2026-12-03 | タレントパレット | 用語#014（株式会社三越伊勢丹ホールディングス） |
@@ -415,7 +411,7 @@
 | staple.jp | 2026-11-05（推定） | Staple | #029（株式会社BANQ） |
 | stratasys.co.jp | 2026-12-02 | Stratasys F370、Fortus 450mc | 記念日12/7（Marshall Aerospace and Defence Group） |
 | subline.jp | 2026-11-18 | SUBLINE | #047（常滑市役所 国勢調査事務局（企画部企画課内）） |
-| sunnyltd.co.jp | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社） |
+| sunnyltd.co.jp | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>#060（大手化学メーカー） |
 | sunplan.co.jp | 2026-11-26 | 輸出管理システム「TRADING-EX」 | 記念日11/28（河田トレーディング株式会社） |
 | sunplanning.co.jp | 2026-10-19（推定） | SAP Business Suite powered by SAP HANA・UiPath | #016（カルビー株式会社）<br>記念日11/23（カルビー株式会社）<br>用語#002（カルビー株式会社） |
 | supportas.co.jp（サポータス（fmsolution.supportas.co.jp）） | 2026-11-26 | FileMaker | #049（農事組合法人ECOマッシュ） |
@@ -459,7 +455,7 @@
 | xarvio-japan.jp | 2026-12-01 | xarvio | 記念日12/5（しみずファーム、（リンクのみ））<br>#059（しみずファーム、（リンクのみ）） |
 | xcat.co.jp | 2026-11-30 | Oracle Cloud Infrastructure | 用語#011（ゴダイ株式会社） |
 | xeye.jp | 2026-11-17 | Xeye | 記念日11/18（戸田建設株式会社 成田工場）<br>用語#013（株式会社HondaCars横浜 藤沢センター） |
-| yamamoto-ss.co.jp | 2026-10-08（推定） | ラベル剥離機 PLS-5000・ペットボトルラベル分離機 PLS-5000 | #009（（非公開）） |
+| yamamoto-ss.co.jp | 2026-10-08（推定） | ラベル剥離機 PLS-5000・ペットボトルラベル分離機 PLS-5000・破袋機 RBB-240 | #009（（非公開））<br>#060（（非公開）） |
 | yamanaka-eng.co.jp | 2026-11-10 | PiezoBolt | #040（（非公開）） |
 | yk-yamamoto.co.jp | 2026-11-09 | LIFE SAVER・溶接伝承マスター | #038（株式会社岸本建設工業）<br>#050（川田工業株式会社（四国工場））<br>記念日12/9（川田工業株式会社（四国工場）） |
 | yu-jin.co.jp | 2026-10-26（推定） | YouMark | #021（東京都市大学付属中学校） |

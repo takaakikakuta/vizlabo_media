@@ -1872,7 +1872,8 @@
           "products": [
             "パワフルアーム PAW"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
@@ -4430,10 +4431,11 @@
           "products": [
             "ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
     },
     {
       "domain": "fukudaco.co.jp",
@@ -6586,10 +6588,11 @@
           "products": [
             "ハイブリッドガスゆで麺機 GS-1R、ラーメンスープ釜 RS-200"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-04 #060: 未送付（理由未確認）"
     },
     {
       "domain": "kacoms.co.jp",
@@ -8656,8 +8659,8 @@
     {
       "domain": "mujin.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-04",
       "notifiedAtEstimated": false,
       "products": [
         "通い箱パレタイズロボット、AGV、WCS",
@@ -8706,7 +8709,8 @@
             "MujinRobotデパレタイザー",
             "MujinRCP"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
@@ -9468,7 +9472,8 @@
           "products": [
             "BUJIDAS"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -10104,7 +10109,8 @@
           "products": [
             "大型圧縮減容機3820"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -12993,7 +12999,8 @@
           "products": [
             "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15076,7 +15083,8 @@
           "products": [
             "破袋機 RBB-240"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-04"
         }
       ],
       "memo": ""
