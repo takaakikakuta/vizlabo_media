@@ -19,6 +19,7 @@ import { hasVideo } from "../../lib/video";
 import { withUtm } from "../../lib/source";
 import { ExternalLink } from "lucide-react";
 import { introSourceName } from "../../lib/introSources";
+import { vendorCompany } from "../../lib/vendorNames";
 import VendorPick, { type PickItem } from "./VendorPick";
 
 /* 「選」テンプレート（課題別の事例10選・5選）。順位ではなく並列の選として組む。
@@ -44,7 +45,7 @@ export default function Sen({ article }: { article: SenArticle }) {
     const r = (e.c.results ?? [])[0];
     const st = r ? parseStat(r.value) : undefined;
     return {
-      vendor: e.c.vendor, pos: e.i + 1, headline: e.headline, label: e.label,
+      vendor: e.c.vendor, vendorName: vendorCompany(e.c.vendor), logo: vendorLogo(e.c.vendor), pos: e.i + 1, headline: e.headline, label: e.label,
       customer: /非公開/.test(e.c.customer.name ?? "") ? "" : e.c.customer.name ?? "",
       stat: r && st ? { metric: r.metric, head: st.head, verb: st.verb } : undefined,
     };
