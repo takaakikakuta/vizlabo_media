@@ -19,6 +19,7 @@ import { hasVideo } from "../../lib/video";
 import { withUtm } from "../../lib/source";
 import { ExternalLink } from "lucide-react";
 import { introSourceName } from "../../lib/introSources";
+import VendorPick, { type PickItem } from "./VendorPick";
 
 /* 「選」テンプレート（課題別の事例10選・5選）。順位ではなく並列の選として組む。
    trivia（背景の知識）と compare（比べる表）は旧記事（旧3選・旧5選）向けで、新しい記事では使わない。
@@ -38,6 +39,16 @@ export default function Sen({ article }: { article: SenArticle }) {
       return { ...it, i, c: lc, linkOnly: true, headline: it.linkOnly?.headline ?? it.headline, body: it.linkOnly?.body ?? "" };
     })
     .filter((e) => e !== undefined);
+  /* 提供元向けのピックアップ枠（?v=<提供元ドメイン> で開いたときだけ出る）。linkOnly の事例は載せない */
+  const picks: PickItem[] = entries.filter((e) => !e.linkOnly).map((e) => {
+    const r = (e.c.results ?? [])[0];
+    const st = r ? parseStat(r.value) : undefined;
+    return {
+      vendor: e.c.vendor, pos: e.i + 1, headline: e.headline, label: e.label,
+      customer: /非公開/.test(e.c.customer.name ?? "") ? "" : e.c.customer.name ?? "",
+      stat: r && st ? { metric: r.metric, head: st.head, verb: st.verb } : undefined,
+    };
+  });
   const compare = article.compare && article.compare.rows.length > 0 ? article.compare : undefined;
 
   return (
@@ -57,6 +68,9 @@ export default function Sen({ article }: { article: SenArticle }) {
           <span className="num text-[11px] text-muted">{article.publishedAt.replace(/-/g, ".")}</span>
         </div>
       </div>
+
+      {/* 提供元向けの URL で開いたときは、扉より前にその提供元の事例を出す（開いてすぐ見える位置） */}
+      <VendorPick items={picks} />
 
       {/* ── 扉（サムネイルは記事トップに置く） ── */}
       {articleThumb(article) && (
