@@ -29,7 +29,10 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const c = getCase(id);
   if (!c) return {};
-  return { title: c.title, description: c.summary };
+  /* 個別の事例ページは検索結果に出さない（提供元の元記事の要約なので、検索では元記事が先に出る。
+     約1.1万件の要約ページがサイト全体の評価を下げないようにする）。follow は残し、ページ内のリンクは辿らせる。
+     検索の入口は一覧（課題・業種・製品・タグ）と記事が受け持つ */
+  return { title: c.title, description: c.summary, robots: { index: false, follow: true } };
 }
 
 export default async function CasePage({ params }: { params: Promise<{ id: string }> }) {

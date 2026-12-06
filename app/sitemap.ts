@@ -1,12 +1,11 @@
 import type { MetadataRoute } from "next";
-import { allCases, navigableTags } from "../lib/cases";
+import { navigableTags } from "../lib/cases";
 import { allArticles, allTermArticles } from "../lib/articles";
 import { allDays } from "../lib/days";
 import { CHALLENGES, INDUSTRIES, PRODUCT_CATEGORIES } from "../lib/taxonomy";
 
 /* サイトマップ。検索エンジンに巡回先を渡して、無駄な巡回（存在しないURLの探索）を減らす。
-   事例は hidden と禁止ベンダーを lib/cases.ts が除いた公開分だけ、記事は hidden・draft を除いた公開分だけ。
-   URL 総数は約1万（50,000 件の上限内なので1ファイル）。デプロイ時に1回生成される。 */
+   個別の事例ページ（/cases/[id]）は noindex なので載せない。記事は hidden・draft を除いた公開分だけ。 */
 
 const SITE = "https://vizlabo.com";
 
@@ -65,12 +64,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const cases: MetadataRoute.Sitemap = allCases().map((c) => ({
-    url: `${SITE}/cases/${c.id}`,
-    lastModified: c.collectedAt ? new Date(c.collectedAt) : now,
-    changeFrequency: "monthly",
-    priority: 0.5,
-  }));
-
-  return [...fixed, ...articles, ...terms, ...days, ...taxonomy, ...tags, ...cases];
+  return [...fixed, ...articles, ...terms, ...days, ...taxonomy, ...tags];
 }
