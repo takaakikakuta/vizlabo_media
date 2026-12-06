@@ -1,0 +1,26 @@
+{
+  "_note": "この号の手書き欄。空欄の枠はメールに出さない（note の2本は必ず埋める）。書いたら build.mjs をもう一度実行する。",
+  "subject": "",
+  "preheader": "",
+  "intro": "今週も、事例の集積から読み解いた記事をお届けします。",
+  "sugoi": {
+    "title": "【この事例がスゴイ！ #017】i Smart Technologies「iXacs」×「協和テクニカ」編",
+    "url": "https://note.com/vizlabo/n/nfe1e93c7303a",
+    "desc": "i Smart Technologiesの稼働モニタリング「iXacs」を、創業80年の自動車部品メーカー協和テクニカが導入した事例を取り上げました。ページ本文はリード文だけで、顧客自身が作った発表スライド22枚の埋め込みが本体という、ベンダーが書かない「主客転倒」の形式です。可動率30% → 85%、残業70.3%減という数値に顧客自身が「これは最大値」と注記を付ける誠実さと、1日15分のミーティングやハンコ2個で3万円といった定着の仕組みを制度の粒度まで開示している点を読み解きます。",
+    "image": "https://assets.st-note.com/production/uploads/images/343097041/rectangle_large_type_2_72719515cbae87431739d65d5f1fdfbc.png?fit=bounds&quality=85&width=1280"
+  },
+  "column": {
+    "title": "",
+    "url": "",
+    "desc": ""
+  },
+  "selectionNotes": {},
+  "notice": {
+    "label": "AI事例サジェスト（無料）",
+    "title": "今週の事例に、貴社に近いものはありましたか？",
+    "desc": "なければ、貴社のURLを入れるだけで、AIが同じ業界・同じ困りごとの事例を選んでメールでお送りします。",
+    "url": "https://vizlabo.com/suggest",
+    "cta": "近い事例を送ってもらう"
+  },
+  "afterword": ""
+}
