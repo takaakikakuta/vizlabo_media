@@ -3695,6 +3695,20 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
+          "slug": "day-2026-12-11",
+          "label": "記念日12/11",
+          "title": "京都議定書記念日（記念日ポスト 12/11）",
+          "publishedAt": "2026-12-11",
+          "customers": [
+            "オムロンヘルスケア"
+          ],
+          "products": [
+            "i-BELT"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
           "label": "用語#017",
           "title": "QRコード・バーコードとは｜10の事例でわかる",
@@ -5030,7 +5044,8 @@
       "notifiedAtEstimated": true,
       "products": [
         "DSP-NEXT®",
-        "日立産機システム"
+        "日立産機システム",
+        "HISCREW Gシリーズ"
       ],
       "articles": [
         {
@@ -5059,9 +5074,23 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-11",
+          "label": "記念日12/11",
+          "title": "京都議定書記念日（記念日ポスト 12/11）",
+          "publishedAt": "2026-12-11",
+          "customers": [
+            "V社"
+          ],
+          "products": [
+            "HISCREW Gシリーズ"
+          ],
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-07 記念日12/11: 問い合わせフォームで「入力を禁止された文字列」とはじかれたため、URL などを抜いた短い文面で送付"
     },
     {
       "domain": "hitachi-systems-es.co.jp",
@@ -6117,6 +6146,20 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-16"
+        },
+        {
+          "slug": "day-2026-12-11",
+          "label": "記念日12/11",
+          "title": "京都議定書記念日（記念日ポスト 12/11）",
+          "publishedAt": "2026-12-11",
+          "customers": [
+            "シーバス・ブラザーズ社"
+          ],
+          "products": [
+            "MDR"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
