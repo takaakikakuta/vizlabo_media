@@ -3705,7 +3705,8 @@
           "products": [
             "i-BELT"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
@@ -3758,10 +3759,11 @@
           "products": [
             "工場建築・建設設計施工サービス"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-07 記念日12/12: 問い合わせフォームから送れなかった（理由不明）"
     },
     {
       "domain": "fastaccounting.co.jp",
@@ -5085,10 +5087,11 @@
           "products": [
             "HISCREW Gシリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-07 記念日12/11: 問い合わせフォームで「入力を禁止された文字列」とはじかれたため、URL などを抜いた短い文面で送付"
     },
     {
       "domain": "hitachi-systems-es.co.jp",
@@ -6156,7 +6159,8 @@
           "products": [
             "MDR"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -11371,8 +11375,8 @@
     {
       "domain": "sagawa-exp.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "GOAL®"
@@ -11389,7 +11393,8 @@
           "products": [
             "GOAL®"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -13516,8 +13521,8 @@
     {
       "domain": "technican.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "凍眠"
@@ -13534,7 +13539,8 @@
           "products": [
             "凍眠"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
