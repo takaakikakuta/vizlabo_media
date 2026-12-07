@@ -11,7 +11,7 @@ import { useEffect, useState } from "react";
 
 export type PickItem = {
   vendor: string;      // 提供元ドメイン
-  vendorName?: string; // 会社名（data/vendor_contacts.json の company。未入力ならドメインで代用する）
+  vendorName?: string; // 会社名（data/vendors.json の name → vendor_contacts.json の company の順。どちらも無ければドメインで代用する）
   logo?: string;       // 提供元ロゴのURL（無い・読み込めないときは出さない）
   pos: number;         // 本文での番号（1始まり）
   headline: string;
