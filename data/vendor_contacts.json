@@ -3695,6 +3695,19 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
+          "slug": "day-2026-12-11",
+          "label": "記念日12/11",
+          "title": "京都議定書記念日（記念日ポスト 12/11）",
+          "publishedAt": "2026-12-11",
+          "customers": [
+            "オムロンヘルスケア"
+          ],
+          "products": [
+            "i-BELT"
+          ],
+          "notified": false
+        },
+        {
           "slug": "c00aab23-aafd-430b-9acf-ec58998d9d5a",
           "label": "用語#017",
           "title": "QRコード・バーコードとは｜10の事例でわかる",
@@ -5030,7 +5043,8 @@
       "notifiedAtEstimated": true,
       "products": [
         "DSP-NEXT®",
-        "日立産機システム"
+        "日立産機システム",
+        "HISCREW Gシリーズ"
       ],
       "articles": [
         {
@@ -5059,6 +5073,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-11",
+          "label": "記念日12/11",
+          "title": "京都議定書記念日（記念日ポスト 12/11）",
+          "publishedAt": "2026-12-11",
+          "customers": [
+            "V社"
+          ],
+          "products": [
+            "HISCREW Gシリーズ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -5912,7 +5939,7 @@
     },
     {
       "domain": "iot-robot.jp",
-      "company": "",
+      "company": "東京都中小企業振興公社（DX推進トータルサポート事業 事務局）",
       "status": "no-objection",
       "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
@@ -5963,7 +5990,7 @@
           "notified": false
         }
       ],
-      "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
+      "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る ／ 2026-12-07 記念日12/7（由紀精密）は事務局が由紀精密に掲載確認を取り、進めてよいと返信あり"
     },
     {
       "domain": "ip3.co.jp",
@@ -6117,6 +6144,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-16"
+        },
+        {
+          "slug": "day-2026-12-11",
+          "label": "記念日12/11",
+          "title": "京都議定書記念日（記念日ポスト 12/11）",
+          "publishedAt": "2026-12-11",
+          "customers": [
+            "シーバス・ブラザーズ社"
+          ],
+          "products": [
+            "MDR"
+          ],
+          "notified": false
         }
       ],
       "memo": ""

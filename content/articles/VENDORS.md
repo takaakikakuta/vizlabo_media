@@ -1,4 +1,4 @@
-# 提供元への掲載連絡の記録（2026-12-04 時点）
+# 提供元への掲載連絡の記録（2026-12-07 時点）
 
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
@@ -46,7 +46,7 @@
 | emotion-tech.co.jp | EmotionTech | 用語#018（株式会社北國銀行（株式会社CCIグループ傘下）） |
 | ev-charge-enechange.jp | EV充電エネチェンジ | #031（株式会社アスター（盛岡つなぎ温泉 ホテル紫苑）） |
 | expoline.jp | EXPOLINE | 用語#017（株式会社大塚商会） |
-| fa.omron.co.jp | 工程管理トレーサビリティシステム | 用語#017（オムロン綾部工場） |
+| fa.omron.co.jp | i-BELT・工程管理トレーサビリティシステム | 記念日12/11（オムロンヘルスケア）<br>用語#017（オムロン綾部工場） |
 | factoria.jp | 工場建築・建設設計施工サービス | 記念日12/12（安岡蒲鉾店） |
 | form.run | formrun | 用語#020（株式会社うるる） |
 | freee.co.jp | freee人事労務、freee会計・freee人事労務・freee人事労務アウトソース・freee人事評価、freeeサーベイ、freee Eラーニング | #045（株式会社ファームシップ、（リンクのみ）、EMオノエ株式会社）<br>用語#018（株式会社ダイナモアミューズメント） |
@@ -58,6 +58,7 @@
 | hakuou.co.jp | AutoFork | #033（日本トランスシティ株式会社） |
 | handbook.jp | Handbook | 用語#015（三和シヤッター工業株式会社、日本ミシュランタイヤ） |
 | helicam.jp | Matrice 350 RTK + SABOT-3 | #031（留萌市） |
+| hitachi-ies.co.jp | HISCREW Gシリーズ | 記念日12/11（V社） |
 | hr-prime.jp | HR PRIME | 用語#020（日本赤十字社愛知医療センター名古屋第二病院） |
 | hrbrain.jp | HRBrain | 用語#018（JA三井リース株式会社、株式会社日比谷花壇） |
 | hrmos.co | HRMOSシリーズ | 用語#020（株式会社豊四季不動産） |
@@ -66,8 +67,8 @@
 | imagers.co.jp | Dolphin CT30XP | #024（コーナン商事株式会社）<br>用語#017（コーナン商事株式会社） |
 | improve.co.jp | Zoho CRM、Zoho Social | 用語#010（有限会社前田鉄工所） |
 | intra-mart.jp | intra-mart・DPS for Sales | 用語#016（東レ・メディカル株式会社）<br>用語#022（株式会社ライフドリンク カンパニー、Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社））<br>用語#025（伊藤超短波株式会社） |
-| iot-robot.jp | RPA | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#023（社会保険労務士法人 アジア経営革新等支援機関） |
-| itohdenki.co.jp | 直角・30°分岐コンベア | 記念日11/22（日本農業協同組合（JA）） |
+| iot-robot.jp（東京都中小企業振興公社（DX推進トータルサポート事業 事務局）） | RPA | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#023（社会保険労務士法人 アジア経営革新等支援機関） |
+| itohdenki.co.jp | 直角・30°分岐コンベア・MDR | 記念日11/22（日本農業協同組合（JA））<br>記念日12/11（シーバス・ブラザーズ社） |
 | jbs.co.jp | Microsoft Power Platform・Microsoft 365・文書管理・電子決裁システム | #031（西日本旅客鉄道株式会社）<br>用語#016（UBE三菱セメント株式会社、愛媛県西予市）<br>用語#025（北海道伊達市） |
 | jmc-edu.co.jp | バーチャル・ラーニング・プラットフォーム | 用語#019（品川区教育委員会） |
 | jobsuite.jp | ジョブスイート キャリア | 用語#020（味の素株式会社） |
@@ -259,7 +260,7 @@
 | infocom.co.jp | 2026-10-23（推定） | SVF、OpenBOST、NEOSS | #020（株式会社ヤクルト本社） |
 | intercom.co.jp | 2026-10-05（推定） | MaLion | #006（関東商事株式会社） |
 | intra-mart.jp | 2026-10-01（推定） | intra-mart Accel Platform、intra-mart Accel Applications、AWS・Accel-Mart・intra-mart Accel Platform / IM-BPM・BeAd販売管理システム・ECOASクレームマネジメント・intra-mart Accel Platform・imforce/経費精算ソリューション・intra-mart、Biz∫・intra-mart®・intra-mart | #004（地盤ネット株式会社）<br>#008（日本特殊陶業株式会社、大鵬薬品工業株式会社）<br>#009（日精機工株式会社、IDEC株式会社）<br>#021（学校法人 千葉工業大学）<br>#029（ぺんてる株式会社）<br>用語#004（株式会社NTTデータMSE）<br>用語#006（トヨタファイナンス株式会社）<br>用語#002（株式会社NTTデータMSE）<br>用語#007（エクシオグループ株式会社）<br>用語#003（三洋化成工業株式会社、SOMPOホールディングス株式会社（損害保険ジャパン株式会社））<br>記念日12/4（大鵬薬品工業株式会社） |
-| iot-robot.jp | 2026-12-02 | リコー クラウドOCR | 記念日12/7（株式会社由紀精密） |
+| iot-robot.jp（東京都中小企業振興公社（DX推進トータルサポート事業 事務局）） | 2026-12-02 | リコー クラウドOCR | 記念日12/7（株式会社由紀精密） |
 | ip3.co.jp | 2026-11-04（推定） | EntryMaster・CloudLink | #028（近畿労働金庫）<br>用語#008（近畿労働金庫、株式会社サイゼリヤ） |
 | isz.co.jp | 2026-12-01 | AIR | #057（ワーレックス株式会社） |
 | itecs.co.jp | 2026-11-20 | PRO_STAFF-α人事・給与・PRO_STAFF-α・COMPASS | 用語#007（日野市立病院、社会福祉法人黎明会）<br>用語#010（株式会社ジャフコ） |
