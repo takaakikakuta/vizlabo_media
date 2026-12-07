@@ -3759,10 +3759,11 @@
           "products": [
             "工場建築・建設設計施工サービス"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-07 記念日12/12: 問い合わせフォームから送れなかった（理由不明）"
     },
     {
       "domain": "fastaccounting.co.jp",
@@ -11374,8 +11375,8 @@
     {
       "domain": "sagawa-exp.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "GOAL®"
@@ -11392,7 +11393,8 @@
           "products": [
             "GOAL®"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -13519,8 +13521,8 @@
     {
       "domain": "technican.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "凍眠"
@@ -13537,7 +13539,8 @@
           "products": [
             "凍眠"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""

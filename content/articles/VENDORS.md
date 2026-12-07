@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 317 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 57 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 319 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 55 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 13 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
@@ -107,7 +107,6 @@
 | recruit-ms.co.jp | エンゲージメント・ドライブ | 用語#018（京王電鉄株式会社） |
 | rolanddg.co.jp | Roland DG Assemble | #032（合資会社菅沼製作所） |
 | rpa-technologies.com | BizRobo! DX Cloud・BizRobo! mini | 用語#023（株式会社フェリシモ、浅川学園台在宅クリニック） |
-| sagawa-exp.co.jp | GOAL® | 記念日12/12（野見漁協協同組合） |
 | salesforce-assistant.com | Sales Force Assistant | 用語#022（株式会社三井三池製作所） |
 | scskserviceware.co.jp | RPA教育サービス | 用語#023（株式会社ドコモCS） |
 | selects.jp | SELECTS | 用語#021（株式会社i-plug） |
@@ -126,7 +125,6 @@
 | takachiho-kk.co.jp | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
 | tds-g.co.jp | Hyper Island Japan 企業向け人材開発プログラム | 用語#021（オリンパスメディカルシステムズ株式会社） |
-| technican.co.jp | 凍眠 | 記念日12/12（（非公開）） |
 | techsword.co.jp | TechSword Vision | 記念日11/22（株式会社榮太樓總本鋪） |
 | techvan.co.jp | Microsoft 365 -ワクコレ- | 用語#016（エコー電子工業株式会社） |
 | toma.co.jp | 勤怠管理システム・MVV策定コンサルティングサービス | 用語#009（宮川電気通信工業株式会社）<br>用語#021（ライフサポート株式会社） |
@@ -384,6 +382,7 @@
 | rpa-technologies.com | 2026-10-09（推定） | BizRobo! mini | #010（浅川学園台在宅クリニック） |
 | ryobi.co.jp | 2026-11-26 | ARCACLAVIS Ways | 用語#008（共立蒲原総合病院） |
 | saeilo.co.jp | 2026-11-09 | Cimatron、Pform・GO2cam、NCSIMUL・Cimatron、GO2cam、Moldex3D | #040（株式会社伊吹機械）<br>記念日11/24（株式会社オオツカハイテック）<br>記念日12/9（株式会社シマファインプレス）<br>記念日12/10（タイコーテクニクス株式会社） |
+| sagawa-exp.co.jp | 2026-12-07 | GOAL® | 記念日12/12（野見漁協協同組合） |
 | saleslab.jp | 2026-11-19 | オールインワンBPO型営業支援サービス | 用語#004（リコージャパン株式会社） |
 | salesrenovation.jp | 2026-10-16（推定） | インサイドセールス人材サービス・インサイドセールス人材派遣・育成サービス | #015（株式会社第一印刷所）<br>#042（キューアンドエー株式会社） |
 | satori.marketing | 2026-10-16（推定） | SATORI | #015（パナソニック株式会社、マルホ発條工業株式会社）<br>#017（株式会社関東製作所、太陽パーツ株式会社）<br>#019（千葉テレビ放送株式会社） |
@@ -424,6 +423,7 @@
 | tamadic.co.jp | 2026-11-09 | — | #037（ガス機器メーカーA社） |
 | teachme.jp | 2026-11-18 | Teachme Check・Teachme Biz | #046（三島食品株式会社）<br>#050（ハタ コンサルタント株式会社） |
 | teamdelta.jp | 2026-10-22（推定） | CTO booster | #019（株式会社HataLuck and Person） |
+| technican.co.jp | 2026-12-07 | 凍眠 | 記念日12/12（（非公開）） |
 | techvan.co.jp | 2026-11-26 | Okta、Extic・GMOトラスト・ログイン・ソフトウェアテストサービス | 用語#008（慶應義塾、株式会社東北新社）<br>#056（株式会社MIXI） |
 | tele-nishi.co.jp | 2026-10-14（推定） | IT点呼キーパー | #013（浪速運送株式会社）<br>#039（株式会社タカロジ） |
 | terrasky.co.jp | 2026-10-19（推定） | Salesforce | #016（ゆこゆこホールディングス株式会社） |
