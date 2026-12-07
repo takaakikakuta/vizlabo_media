@@ -223,7 +223,8 @@
           "products": [
             "若手女性営業研修"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -1871,7 +1872,8 @@
           "products": [
             "サイボウズoffice"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -2821,8 +2823,8 @@
     {
       "domain": "cstnet.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "ALTA"
@@ -2840,7 +2842,8 @@
           "products": [
             "ALTA"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -3626,9 +3629,23 @@
             "EV充電エネチェンジ"
           ],
           "notified": false
+        },
+        {
+          "slug": "day-2026-12-14",
+          "label": "記念日12/14",
+          "title": "南極の日（記念日ポスト 12/14）",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "株式会社アスター（盛岡つなぎ温泉 ホテル紫苑）"
+          ],
+          "products": [
+            "EV充電エネチェンジ"
+          ],
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-08 記念日12/14: 問い合わせ受付停止中"
     },
     {
       "domain": "exawizards.com",
@@ -3704,7 +3721,8 @@
           "products": [
             "EXPOLINE"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3905,7 +3923,8 @@
           "products": [
             "工程管理トレーサビリティシステム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "5ca28356-6788-48d9-8111-740fa0434494",
@@ -4688,7 +4707,8 @@
           "products": [
             "検品君"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4820,8 +4840,8 @@
     {
       "domain": "funfo.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "funfo"
@@ -4838,7 +4858,8 @@
           "products": [
             "funfo"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -5301,7 +5322,8 @@
           "products": [
             "Handbook"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -5839,8 +5861,8 @@
     {
       "domain": "imagers.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "Dolphin CT30XP"
@@ -5870,7 +5892,8 @@
           "products": [
             "Dolphin CT30XP"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -6218,7 +6241,8 @@
           "products": [
             "intra-mart"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         },
         {
           "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
@@ -6709,7 +6733,8 @@
           "products": [
             "Microsoft 365"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
@@ -6998,7 +7023,8 @@
           "products": [
             "多段圧延機バックアップロール用軸受"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -7120,7 +7146,8 @@
           "products": [
             "desknet's NEO専用サーバー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -7425,7 +7452,8 @@
           "products": [
             "SAP ERP プラントエンジニアリング業向けテンプレート: HI-KORT for Eng."
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -7553,8 +7581,8 @@
     {
       "domain": "kumahira.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "チケット発券システム、QRリーダー、セキュリティシステムGG-2"
@@ -7571,7 +7599,8 @@
           "products": [
             "チケット発券システム、QRリーダー、セキュリティシステムGG-2"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -8190,8 +8219,8 @@
     {
       "domain": "macareux.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "concrete5"
@@ -8208,7 +8237,8 @@
           "products": [
             "concrete5"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -8339,8 +8369,8 @@
     {
       "domain": "marketvivid.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "営業考動力研修"
@@ -8357,7 +8387,8 @@
           "products": [
             "営業考動力研修"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -8548,7 +8579,8 @@
           "products": [
             "MMS"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -10655,6 +10687,20 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-14",
+          "label": "記念日12/14",
+          "title": "南極の日（記念日ポスト 12/14）",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "OAM-EXPLORER J、LINK-BT2"
+          ],
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -10936,8 +10982,8 @@
     {
       "domain": "patme.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "営業資料制作サービス"
@@ -10954,7 +11000,8 @@
           "products": [
             "営業資料制作サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -11605,7 +11652,8 @@
           "products": [
             "recipe.office"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13108,7 +13156,8 @@
           "products": [
             "SAIWシートメタル洗浄機、SAIW再生機"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -13354,8 +13403,8 @@
     {
       "domain": "sizsan.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "BellaBot",
@@ -13386,7 +13435,8 @@
           "products": [
             "床洗浄機"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -13725,7 +13775,8 @@
           "products": [
             "SPOKES"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -13834,7 +13885,8 @@
         "ATI 過酸化水素水計",
         "UNIBLOC サニタリーロータリーローブポンプ",
         "Dynasonics超音波流量計DXN-5P",
-        "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ"
+        "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ",
+        "UNIBLOC QuickStrip FoodFirst ポンプ"
       ],
       "articles": [
         {
@@ -13889,6 +13941,20 @@
           ],
           "products": [
             "UNIBLOC サニタリーロータリーローブポンプ"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-14",
+          "label": "記念日12/14",
+          "title": "南極の日（記念日ポスト 12/14）",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "Peco Foods社"
+          ],
+          "products": [
+            "UNIBLOC QuickStrip FoodFirst ポンプ"
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
@@ -14456,7 +14522,8 @@
           "products": [
             "Microsoft 365 -ワクコレ-"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15054,7 +15121,8 @@
           "products": [
             "TransFax"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15431,7 +15499,8 @@
           "products": [
             "Unifinity"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15655,8 +15724,8 @@
     {
       "domain": "videotouch.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "VideoTouch",
@@ -15676,7 +15745,8 @@
             "VideoTouch",
             "VideoTouch AIロープレ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -16118,7 +16188,8 @@
           "products": [
             "Xeye"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
