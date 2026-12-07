@@ -138650,7 +138650,8 @@
       "システムの乱立",
       "老朽化したシステム",
       "サーバ運用の負担"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-ctcsp-co-jp-products-asana-case-01",
@@ -397441,7 +397442,8 @@
       "業務の属人化",
       "老朽化したシステム",
       "システムの乱立"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-ctcs-co-jp-casestudy-detail-14",
@@ -397492,7 +397494,8 @@
       "データが分散",
       "業務の属人化",
       "多拠点の管理"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-ctcs-co-jp-casestudy-detail-2",
@@ -397543,7 +397546,8 @@
       "サーバ運用の負担",
       "担当者不在で止まる",
       "システムの乱立"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-ctcs-co-jp-casestudy-detail-9",
@@ -397583,7 +397587,8 @@
       "メール中心の連絡",
       "情報共有の遅れ",
       "探し物の時間"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-cuecall-jp-casestudy-coachingschool",
