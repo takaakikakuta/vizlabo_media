@@ -1872,7 +1872,8 @@
           "products": [
             "サイボウズoffice"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -6221,7 +6222,8 @@
           "products": [
             "intra-mart"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         },
         {
           "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
@@ -6712,7 +6714,8 @@
           "products": [
             "Microsoft 365"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
@@ -7095,7 +7098,8 @@
           "products": [
             "desknet's NEO専用サーバー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -8165,8 +8169,8 @@
     {
       "domain": "macareux.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "concrete5"
@@ -8183,7 +8187,8 @@
           "products": [
             "concrete5"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -11582,7 +11587,8 @@
           "products": [
             "recipe.office"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -14406,7 +14412,8 @@
           "products": [
             "Microsoft 365 -ワクコレ-"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
