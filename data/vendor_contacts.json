@@ -3707,7 +3707,8 @@
           "products": [
             "EXPOLINE"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3908,7 +3909,8 @@
           "products": [
             "工程管理トレーサビリティシステム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "5ca28356-6788-48d9-8111-740fa0434494",
@@ -4691,7 +4693,8 @@
           "products": [
             "検品君"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4823,8 +4826,8 @@
     {
       "domain": "funfo.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "funfo"
@@ -4841,7 +4844,8 @@
           "products": [
             "funfo"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -5843,8 +5847,8 @@
     {
       "domain": "imagers.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "Dolphin CT30XP"
@@ -5874,7 +5878,8 @@
           "products": [
             "Dolphin CT30XP"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -7532,8 +7537,8 @@
     {
       "domain": "kumahira.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "チケット発券システム、QRリーダー、セキュリティシステムGG-2"
@@ -7550,7 +7555,8 @@
           "products": [
             "チケット発券システム、QRリーダー、セキュリティシステムGG-2"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -8529,7 +8535,8 @@
           "products": [
             "MMS"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15011,7 +15018,8 @@
           "products": [
             "TransFax"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15388,7 +15396,8 @@
           "products": [
             "Unifinity"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -16074,7 +16083,8 @@
           "products": [
             "Xeye"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
