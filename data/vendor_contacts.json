@@ -3641,10 +3641,11 @@
           "products": [
             "EV充電エネチェンジ"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-08 記念日12/14: 問い合わせ受付停止中"
     },
     {
       "domain": "exawizards.com",
@@ -10698,7 +10699,8 @@
           "products": [
             "OAM-EXPLORER J、LINK-BT2"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -13954,7 +13956,8 @@
           "products": [
             "UNIBLOC QuickStrip FoodFirst ポンプ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",

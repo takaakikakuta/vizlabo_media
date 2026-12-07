@@ -103,7 +103,7 @@
 | nttexc.co.jp | NTT ExCパートナー株式会社 | VR | 用語#019（台東区社会福祉協議会） |
 | okuma.co.jp | オークマ株式会社 | MULTUS | #031（株式会社しらかわ、（リンクのみ）） |
 | openpage.jp | 株式会社openpage | openpage | 用語#022（株式会社ジャパンコンピューターサービス）<br>#064（キヤノンマーケティングジャパン株式会社） |
-| optex.co.jp | オプテックス株式会社 | OAM-EXPLORER J、LINK-BT2 | #033（（非公開））<br>記念日12/14（（非公開）） |
+| optex.co.jp | オプテックス株式会社 | OAM-EXPLORER J、LINK-BT2 | #033（（非公開）） |
 | orikane.co.jp | 株式会社折兼 | クックチル | #065（名古屋大学生協） |
 | pa-consul.co.jp | 株式会社プラスアルファ・コンサルティング | タレントパレット | #041（株式会社松屋フーズホールディングス）<br>用語#020（株式会社マルハン）<br>#063（株式会社錢高組） |
 | patrolclarice.jp | 株式会社コムスクエア | robostein | 用語#023（株式会社つうけんアドバンスシステムズ） |
@@ -133,7 +133,6 @@
 | softes.co.jp | Softes Co.,Ltd. | SAP S/4HANA・SAP ERP | 用語#002（日研フード株式会社、社会福祉法人 聖隷福祉事業団） |
 | sonar-ats.jp | Thinkings Inc. | sonar ATS・sonar ATS by HRMOS | 用語#020（オーエスジー株式会社、株式会社大創産業） |
 | spokes-online.jp | 株式会社Bloom Act | SPOKES | #064（税理士法人ブラザシップ） |
-| sunnyltd.co.jp | サニー・トレーディング株式会社 | UNIBLOC QuickStrip FoodFirst ポンプ | 記念日12/14（Peco Foods社） |
 | sunplanning.co.jp | 株式会社サン・プラニング・システムズ | UiPath | 用語#023（カルビー株式会社） |
 | takachiho-kk.co.jp | 高千穂交易株式会社 | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | 株式会社東京自働機械製作所 | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
@@ -369,7 +368,7 @@
 | onecareer.jp | ONE CAREER Inc. | 2026-10-12（推定） | ワンキャリア・ONE CAREER | #011（三信住建株式会社、株式会社トヨタ車体研究所）<br>#051（株式会社毎日放送、ロート製薬株式会社） |
 | onehr.jp | OneHR Co., Ltd. | 2026-10-05（推定） | One人事[タレントマネジメント] | #006（株式会社ハイテックシステムズ） |
 | opt.ne.jp | 株式会社オプト | 2026-12-02 | CRAIS+ | #058（株式会社ワンモア） |
-| optex.co.jp | オプテックス株式会社 | 2026-10-14（推定） | WATER it データマネジメントサービス・冠水クイック・モニタリング | #013（高速道路事業者、某高速道路事務所）<br>記念日11/19（高速道路事業者、某高速道路事務所）<br>用語#013（大阪府八尾市） |
+| optex.co.jp | オプテックス株式会社 | 2026-10-14（推定） | WATER it データマネジメントサービス・冠水クイック・モニタリング・OAM-EXPLORER J、LINK-BT2 | #013（高速道路事業者、某高速道路事務所）<br>記念日11/19（高速道路事業者、某高速道路事務所）<br>用語#013（大阪府八尾市）<br>記念日12/14（（非公開）） |
 | orikane.co.jp | 株式会社折兼 | 2026-11-16 | 型替え不要の蓋かぶせ機、L型包装機 | #043（（非公開）） |
 | orwak.co.jp | オーワックジャパン株式会社 | 2026-10-23（推定） | 小型圧縮減容機5010E・大型圧縮減容機3820 | #020（株式会社キトー）<br>#060（トラスコ中山株式会社） |
 | otasukeman.jp | **未登録** | 2026-10-08（推定） | お助けマン・お助けマンDay | #009（株式会社ジャックス）<br>#057（鞆鉄道株式会社） |
@@ -435,7 +434,7 @@
 | staple.jp | Staple LLC | 2026-11-05（推定） | Staple | #029（株式会社BANQ） |
 | stratasys.co.jp | Stratasys | 2026-12-02 | Stratasys F370、Fortus 450mc | 記念日12/7（Marshall Aerospace and Defence Group） |
 | subline.jp | 株式会社インターパーク | 2026-11-18 | SUBLINE | #047（常滑市役所 国勢調査事務局（企画部企画課内）） |
-| sunnyltd.co.jp | サニー・トレーディング株式会社 | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>#060（大手化学メーカー） |
+| sunnyltd.co.jp | サニー・トレーディング株式会社 | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・UNIBLOC QuickStrip FoodFirst ポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>記念日12/14（Peco Foods社）<br>#060（大手化学メーカー） |
 | sunplan.co.jp | 株式会社サンプランソフト | 2026-11-26 | 輸出管理システム「TRADING-EX」 | 記念日11/28（河田トレーディング株式会社） |
 | sunplanning.co.jp | 株式会社サン・プラニング・システムズ | 2026-10-19（推定） | SAP Business Suite powered by SAP HANA・UiPath | #016（カルビー株式会社）<br>記念日11/23（カルビー株式会社）<br>用語#002（カルビー株式会社） |
 | supportas.co.jp | サポータス（fmsolution.supportas.co.jp） | 2026-11-26 | FileMaker | #049（農事組合法人ECOマッシュ） |
