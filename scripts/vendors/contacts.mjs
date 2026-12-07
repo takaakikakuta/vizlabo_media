@@ -38,6 +38,10 @@ const intro = new Map(read("data/intro_sources.json").sources.map((s) => [s.doma
 const blockedMap = new Map(blocked.map((v) => [v.domain, v]));
 const cases = read("data/cases.json");
 const byId = new Map(cases.map((c) => [c.id, c]));
+/* 会社名：vendor_contacts.json の company（手で書いたもの）を優先し、無ければ data/vendors.json の name（各社トップページから取得）。
+   どちらも無い提供元は一覧で「未登録」と出す。掲載通知の文面には使わない（一覧と notify の見出しだけ） */
+const vendorNames = new Map(Object.entries(read("data/vendors.json")).map(([d, e]) => [d, typeof e === "object" ? e?.name : undefined]));
+const companyOf = (v) => v.company?.trim() || vendorNames.get(v.domain) || "";
 
 /* 記事→事例ID（lib/articles.ts の articleCaseIds と同じ範囲） */
 function caseIds(a) {
@@ -186,7 +190,8 @@ fs.writeFileSync(path.join(ROOT, FILE), JSON.stringify(data, null, 2) + "\n");
 const by = (s) => data.vendors.filter((v) => v.status === s);
 const pendingArticles = (v) => v.articles.filter((x) => !x.notified);
 const prods = (arts) => [...new Set(arts.flatMap((x) => x.products ?? []))].join("・") || "—";
-const row = (v, arts) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${prods(arts)} | ${arts.map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`;
+const nameCell = (v) => `${v.domain} | ${companyOf(v) || "**未登録**"}`;
+const row = (v, arts) => `| ${nameCell(v)} | ${prods(arts)} | ${arts.map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`;
 const md = [
   `# 提供元への掲載連絡の記録（${today} 時点）`, "",
   "`node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。",
@@ -194,19 +199,20 @@ const md = [
   `- 連絡済み・削除依頼なし: ${by("no-objection").length} 社（うち連絡日が推定のもの ${by("no-objection").filter((v) => v.notifiedAtEstimated).length} 社）`,
   `- 未連絡: ${by("pending").length} 社（記事単位で未連絡のものは下の表）`,
   `- 削除依頼あり: ${by("removed").length} 社`,
-  `- 紹介元（提供元ではないので掲載連絡はしない）: ${by("intro").length} 社`, "",
+  `- 紹介元（提供元ではないので掲載連絡はしない）: ${by("intro").length} 社`,
+  `- 会社名: あり ${data.vendors.filter(companyOf).length} 社 ／ 未登録 ${data.vendors.filter((v) => !companyOf(v)).length} 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）`, "",
   "## 未連絡（これから掲載連絡する）", "",
-  "| 提供元 | サービス | 記事（導入企業） |", "|---|---|---|",
+  "| 提供元 | 会社名 | サービス | 記事（導入企業） |", "|---|---|---|---|",
   ...data.vendors.filter((v) => !["removed", "intro"].includes(v.status) && pendingArticles(v).length).map((v) => row(v, pendingArticles(v))),
   "", "## 連絡済み・削除依頼なし", "",
-  "| 提供元 | 連絡日 | サービス | 記事（導入企業） |", "|---|---|---|---|",
-  ...by("no-objection").map((v) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${v.notifiedAt}${v.notifiedAtEstimated ? "（推定）" : ""} | ${prods(v.articles.filter((x) => x.notified))} | ${v.articles.filter((x) => x.notified).map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`),
+  "| 提供元 | 会社名 | 連絡日 | サービス | 記事（導入企業） |", "|---|---|---|---|---|",
+  ...by("no-objection").map((v) => `| ${nameCell(v)} | ${v.notifiedAt}${v.notifiedAtEstimated ? "（推定）" : ""} | ${prods(v.articles.filter((x) => x.notified))} | ${v.articles.filter((x) => x.notified).map((x) => `${x.label}（${x.customers.join("、")}）`).join("<br>") || "—"} |`),
   "", "## 削除依頼あり（掲載しない）", "",
-  "| 提供元 | 依頼日 | 理由 |", "|---|---|---|",
-  ...by("removed").map((v) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${v.removedAt ?? ""} | ${v.removedReason ?? ""} |`),
+  "| 提供元 | 会社名 | 依頼日 | 理由 |", "|---|---|---|---|",
+  ...by("removed").map((v) => `| ${nameCell(v)} | ${v.removedAt ?? ""} | ${v.removedReason ?? ""} |`),
   "", "## 紹介元（提供元ではない。事例は残し、提供元としては出さない）", "",
-  "| 掲載元 | 記事 | 理由 |", "|---|---|---|",
-  ...by("intro").map((v) => `| ${v.domain}${v.company ? `（${v.company}）` : ""} | ${v.articles.map((x) => x.label).join(" ") || "—"} | ${v.introReason ?? ""} |`),
+  "| 掲載元 | 会社名 | 記事 | 理由 |", "|---|---|---|---|",
+  ...by("intro").map((v) => `| ${nameCell(v)} | ${v.articles.map((x) => x.label).join(" ") || "—"} | ${v.introReason ?? ""} |`),
   "",
 ];
 fs.writeFileSync(path.join(ROOT, MD), md.join("\n"));

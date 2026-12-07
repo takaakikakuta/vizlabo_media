@@ -22,7 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!a) return {};
   const title = `${a.series} #${String(a.no).padStart(3, "0")}｜${a.title.join("")}`;
   const description = a.lead.slice(0, 120);
-  return { title, description, ...articleSocial(a, title, description, `/articles/${a.slug}`) };
+  // canonical はクエリなしの URL に寄せる（提供元向けの ?v= 付き URL が別ページとして扱われないように）
+  return { title, description, alternates: { canonical: `/articles/${a.slug}` }, ...articleSocial(a, title, description, `/articles/${a.slug}`) };
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
