@@ -850,7 +850,8 @@
           "products": [
             "アドバンテッジ ウェルビーイング DXP、アドバンテッジ タフネス、アドバンテッジ 健康経営支援サービス"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3951,7 +3952,8 @@
           "products": [
             "i-BELT"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4325,7 +4327,8 @@
             "Conata®",
             "Conata™️ Discovery Recommend"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -7238,8 +7241,8 @@
     {
       "domain": "keyence.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "KI"
@@ -7256,10 +7259,11 @@
           "products": [
             "KI"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-08 #061: 問い合わせフォームの文字数制限（300字）に合わせた短い文面で送付"
     },
     {
       "domain": "kiscl.co.jp",
@@ -7346,8 +7350,8 @@
     {
       "domain": "knime-infocom.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "KNIME",
@@ -7368,7 +7372,8 @@
             "KNIME",
             "KNIME Analytics Platform"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -11340,8 +11345,8 @@
     {
       "domain": "prometex.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "調査企画・実施・分析サービス"
@@ -11358,7 +11363,8 @@
           "products": [
             "調査企画・実施・分析サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -14324,8 +14330,8 @@
     {
       "domain": "tdse.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "データサイエンスコンサルティング・分析体制構築"
@@ -14342,7 +14348,8 @@
           "products": [
             "データサイエンスコンサルティング・分析体制構築"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
