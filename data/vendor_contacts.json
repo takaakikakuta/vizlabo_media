@@ -237,7 +237,8 @@
       "notifiedAtEstimated": false,
       "products": [
         "BC-Creation、BC-Detection",
-        "OptiTrack、SKYCOM"
+        "OptiTrack、SKYCOM",
+        "OptiTrack"
       ],
       "articles": [
         {
@@ -267,6 +268,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-16"
+        },
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "住友ゴム工業株式会社（DUNLOP）"
+          ],
+          "products": [
+            "OptiTrack"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -763,7 +777,8 @@
         "アドバンテッジ スマートケア",
         "アドバンテッジ ピディカ",
         "アドバンテッジ ウェルビーイングDXP",
-        "アドバンテッジ タフネス｜TOUGHNESS EQ 感情マネジメント力向上研修"
+        "アドバンテッジ タフネス｜TOUGHNESS EQ 感情マネジメント力向上研修",
+        "アドバンテッジ ウェルビーイング DXP、アドバンテッジ タフネス、アドバンテッジ 健康経営支援サービス"
       ],
       "articles": [
         {
@@ -821,6 +836,45 @@
           ],
           "products": [
             "アドバンテッジ ピディカ"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "住友生命保険相互会社"
+          ],
+          "products": [
+            "アドバンテッジ ウェルビーイング DXP、アドバンテッジ タフネス、アドバンテッジ 健康経営支援サービス"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "artbrains.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "YouTube運用代行・コンサルティング"
+      ],
+      "articles": [
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "石田節子着付け呉服店"
+          ],
+          "products": [
+            "YouTube運用代行・コンサルティング"
           ],
           "notified": false
         }
@@ -1129,6 +1183,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "アイチケット株式会社"
+          ],
+          "products": [
+            "BIZTEL コールセンター"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1236,6 +1303,32 @@
             "BORDER"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "break-smoke.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "BREAK"
+      ],
+      "articles": [
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "フロンティア株式会社"
+          ],
+          "products": [
+            "BREAK"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1688,6 +1781,32 @@
       "memo": ""
     },
     {
+      "domain": "cccbiz.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "応援型Vポイントカード"
+      ],
+      "articles": [
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "トライフープ岡山"
+          ],
+          "products": [
+            "応援型Vポイントカード"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ccinnovation.co.jp",
       "company": "",
       "status": "no-objection",
@@ -1797,6 +1916,32 @@
       "memo": "",
       "removedAt": "2026-10-19",
       "removedReason": "顧客の了承を得ていないとして、ベンダーから掲載削除の依頼を受けた（今後掲載する場合は掲載前に連絡してほしいとの要望あり）"
+    },
+    {
+      "domain": "cgworld.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "THE AVATAR TRUCK"
+      ],
+      "articles": [
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "FC町田ゼルビア"
+          ],
+          "products": [
+            "THE AVATAR TRUCK"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "ciftr.jp",
@@ -1948,6 +2093,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "株式会社mediba"
+          ],
+          "products": [
+            "Google Cloud"
+          ],
+          "notified": false
         },
         {
           "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
@@ -2704,8 +2862,8 @@
     },
     {
       "domain": "ctcs.co.jp",
-      "company": "",
-      "status": "no-objection",
+      "company": "CTCシステムマネジメント株式会社",
+      "status": "removed",
       "notifiedAt": "2026-12-04",
       "notifiedAtEstimated": false,
       "products": [
@@ -2727,7 +2885,9 @@
           "notifiedAt": "2026-12-04"
         }
       ],
-      "memo": ""
+      "memo": "",
+      "removedAt": "2026-12-07",
+      "removedReason": "記念日ポスト（12/10 M&Aの日）の事前連絡に対し、社内で確認した結果として今回の掲載を見送りたい、今後も同社事例の掲載は控えてほしいとの回答を受けた（2026-12-07）。リンクのみも含めて掲載せず、全5事例を hidden にし、12/10 のポストは神鋼エンジニアリング&メンテナンス（コベルコシステム）の事例に差し替えた"
     },
     {
       "domain": "cybersolutions.co.jp",
@@ -3047,6 +3207,32 @@
             "ECO Meeting"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "effectual.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Googleマイビジネス"
+      ],
+      "articles": [
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社ヤンサンド"
+          ],
+          "products": [
+            "Googleマイビジネス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -3736,6 +3922,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "Omron Microscan Systems（オムロン マイクロスキャンシステムズ、OCR）"
+          ],
+          "products": [
+            "i-BELT"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4025,6 +4224,19 @@
             "ferret One"
           ],
           "notified": true
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "株式会社リンクアンドモチベーション"
+          ],
+          "products": [
+            "ferret One"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4065,7 +4277,8 @@
       "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
-        "Conata®"
+        "Conata®",
+        "Conata™️ Discovery Recommend"
       ],
       "articles": [
         {
@@ -4081,6 +4294,21 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-02"
+        },
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "塩野義製薬株式会社",
+            "株式会社集英社"
+          ],
+          "products": [
+            "Conata®",
+            "Conata™️ Discovery Recommend"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4228,6 +4456,32 @@
             "formrun"
           ],
           "notified": false
+        },
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "有限会社雅興産"
+          ],
+          "products": [
+            "formrun"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "株式会社Hubble"
+          ],
+          "products": [
+            "formrun"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4249,7 +4503,8 @@
         "freee会計、freee人事労務、freee申告",
         "freee人事労務、freee勤怠管理Plus",
         "freee人事労務アウトソース",
-        "freee人事評価、freeeサーベイ、freee Eラーニング"
+        "freee人事評価、freeeサーベイ、freee Eラーニング",
+        "freee会計、freee人事労務、freeeカード"
       ],
       "articles": [
         {
@@ -4371,6 +4626,19 @@
             "freee人事評価、freeeサーベイ、freee Eラーニング"
           ],
           "notified": false
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社小善本店"
+          ],
+          "products": [
+            "freee会計、freee人事労務、freeeカード"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -4436,7 +4704,8 @@
       "products": [
         "コンビオーブン iCombi Pro",
         "ニュークックチルシステム",
-        "ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか"
+        "ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか",
+        "ジェットプレスト"
       ],
       "articles": [
         {
@@ -4478,6 +4747,19 @@
           ],
           "notified": false,
           "held": true
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "金谷ホテル（ザ・金谷テラス）"
+          ],
+          "products": [
+            "ジェットプレスト"
+          ],
+          "notified": false
         }
       ],
       "memo": "2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
@@ -4831,7 +5113,9 @@
       "notifiedAtEstimated": false,
       "products": [
         "TikTok運用代行",
-        "GrowthDX"
+        "GrowthDX",
+        "Instagramコンサルティングサービス",
+        "Webサイト改善サービス「デフォイキ」"
       ],
       "articles": [
         {
@@ -4849,6 +5133,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-27"
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社西川（日本橋西川）"
+          ],
+          "products": [
+            "Instagramコンサルティングサービス"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "日建設計コンストラクション・マネジメント株式会社"
+          ],
+          "products": [
+            "Webサイト改善サービス「デフォイキ」"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -6042,6 +6352,32 @@
       "memo": ""
     },
     {
+      "domain": "islonline.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "ISL Online"
+      ],
+      "articles": [
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "日本生命保険相互会社"
+          ],
+          "products": [
+            "ISL Online"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "isz.co.jp",
       "company": "",
       "status": "no-objection",
@@ -6533,6 +6869,32 @@
       "memo": ""
     },
     {
+      "domain": "joqr.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "文化放送ラジオ番組「#とれとれ」による広告・PR"
+      ],
+      "articles": [
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "日本料理　菊屋"
+          ],
+          "products": [
+            "文化放送ラジオ番組「#とれとれ」による広告・PR"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "jrc.co.jp",
       "company": "",
       "status": "no-objection",
@@ -6821,6 +7183,32 @@
       "memo": ""
     },
     {
+      "domain": "keyence.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "KI"
+      ],
+      "articles": [
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "英進館株式会社"
+          ],
+          "products": [
+            "KI"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "kiscl.co.jp",
       "company": "",
       "status": "no-objection",
@@ -6903,15 +7291,46 @@
       "memo": "2026-11-09 サイト停止中のため #034 の掲載連絡を送れず。復旧したら送る"
     },
     {
-      "domain": "kobelcosys.co.jp",
+      "domain": "knime-infocom.jp",
       "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "KNIME",
+        "KNIME Analytics Platform"
+      ],
+      "articles": [
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "BGIS",
+            "Z5 Inventory",
+            "岐阜薬科大学 病院薬学研究室"
+          ],
+          "products": [
+            "KNIME",
+            "KNIME Analytics Platform"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "kobelcosys.co.jp",
+      "company": "コベルコシステム株式会社",
       "status": "no-objection",
       "notifiedAt": "2026-11-11",
       "notifiedAtEstimated": false,
       "products": [
         "現場特化型MESソリューション　実績班長",
         "SAP S/4HANA、SAP on Azure",
-        "SAP ERP 産業用機械製造業向けテンプレート: HI-KORT for IM&C"
+        "SAP ERP 産業用機械製造業向けテンプレート: HI-KORT for IM&C",
+        "SAP ERP プラントエンジニアリング業向けテンプレート: HI-KORT for Eng."
       ],
       "articles": [
         {
@@ -6968,6 +7387,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-10",
+          "label": "記念日12/10",
+          "title": "M&Aの日（記念日ポスト 12/10）",
+          "publishedAt": "2026-12-10",
+          "customers": [
+            "株式会社神鋼エンジニアリング&メンテナンス"
+          ],
+          "products": [
+            "SAP ERP プラントエンジニアリング業向けテンプレート: HI-KORT for Eng."
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7383,6 +7815,32 @@
             "ペジテの自転車"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "linkprocessing.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Anywhere L3"
+      ],
+      "articles": [
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "セントラルスポーツ株式会社"
+          ],
+          "products": [
+            "Anywhere L3"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -8258,6 +8716,32 @@
       "memo": ""
     },
     {
+      "domain": "miitus.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "MiiT+"
+      ],
+      "articles": [
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "筑波大学蹴球部同窓会茗友サッカークラブ"
+          ],
+          "products": [
+            "MiiT+"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "mimasa.co.jp",
       "company": "",
       "status": "no-objection",
@@ -8685,7 +9169,8 @@
       "products": [
         "カテゴリーキラーづくりコンサルティング、展示会・新規販路開拓コンサルティング、ブランディングツール制作",
         "ミスターマーケティングのコンサルティング",
-        "ブランディング・マーケティングコンサルティング"
+        "ブランディング・マーケティングコンサルティング",
+        "マーケティングコンサルティング"
       ],
       "articles": [
         {
@@ -8728,6 +9213,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社タケノ"
+          ],
+          "products": [
+            "マーケティングコンサルティング"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10021,6 +10519,19 @@
             "openpage"
           ],
           "notified": false
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "キヤノンマーケティングジャパン株式会社"
+          ],
+          "products": [
+            "openpage"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10130,7 +10641,8 @@
       "notifiedAt": "2026-11-16",
       "notifiedAtEstimated": false,
       "products": [
-        "型替え不要の蓋かぶせ機、L型包装機"
+        "型替え不要の蓋かぶせ機、L型包装機",
+        "クックチル"
       ],
       "articles": [
         {
@@ -10146,6 +10658,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-16"
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "名古屋大学生協"
+          ],
+          "products": [
+            "クックチル"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10304,6 +10829,19 @@
           "publishedAt": "2026-12-18",
           "customers": [
             "株式会社マルハン"
+          ],
+          "products": [
+            "タレントパレット"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社錢高組"
           ],
           "products": [
             "タレントパレット"
@@ -10543,6 +11081,32 @@
       "memo": ""
     },
     {
+      "domain": "plainer.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "PLAINER"
+      ],
+      "articles": [
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "フリー株式会社"
+          ],
+          "products": [
+            "PLAINER"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "plusline.jp",
       "company": "",
       "status": "no-objection",
@@ -10703,6 +11267,32 @@
       "memo": ""
     },
     {
+      "domain": "prometex.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "調査企画・実施・分析サービス"
+      ],
+      "articles": [
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "東京都庁"
+          ],
+          "products": [
+            "調査企画・実施・分析サービス"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ptengine.jp",
       "company": "",
       "status": "no-objection",
@@ -10818,6 +11408,32 @@
             "Victory-ONE【検収照合】"
           ],
           "notified": true
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "r25.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "来客予測システム・POSレジ・IoTセンサー・BI分析ツール"
+      ],
+      "articles": [
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "ゑびや大食堂（株式会社EBILAB傘下）"
+          ],
+          "products": [
+            "来客予測システム・POSレジ・IoTセンサー・BI分析ツール"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11499,6 +12115,46 @@
       "memo": ""
     },
     {
+      "domain": "salesrobotics.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "SALES ROBOTICSのインサイドセールス組織構築支援サービス",
+        "SALES BASE"
+      ],
+      "articles": [
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "株式会社ジーニー"
+          ],
+          "products": [
+            "SALES ROBOTICSのインサイドセールス組織構築支援サービス"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "トーテックアメニティ株式会社"
+          ],
+          "products": [
+            "SALES BASE"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "sato.co.jp",
       "company": "株式会社サトー",
       "status": "removed",
@@ -11710,6 +12366,32 @@
             "SATORI"
           ],
           "notified": true
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社水野染工場"
+          ],
+          "products": [
+            "SATORI"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社ジェイアール東日本企画"
+          ],
+          "products": [
+            "SATORI"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11845,7 +12527,8 @@
         "Author-it",
         "MTrans Team",
         "機械翻訳サービス",
-        "マニュアル作成・翻訳サービス"
+        "マニュアル作成・翻訳サービス",
+        "eラーニング導入・運用支援サービス"
       ],
       "articles": [
         {
@@ -11891,6 +12574,19 @@
             "マニュアル作成・翻訳サービス"
           ],
           "notified": true
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "一般財団法人ＪＣＣＰ国際石油・ガス協力機関"
+          ],
+          "products": [
+            "eラーニング導入・運用支援サービス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12388,6 +13084,19 @@
             "EGB-6020ATCe"
           ],
           "notified": false
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "花村産業株式会社"
+          ],
+          "products": [
+            "LC-VALSTER-6225AJ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12520,6 +13229,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-26"
+        },
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社共和"
+          ],
+          "products": [
+            "Shippio Cargo"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12660,6 +13382,19 @@
           "publishedAt": "2026-12-03",
           "customers": [
             "株式会社伊予銀行"
+          ],
+          "products": [
+            "SMBCクラウドサイン"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "アイナックフットボールクラブ株式会社"
           ],
           "products": [
             "SMBCクラウドサイン"
@@ -12940,6 +13675,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "税理士法人ブラザシップ"
+          ],
+          "products": [
+            "SPOKES"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -13457,6 +14205,32 @@
       "memo": ""
     },
     {
+      "domain": "tdse.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "データサイエンスコンサルティング・分析体制構築"
+      ],
+      "articles": [
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "コニカミノルタジャパン株式会社"
+          ],
+          "products": [
+            "データサイエンスコンサルティング・分析体制構築"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "teachme.jp",
       "company": "",
       "status": "no-objection",
@@ -13724,6 +14498,19 @@
             "TimeRep"
           ],
           "notified": true
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "クリナップ株式会社"
+          ],
+          "products": [
+            "TimeRep"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -14244,6 +15031,58 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-09"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "tricaster.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか"
+      ],
+      "articles": [
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "Thaler Media社"
+          ],
+          "products": [
+            "NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "truedata.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Eagle Eye"
+      ],
+      "articles": [
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社明色化粧品"
+          ],
+          "products": [
+            "Eagle Eye"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -14929,6 +15768,32 @@
       "memo": ""
     },
     {
+      "domain": "wit-inc.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "BtoBウェブマーケティングコンサルティング"
+      ],
+      "articles": [
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "株式会社TKC"
+          ],
+          "products": [
+            "BtoBウェブマーケティングコンサルティング"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "works-hi.co.jp",
       "company": "",
       "status": "no-objection",
@@ -15039,6 +15904,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "xaiondata.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "XAION Sales"
+      ],
+      "articles": [
+        {
+          "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
+          "label": "#062",
+          "title": "裏方こそ、ファインプレー。スポーツDXの事例10選",
+          "publishedAt": "2026-12-22",
+          "customers": [
+            "琉球アスティーダスポーツクラブ株式会社"
+          ],
+          "products": [
+            "XAION Sales"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -15313,6 +16204,32 @@
           ],
           "products": [
             "溶接伝承マスター"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "yotpo.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "YOTPO"
+      ],
+      "articles": [
+        {
+          "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
+          "label": "#063",
+          "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
+          "publishedAt": "2026-12-23",
+          "customers": [
+            "株式会社銀座千疋屋"
+          ],
+          "products": [
+            "YOTPO"
           ],
           "notified": false
         }

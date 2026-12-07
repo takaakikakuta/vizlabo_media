@@ -3,9 +3,9 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 323 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 51 社（記事単位で未連絡のものは下の表）
-- 削除依頼あり: 13 社
+- 連絡済み・削除依頼なし: 322 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 72 社（記事単位で未連絡のものは下の表）
+- 削除依頼あり: 14 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
 ## 未連絡（これから掲載連絡する）
@@ -14,19 +14,24 @@
 |---|---|---|
 | 4on.jp | TOUGH | #033（株式会社ビサン） |
 | aand.co.jp | 新入社員研修 | 用語#021（昭和西川株式会社） |
+| acuity-inc.co.jp | OptiTrack | #062（住友ゴム工業株式会社（DUNLOP）） |
 | afrel-robotics.jp | ネコボット-F1 | #033（株式会社シャルマン） |
 | aismiley.co.jp | JAPAN AI AGENT | #054（イーモジャパン株式会社） |
 | andpad.jp | ANDPAD遠隔臨場 | 用語#019（平松建築株式会社） |
-| armg.jp | アドバンテッジ ピディカ | 用語#018（トヨタコネクティッド株式会社、清原株式会社） |
+| armg.jp | アドバンテッジ ピディカ・アドバンテッジ ウェルビーイング DXP、アドバンテッジ タフネス、アドバンテッジ 健康経営支援サービス | 用語#018（トヨタコネクティッド株式会社、清原株式会社）<br>#061（住友生命保険相互会社） |
+| artbrains.co.jp | YouTube運用代行・コンサルティング | #065（石田節子着付け呉服店） |
 | atsumel.jp | Salesforce | 用語#022（株式会社sumarch） |
-| biztel.jp | BIZTEL コールセンター・BIZTEL コールセンター / BIZTEL モバイル | #031（株式会社池田模範堂、寺田倉庫株式会社） |
+| biztel.jp | BIZTEL コールセンター・BIZTEL コールセンター / BIZTEL モバイル | #031（株式会社池田模範堂、寺田倉庫株式会社）<br>#064（アイチケット株式会社） |
 | bluememe.jp | OutSystems | 用語#019（株式会社AOI Pro.） |
+| break-smoke.jp | BREAK | #064（フロンティア株式会社） |
 | businessbridge.jp | Business b-ridge | #032（日本ジェネリック株式会社） |
 | businesscoach.co.jp | クラウドコーチング・マイコ・1on1ミーティング導入プログラム・クラウドコーチング・イネーブラー | #035（株式会社百十四銀行）<br>#036（クオリサイトテクノロジーズ株式会社）<br>#041（三谷セキサン株式会社、サンヨーエアポートサービス株式会社、藤田観光株式会社（東京ベイ有明ワシントンホテル））<br>用語#021（ソニーネットワークコミュニケーションズ株式会社） |
 | cammacs.jp | キャムマックス・クラウドERP キャムマックス | 用語#002（株式会社八天堂、武田レッグウェアー株式会社） |
 | casting-one.jp | CastingONE | 用語#020（GAライフケア株式会社、株式会社H4） |
+| cccbiz.jp | 応援型Vポイントカード | #062（トライフープ岡山） |
 | ccinnovation.co.jp | サイボウズoffice | 用語#016（YAMAZAKIグループ（株式会社山﨑組、山﨑商事株式会社）） |
-| cloud-ace.jp | RAG Accelerator Kit | 用語#024（東邦ガス株式会社） |
+| cgworld.jp | THE AVATAR TRUCK | #062（FC町田ゼルビア） |
+| cloud-ace.jp | Google Cloud・RAG Accelerator Kit | #062（株式会社mediba）<br>用語#024（東邦ガス株式会社） |
 | cloudgate.jp | Box / CloudGate UNO | 用語#025（株式会社ソフィアプロモーション） |
 | cloudpack.jp | Amazon Bedrock、GenU | 用語#024（株式会社サニックスエンジニアリング） |
 | cloudpark.jp | 自治体向けRPA配信サービス | 用語#023（愛知県岡崎市） |
@@ -41,19 +46,23 @@
 | cstnet.co.jp | ALTA | 用語#019（アイランド株式会社） |
 | cybozu.co.jp | kintone | #032（株式会社京都紋付、株式会社京屋染物店）<br>用語#003（株式会社京都紋付、株式会社京屋染物店） |
 | dexi.jp | オフィスデザイン・空間設計サービス | 用語#021（テガラ株式会社） |
+| effectual.co.jp | Googleマイビジネス | #065（株式会社ヤンサンド） |
 | eizo-system.co.jp | プロジェクションマッピングシステム・映像音響設備 | 用語#019（株式会社リトルユニバース） |
 | emotion-tech.co.jp | EmotionTech | 用語#018（株式会社北國銀行（株式会社CCIグループ傘下）） |
 | ev-charge-enechange.jp | EV充電エネチェンジ | #031（株式会社アスター（盛岡つなぎ温泉 ホテル紫苑）） |
 | expoline.jp | EXPOLINE | 用語#017（株式会社大塚商会） |
-| fa.omron.co.jp | 工程管理トレーサビリティシステム | 用語#017（オムロン綾部工場） |
+| fa.omron.co.jp | 工程管理トレーサビリティシステム・i-BELT | 用語#017（オムロン綾部工場）<br>#061（Omron Microscan Systems（オムロン マイクロスキャンシステムズ、OCR）） |
 | factoria.jp | 工場建築・建設設計施工サービス | 記念日12/12（安岡蒲鉾店） |
-| form.run | formrun | 用語#020（株式会社うるる） |
-| freee.co.jp | freee人事労務、freee会計・freee人事労務・freee人事労務アウトソース・freee人事評価、freeeサーベイ、freee Eラーニング | #045（株式会社ファームシップ、（リンクのみ）、EMオノエ株式会社）<br>用語#018（株式会社ダイナモアミューズメント） |
+| ferret-one.com | ferret One | #064（株式会社リンクアンドモチベーション） |
+| flywheel.jp | Conata®・Conata™️ Discovery Recommend | #061（塩野義製薬株式会社、株式会社集英社） |
+| form.run | formrun | 用語#020（株式会社うるる）<br>#062（有限会社雅興産）<br>#064（株式会社Hubble） |
+| freee.co.jp | freee人事労務、freee会計・freee人事労務・freee人事労務アウトソース・freee人事評価、freeeサーベイ、freee Eラーニング・freee会計、freee人事労務、freeeカード | #045（株式会社ファームシップ、（リンクのみ）、EMオノエ株式会社）<br>用語#018（株式会社ダイナモアミューズメント）<br>#063（株式会社小善本店） |
 | fs-farm.co.jp | 検品君 | 用語#017（株式会社久慈食品） |
-| fujimak.co.jp | ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか | #060（福岡大学病院） |
+| fujimak.co.jp | ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか・ジェットプレスト | #060（福岡大学病院）<br>#063（金谷ホテル（ザ・金谷テラス）） |
 | funfo.jp | funfo | 用語#017（ELLE WORLD） |
 | geekplus.jp | 搬送型AMR・Geek+ Pシリーズ ピッキングロボット・ピッキングロボット | #033（トヨタ自動車、Walmart、Jointown製薬グループ） |
 | glexa.jp | GLEXA | 用語#014（ELICビジネス＆公務員専門学校） |
+| growthseed.jp | Instagramコンサルティングサービス・Webサイト改善サービス「デフォイキ」 | #063（株式会社西川（日本橋西川））<br>#064（日建設計コンストラクション・マネジメント株式会社） |
 | hakuou.co.jp | AutoFork | #033（日本トランスシティ株式会社） |
 | helicam.jp | Matrice 350 RTK + SABOT-3 | #031（留萌市） |
 | hr-prime.jp | HR PRIME | 用語#020（日本赤十字社愛知医療センター名古屋第二病院） |
@@ -65,73 +74,95 @@
 | improve.co.jp | Zoho CRM、Zoho Social | 用語#010（有限会社前田鉄工所） |
 | intra-mart.jp | intra-mart・DPS for Sales | 用語#016（東レ・メディカル株式会社）<br>用語#022（株式会社ライフドリンク カンパニー、Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社））<br>用語#025（伊藤超短波株式会社） |
 | iot-robot.jp（東京都中小企業振興公社（DX推進トータルサポート事業 事務局）） | RPA | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#023（社会保険労務士法人 アジア経営革新等支援機関） |
+| islonline.jp | ISL Online | #065（日本生命保険相互会社） |
 | itohdenki.co.jp | 直角・30°分岐コンベア | 記念日11/22（日本農業協同組合（JA）） |
 | jbs.co.jp | Microsoft Power Platform・Microsoft 365・文書管理・電子決裁システム | #031（西日本旅客鉄道株式会社）<br>用語#016（UBE三菱セメント株式会社、愛媛県西予市）<br>用語#025（北海道伊達市） |
 | jmc-edu.co.jp | バーチャル・ラーニング・プラットフォーム | 用語#019（品川区教育委員会） |
 | jobsuite.jp | ジョブスイート キャリア | 用語#020（味の素株式会社） |
+| joqr.co.jp | 文化放送ラジオ番組「#とれとれ」による広告・PR | #065（日本料理　菊屋） |
 | k-netsuki.co.jp | ハイブリッドガスゆで麺機 GS-1R、ラーメンスープ釜 RS-200 | #060（手打ちラーメン万太郎 妻有ＳＣ店（合同会社麺家万太郎）） |
 | kagoya.jp | desknet's NEO専用サーバー | 用語#016（穴吹カレッジグループ、株式会社大垣書店） |
 | keigan-motor.com | KeiganALI | #033（株式会社ホリゾン） |
+| keyence.co.jp | KI | #061（英進館株式会社） |
 | kitera-cloud.jp | KiteRa Pro | #034（社会保険労務士　荻生労務研究所） |
-| kobelcosys.co.jp | 現場特化型MESソリューション　実績班長 | #032（田中精密工業株式会社） |
+| knime-infocom.jp | KNIME・KNIME Analytics Platform | #061（BGIS、Z5 Inventory、岐阜薬科大学 病院薬学研究室） |
+| kobelcosys.co.jp（コベルコシステム株式会社） | 現場特化型MESソリューション　実績班長・SAP ERP プラントエンジニアリング業向けテンプレート: HI-KORT for Eng. | #032（田中精密工業株式会社）<br>記念日12/10（株式会社神鋼エンジニアリング&メンテナンス） |
 | kouei.co.jp | 運行管理クラウドサービス・統合輸配送管理システム、車載端末 | #031（ENEOS株式会社）<br>#057（結城運輸倉庫株式会社） |
 | kpmg.com | UiPath | 用語#023（学校法人 早稲田大学） |
 | kumahira.co.jp | チケット発券システム、QRリーダー、セキュリティシステムGG-2 | 用語#017（行橋市室内型子ども遊び場「あそぼっちゃ」） |
 | lafool.jp | ラフールサーベイ | 用語#018（株式会社共同テレビジョン、日本プラスト株式会社） |
 | layers.co.jp | PDM | 用語#025（株式会社ヨコオ） |
+| linkprocessing.co.jp | Anywhere L3 | #062（セントラルスポーツ株式会社） |
 | liveon.ne.jp | LiveOn Wearable | 用語#019（三重県伊賀市 上下水道部、三菱重工冷熱株式会社） |
 | macareux.co.jp | concrete5 | 用語#016（セイコーインスツル株式会社） |
 | magicmoment.jp | Magic Moment Playbook | 用語#022（株式会社NTTデータCCS） |
 | medikiki.co.jp | MMS | 用語#017（伊賀市立上野総合市民病院） |
 | miidas.jp | ミイダス | 用語#018（株式会社シンニチ） |
+| miitus.jp | MiiT+ | #062（筑波大学蹴球部同窓会茗友サッカークラブ） |
 | mitani-corp.co.jp | Cosmo Finder・e-決裁plus | #007（進工業株式会社）<br>用語#025（国立大学法人金沢大学） |
 | mjs.co.jp | DocuCentre-IV、DocuWorks8 | 用語#025（梶税理士事務所） |
-| mr-m.co.jp | ミスターマーケティングのコンサルティング | #017（三和ロボティクス株式会社） |
+| mr-m.co.jp | ミスターマーケティングのコンサルティング・マーケティングコンサルティング | #017（三和ロボティクス株式会社）<br>#065（株式会社タケノ） |
 | mujin.co.jp | 通い箱パレタイズロボット、AGV、WCS・MujinOS搭載通い箱デパレタイズロボット | #033（トヨタ紡織株式会社）<br>#037（株式会社松田電機工業所） |
 | myquick.jp | MyQuickクラウド | 用語#025（コーア商事ホールディングス株式会社、株式会社スコープ） |
 | narikoma-group.co.jp | ナリコマ | #031（特別養護老人ホーム アルテイル宮町） |
 | ncdc.co.jp | Amazon Bedrockを用いたRAGアプリケーション | 用語#024（三菱電機株式会社） |
 | nttexc.co.jp | VR | 用語#019（台東区社会福祉協議会） |
 | okuma.co.jp（オークマ株式会社） | MULTUS | #031（株式会社しらかわ、（リンクのみ）） |
-| openpage.jp | openpage | 用語#022（株式会社ジャパンコンピューターサービス） |
+| openpage.jp | openpage | 用語#022（株式会社ジャパンコンピューターサービス）<br>#064（キヤノンマーケティングジャパン株式会社） |
 | optex.co.jp | OAM-EXPLORER J、LINK-BT2 | #033（（非公開）） |
-| pa-consul.co.jp | タレントパレット | #041（株式会社松屋フーズホールディングス）<br>用語#020（株式会社マルハン） |
+| orikane.co.jp | クックチル | #065（名古屋大学生協） |
+| pa-consul.co.jp | タレントパレット | #041（株式会社松屋フーズホールディングス）<br>用語#020（株式会社マルハン）<br>#063（株式会社錢高組） |
 | patrolclarice.jp | robostein | 用語#023（株式会社つうけんアドバンスシステムズ） |
+| plainer.co.jp | PLAINER | #064（フリー株式会社） |
+| prometex.jp | 調査企画・実施・分析サービス | #061（東京都庁） |
 | quanz.co.jp | Salesforce Sales Cloud / Pardot / SVFCloud | 用語#022（（非公開）） |
+| r25.jp | 来客予測システム・POSレジ・IoTセンサー・BI分析ツール | #063（ゑびや大食堂（株式会社EBILAB傘下）） |
 | rakus.co.jp | 楽楽勤怠 | 用語#007（株式会社文英堂）<br>用語#009（東邦流通システム株式会社、羽田空港サービス株式会社） |
 | recipe.co.jp | recipe.office | 用語#016（イフジ産業株式会社） |
 | recruit-ms.co.jp | エンゲージメント・ドライブ | 用語#018（京王電鉄株式会社） |
 | rolanddg.co.jp | Roland DG Assemble | #032（合資会社菅沼製作所） |
 | rpa-technologies.com | BizRobo! DX Cloud・BizRobo! mini | 用語#023（株式会社フェリシモ、浅川学園台在宅クリニック） |
 | salesforce-assistant.com | Sales Force Assistant | 用語#022（株式会社三井三池製作所） |
+| salesrobotics.co.jp | SALES ROBOTICSのインサイドセールス組織構築支援サービス・SALES BASE | #064（株式会社ジーニー）<br>#065（トーテックアメニティ株式会社） |
+| satori.marketing | SATORI | #063（株式会社水野染工場）<br>#065（株式会社ジェイアール東日本企画） |
+| science.co.jp | eラーニング導入・運用支援サービス | #065（一般財団法人ＪＣＣＰ国際石油・ガス協力機関） |
 | scskserviceware.co.jp | RPA教育サービス | 用語#023（株式会社ドコモCS） |
 | selects.jp | SELECTS | 用語#021（株式会社i-plug） |
 | senoh.jp | BIG ASS FANS | #031（グラン・スポール 八幡） |
 | serverworks.co.jp | Generative AI Use Cases | 用語#024（ZACROS株式会社） |
-| sheetmetal.amada.co.jp | EGB-6020ATCe | 用語#019（株式会社誠工社） |
+| sheetmetal.amada.co.jp | EGB-6020ATCe・LC-VALSTER-6225AJ | 用語#019（株式会社誠工社）<br>#063（花村産業株式会社） |
 | shi.co.jp（住友重機械工業株式会社） | KeiganALI | #033（株式会社ホリゾン） |
 | shiftinc.jp | RPAワンストップサービス | 用語#023（株式会社日立ハイテクフィールディング） |
 | shinwart.co.jp | S-PAYCIAL with 電子給与明細 | 用語#007（ヤマトサカナ株式会社） |
+| shippio.io | Shippio Cargo | #063（株式会社共和） |
 | sizsan.co.jp | BellaBot | #033（株式会社五味八珍） |
-| smbc-cloudsign.co.jp | SMBCクラウドサイン | #049（株式会社伊予銀行） |
+| smbc-cloudsign.co.jp | SMBCクラウドサイン | #049（株式会社伊予銀行）<br>#062（アイナックフットボールクラブ株式会社） |
 | softes.co.jp | SAP S/4HANA・SAP ERP | 用語#002（日研フード株式会社、社会福祉法人 聖隷福祉事業団） |
 | sonar-ats.jp | sonar ATS・sonar ATS by HRMOS | 用語#020（オーエスジー株式会社、株式会社大創産業） |
+| spokes-online.jp | SPOKES | #064（税理士法人ブラザシップ） |
 | sunplanning.co.jp | UiPath | 用語#023（カルビー株式会社） |
 | takachiho-kk.co.jp | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
 | tds-g.co.jp | Hyper Island Japan 企業向け人材開発プログラム | 用語#021（オリンパスメディカルシステムズ株式会社） |
+| tdse.jp | データサイエンスコンサルティング・分析体制構築 | #061（コニカミノルタジャパン株式会社） |
 | techsword.co.jp | TechSword Vision | 記念日11/22（株式会社榮太樓總本鋪） |
 | techvan.co.jp | Microsoft 365 -ワクコレ- | 用語#016（エコー電子工業株式会社） |
+| timerep.jp | TimeRep | #065（クリナップ株式会社） |
 | toma.co.jp | 勤怠管理システム・MVV策定コンサルティングサービス | 用語#009（宮川電気通信工業株式会社）<br>用語#021（ライフサポート株式会社） |
 | totec-sangyo.jp | Asprova APS | #032（共和薬品工業株式会社） |
 | transact.ne.jp | TransFax | 用語#017（株式会社セルメスタ） |
+| tricaster.jp | NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか | #062（Thaler Media社） |
+| truedata.co.jp | Eagle Eye | #063（株式会社明色化粧品） |
 | unifinity.co.jp | Unifinity | 用語#017（株式会社エースパック） |
 | uniform-net.jp | オリジナルユニフォーム | 用語#021（神谷建設株式会社） |
 | upr-net.co.jp | 遠隔監視ソリューション | #031（（非公開）） |
 | upward.jp | UPWARD | 用語#022（日本リカー株式会社） |
 | usonar.co.jp | kintone × ユーソナー | 用語#022（株式会社久世） |
+| wit-inc.jp | BtoBウェブマーケティングコンサルティング | #064（株式会社TKC） |
+| xaiondata.co.jp | XAION Sales | #062（琉球アスティーダスポーツクラブ株式会社） |
 | xeye.jp | Xeye | 用語#001（戸田建設株式会社 成田工場）<br>用語#017（有限会社エムズ） |
 | yk-yamamoto.co.jp | 溶接伝承マスター | 用語#019（川田工業株式会社（四国工場）） |
+| yotpo.jp | YOTPO | #063（株式会社銀座千疋屋） |
 | zeku.co.jp | RPM | 用語#020（日研トータルソーシング株式会社） |
 
 ## 連絡済み・削除依頼なし
@@ -188,7 +219,6 @@
 | crack-inc.co.jp | 2026-11-27 | 魅力発掘プロジェクト・インナーブランディング支援 | #051（有限会社裕進運輸） |
 | crotta.jp | 2026-11-20 | crotta | 用語#005（株式会社 池の平ホテル&リゾーツ（白樺リゾート池の平ホテル））<br>#052（株式会社アクアイグニス淡路島（AQUAIGNIS Trailer Park）） |
 | cstnet.co.jp | 2026-12-07 | ALTA | 用語#015（株式会社中村建設、株式会社四葉建装） |
-| ctcs.co.jp | 2026-12-04 | 新生産管理システム | 記念日12/10（タキロンシーアイ株式会社） |
 | cybersolutions.co.jp | 2026-11-18 | CYBERMAIL Σ ST | #047（茨城県五霞町） |
 | daiko-xtech.co.jp | 2026-11-20 | Fujitsu テレフォニーソリューション「ソフトウェアPBX」 | 用語#005（株式会社シャルレ） |
 | datawise.co.jp | 2026-11-18 | Datawise Area Marketer | #047（徳島市） |
@@ -272,7 +302,7 @@
 | karumoa.co.jp | 2026-12-02 | 臭気調査・侵入経路調査・臭気アセスメント | #059（（非公開）） |
 | kiscl.co.jp | 2026-10-07（推定） | WMS/400 | #008（サンケン電気株式会社、サンケン ロジスティクス株式会社） |
 | kisnet.co.jp | 2026-11-26 | 藤原輸出自動車管理システムFACES | 記念日11/28（藤原運輸株式会社） |
-| kobelcosys.co.jp | 2026-11-11 | SAP S/4HANA、SAP on Azure・SAP ERP 産業用機械製造業向けテンプレート: HI-KORT for IM&C | 用語#003（株式会社オーディオテクニカ）<br>記念日11/23（本多通信工業株式会社）<br>用語#002（株式会社オーディオテクニカ） |
+| kobelcosys.co.jp（コベルコシステム株式会社） | 2026-11-11 | SAP S/4HANA、SAP on Azure・SAP ERP 産業用機械製造業向けテンプレート: HI-KORT for IM&C | 用語#003（株式会社オーディオテクニカ）<br>記念日11/23（本多通信工業株式会社）<br>用語#002（株式会社オーディオテクニカ） |
 | koden-kk.co.jp | 2026-10-23（推定） | 自家消費型太陽光発電システム | #020（サン電子工業株式会社）<br>#044（株式会社右川ゴム製造所） |
 | kpmg.com | 2026-10-26（推定） | UiPath | #021（学校法人 早稲田大学） |
 | kurabo.co.jp | 2026-10-01（推定） | PG-4 | #004（株式会社南原/株式会社DEPO）<br>記念日11/18（株式会社南原/株式会社DEPO） |
@@ -469,6 +499,7 @@
 | bunshodo.co.jp（株式会社文祥堂） | 2026-10-27 | 導入事例は顧客との確認・合意を経て内容や画像を定めて公開しているため、事前の相談なく第三者の媒体で再構成・画像を含めて掲載されることは承諾できないとして、ベンダーから掲載削除の依頼を受けた（他の導入事例も掲載しないでほしいとの要望あり） |
 | canon-electec.co.jp（キヤノン電子テクノロジー株式会社（entrance Banking／kintone 導入支援など）） | 2026-11-16 | 掲載内容に不適切な点が複数あるとして、ベンダーから自社に関する記事すべて（一覧・メルマガ等を含む）の削除依頼を受けた。いったんリンクのみにしたが、リンクも削除してほしいとの再依頼があった。当方のデータでも、導入企業名が出典URLの社名と食い違っているとみられる事例が複数あった（shimizubank が「渡水銀行」、nomura-re が「遠鉄不動産パートナーズ」、momoya が「枡屋」、noguchi が「関連食糧」） |
 | cec-ltd.co.jp（株式会社シーイーシー（IT Renovation／Re@nove など）） | 2026-10-19 | 顧客の了承を得ていないとして、ベンダーから掲載削除の依頼を受けた（今後掲載する場合は掲載前に連絡してほしいとの要望あり） |
+| ctcs.co.jp（CTCシステムマネジメント株式会社） | 2026-12-07 | 記念日ポスト（12/10 M&Aの日）の事前連絡に対し、社内で確認した結果として今回の掲載を見送りたい、今後も同社事例の掲載は控えてほしいとの回答を受けた（2026-12-07）。リンクのみも含めて掲載せず、全5事例を hidden にし、12/10 のポストは神鋼エンジニアリング&メンテナンス（コベルコシステム）の事例に差し替えた |
 | fce-pat.co.jp（株式会社FCE（Robo-Pat AI／ロボパット）） | 2026-11-04 | 公開から時間が経っていることに加え、自社サイト以外への掲載には都度顧客への確認が必要として、ベンダーから事例紹介と事例ページの掲載取り下げの依頼を受けた（記事の問い合わせ取次ぎ対象からも除外してほしいとの要望あり） |
 | i3handy.jp（株式会社学研ロジスティクス（Gakken i3 Handy）） | 2026-10-27 | 掲載先の企業から許可を得ていないとして、ベンダーから掲載削除の依頼を受けた |
 | labbase.jp（株式会社LabBase（LabBase就職・LabBaseNow）） | 2026-10-09 | 導入事例の他媒体への掲載を控えているとして、ベンダーから掲載削除の依頼を受けた |
