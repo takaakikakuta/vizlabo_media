@@ -7399,7 +7399,8 @@
           "products": [
             "SAP ERP プラントエンジニアリング業向けテンプレート: HI-KORT for Eng."
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
