@@ -3629,6 +3629,19 @@
             "EV充電エネチェンジ"
           ],
           "notified": false
+        },
+        {
+          "slug": "day-2026-12-14",
+          "label": "記念日12/14",
+          "title": "南極の日（記念日ポスト 12/14）",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "株式会社アスター（盛岡つなぎ温泉 ホテル紫苑）"
+          ],
+          "products": [
+            "EV充電エネチェンジ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7009,7 +7022,8 @@
           "products": [
             "多段圧延機バックアップロール用軸受"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -10672,6 +10686,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-14",
+          "label": "記念日12/14",
+          "title": "南極の日（記念日ポスト 12/14）",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "OAM-EXPLORER J、LINK-BT2"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -13127,7 +13154,8 @@
           "products": [
             "SAIWシートメタル洗浄機、SAIW再生機"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -13373,8 +13401,8 @@
     {
       "domain": "sizsan.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "BellaBot",
@@ -13405,7 +13433,8 @@
           "products": [
             "床洗浄機"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -13854,7 +13883,8 @@
         "ATI 過酸化水素水計",
         "UNIBLOC サニタリーロータリーローブポンプ",
         "Dynasonics超音波流量計DXN-5P",
-        "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ"
+        "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ",
+        "UNIBLOC QuickStrip FoodFirst ポンプ"
       ],
       "articles": [
         {
@@ -13912,6 +13942,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-14",
+          "label": "記念日12/14",
+          "title": "南極の日（記念日ポスト 12/14）",
+          "publishedAt": "2026-12-14",
+          "customers": [
+            "Peco Foods社"
+          ],
+          "products": [
+            "UNIBLOC QuickStrip FoodFirst ポンプ"
+          ],
+          "notified": false
         },
         {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",
