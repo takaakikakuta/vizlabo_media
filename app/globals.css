@@ -83,3 +83,7 @@ body {
   mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
 }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+
+/* 提供元向けのピックアップ枠（components/articles/VendorPick.tsx）で選ばれた事例の、本文側の印 */
+[data-pick] > h2 { border-top-color: var(--color-brand); }
+[data-pick] > h2 > .num { color: var(--color-brand); }

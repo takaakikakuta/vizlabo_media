@@ -88500,7 +88500,8 @@
       "業務の属人化",
       "技能伝承ができない",
       "進捗が見えない"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-xarvio-japan-jp-case-18-hokkaido",
@@ -88553,7 +88554,8 @@
       "進捗が見えない",
       "在庫の把握不足",
       "圃場管理の属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-xarvio-japan-jp-case-19-hokkaido",
@@ -88598,7 +88600,8 @@
       "品質のばらつき",
       "データが分散",
       "手作業の転記"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-xarvio-japan-jp-case-20-fukushima",
@@ -88655,7 +88658,8 @@
       "業務の属人化",
       "引き継ぎ困難",
       "多拠点の管理"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-xarvio-japan-jp-case-22-nagano",
@@ -88712,7 +88716,8 @@
       "技能伝承ができない",
       "手作業の転記",
       "データが分散"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-xarvio-japan-jp-case-23-ishikawa",
@@ -88756,7 +88761,8 @@
       "進捗が見えない",
       "移動時間の多さ",
       "業務の属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-xeye-jp-case-csauto",
@@ -319346,7 +319352,8 @@
       "経験・感覚への依存",
       "品質のばらつき",
       "栽培記録の取得と事務作業"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-yco-co-jp-hospital-case-hosp-shizuoka-juntendo",
