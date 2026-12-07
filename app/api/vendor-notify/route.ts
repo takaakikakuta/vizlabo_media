@@ -30,7 +30,7 @@ function authorized(req: Request): boolean {
 
 const jstDate = (sec: number) => new Date(sec * 1000 + 9 * 3600_000).toISOString().slice(0, 10);
 
-function memberMail(article: Article, cust: string): string {
+function memberMail(article: Article, cust: string, url: string): string {
   return [
     "事例マニアのベンダー向けページにご登録いただき、ありがとうございます。",
     "",
@@ -38,7 +38,7 @@ function memberMail(article: Article, cust: string): string {
     "",
     `『${article.title}』`,
     `▼記事はこちら`,
-    article.url,
+    url,
     "",
     "掲載した事例の閲覧数と、貴社サイトへの送客数は、ベンダー向けページでご覧いただけます。",
     `${SITE}/vendor`,
@@ -55,7 +55,7 @@ export async function POST(req: Request) {
   if (!authorized(req)) return Response.json({ error: "unauthorized" }, { status: 401 });
   if (!accountsConfigured()) return Response.json({ error: "会員テーブルか VENDOR_SECRET が未設定" }, { status: 503 });
 
-  let body: { article?: Article; vendors?: { domain: string; cust: string }[]; send?: boolean };
+  let body: { article?: Article; vendors?: { domain: string; cust: string; url?: string }[]; send?: boolean };
   try {
     body = await req.json();
   } catch {
@@ -68,7 +68,9 @@ export async function POST(req: Request) {
 
   const users = (await listUsers()).filter((u) => u.status === "active");
   const results: VendorNotifyResult[] = [];
-  for (const { domain, cust } of body.vendors.slice(0, 100)) {
+  for (const { domain, cust, url: vendorUrl } of body.vendors.slice(0, 100)) {
+    /* 提供元ごとの記事URL（事例セレクションは ?v=<提供元ドメイン> 付きでピックアップ枠が出る）。記事URLから始まるものだけ使う */
+    const url = vendorUrl?.startsWith(article.url) ? vendorUrl : article.url;
     if (vendorCases(domain).length === 0) {
       results.push({ domain, status: "error", error: "事例がない提供元" });
       continue;
@@ -91,7 +93,7 @@ export async function POST(req: Request) {
     const sent: string[] = [];
     for (const to of members) {
       try {
-        await sendMail(`【事例マニア】貴社の事例を記事で紹介しました：${article.title}`, memberMail(article, cust), to);
+        await sendMail(`【事例マニア】貴社の事例を記事で紹介しました：${article.title}`, memberMail(article, cust, url), to);
         sent.push(to);
       } catch (err) {
         console.error("[vendor-notify] 送信に失敗", to, err);

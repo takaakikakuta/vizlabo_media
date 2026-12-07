@@ -66,6 +66,9 @@ function caseIds(a) {
 const label = isDay ? dayLabel(a.date) : (a.format === "yougo" ? "用語" : "") + "#" + String(a.no).padStart(3, "0");
 const title = isDay ? a.name : a.title.join("");
 const url = isDay ? `${SITE}/days/${a.date}` : `${SITE}${a.format === "yougo" ? "/terms/" : "/articles/"}${a.slug}`;
+/* 提供元ごとの記事URL。事例セレクションは ?v=<提供元ドメイン> を付けると、題字の下にその提供元の事例を集めたピックアップ枠が出る
+   （components/articles/VendorPick.tsx）。枠があるのは事例セレクションだけなので、技術用語・記念日ポストは記事URLのまま */
+const vendorUrl = (domain) => a.format === "sen" ? `${url}?v=${encodeURIComponent(domain)}` : url;
 const dayJa = isDay ? `${Number(a.date.slice(5, 7))}月${Number(a.date.slice(8, 10))}日` : "";
 
 const vendorNames = new Map(Object.entries(read("data/vendors.json")).map(([d, e]) => [d, typeof e === "object" ? e?.name : undefined]));  // 社名（見出し用）
@@ -145,7 +148,7 @@ else if (targets.length) {
     const res = await fetch(`${process.env.NOTIFY_API_BASE || SITE}/api/vendor-notify`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.NOTIFY_API_TOKEN || "via-proxy"}` },
-      body: JSON.stringify({ article: { slug: a.slug, label, title, url }, vendors: targets.map((t) => ({ domain: t.g.domain, cust: t.cust })), send: published }),
+      body: JSON.stringify({ article: { slug: a.slug, label, title, url }, vendors: targets.map((t) => ({ domain: t.g.domain, cust: t.cust, url: vendorUrl(t.g.domain) })), send: published }),
     });
     const json = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(json.error || `HTTP ${res.status}`);
@@ -181,7 +184,7 @@ for (const { g, v, cust } of targets) {
   const inv = st?.status === "invite" ? st : null;
   if (g.anonymous) needCheck.push(`${g.domain}：導入企業名が非公開の事例が${g.anonymous}件（文面では企業名を出さず件数に含めた）`);
 
-  const full = (isDay ? dayBody : body)({ cust, title, url, short: false, noUrl: opt.noUrl, tieup: opt.tieup, inv });
+  const full = (isDay ? dayBody : body)({ cust, title, url: vendorUrl(g.domain), short: false, noUrl: opt.noUrl, tieup: opt.tieup, inv });
   n++;
   out.push(`### ${n}. ${company || g.domain}`);
   out.push(`会社名: ${company || "未登録"}`);
@@ -197,7 +200,7 @@ for (const { g, v, cust } of targets) {
   }
   out.push("```", full, "```");
   if (opt.short) {
-    const s = (isDay ? dayBody : body)({ cust, title, url, short: true, noUrl: opt.noUrl, tieup: false, inv });
+    const s = (isDay ? dayBody : body)({ cust, title, url: vendorUrl(g.domain), short: true, noUrl: opt.noUrl, tieup: false, inv });
     out.push(`短縮版（${[...s].length}字）`, "```", s, "```");
   }
   out.push("");
