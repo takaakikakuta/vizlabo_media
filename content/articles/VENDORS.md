@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 319 社（うち連絡日が推定のもの 165 社）
-- 未連絡: 55 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 323 社（うち連絡日が推定のもの 165 社）
+- 未連絡: 51 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 13 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 1 社
 
@@ -14,7 +14,6 @@
 |---|---|---|
 | 4on.jp | TOUGH | #033（株式会社ビサン） |
 | aand.co.jp | 新入社員研修 | 用語#021（昭和西川株式会社） |
-| achievement-hrs.co.jp | 若手女性営業研修 | 用語#015（積水ハウス株式会社） |
 | afrel-robotics.jp | ネコボット-F1 | #033（株式会社シャルマン） |
 | aismiley.co.jp | JAPAN AI AGENT | #054（イーモジャパン株式会社） |
 | andpad.jp | ANDPAD遠隔臨場 | 用語#019（平松建築株式会社） |
@@ -39,7 +38,7 @@
 | cp-info.co.jp | RagChat | 用語#024（鹿島建設株式会社） |
 | crack-inc.co.jp | 魅力発掘プロジェクト・インナーブランディング支援・魅力発掘プロジェクト | 用語#021（有限会社裕進運輸、株式会社トラストファーマシー） |
 | creativehope.co.jp | HubSpot | 用語#022（（非公開）） |
-| cstnet.co.jp | ALTA | 用語#015（株式会社中村建設、株式会社四葉建装）<br>用語#019（アイランド株式会社） |
+| cstnet.co.jp | ALTA | 用語#019（アイランド株式会社） |
 | cybozu.co.jp | kintone | #032（株式会社京都紋付、株式会社京屋染物店）<br>用語#003（株式会社京都紋付、株式会社京屋染物店） |
 | dexi.jp | オフィスデザイン・空間設計サービス | 用語#021（テガラ株式会社） |
 | eizo-system.co.jp | プロジェクションマッピングシステム・映像音響設備 | 用語#019（株式会社リトルユニバース） |
@@ -56,7 +55,6 @@
 | geekplus.jp | 搬送型AMR・Geek+ Pシリーズ ピッキングロボット・ピッキングロボット | #033（トヨタ自動車、Walmart、Jointown製薬グループ） |
 | glexa.jp | GLEXA | 用語#014（ELICビジネス＆公務員専門学校） |
 | hakuou.co.jp | AutoFork | #033（日本トランスシティ株式会社） |
-| handbook.jp | Handbook | 用語#015（三和シヤッター工業株式会社、日本ミシュランタイヤ） |
 | helicam.jp | Matrice 350 RTK + SABOT-3 | #031（留萌市） |
 | hr-prime.jp | HR PRIME | 用語#020（日本赤十字社愛知医療センター名古屋第二病院） |
 | hrbrain.jp | HRBrain | 用語#018（JA三井リース株式会社、株式会社日比谷花壇） |
@@ -84,7 +82,6 @@
 | liveon.ne.jp | LiveOn Wearable | 用語#019（三重県伊賀市 上下水道部、三菱重工冷熱株式会社） |
 | macareux.co.jp | concrete5 | 用語#016（セイコーインスツル株式会社） |
 | magicmoment.jp | Magic Moment Playbook | 用語#022（株式会社NTTデータCCS） |
-| marketvivid.co.jp | 営業考動力研修 | 用語#015（株式会社ANA Cargo） |
 | medikiki.co.jp | MMS | 用語#017（伊賀市立上野総合市民病院） |
 | miidas.jp | ミイダス | 用語#018（株式会社シンニチ） |
 | mitani-corp.co.jp | Cosmo Finder・e-決裁plus | #007（進工業株式会社）<br>用語#025（国立大学法人金沢大学） |
@@ -99,7 +96,6 @@
 | openpage.jp | openpage | 用語#022（株式会社ジャパンコンピューターサービス） |
 | optex.co.jp | OAM-EXPLORER J、LINK-BT2 | #033（（非公開）） |
 | pa-consul.co.jp | タレントパレット | #041（株式会社松屋フーズホールディングス）<br>用語#020（株式会社マルハン） |
-| patme.co.jp | 営業資料制作サービス | 用語#015（一般社団法人日本礼法道協会） |
 | patrolclarice.jp | robostein | 用語#023（株式会社つうけんアドバンスシステムズ） |
 | quanz.co.jp | Salesforce Sales Cloud / Pardot / SVFCloud | 用語#022（（非公開）） |
 | rakus.co.jp | 楽楽勤怠 | 用語#007（株式会社文英堂）<br>用語#009（東邦流通システム株式会社、羽田空港サービス株式会社） |
@@ -120,7 +116,6 @@
 | smbc-cloudsign.co.jp | SMBCクラウドサイン | #049（株式会社伊予銀行） |
 | softes.co.jp | SAP S/4HANA・SAP ERP | 用語#002（日研フード株式会社、社会福祉法人 聖隷福祉事業団） |
 | sonar-ats.jp | sonar ATS・sonar ATS by HRMOS | 用語#020（オーエスジー株式会社、株式会社大創産業） |
-| spokes-online.jp | SPOKES | 用語#015（株式会社M&A DX） |
 | sunplanning.co.jp | UiPath | 用語#023（カルビー株式会社） |
 | takachiho-kk.co.jp | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
@@ -135,7 +130,6 @@
 | upr-net.co.jp | 遠隔監視ソリューション | #031（（非公開）） |
 | upward.jp | UPWARD | 用語#022（日本リカー株式会社） |
 | usonar.co.jp | kintone × ユーソナー | 用語#022（株式会社久世） |
-| videotouch.jp | VideoTouch・VideoTouch AIロープレ | 用語#015（ベルシステム24（通信系企業C社）、イオンフィナンシャルサービス株式会社） |
 | xeye.jp | Xeye | 用語#001（戸田建設株式会社 成田工場）<br>用語#017（有限会社エムズ） |
 | yk-yamamoto.co.jp | 溶接伝承マスター | 用語#019（川田工業株式会社（四国工場）） |
 | zeku.co.jp | RPM | 用語#020（日研トータルソーシング株式会社） |
@@ -148,7 +142,7 @@
 | 308-al.co.jp | 2026-10-23（推定） | 冷えルーフ | #020（シチズン生活協同組合ほか複数）<br>#038（シチズン生活協同組合ほか複数） |
 | 3s-corp.co.jp | 2026-10-28（推定） | 無溶剤UVコーティング | #023（株式会社日本ツクリダス） |
 | ababa.co.jp | 2026-10-12（推定） | ABABA | #011（株式会社TYL）<br>#014（ディップ株式会社、プレミアグループ株式会社） |
-| achievement-hrs.co.jp | 2026-11-02（推定） | 人材育成研修・OJT支援サービス・育成担当者向けOJT研修 | #026（東亜電気工業株式会社） |
+| achievement-hrs.co.jp | 2026-11-02（推定） | 人材育成研修・OJT支援サービス・育成担当者向けOJT研修・若手女性営業研修 | #026（東亜電気工業株式会社）<br>用語#015（積水ハウス株式会社） |
 | acuity-inc.co.jp | 2026-11-16 | OptiTrack、SKYCOM・BC-Creation、BC-Detection | 記念日11/21（（非公開））<br>#043（（非公開）） |
 | afi.co.jp | 2026-11-16 | ELESTA PixeeMo・ELESTA® PixeeMo® | #043（アルプスウォーター株式会社、（リンクのみ）） |
 | afrel-robotics.jp | 2026-11-09 | 協働ロボットアーム | #037（ウエルダー北沢） |
@@ -193,6 +187,7 @@
 | coteam.jp | 2026-10-05（推定） | コチーム・1on1・マネジメント研修 | #006（株式会社ジョン）<br>#022（全日本空輸株式会社（ANA）） |
 | crack-inc.co.jp | 2026-11-27 | 魅力発掘プロジェクト・インナーブランディング支援 | #051（有限会社裕進運輸） |
 | crotta.jp | 2026-11-20 | crotta | 用語#005（株式会社 池の平ホテル&リゾーツ（白樺リゾート池の平ホテル））<br>#052（株式会社アクアイグニス淡路島（AQUAIGNIS Trailer Park）） |
+| cstnet.co.jp | 2026-12-07 | ALTA | 用語#015（株式会社中村建設、株式会社四葉建装） |
 | ctcs.co.jp | 2026-12-04 | 新生産管理システム | 記念日12/10（タキロンシーアイ株式会社） |
 | cybersolutions.co.jp | 2026-11-18 | CYBERMAIL Σ ST | #047（茨城県五霞町） |
 | daiko-xtech.co.jp | 2026-11-20 | Fujitsu テレフォニーソリューション「ソフトウェアPBX」 | 用語#005（株式会社シャルレ） |
@@ -238,7 +233,7 @@
 | gsx.co.jp | 2026-12-03 | Mina Secure for Medical | 用語#014（独立行政法人地域医療機能推進機構（JCHO）） |
 | guidablejobs.jp | 2026-11-02（推定） | ガイダブル | #026（林土木建設株式会社） |
 | hammock.jp | 2026-10-14（推定） | AssetView | #013（市原市） |
-| handbook.jp | 2026-10-27（推定） | Handbook | #022（F・O・インターナショナル） |
+| handbook.jp | 2026-10-27（推定） | Handbook | #022（F・O・インターナショナル）<br>用語#015（三和シヤッター工業株式会社、日本ミシュランタイヤ） |
 | helicam.jp | 2026-12-02 | DJI Dock 3、DJI Matrice 4TD | #059（滝野スズラン公園） |
 | hitachi-ies.co.jp | 2026-10-23（推定） | DSP-NEXT®・日立産機システム・HISCREW Gシリーズ | #020（B社（食品製造業））<br>#046（J社）<br>記念日12/11（V社） |
 | hitachi-systems-es.co.jp | 2026-11-09 | 物品管理システム | 用語#001（JCOM株式会社） |
@@ -296,6 +291,7 @@
 | magicshields.co.jp | 2026-11-09 | ころやわマット | #039（医療法人社団巨樹の会 小金井リハビリテーション病院） |
 | makip.co.jp | 2026-10-13（推定） | unisize | #012（株式会社ジェイアックスコーポレーション、株式会社アルペン、株式会社ジョイックスコーポレーション） |
 | manebi.co.jp | 2026-10-27（推定） | manebi eラーニング | #022（日本交通株式会社、株式会社 近鉄百貨店）<br>用語#014（日本交通株式会社、株式会社 近鉄百貨店） |
+| marketvivid.co.jp | 2026-12-07 | 営業考動力研修 | 用語#015（株式会社ANA Cargo） |
 | maru-nagoya.jp | 2026-10-09（推定） | クリニック向けホームページ制作・SEO対策サービス | #010（佐藤あつしクリニック） |
 | max-com.co.jp | 2026-11-18 | BPO | #047（（非公開）） |
 | media-inc.co.jp | 2026-10-09（推定） | 歯科にカルテシステム With・歯科カルテシステムWith | #010（大阪赤十字病院歯科、大津赤十字病院） |
@@ -355,6 +351,7 @@
 | oxinst.jp | 2026-12-02 | Dragonfly共焦点顕微鏡システム、iXon Life 888 EMCCDカメラ、Imaris画像解析ソフトウェア | #059（医療法人社団煌の会 山下湘南夢クリニック） |
 | pa-consul.co.jp | 2026-12-03 | タレントパレット | 用語#014（株式会社三越伊勢丹ホールディングス） |
 | pandora-climber.jp | 2026-09-30（推定） | ClimberCloud、kintone、DX-Suite、WinActor・ClimberCloud | #003（味の素トレーディング株式会社） |
+| patme.co.jp | 2026-12-07 | 営業資料制作サービス | 用語#015（一般社団法人日本礼法道協会） |
 | patrolclarice.jp | 2026-11-06（推定） | robostein | #030（ALSOK株式会社） |
 | pcbrain.co.jp | 2026-10-22（推定） | ホームページ制作 | #019（株式会社根上産業） |
 | photronmandesolutions.co.jp | 2026-12-02 | kadaシリーズ | #059（大牟田市立病院） |
@@ -408,7 +405,7 @@
 | sony.jp | 2026-10-09（推定） | デジタルペーパー | #010（大阪大学 歯学部附属病院）<br>#049（立命館大学 経済学部） |
 | soukei-lab.jp | 2026-11-09 | 経理アウトソーシング | #034（医療法人社団 さんごの海） |
 | sparkresearch.jp | 2026-12-02 | Spark Research | #058（アサヒビール株式会社） |
-| spokes-online.jp | 2026-10-30（推定） | SPOKES | #025（茨城県土浦市）<br>#045（株式会社ペイロール）<br>#050（株式会社コアコンセプトテクノロジー） |
+| spokes-online.jp | 2026-10-30（推定） | SPOKES | #025（茨城県土浦市）<br>#045（株式会社ペイロール）<br>#050（株式会社コアコンセプトテクノロジー）<br>用語#015（株式会社M&A DX） |
 | staple.jp | 2026-11-05（推定） | Staple | #029（株式会社BANQ） |
 | stratasys.co.jp | 2026-12-02 | Stratasys F370、Fortus 450mc | 記念日12/7（Marshall Aerospace and Defence Group） |
 | subline.jp | 2026-11-18 | SUBLINE | #047（常滑市役所 国勢調査事務局（企画部企画課内）） |
@@ -448,6 +445,7 @@
 | userlocal.jp | 2026-09-29（推定） | User Insight | #002（富士フイルムサービスクリエイティブ株式会社）<br>#012（ブックオフコーポレーション株式会社）<br>#015（株式会社I-House）<br>#019（株式会社タイトー、株式会社SUBARU） |
 | usonar.co.jp | 2026-10-16（推定） | ユーソナー・プランソナー | #015（レバレジーズ株式会社、株式会社コンカー、AGC株式会社） |
 | valueagent.co.jp | 2026-10-12（推定） | ホームページ制作・Webコンサルティング・SEOに強い集団ホームページ制作、WEBコンサルティング | #011（秀英会） |
+| videotouch.jp | 2026-12-07 | VideoTouch・VideoTouch AIロープレ | 用語#015（ベルシステム24（通信系企業C社）、イオンフィナンシャルサービス株式会社） |
 | visioneng.jp | 2026-12-02 | Hawk非接触測定システム | 記念日12/7（STAG Group） |
 | voicex.jp | 2026-11-20 | VoiceX | 用語#005（不二ラテックス株式会社） |
 | vtv.co.jp | 2026-10-16（推定） | VTV Care | #015（ソフトウェア・システム開発会社） |

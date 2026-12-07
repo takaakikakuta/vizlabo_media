@@ -223,7 +223,8 @@
           "products": [
             "若手女性営業研修"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -2663,8 +2664,8 @@
     {
       "domain": "cstnet.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "ALTA"
@@ -2682,7 +2683,8 @@
           "products": [
             "ALTA"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -4991,7 +4993,8 @@
           "products": [
             "Handbook"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -7852,8 +7855,8 @@
     {
       "domain": "marketvivid.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "営業考動力研修"
@@ -7870,7 +7873,8 @@
           "products": [
             "営業考動力研修"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -10369,8 +10373,8 @@
     {
       "domain": "patme.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "営業資料制作サービス"
@@ -10387,7 +10391,8 @@
           "products": [
             "営業資料制作サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
@@ -12933,7 +12938,8 @@
           "products": [
             "SPOKES"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -14759,8 +14765,8 @@
     {
       "domain": "videotouch.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-07",
       "notifiedAtEstimated": false,
       "products": [
         "VideoTouch",
@@ -14780,7 +14786,8 @@
             "VideoTouch",
             "VideoTouch AIロープレ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-07"
         }
       ],
       "memo": ""
