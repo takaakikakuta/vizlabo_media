@@ -6927,7 +6927,8 @@
       "products": [
         "分割型三列複合円筒ころ軸受",
         "コロガードプロベアリング",
-        "鉄鋼圧延機用ドライブシャフト"
+        "鉄鋼圧延機用ドライブシャフト",
+        "多段圧延機バックアップロール用軸受"
       ],
       "articles": [
         {
@@ -6971,6 +6972,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-13",
+          "label": "記念日12/13",
+          "title": "大掃除の日（正月事始め・煤払い）（記念日ポスト 12/13）",
+          "publishedAt": "2026-12-13",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "多段圧延機バックアップロール用軸受"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -13022,7 +13036,8 @@
       "products": [
         "LC-VALSTER-6225AJ",
         "EGB-6020ATCe",
-        "HG-1003ATC"
+        "HG-1003ATC",
+        "SAIWシートメタル洗浄機、SAIW再生機"
       ],
       "articles": [
         {
@@ -13066,6 +13081,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-13",
+          "label": "記念日12/13",
+          "title": "大掃除の日（正月事始め・煤払い）（記念日ポスト 12/13）",
+          "publishedAt": "2026-12-13",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "SAIWシートメタル洗浄機、SAIW再生機"
+          ],
+          "notified": false
         },
         {
           "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
@@ -13315,7 +13343,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "BellaBot"
+        "BellaBot",
+        "床洗浄機"
       ],
       "articles": [
         {
@@ -13328,6 +13357,19 @@
           ],
           "products": [
             "BellaBot"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "day-2026-12-13",
+          "label": "記念日12/13",
+          "title": "大掃除の日（正月事始め・煤払い）（記念日ポスト 12/13）",
+          "publishedAt": "2026-12-13",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "床洗浄機"
           ],
           "notified": false
         }

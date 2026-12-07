@@ -18,7 +18,8 @@
  * API を呼べなかったときは招待なしの文面を出し、「要確認」に理由を出す。
  *
  * 文面はテンプレート固定。差し込むのは記事タイトル・記事URL・提供元の事例（導入企業名）だけで、数字や事例は記事データから足さない。
- * 提供元の会社名は data/vendor_contacts.json の company を使う（空ならドメインで見出しを作り、末尾の「要確認」に出す）。
+ * 提供元の会社名は data/vendor_contacts.json の company、無ければ data/vendors.json の name を使う（見出しと「会社名」の行だけ。文面には入れない。
+ * どちらも無ければドメインで見出しを作り、末尾の「要確認」に出す）。
  * 連絡済みの提供元には、これまでの記事ごとの連絡日と前回からの日数を出す（60日以上空いていたら再送の目安として印を付ける）。
  * 出力は標準出力と content/articles/notify/<記事ラベル>.md（git には入れない）。
  * 送ったら node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付] で連絡済みにする。 */
@@ -67,6 +68,7 @@ const title = isDay ? a.name : a.title.join("");
 const url = isDay ? `${SITE}/days/${a.date}` : `${SITE}${a.format === "yougo" ? "/terms/" : "/articles/"}${a.slug}`;
 const dayJa = isDay ? `${Number(a.date.slice(5, 7))}月${Number(a.date.slice(8, 10))}日` : "";
 
+const vendorNames = new Map(Object.entries(read("data/vendors.json")).map(([d, e]) => [d, typeof e === "object" ? e?.name : undefined]));  // 社名（見出し用）
 const blocked = new Set(read("data/blocked_vendors.json").vendors.map((v) => v.domain));
 const intro = new Map(read("data/intro_sources.json").sources.map((s) => [s.domain, s.name]));  // 紹介元（提供元ではない）には送らない
 const cases = new Map(read("data/cases.json").map((c) => [c.id, c]));
@@ -155,7 +157,7 @@ else if (targets.length) {
 if (siteError && targets.length) needCheck.push(`サイトの API を呼べなかった（${siteError}）。招待の段落なしで出した。会員登録済みかどうかも確かめていない。招待は vizlabo.com/admin/vendors で発行できる`);
 
 for (const { g, v, cust } of targets) {
-  const company = v?.company?.trim();
+  const company = v?.company?.trim() || vendorNames.get(g.domain);  // 見出しと「会社名」の行だけに使う。文面には入れない
   if (!company) noCompany.push(g.domain);
   const st = site.get(g.domain);
 
@@ -163,6 +165,7 @@ for (const { g, v, cust } of targets) {
   if (st?.status === "registered" && !isDay) {
     n++;
     out.push(`### ${n}. ${company || g.domain}（会員登録済み・文面なし）`);
+    out.push(`会社名: ${company || "未登録"}`);
     out.push(`会員: ${st.emails.join(", ")}`);
     out.push(`掲載通知メール: ${{
       sent: `送った（${st.sentAt?.slice(0, 16).replace("T", " ")} UTC）`,
@@ -181,6 +184,7 @@ for (const { g, v, cust } of targets) {
   const full = (isDay ? dayBody : body)({ cust, title, url, short: false, noUrl: opt.noUrl, tieup: opt.tieup, inv });
   n++;
   out.push(`### ${n}. ${company || g.domain}`);
+  out.push(`会社名: ${company || "未登録"}`);
   out.push(`掲載事例: ${[...g.customers, ...(g.anonymous ? [`導入企業名非公開${g.anonymous > 1 ? `（${g.anonymous}件）` : ""}`] : [])].join(" / ")}`);
   out.push(`提供元: ${g.domain}${v?.status === "no-objection" ? "（連絡済み・削除依頼なし）" : "（初めて連絡する先）"}`);
   if (inv) out.push(`招待: ${inv.code}（${inv.reused ? "前に発行した招待を使い回し" : "新しく発行"}・${inv.expires} まで有効）`);
@@ -198,7 +202,7 @@ for (const { g, v, cust } of targets) {
   }
   out.push("");
 }
-if (noCompany.length) needCheck.push(`会社名が未登録（見出しはドメイン。data/vendor_contacts.json の company に書くと次から出る）: ${noCompany.join(", ")}`);
+if (noCompany.length) needCheck.push(`会社名が未登録（data/vendors.json にも無い。見出しはドメイン。data/vendor_contacts.json の company に書くと次から出る）: ${noCompany.join(", ")}`);
 out.push(`要確認: ${needCheck.length ? needCheck.join(" ／ ") : "なし"}`);
 
 function body({ cust, title, url, short, noUrl, tieup, inv }) {
