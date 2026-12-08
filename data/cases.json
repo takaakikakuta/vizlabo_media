@@ -170066,7 +170066,8 @@
       "データが分散",
       "月末の残ogs",
       "情報共有の遅れ"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-keyence-co-jp-ss-products-analytics-ki-casestudy-eishink",
@@ -170126,7 +170127,8 @@
       "数字の集計に時間",
       "データが分散",
       "業務の属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-keyence-co-jp-ss-products-analytics-ki-casestudy-fff-fuj",
@@ -170172,7 +170174,8 @@
       "紙の書類処理",
       "数字の集計に時間",
       "進捗が見えない"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-keyence-co-jp-ss-products-marker-inkjet-example-casestud",
@@ -170219,7 +170222,8 @@
       "検査の目視頼み",
       "不良の見逃し",
       "メンテナンス頻度の増加"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-kimukoh-co-jp-case-study-case-study-42770",
@@ -435401,7 +435405,8 @@
       "Excel管理の限界",
       "数字の集計に時間",
       "データが分散"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-keyence-co-jp-ss-products-marker-inkjet-example-4e4c584b",
@@ -435459,7 +435464,8 @@
       "老朽化したシステム",
       "工程管理の難しさ",
       "多拠点の管理"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "www-kimukoh-co-jp-case-study-case-study-40678",

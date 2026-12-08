@@ -3151,6 +3151,32 @@
       "memo": ""
     },
     {
+      "domain": "e-falcon.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "eF-1G"
+      ],
+      "articles": [
+        {
+          "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
+          "label": "#061",
+          "title": "勘と経験の、答え合わせ。統計分析を活用した事例10選",
+          "publishedAt": "2026-12-21",
+          "customers": [
+            "株式会社テクノスジャパン"
+          ],
+          "products": [
+            "eF-1G"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ecomeeting.jp",
       "company": "",
       "status": "no-objection",
@@ -7245,8 +7271,8 @@
     },
     {
       "domain": "keyence.co.jp",
-      "company": "",
-      "status": "no-objection",
+      "company": "株式会社キーエンス（KI／産業用インクジェットプリンタ）",
+      "status": "removed",
       "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
@@ -7268,7 +7294,9 @@
           "notifiedAt": "2026-12-08"
         }
       ],
-      "memo": "2026-12-08 #061: 問い合わせフォームの文字数制限（300字）に合わせた短い文面で送付"
+      "memo": "2026-12-08 #061: 問い合わせフォームの文字数制限（300字）に合わせた短い文面で送付",
+      "removedAt": "2026-12-08",
+      "removedReason": "#061 の掲載連絡に対し、第三者メディアでの導入事例の掲載はお客様との契約上の都合により許諾できないとして、#061 の同社および英進館に関する記載の至急削除と、今後の同社事例の掲載の見合わせを依頼された（2026-12-08）。リンクのみも含めて掲載せず、全6事例を hidden にした。#061 の 01 はテクノスジャパン（イー・ファルコン eF-1G）の事例に差し替え、11/2 の記念日ポストは主役を P&G India（コグネックス）に替えて Lumileds（コグネックス）を足し、福地製薬が主役のイラストは外した"
     },
     {
       "domain": "kiscl.co.jp",
