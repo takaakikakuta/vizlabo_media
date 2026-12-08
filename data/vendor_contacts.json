@@ -280,7 +280,8 @@
           "products": [
             "OptiTrack"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -850,7 +851,8 @@
           "products": [
             "アドバンテッジ ウェルビーイング DXP、アドバンテッジ タフネス、アドバンテッジ 健康経営支援サービス"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -1783,8 +1785,8 @@
     {
       "domain": "cccbiz.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "応援型Vポイントカード"
@@ -1801,7 +1803,8 @@
           "products": [
             "応援型Vポイントカード"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -1921,8 +1924,8 @@
     {
       "domain": "cgworld.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "THE AVATAR TRUCK"
@@ -1939,7 +1942,8 @@
           "products": [
             "THE AVATAR TRUCK"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -2106,7 +2110,8 @@
           "products": [
             "Google Cloud"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
@@ -3951,7 +3956,8 @@
           "products": [
             "i-BELT"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4325,7 +4331,8 @@
             "Conata®",
             "Conata™️ Discovery Recommend"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4485,7 +4492,8 @@
           "products": [
             "formrun"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -7238,8 +7246,8 @@
     {
       "domain": "keyence.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "KI"
@@ -7256,10 +7264,11 @@
           "products": [
             "KI"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-08 #061: 問い合わせフォームの文字数制限（300字）に合わせた短い文面で送付"
     },
     {
       "domain": "kiscl.co.jp",
@@ -7346,8 +7355,8 @@
     {
       "domain": "knime-infocom.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "KNIME",
@@ -7368,7 +7377,8 @@
             "KNIME",
             "KNIME Analytics Platform"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -7877,8 +7887,8 @@
     {
       "domain": "linkprocessing.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "Anywhere L3"
@@ -7895,7 +7905,8 @@
           "products": [
             "Anywhere L3"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -8775,8 +8786,8 @@
     {
       "domain": "miitus.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "MiiT+"
@@ -8793,7 +8804,8 @@
           "products": [
             "MiiT+"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -11340,8 +11352,8 @@
     {
       "domain": "prometex.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "調査企画・実施・分析サービス"
@@ -11358,7 +11370,8 @@
           "products": [
             "調査企画・実施・分析サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -13470,8 +13483,8 @@
     {
       "domain": "smbc-cloudsign.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "SMBCクラウドサイン"
@@ -13501,7 +13514,8 @@
           "products": [
             "SMBCクラウドサイン"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -14324,8 +14338,8 @@
     {
       "domain": "tdse.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "データサイエンスコンサルティング・分析体制構築"
@@ -14342,7 +14356,8 @@
           "products": [
             "データサイエンスコンサルティング・分析体制構築"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -15157,8 +15172,8 @@
     {
       "domain": "tricaster.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか"
@@ -15175,7 +15190,8 @@
           "products": [
             "NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -16031,8 +16047,8 @@
     {
       "domain": "xaiondata.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "XAION Sales"
@@ -16049,7 +16065,8 @@
           "products": [
             "XAION Sales"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""

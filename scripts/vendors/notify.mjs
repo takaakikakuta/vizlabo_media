@@ -198,6 +198,7 @@ for (const { g, v, cust } of targets) {
     out.push(`連絡日: ${list}${h.skipped.length ? `（省略: ${h.skipped.join(" ")}）` : ""}`);
     out.push(`前回の連絡: ${h.last.date}${h.last.est ? "（推定）" : ""}・${days}日前${days >= RESEND_DAYS ? `　★${RESEND_DAYS}日以上空いている（再送の目安）` : ""}`);
   }
+  if (a.format === "sen") out.push(`記事URL（通常）: ${url}`, `記事URL（ピックアップ付き）: ${vendorUrl(g.domain)}`);  // 文面は ?v= 付き。フォームや相手に合わせて差し替えられるよう両方出す
   out.push("```", full, "```");
   if (opt.short) {
     const s = (isDay ? dayBody : body)({ cust, title, url: vendorUrl(g.domain), short: true, noUrl: opt.noUrl, tieup: false, inv });
