@@ -1,7 +1,12 @@
 import Link from "next/link";
 
 /* 事例制作代行のバナー。事例セレクションの一覧と各記事ページの一番上に置く */
+
+/* いまは非表示。出すときは true にする */
+export const SHOW_PRODUCE_BANNER = false;
+
 export default function ProduceBanner({ className = "" }: { className?: string }) {
+  if (!SHOW_PRODUCE_BANNER) return null;
   return (
     <Link href="/produce"
       className={`group flex flex-col gap-4 border border-ink bg-ink px-6 py-6 text-white no-underline sm:flex-row sm:items-center sm:justify-between sm:gap-6 ${className}`}>

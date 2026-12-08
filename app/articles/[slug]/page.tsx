@@ -1,6 +1,6 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import ViewBeacon from "../../../components/ViewBeacon";
-import ProduceBanner from "../../../components/ProduceBanner";
+import ProduceBanner, { SHOW_PRODUCE_BANNER } from "../../../components/ProduceBanner";
 import type { Metadata } from "next";
 import { publishedArticles, getArticle, articleSocial, type Article } from "../../../lib/articles";
 import Wakaremichi from "../../../components/articles/Wakaremichi";
@@ -36,9 +36,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     {/* 記事の閲覧数の計測（/admin/views とベンダーのダッシュボードで見る） */}
     <ViewBeacon id={a.slug} kind="article" />
     {/* 事例制作代行のバナー。記事の一番上に置く（下の記事本文が py-12 なので上だけ空ける） */}
-    <div className="mx-auto max-w-3xl px-5 pt-12">
-      <ProduceBanner />
-    </div>
+    {SHOW_PRODUCE_BANNER && (
+      <div className="mx-auto max-w-3xl px-5 pt-12">
+        <ProduceBanner />
+      </div>
+    )}
     {body(a)}
   </>;
 }
