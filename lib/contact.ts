@@ -3,6 +3,7 @@
 export const TOPICS = [
   { value: "publish", label: "自社の事例を掲載してほしい" },
   { value: "produce", label: "事例の制作を依頼したい" },
+  { value: "revival", label: "事例リバイバルパックを相談したい" },
   { value: "correction", label: "掲載内容の修正・削除の依頼" },
   { value: "other", label: "その他" },
 ] as const;
