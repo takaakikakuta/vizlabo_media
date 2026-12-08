@@ -280,7 +280,8 @@
           "products": [
             "OptiTrack"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -1784,8 +1785,8 @@
     {
       "domain": "cccbiz.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "応援型Vポイントカード"
@@ -1802,7 +1803,8 @@
           "products": [
             "応援型Vポイントカード"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -1922,8 +1924,8 @@
     {
       "domain": "cgworld.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "THE AVATAR TRUCK"
@@ -1940,7 +1942,8 @@
           "products": [
             "THE AVATAR TRUCK"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -2107,7 +2110,8 @@
           "products": [
             "Google Cloud"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
@@ -4488,7 +4492,8 @@
           "products": [
             "formrun"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -7882,8 +7887,8 @@
     {
       "domain": "linkprocessing.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "Anywhere L3"
@@ -7900,7 +7905,8 @@
           "products": [
             "Anywhere L3"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -8780,8 +8786,8 @@
     {
       "domain": "miitus.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "MiiT+"
@@ -8798,7 +8804,8 @@
           "products": [
             "MiiT+"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -13476,8 +13483,8 @@
     {
       "domain": "smbc-cloudsign.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "SMBCクラウドサイン"
@@ -13507,7 +13514,8 @@
           "products": [
             "SMBCクラウドサイン"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -15164,8 +15172,8 @@
     {
       "domain": "tricaster.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか"
@@ -15182,7 +15190,8 @@
           "products": [
             "NewTek TriCaster TC1、LiveU LU600 HEVC、LiveU LU500、LiveU LU2000ほか"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
@@ -16038,8 +16047,8 @@
     {
       "domain": "xaiondata.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
         "XAION Sales"
@@ -16056,7 +16065,8 @@
           "products": [
             "XAION Sales"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-08"
         }
       ],
       "memo": ""
