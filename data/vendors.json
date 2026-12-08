@@ -125,6 +125,10 @@
     "logo": "https://www.aeonet.co.jp/favicon.ico",
     "name": "株式会社イーオン"
   },
+  "affectiva.jp": {
+    "logo": "https://www.affectiva.jp/hubfs/favicon-2.ico",
+    "name": "CAC identity Corporation"
+  },
   "afi.co.jp": {
     "logo": "https://www.afi.co.jp/touchicon.png",
     "name": "株式会社AFIテクノロジー"
@@ -575,6 +579,9 @@
     "name": "株式会社ブレイブメディカ"
   },
   "braze.co.jp": {
+    "logo": "https://www.braze.com/favicon.ico"
+  },
+  "braze.com": {
     "logo": "https://www.braze.com/favicon.ico"
   },
   "break-smoke.jp": {
@@ -1852,6 +1859,10 @@
     "logo": "https://h-ecologi.co.jp/asset/images/common/favicon.ico",
     "name": "ホームエコ・ロジスティクス株式会社"
   },
+  "hacobu.jp": {
+    "logo": "https://hacobu.jp/wp-content/themes/movo2023/assets/config/apple-touch-icon.png",
+    "name": "株式会社Hacobu"
+  },
   "hai2mail.jp": {
     "logo": "https://www.hai2mail.jp/asset/images/icon_haihai-favicon.svg",
     "name": "株式会社ラクス"
@@ -2733,6 +2744,9 @@
   "kurabo.co.jp": {
     "logo": "https://www.kurabo.co.jp/favicon.ico",
     "name": "クラボウ株式会社"
+  },
+  "kuzen.io": {
+    "name": "株式会社クウゼン"
   },
   "kwn.co.jp": {
     "logo": "https://www.kwn.co.jp/common/img/apple-touch-icon.png",
@@ -5018,6 +5032,10 @@
   "talentdynamics.jp": {
     "logo": "https://talentdynamics.jp/wp-content/uploads/2020/10/wdlogo.ico",
     "name": "一般社団法人日本適性力学協会"
+  },
+  "talk-smith.com": {
+    "logo": "https://talk-smith.com/_astro/icon-180x180.B0tMEaaR.png",
+    "name": "株式会社LOOV"
   },
   "tam-tokyo.co.jp": {
     "logo": "https://www.tam-tokyo.co.jp/apple-touch-icon.png",
