@@ -149,7 +149,7 @@ function SiteFooter() {
               <Link href="/contact" className="no-underline hover:text-ink">事例の掲載を依頼</Link>
               <Link href="/contact?topic=correction" className="no-underline hover:text-ink">掲載内容の修正・削除</Link>
               <Link href="/produce" className="no-underline hover:text-ink">事例制作代行</Link>
-              <Link href="/revival" className="no-underline hover:text-ink">事例リバイバルパック</Link>
+              <Link href="/produce#revival" className="no-underline hover:text-ink">事例リバイバルパック</Link>
               <Link href="/newsletter" className="no-underline hover:text-ink">メルマガ</Link>
             </div>
           </div>
