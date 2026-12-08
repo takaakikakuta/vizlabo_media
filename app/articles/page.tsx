@@ -16,6 +16,22 @@ export default function ArticlesPage() {
   const articles = allArticles();
   return (
     <div className="mx-auto max-w-3xl px-5 py-12">
+      {/* 事例制作代行のバナー。一覧の一番上に置く */}
+      <Link href="/produce"
+        className="group mb-10 flex flex-col gap-4 border border-ink bg-ink px-6 py-6 text-white no-underline sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+        <div className="min-w-0">
+          <p className="label text-white/50">事例制作代行</p>
+          <p className="font-display mt-2 text-[17px] leading-[1.6] sm:text-[19px]">
+            自社の事例を、この事例セレクションに載せませんか
+          </p>
+          <p className="mt-2 text-[12.5px] leading-[1.9] text-white/60">
+            取材・執筆から事例セレクションへの掲載、営業メール用のURLと文面までお渡しします。1本15万円。
+          </p>
+        </div>
+        <span className="shrink-0 self-start border border-white bg-white px-5 py-2.5 text-[13px] font-bold text-ink transition group-hover:bg-transparent group-hover:text-white sm:self-auto">
+          詳しく見る →
+        </span>
+      </Link>
       <ListHead eyebrow="連載" title="事例セレクション"
         sub={`1本の事例では分からないことを、${siteStats().total.toLocaleString()}件の横断から解体して書く連載。`} count={articles.length} />
       <div className="border-t border-line">
