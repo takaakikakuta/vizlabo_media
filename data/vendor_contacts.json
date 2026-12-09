@@ -838,7 +838,8 @@
           "products": [
             "アドバンテッジ ピディカ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-09"
         },
         {
           "slug": "9bde5c14-d26a-412f-82e0-90e526badef0",
@@ -3454,7 +3455,8 @@
           "products": [
             "EmotionTech"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-09"
         }
       ],
       "memo": ""
@@ -4676,7 +4678,8 @@
           "products": [
             "freee人事評価、freeeサーベイ、freee Eラーニング"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
@@ -5617,7 +5620,8 @@
           "products": [
             "HRBrain"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-09"
         }
       ],
       "memo": ""
@@ -7730,7 +7734,8 @@
           "products": [
             "ラフールサーベイ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -8806,10 +8811,11 @@
           "products": [
             "ミイダス"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-09 用語#018: 問い合わせフォームが登記済みの法人でないと送れない"
     },
     {
       "domain": "miitus.jp",
@@ -11746,7 +11752,8 @@
           "products": [
             "エンゲージメント・ドライブ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
