@@ -3153,6 +3153,32 @@
       "memo": ""
     },
     {
+      "domain": "duplo-seiko.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "RECOTiO PM-1000"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-16",
+          "label": "記念日12/16",
+          "title": "紙の記念日（記念日ポスト 12/16）",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "テルモ株式会社"
+          ],
+          "products": [
+            "RECOTiO PM-1000"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "e-falcon.co.jp",
       "company": "",
       "status": "pending",
@@ -4558,7 +4584,8 @@
         "freee人事労務、freee勤怠管理Plus",
         "freee人事労務アウトソース",
         "freee人事評価、freeeサーベイ、freee Eラーニング",
-        "freee会計、freee人事労務、freeeカード"
+        "freee会計、freee人事労務、freeeカード",
+        "freee請求書"
       ],
       "articles": [
         {
@@ -4683,6 +4710,19 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
+          "slug": "day-2026-12-16",
+          "label": "記念日12/16",
+          "title": "紙の記念日（記念日ポスト 12/16）",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "キンキダンボール株式会社"
+          ],
+          "products": [
+            "freee請求書"
+          ],
+          "notified": false
+        },
+        {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
           "label": "#063",
           "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
@@ -4693,7 +4733,8 @@
           "products": [
             "freee会計、freee人事労務、freeeカード"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4815,10 +4856,11 @@
           "products": [
             "ジェットプレスト"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": "2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
+      "memo": "2026-12-11 #063: 問い合わせ窓口がファックスと電話のみ ／ 2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
     },
     {
       "domain": "fukudaco.co.jp",
@@ -5202,7 +5244,8 @@
           "products": [
             "Instagramコンサルティングサービス"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -6602,7 +6645,8 @@
         "ゆうパケットパフ",
         "ゆうパック",
         "ゆうパケット、拠点受取サービス、指定場所ダイレクト",
-        "UGX"
+        "UGX",
+        "ゆうパック、ゆうパケット、指定場所ダイレクト"
       ],
       "articles": [
         {
@@ -6658,6 +6702,19 @@
             "UGX"
           ],
           "notified": true
+        },
+        {
+          "slug": "day-2026-12-15",
+          "label": "記念日12/15",
+          "title": "年賀郵便特別扱い開始日（記念日ポスト 12/15）",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "タワーレコード株式会社"
+          ],
+          "products": [
+            "ゆうパック、ゆうパケット、指定場所ダイレクト"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -8321,7 +8378,8 @@
       "notifiedAt": "2026-11-09",
       "notifiedAtEstimated": false,
       "products": [
-        "ころやわマット"
+        "ころやわマット",
+        "ころやわ®フロア"
       ],
       "articles": [
         {
@@ -8337,6 +8395,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-09"
+        },
+        {
+          "slug": "day-2026-12-17",
+          "label": "記念日12/17",
+          "title": "介護保険法 公布の日（記念日ポスト 12/17）",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "もみの樹・練馬（大和ハウスグループ）"
+          ],
+          "products": [
+            "ころやわ®フロア"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -9374,6 +9445,19 @@
           "notified": false
         },
         {
+          "slug": "day-2026-12-15",
+          "label": "記念日12/15",
+          "title": "年賀郵便特別扱い開始日（記念日ポスト 12/15）",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "協和紙工株式会社"
+          ],
+          "products": [
+            "MujinRobotデパレタイザー"
+          ],
+          "notified": false
+        },
+        {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",
           "label": "#060",
           "title": "腰を痛める前に、仕事のほうを軽くした。力仕事を、誰でもできる仕事にした事例10選",
@@ -9981,6 +10065,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-19"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "nsksystem.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Artios CAD、Kongsberg XL44"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-16",
+          "label": "記念日12/16",
+          "title": "紙の記念日（記念日ポスト 12/16）",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "有限会社ツルミ梱包資材"
+          ],
+          "products": [
+            "Artios CAD、Kongsberg XL44"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -10964,7 +11074,8 @@
           "products": [
             "タレントパレット"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -11534,8 +11645,8 @@
     {
       "domain": "r25.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "来客予測システム・POSレジ・IoTセンサー・BI分析ツール"
@@ -11552,7 +11663,8 @@
           "products": [
             "来客予測システム・POSレジ・IoTセンサー・BI分析ツール"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -12499,7 +12611,8 @@
           "products": [
             "SATORI"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         },
         {
           "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
@@ -13232,7 +13345,8 @@
           "products": [
             "LC-VALSTER-6225AJ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13377,7 +13491,8 @@
           "products": [
             "Shippio Cargo"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -14952,6 +15067,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-17",
+          "label": "記念日12/17",
+          "title": "介護保険法 公布の日（記念日ポスト 12/17）",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "一般財団法人日本老人福祉財団　介護付有料老人ホーム佐倉<ゆうゆうの里>"
+          ],
+          "products": [
+            "見守りライフ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -15235,8 +15363,8 @@
     {
       "domain": "truedata.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "Eagle Eye"
@@ -15253,7 +15381,8 @@
           "products": [
             "Eagle Eye"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -15913,6 +16042,32 @@
       "memo": ""
     },
     {
+      "domain": "wiseman.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "MeLL+"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-17",
+          "label": "記念日12/17",
+          "title": "介護保険法 公布の日（記念日ポスト 12/17）",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "医療法人社団 英世会 介護老人保健施設カトレア"
+          ],
+          "products": [
+            "MeLL+"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "wisora.jp",
       "company": "",
       "status": "no-objection",
@@ -16407,10 +16562,11 @@
           "products": [
             "YOTPO"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 #063: 未送付（理由未確認）"
     },
     {
       "domain": "yu-jin.co.jp",
@@ -16543,6 +16699,19 @@
             "クラウドトーマス"
           ],
           "notified": true
+        },
+        {
+          "slug": "day-2026-12-15",
+          "label": "記念日12/15",
+          "title": "年賀郵便特別扱い開始日（記念日ポスト 12/15）",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "株式会社オーレック"
+          ],
+          "products": [
+            "クラウドトーマス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
