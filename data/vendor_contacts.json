@@ -1924,8 +1924,8 @@
     },
     {
       "domain": "cgworld.jp",
-      "company": "",
-      "status": "no-objection",
+      "company": "CGWORLD（ボーンデジタル）",
+      "status": "intro",
       "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
@@ -1947,7 +1947,8 @@
           "notifiedAt": "2026-12-08"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-10 CG・映像の専門メディアで提供元ではない可能性が高いため紹介元（intro_sources.json）に移した。#062 の掲載通知は 12/8 に送付済み",
+      "introReason": "CG・映像の専門メディアの事例記事（#062 FC町田ゼルビア）。製品の提供元ではない可能性が高いため、とりあえず紹介元として扱う"
     },
     {
       "domain": "ciftr.jp",
