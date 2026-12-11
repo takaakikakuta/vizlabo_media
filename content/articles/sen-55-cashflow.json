@@ -44,6 +44,31 @@
   ],
   "outroTitle": "早く入れる、取りこぼさない、先を見る",
   "outro": "5本はどれも、現金が入る時期や、入るかどうかに手を入れている。01と02は入金を早め、03は払えなくなる相手を先に見分けて入らない取引を減らし、04は回収の電話の仕組みを入れ替えて戻る金額を増やした。05は金の出入りには手を付けず、3か月先までの資金繰りを日ごとに見えるようにしている。手を打った場所は、入る日、入るかどうか、足りなくなる日と分かれている。\n\n次の一歩は、直近で現金が足りなかった月を一つ選び、その月に出ていった金と入らなかった金を日付で並べること。入る日が遅いなら01と02、入らない取引があるなら03と04、先が見えていないなら05から読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "mag-olta-co-jp-cases-c00005",
+      "mag-olta-co-jp-cases-c00007",
+      "mag-olta-co-jp-cases-c00008",
+      "paytoday-jp-contents-interview-1",
+      "www-freee-co-jp-cases-frontierchannel",
+      "www-freee-co-jp-cases-chiyoda-gomu",
+      "mag-olta-co-jp-cases-c00001",
+      "mag-olta-co-jp-cases-c00003",
+      "mag-olta-co-jp-cases-c00010",
+      "www-jamitsuilease-co-jp-casestudies-receivable-ex-html",
+      "www-freee-co-jp-cases-unitedchef",
+      "www-legato-ta-jp-works-index-html",
+      "alarmbox-jp-case-case12",
+      "www-ags-co-jp-nw-case-case07-html",
+      "www-scoring-jp-case-kefran",
+      "www-seino-co-jp-seino-uriplus-voice-2022082402",
+      "www-smfl-co-jp-rmp-case-electronics-index-html",
+      "www-nihon-safety-co-jp-service-case-03",
+      "paytoday-jp-contents-interview-4"
+    ],
+    "query": "資金繰り"
+  },
   "relatedSlugs": [
     "499bc233-3d57-42b8-b403-fa6719d0b605",
     "9649f101-0a89-47e7-a98b-15d001011190",

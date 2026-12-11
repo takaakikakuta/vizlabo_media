@@ -45,6 +45,30 @@
   ],
   "outroTitle": "記録が残る形に、道具をそろえ直した",
   "outro": "5件のうち01、04、05は、仕事が正しく行われたことを後から確かめられる記録が足りなかった。01は乗車の履歴、04は承認の履歴、05は規程を周知した履歴を残している。02と03は、Excelでの手作業や別々に分かれたシステムを、会計と人事労務の道具にそろえ直した。体制を整えても、仕事は遅くなっていない。02から04では、決算や給与の確定、承認にかかる時間が短くなっている。\n\n次の一歩は、自社の仕事のうち、後から「誰が、いつ、何を見て決めたか」を示せないものを一つ探すこと。上場の予定がなくても、担当者が替わったときや取引先に説明を求められたときに、同じ記録が要る。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-freee-co-jp-cases-studyplus",
+      "www-freee-co-jp-cases-ga-tech",
+      "www-freee-co-jp-cases-raksul",
+      "www-freee-co-jp-cases-lig-inc",
+      "www-freee-co-jp-cases-dfree",
+      "www-freee-co-jp-cases-port",
+      "smaregi-jp-casestudy-retail-yutori-php",
+      "kitera-cloud-jp-biz-voice-superstudio",
+      "ipo-agsc-co-jp-case-case-02",
+      "ipo-agsc-co-jp-case-case-01",
+      "www-obc-co-jp-special-ipo-case-01",
+      "www-obc-co-jp-special-ipo-case-02",
+      "biz-moneyforward-com-case-13947",
+      "kb2-sbi-bs-co-jp-case-amiya",
+      "minagine-jp-case-system-quartet-communications",
+      "www-hammock-jp-assetview-jirei-jirei-sion-html",
+      "www-com-ware-co-jp-sap-casestudy-casestudy02",
+      "jobsuite-jp-media-case-case-202008-exmotion"
+    ],
+    "query": "IPO準備"
+  },
   "relatedSlugs": [
     "499bc233-3d57-42b8-b403-fa6719d0b605",
     "c27f3468-94c4-41f6-9b8d-b9b6e016d570"

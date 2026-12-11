@@ -75,6 +75,32 @@
   ],
   "outroTitle": "上げたのは値札より先に、払う理由だった",
   "outro": "10社のうち、値段そのものを上げたのは01と02で、03と04は1件の仕事の中身を広げて受注単価を上げた。05から10は、値段を変えずに、1回の買い物の中身を増やしている。やり方は違っても、順番は同じだ。先に払う理由を足して、その後に単価が上がっている。鍵を持たない暮らし、売れる構成の提案、丸ごと任せられるパック、座っている時間の使い道。もう一つ共通するのは、全員に一律にしていないことだ。08は平均に届かない層、09は来なくなった客にだけ声をかけている。原材料の値上がりをそのまま値札に載せた一律の値上げは、この10本には入っていない。掲載事例の中に、成果まで書かれたものが見当たらなかったためである。\n\n次の一歩は、自社の商品で、客が値段以外の理由で選んでいる点を一つ書き出すこと。そこに値段を付け直せるか、もう一品を足せるかを考えると、値上げは値札の書き換えとは別の仕事になる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "kscreative-jp-works",
+      "readycrew-jp-casestudy-kujaku",
+      "vpoint-cccbiz-jp-case-food-cafe-9484",
+      "vpoint-cccbiz-jp-case-retail-cosmeticshop-8736",
+      "vpoint-cccbiz-jp-case-retail-flower-3235",
+      "vpoint-cccbiz-jp-case-retail-workwear-5624",
+      "vpoint-cccbiz-jp-case-service-drycleaning-3418",
+      "www-openpage-jp-case-case015-maroo",
+      "kaiu-jp-case-study",
+      "regi-less-jp-case-ramendanbo",
+      "renaissance-gt-jp-case-renachair-apothecaryspa",
+      "renaissance-gt-jp-case-renaissance-tulipe",
+      "www-funfo-jp-index-php-testimonials-elle-world",
+      "cl-unisize-makip-co-jp-case-pages-ships-html",
+      "hydrafacial-jp-cases-nishitan-clinic01-html",
+      "www-megasoft-co-jp-3d-interview-7095",
+      "www-megasoft-co-jp-3d-interview-5813",
+      "timespay-jp-uservoice-furoen-html",
+      "www-ccinnovation-co-jp-case-genka-sougoinsatsu",
+      "www-gsx-co-jp-casestudy-sie-001-html"
+    ],
+    "query": "客単価"
+  },
   "relatedSlugs": [
     "ef11bf8c-e413-43f6-aff1-00fbce141981",
     "89210e33-77cc-417b-b47d-5fa9e1ea0909"

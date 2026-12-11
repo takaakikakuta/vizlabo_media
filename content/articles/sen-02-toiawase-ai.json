@@ -75,6 +75,39 @@
   ],
   "outroTitle": "受けて減らすか、生まれなくするか",
   "outro": "10本を並べると、答えるAIの置き場所が一つではないことが見える。顧客の手前に関所を立てる（コープ共済・アンドエスティ）、答える人の手元に置く（UTグループ・日立システムズ）、社内に置く（住友ファーマ）、電話口そのものに置く（マイアクア）、こちらから掛ける側に置く（メディオテック）。そして減らすだけでもない——DNA先端医療は相談を増やし、IIJは問い合わせの根そのものを減らした。共通するのは、どの事例も「何の問い合わせが、どこから、なぜ来るのか」を数えてから置き場所を決めていることだ。次の一歩は、自社の問い合わせを種類と発生元で数えること。それが分かれば、この10本のどれが自社の構図に近いかは、自然と絞れてくる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "ai-market-jp-purpose-ai-agents-customer-support",
+      "dx-nid-co-jp-cases-hepco",
+      "fastseries-jp-casestudy-000057-html",
+      "fastseries-jp-casestudy-sourcenext",
+      "lp-scala-com-jp-i-ask-interview-gmo-cybersecurity",
+      "lp-scala-com-jp-i-ask-interview-noritz",
+      "mobilus-co-jp-case-fancl-chatbot",
+      "officebot-jp-case-mol-logistics",
+      "www-ebica-jp-casestudy-ap-holdings",
+      "www-furecon-jp-case-tokumei1",
+      "www-zendesk-co-jp-customer-ntt-at",
+      "biztel-jp-case-cs-15018",
+      "biztel-jp-case-cs-16024",
+      "cloudpack-jp-casestudy-25-42-iret-html",
+      "fastseries-jp-casestudy-000368",
+      "www-syncanswer-jp-case-case-gree-html",
+      "cloudpack-jp-casestudy-25-34-engi-sanix-html",
+      "officebot-jp-interview-kinkos",
+      "wisora-jp-case-misora-connect",
+      "wisora-jp-case-nature",
+      "www-serverworks-co-jp-case-pal-system-2-html",
+      "www-serverworks-co-jp-case-familymart-1-html",
+      "www-serverworks-co-jp-case-nttse-3-html",
+      "biztel-jp-case-cs-3627",
+      "callcall-jp-case-case-gmofinancialgate",
+      "callcall-jp-case-relxle",
+      "service-shiftinc-jp-case-au-cl"
+    ],
+    "query": "チャットボット"
+  },
   "relatedSlugs": [
     "d1ee84d7-5318-4211-b039-3064c06f4d56"
   ]

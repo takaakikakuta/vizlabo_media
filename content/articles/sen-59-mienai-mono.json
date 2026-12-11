@@ -74,6 +74,20 @@
   ],
   "outroTitle": "見えるようになって、手間が減り、打つ手が変わった",
   "outro": "10社が確かめようとしたものは、はんだ、傷、接着剤、血管、染色体、空気の漏れ、におい、鹿、飛行機とばらばらだ。多くは、X線、レーザー、温度、超音波、ガス、熱赤外線、電波といった目とは別の手段で捉えている。08は測定と計算で、まだ出ていないにおいを先に見た。04は見えたものを落とさずに残した。捉えた後に変わったことは二つある。一つは、壊す、覗く、歩いて回るという、確かめるための手間や損が減ったこと。01から03、05と09がこれに当たる。10は、目で追えない夜や悪天候でも位置を確かめられるようになった。もう一つは、打つ手が変わったことだ。06は漏れの場所が分かって修繕でき、07は空調の調整で済み、08は装置を買わずに済んだ。見えないまま選んでいた手は、見えてみると違っていた。\n\n次の一歩は、自社の現場で、壊さないと、覗かないと、歩いて回らないと確かめられないものを一つ書き出すこと。それが熱を持つのか、音を出すのか、空気に乗るのかを考えると、近い事例が見つかる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "si-mitani-corp-co-jp-solution-case-susumu-html",
+      "www-karumoa-co-jp-casestudy-sensor-casestudy-40445",
+      "www-karumoa-co-jp-casestudy-sensor-casestudy-40626",
+      "www-karumoa-co-jp-casestudy-other-casestudy-68186",
+      "www-karumoa-co-jp-casestudy-sensor-limos003",
+      "www-sunnyltd-co-jp-case-4069",
+      "www-sunnyltd-co-jp-case-3232",
+      "www-optex-co-jp-solutions-cases-police-force-colombia-html"
+    ],
+    "query": "可視化 センサー"
+  },
   "relatedSlugs": [
     "c01f3cb4-d1da-459d-9bf3-42ec69858311",
     "ed5061d7-23b3-4d2e-a8e5-558fdc207eb7",

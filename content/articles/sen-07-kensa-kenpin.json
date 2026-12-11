@@ -75,6 +75,38 @@
   ],
   "outroTitle": "最強の検査は、検査をしないこと",
   "outro": "10本を並べると、目視チェックの置き換えには3つの型があることが分かる。ひとつは「機械の目」への置き換え（01・02・X社・JFEエンジニアリング）。ひとつは「仕組みによる照合」への置き換え（オーレック・ニタス・05）。そして最後が「ミスが起きない工程」への置き換え（TMJ・五の橋レディスクリニック）——チェックを強化するのではなく、チェックの必要そのものを減らす方向だ。実際、この10選で目を引く成果は、検査時間の短縮だけではない。5人で見ていた検査が1台で済み（02）、ダブルチェックがシングルチェックになった（五の橋）。次の一歩は、自社で「人の目に頼っているチェック」を数え、それぞれに問うことだ——この確認は、機械の目でできないか。仕組みの照合にできないか。そもそも、ミスが起きない形にできないか。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "siriusvision-co-jp-case-study-converter1",
+      "siriusvision-co-jp-case-study-mure",
+      "siriusvision-co-jp-case-study-nihon-howsow",
+      "siriusvision-co-jp-case-study-omuraprinting",
+      "siriusvision-co-jp-case-study-takara",
+      "www-acuity-inc-co-jp-case-20250407-case-4132",
+      "www-fs-farm-co-jp-products-jirei-makino-php",
+      "www-mujin-co-jp-example-tepco-logistics",
+      "logikura-jp-case-abeko",
+      "meisei-web-co-jp-customer-a",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-knorr-",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-p-and-",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-perfec",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-schnei",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-seat-c",
+      "www-fa-omron-co-jp-solution-case-col-002",
+      "www-fa-omron-co-jp-solution-case-col-006",
+      "www-fa-omron-co-jp-solution-case-col-008",
+      "www-fs-farm-co-jp-products-jirei-kuji-php",
+      "www-kiscl-co-jp-casestudy-case05-shtml",
+      "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+      "www-sigma-ls-jp-case-2177",
+      "www-totec-sangyo-jp-case-study-sanwa-corporation",
+      "www-unifinity-co-jp-case-study-g-tekt",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-ease-o",
+      "www-sigma-ls-jp-case-298"
+    ],
+    "query": "検査 検品"
+  },
   "relatedSlugs": [
     "d1ee84d7-5318-4211-b039-3064c06f4d56",
     "0f17aaee-727d-4acf-8cbb-4b04e30a1b7c"

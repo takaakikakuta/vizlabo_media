@@ -75,6 +75,22 @@
   ],
   "outroTitle": "「雇う」以外に、3つの道があった",
   "outro": "10本のどれも、専任者を採用して解決していない。道は3つあった。ひとつ目は、道具の側を合わせること（山下湘南夢クリニック・タイトー・BLUE NOTE TOKYO・神戸市外国語大学）。専任がいない前提で作られた道具を選べば、週1回の確認や毎朝の習慣で回る。ふたつ目は、借りること（アキヅキ・根上産業・千葉テレビ・HataLuck）。作ってもらう、診断してもらう、サポートに頼る。営業を借りた会社があるように（#017）、ITも借りられる。みっつ目は、育てること（大日精化工業・SUBARU）。実践型の研修と見える道具で社内に「できる人」が生まれると、外部支援なしで自走が始まる。次の一歩は、止まっている案件を「道具が難しいのか・作る人がいないのか・続ける人がいないのか」で仕分けることだ。1つ目なら道具を替える、2つ目なら借りる、3つ目なら育てる——答えはそれぞれ違う。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "dx-nid-co-jp-cases-landhousing",
+      "www-crosshead-co-jp-case-josys-career-incubation",
+      "www-crosshead-co-jp-case-josys-tv-asahipro",
+      "teamdelta-jp-works-551",
+      "serverless-co-jp-works-501",
+      "satori-marketing-case-kanto-seisakusyo",
+      "valueagent-co-jp-interview-kusanen",
+      "www-akibare-hp-jp-work-pu-niko-bridal",
+      "www-ebica-jp-casestudy-hakataosshoi",
+      "dreamone-co-jp-case-case-detail-yamamoto-chisyo-html",
+      "form-run-home-blog-media-cases-b-minded"
+    ]
+  },
   "relatedSlugs": [
     "6b0ca975-0ee5-441e-a196-f29090be7a8d",
     "9649f101-0a89-47e7-a98b-15d001011190"

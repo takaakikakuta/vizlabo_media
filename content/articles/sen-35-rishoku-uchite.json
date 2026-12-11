@@ -44,6 +44,25 @@
   ],
   "outroTitle": "辞めようか迷う日に、届くものを変えた",
   "outro": "5社が変えたのは、人の属性でも給与でもなく、辞める直前に本人が立っていた場面だ。最初の数か月の面談、毎週末の振り返り、毎月のシフト提出、医師への問い合わせ、夜勤の見守り。5本の記録に給与や待遇を変えた記述はなく、辞める人を選び直した記述もない。もう一つ共通するのは、変えた結果が本人の手元に毎日か毎週届くことだ。年に一度の制度ではなく、辞めようか迷う日に効く頻度で置かれている。気づく役は、01と02では人が残り、03では本人の手元に移り、04では診療を止めずに送れる手段に替わり、05では人の目が届かない時刻をセンサーが代わりに見ている。この手が効いたのは、辞める直前の場面が一つに絞れる職場で、理由が給与や家庭の事情に散っていれば、場面を一つ変えても止まらない。\n\n次の一歩は、最後に辞めた人が、辞める前の数週間に何に困っていたかを一つ書き出すこと。それが人と話せなかったことか、手続きの手間か、聞きにくさか、人の目が届かない時間の不安かで、気づく役を誰に持たせるかが決まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-businesscoach-co-jp-case-fujitakanko",
+      "www-seagreen-co-jp-works-convenience-store",
+      "achievement-hrs-co-jp-cases-019-artron",
+      "achievement-hrs-co-jp-cases-025-livable",
+      "endingcareer-co-jp-od-case-relationship-retention",
+      "motifyhr-jp-casestudy",
+      "rakushifu-jp-case-care-inovecare",
+      "www-hrbrain-jp-case-hibiya-2",
+      "www-hrbrain-jp-case-freedom",
+      "www-jes-ne-jp-casestudy-esol",
+      "survey-lafool-jp-case-study-progress",
+      "www-kddi-bizedge-com-case-top-crew",
+      "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html"
+    ],
+    "query": "離職防止"
+  },
   "relatedSlugs": [
     "5049358c-68a3-448e-9d01-ea5457462c81",
     "ba9e220a-83df-40ab-a5bb-2f41b070462b",

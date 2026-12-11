@@ -44,6 +44,29 @@
   ],
   "outroTitle": "会議の中身を変えた会社は、一社もなかった",
   "outro": "5社の記録に、会議の進め方や話し方を変えた記述は出てこない。変えたのは会議の周りにあった手作業と待ち時間だ。01は数字を集めて資料に起こす作業を、02は刷って配る作業を、03は紙の記録から数字を探す作業を、04は押印を集めて回る作業を、05は進み具合を聞いて回る作業を消した。どれも、人が数字や紙や判子を運んでいた工程だ。会議の時間を短くしようとせずに、会議の前後で人が運んでいたものをなくしたら、会議が短くなった社もあれば、会議そのものが要らなくなった社もあった。\n\n次の一歩は、自社でいちばん重い会議を一つ選び、その会議の前の日、当日の朝、会議中、終わった後の一週間で、誰が何を運んでいるかを書き出すこと。運んでいるものが数字なら01と03、紙なら02、判子なら04、進み具合なら05が近い。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "loglass-jp-case-study-andfactory",
+      "loglass-jp-case-study-tsstohoku",
+      "ecomeeting-jp-case-detail-000044-php",
+      "ecomeeting-jp-case-detail-000342-php",
+      "ecomeeting-jp-case-detail-000280-php",
+      "ecomeeting-jp-case-detail-000285-php",
+      "ecomeeting-jp-case-detail-000305-php",
+      "ecomeeting-jp-case-detail-000097-php",
+      "tabletcart-jp-case-coop-mirai",
+      "www-nicnet-co-jp-next-smartsession-voice-detail-ja-tsuruoka-",
+      "handbook-jp-case-meeting",
+      "www-sony-jp-digital-paper-casestudy-tochigi-city",
+      "aismiley-co-jp-case-ex-japan-ai-case07",
+      "serverless-co-jp-works-cm6e-yrqi63",
+      "www-audio-technica-co-jp-proaudio-case-studies-sawayaka-shin",
+      "vi-e-teras-co-jp-works-time-saving-hero-works-32",
+      "www-intra-mart-jp-case-study-006443-html"
+    ],
+    "query": "会議"
+  },
   "relatedSlugs": [
     "c9bf031f-e5ee-4612-8361-c3c9bda34638",
     "c5538ca4-04a7-4e23-a659-b7ef8bd62926",

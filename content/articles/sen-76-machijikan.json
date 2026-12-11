@@ -75,6 +75,33 @@
   ],
   "outroTitle": "並ぶ理由になっていた手続きを、動かした",
   "outro": "10件を並べると、打った手は、窓口やレジの人を増やすことではなかった。変えたのは、並ぶ理由になっていた手続きだ。01は券を買う手順を省き、03はチェックインと精算を行列のできる時間と場所の外へ移した。05と06は、来る前に予約や順番を取れるようにした。04、07、08は、精算や注文を客が自分でできるようにした。09は窓口ではなく、その手前の紙のカルテを替えた。02は順番を番号で呼び出す形にして、受付に付く人を減らしている。10は、社員が並んでいた打刻の方法を増やした。\n\n次の一歩は、自社でいちばん長い行列を一つ選び、並んでいる人が何の手続きを待っているのかを書き出すこと。その手続きが、来る前に済ませられるものか、客の手元でできるものか、そもそも省けるものかを考えると、近い事例が決まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-expoline-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a4-be-e3-",
+      "kakari-medpeer-jp-cases-tamura-pharmacy-html",
+      "www-funfo-jp-index-php-testimonials-elle-world",
+      "callcall-jp-case-snc",
+      "www-glory-co-jp-product-case-detail-id-3515",
+      "www-unifinity-co-jp-case-study-jbcc",
+      "www-meikoshokai-co-jp-case-study-voice-call-adachi",
+      "www-meikoshokai-co-jp-case-study-voice-call-higashikurume",
+      "www-meikoshokai-co-jp-case-study-voice-call-tokyopassportcen",
+      "www-meikoshokai-co-jp-case-study-voice-call-miyakonojo",
+      "www-meikoshokai-co-jp-case-study-voice-call-kitano-hp",
+      "www-meikoshokai-co-jp-case-study-voice-call-otani-hombyo",
+      "recopick-jp-case-medical-toranomon",
+      "www-smiley-reserve-jp-case-2021-12-jirei-kumazawa",
+      "quiq-peernist-co-jp-voice-ganka-e5-b2-90-e9-98-9c-e7-9c-8c-e",
+      "kakari-medpeer-jp-cases-ph-yamato-html",
+      "www-sbpayment-jp-case-gongcha",
+      "regi-less-jp-case-aeoncinema",
+      "www-sbpayment-jp-case-bookoff",
+      "flexcompay-jcm-hq-co-jp-case-c001043-001",
+      "www-dyn-co-jp-case-case-011"
+    ],
+    "query": "待ち時間"
+  },
   "relatedSlugs": [
     "1c991228-7d1e-4726-86ad-02533320a64e",
     "ad1e63df-35fb-4c41-b5da-013ddb7fed91"

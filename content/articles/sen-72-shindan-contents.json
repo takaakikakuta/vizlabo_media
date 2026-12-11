@@ -75,6 +75,26 @@
   ],
   "outroTitle": "答えてもらうと、次に出すものが決まる",
   "outro": "10件のコンテンツは、どれも客に何かをしてもらうところから始まる。質問に答える、数字を入れる、触ってみる、体を動かす。読むだけの説明より入りやすい、というのが一つ目の効き方で、01、02、10はそれで人を集めた。二つ目は、答えが次の提案の材料になることだ。06は聞き取った内容を営業に渡し、07と08は入力から金額やサイズを返した。01は、集めた相手ごとに送る内容を分ける設計まで整えた。一方で05は、置いた診断へ読者を送る道筋を直していて、作って終わりではないことを示している。\n\n次の一歩は、客が自社の商品を選ぶときに最初に迷う点を一つ書き出すこと。それを質問にできれば診断に、数字で答えられればシミュレーションに、触れば分かるものならデモになる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "service-plainer-co-jp-case-canary",
+      "service-plainer-co-jp-case-cinc",
+      "service-plainer-co-jp-case-hennge",
+      "service-plainer-co-jp-case-ivry",
+      "service-plainer-co-jp-case-smarthr",
+      "service-plainer-co-jp-case-wevox",
+      "milize-co-jp-case-06-tr-gogin",
+      "talk-smith-com-case-pickup-tgn",
+      "cl-unisize-makip-co-jp-case-pages-alpen-html",
+      "cl-unisize-makip-co-jp-case-pages-duffer-html",
+      "cl-unisize-makip-co-jp-case-pages-right-on-html",
+      "www-braze-co-jp-customers-sephora-sea-case-study",
+      "makertown-jp-case-ec-case-topstarjapan",
+      "rfid-tss21-co-jp-ex-casestudy-sier-rootcom-html"
+    ],
+    "query": "診断"
+  },
   "relatedSlugs": [
     "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
     "89210e33-77cc-417b-b47d-5fa9e1ea0909"

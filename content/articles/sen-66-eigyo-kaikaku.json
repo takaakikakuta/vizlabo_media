@@ -78,6 +78,28 @@
   ],
   "outroTitle": "売上を伸ばした会社は、訪問の件数を増やしていなかった",
   "outro": "10社に共通するのは、営業の件数を増やす話がどこにも出てこないことだ。変えたのは、誰に売るか（01・03）、誰が売るか（02）、何をどう見せるか（04）、商談の型（05・06・07）、答えを返す速さ（08・09）、営業を乗せる仕組み（10）のどれかで、どの会社も営業の一か所に手を入れている。もう一つ共通するのは、売れる人のやり方を本人の中から外に出していることだ。05はロールプレイングで、06と07はテンプレートで、10は顧客情報の一元管理で、特定の人にしかできなかった営業を誰でもできる形にした。売上がそのまま伸びた記録と、成約率やリードタイムが先に動いた記録が混ざっているので、数字の種類は各項目で確かめてほしい。\n\n次の一歩は、自社でいちばん売れる人が、売れない人と何を違えているかを一つ書き出すこと。会う相手が違うのか、見せ方が違うのか、商談の進め方が違うのか、答えを返す速さが違うのか。違いの場所が決まれば、10本のどれに近いかが決まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "hibito-co-jp-case",
+      "magicmoment-jp-case-studies-e3-83-a9-e3-82-af-e3-82-b9-e3-83",
+      "patme-co-jp-voice-reihoudou",
+      "readycrew-jp-casestudy-kujaku",
+      "salesrenovation-jp-casestudy-08",
+      "salesrenovation-jp-casestudy-03",
+      "upward-jp-case-akira",
+      "upward-jp-case-daihatsu",
+      "www-openpage-jp-case-case014-salesasset",
+      "www-openpage-jp-case-case020-jcs",
+      "www-opt-ne-jp-casestudy-10278",
+      "urizo-jp-faxdm-interview",
+      "www-coleta-jp-case-svn",
+      "www-islonline-jp-case-case-motex-html",
+      "www-spokes-online-jp-case-study-hitachi-document",
+      "www-cstnet-co-jp-archi-casestudy-casestudy20-html"
+    ],
+    "query": "営業 売上"
+  },
   "relatedSlugs": [
     "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
     "89210e33-77cc-417b-b47d-5fa9e1ea0909",

@@ -75,6 +75,29 @@
   ],
   "outroTitle": "選考のボトルネックは、応募者ではなく社内にあった",
   "outro": "10本を並べると、選考が遅くなる原因はどれも社内にある——多重化した連絡と転記（ワントゥワン東京）、外部委託（大創産業）、つながらない電話（カスタマーリレーションテレマーケティング）。速くした会社は共通して、応募者と担当者の「間に挟まっていたもの」を外した。面接そのものも聖域ではない。見る場所を経験からコンピテンシーに変えればミスマッチが減り（デイリースポーツ案内広告社）、他社の選考結果を見極めの材料にすれば合格率が上がり（ディップ）、意思の固まった層に絞れば辞退が消える（プレミアグループ）。そして選考は内定通知で終わらない。紙10〜20種類の入社手続きは、内定者が最初に体験するその会社の仕事ぶりだ（ヤマト運輸・パーソルホールディングス・ヤマハ発動機ビズパートナー）。次の一歩は、直近の応募10件について「応募から初回連絡まで」「連絡から面接まで」の時間を実測すること。日単位の数字が出た区間に、この10本の型が当てはまる。応募を集める打ち手は前編で、入社後の定着は続編で扱う。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "form-run-home-blog-media-cases-bsc-int",
+      "form-run-home-blog-media-cases-uluru",
+      "hr-prime-jp-case-335",
+      "hr-prime-jp-case-1169",
+      "hr-prime-jp-case-1180",
+      "sonar-ats-jp-case-osg",
+      "harutaka-jp-case-16254",
+      "achievement-hrs-co-jp-cases-014-kanagawatoyota",
+      "www-freee-co-jp-cases-kanemotogumi",
+      "smarthr-jp-case-ringerhut",
+      "zeku-co-jp-product-rpm-jisseki-shosai01-html",
+      "hr-prime-jp-case-905",
+      "hr-prime-jp-case-982",
+      "harutaka-jp-case-16382",
+      "mjbank-jp-case-iwaki",
+      "smarthr-jp-case-tokyu-corporation",
+      "www-itszai-jp-voices-interview-1335"
+    ],
+    "query": "採用 面接"
+  },
   "relatedSlugs": [
     "bd64ce85-a3ed-4766-aed5-cc4a24075035",
     "c9bf031f-e5ee-4612-8361-c3c9bda34638"

@@ -74,6 +74,22 @@
   ],
   "outroTitle": "調査を変えた会社より、渡し方を変えた会社が多い",
   "outro": "10本を並べて見えるのは、調査の中身を変えた会社より、結果の渡し方を変えた会社が多いことだ。02は事業所ごとに割って個別面談に、06は管理職が自分で見る画面に、05は部課長のワークショップに、03は経営陣の報告会と合宿に、結果を運んだ。04だけは調査の頻度そのものを変えたが、それも組織長と人事総務の振り返りを半期ごとに役員会へ上げる流れとセットになっている。\n\nもうひとつの共通項は、答えた人に何かが返っていることだ。02はすべての意見に経営層が動画で答え、01は1on1を全社に広げ、07は管理職が行動目標を職場で実践した。回答率がほぼ全員に達している04や05では、答えると何かが起きることを従業員が知っている。\n\n次の一歩は、前回の調査結果が誰の手元で止まったかを一つ書き出すことだ。人事の集計表か、経営会議の資料か、各部署の管理職か。止まった場所が分かれば、この10本の中に同じ場所から動かした会社がある。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "survey-lafool-jp-case-study-bandp",
+      "survey-lafool-jp-case-study-forval",
+      "survey-lafool-jp-case-study-kyodo-tv",
+      "survey-lafool-jp-case-study-n-plast",
+      "survey-lafool-jp-case-study-one-star",
+      "survey-lafool-jp-case-study-progress",
+      "www-businesscoach-co-jp-case-ajinomoto",
+      "www-hrbrain-jp-case-jamitsuilease-3",
+      "toma-co-jp-interview-recyclenetwork",
+      "corp-miidas-jp-case-e5-b9-bc-e7-a8-9a-e5-9c-92-3146"
+    ],
+    "query": "エンゲージメント"
+  },
   "relatedSlugs": [
     "30777a4a-2bc5-4ec7-bcfa-c99b60f1cc3e",
     "839f3e3b-7d07-4f4b-8381-d5066caef279",

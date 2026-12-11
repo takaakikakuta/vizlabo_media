@@ -79,6 +79,35 @@
   ],
   "outroTitle": "Excelの限界は、ファイルではなく運用に来る",
   "outro": "10本を並べると、Excelが限界を迎えた瞬間には共通点がある。人が増えた（ハイテックシステムズ）、制度が複雑になった（03）、匿名性や権限が必要になった（天白信用農協）、担当者しか触れなくなった（タカラベ・エルテス）——つまり壊れたのはファイルではなく、配って・回収して・突き合わせて・その人に聞く、という運用のほうだ。そして載せ替えの効果は工数削減にとどまらない。粗利が見える（タカラベ）、売上が伸びる（ジョン）、諦めていた制度が動く（天白信用農協）。次の一歩は、自社のExcelを「捨てたら困る順」に3つ挙げてみること。その上位にあるファイルこそ、作った人の頭の中と運用がセットで属人化している場所であり、この10本のどれかが出口の地図になる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "jugaad-co-jp-case-raft",
+      "staple-jp-ja-case-infcurion",
+      "staple-jp-ja-case-moneytree",
+      "ts-base-jp-case-10",
+      "vi-e-teras-co-jp-works-time-saving-hero-works-30",
+      "saireco-jp-case-kyushupet",
+      "www-myquick-jp-case-contract-155",
+      "www-r-ac-co-jp-case-10766",
+      "www-seagreen-co-jp-works-delight",
+      "dx-merrybiz-jp-case-decomtech",
+      "fmsolution-supportas-co-jp-case-10",
+      "saireco-jp-case-bellegroup",
+      "www-ciftr-jp-case-0001",
+      "www-freee-co-jp-cases-ikuta-mfg",
+      "www-freee-co-jp-cases-livla",
+      "www-freee-co-jp-cases-plast",
+      "www-freee-co-jp-cases-powerhouse",
+      "www-freee-co-jp-cases-rgl",
+      "www-freee-co-jp-cases-teamblue",
+      "www-lanscope-jp-case-20200409-6769",
+      "www-ntt-tx-co-jp-case-nexway",
+      "ielove-cloud-jp-case-detail126",
+      "www-techs-s-com-case-show-135"
+    ],
+    "query": "Excel 属人化"
+  },
   "relatedSlugs": [
     "9649f101-0a89-47e7-a98b-15d001011190",
     "499bc233-3d57-42b8-b403-fa6719d0b605"

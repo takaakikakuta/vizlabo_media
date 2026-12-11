@@ -48,6 +48,23 @@
   ],
   "outroTitle": "気づく時点を、止まる瞬間から遠ざけた",
   "outro": "5本に共通するのは、止まったあとの対応を速くする話ではないことだ。どの現場も、止まる前のどこかに気づく時点を置き直している。01は炉が壊れる前の位置ずれ、03は故障が1台ではなく構成から来ていること、04は現場の人がすでに見ていた小さな異常、05は熟練者の耳が聞いていた壊れる前の振動。気づく主体も、カメラ、診断ツール、現場の報告、センサーと分かれていて、ベテランの勘に頼っていた現場ほど、勘をデータや仕組みに移す形になっている。センサーを付ければ分かるというより、何をもって異常とするかを先に決めた現場が、気づく時点を前に動かせている。\n\n次の一歩は、自社でいちばん痛い停止を一つ選び、それが起きる前に出ていたはずの兆しを書き出すこと。音か、温度か、位置のずれか、点検表の空欄か。兆しが書ければ、それを拾う手段は選べる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-hitachi-ies-co-jp-products-cmp-case-202107-01-html",
+      "www-tinkermode-jp-casestudy-toda",
+      "biz-teachme-jp-casestudy-aitech-check",
+      "www-mki-co-jp-solution-case-sumitomoelectricsinteredalloy-as",
+      "www-mki-co-jp-solution-case-starzen-assetwatch-html",
+      "www-jams-co-jp-case-production-line-motor-monitoring",
+      "www-ntt-tx-co-jp-case-ntp-k",
+      "www-fa-omron-co-jp-solution-case-col-023",
+      "cloudpack-jp-casestudy-25-16-bellows-html",
+      "www-ogis-ri-co-jp-casestudy-j05506-html",
+      "ohkubo-s-co-jp-business-eco-case-1216"
+    ],
+    "query": "予兆"
+  },
   "relatedSlugs": [
     "af46a79e-1d6d-49c7-b4a5-e644cdb67b58",
     "b04aab30-7217-4ec6-a7de-e61c92beff82",

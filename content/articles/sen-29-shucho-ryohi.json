@@ -45,6 +45,36 @@
   ],
   "outroTitle": "出張を減らした会社は、一社もない",
   "outro": "5社とも、出張や経費の数を減らしたのではなく、それにまつわる往復の数を減らしている。01は手配のやり取りを案件ごとのスレッドに、02は紙の領収書を撮影した画像に、03は手当や休暇の制度説明を入力画面そのものに、04は交通費の入力を交通系ICカードの履歴に、05は旅費規定と手当の計算をシステムのチェックに置いた。もうひとつ見えるのは、申請する人の手元に答えや記録を置いた点だ。経理や人事が後から直すのではなく、入力するその場で間違いを減らしている。ただし、承認者の裁量や例外の判断で止まっている往復は、案内を足しても自動チェックを書いても減らない。\n\n次の一歩は、自社の出張と経費で一番往復が多いのが、手配か、領収書の受け渡しか、精算の差し戻しか、制度の問い合わせかを分けること。相手が社外か社内か、月に何件あるかまで書き出せば、置き場所を変えれば済むのか、紙をなくせば済むのか、判定を機械に渡す必要があるのかが見えてくる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "biz-moneyforward-com-case-13844",
+      "go-goinc-jp-business-case-maruho",
+      "go-goinc-jp-business-case-digitalgrid",
+      "go-goinc-jp-business-case-logos-holdings",
+      "staple-jp-ja-case-infcurion",
+      "kb2-sbi-bs-co-jp-case-alc-security",
+      "kb2-sbi-bs-co-jp-case-anywork",
+      "kb2-sbi-bs-co-jp-case-hatacon",
+      "kb2-sbi-bs-co-jp-case-jhn",
+      "www-concur-co-jp-resource-center-casestudy-gakken-products-s",
+      "www-concur-co-jp-resource-center-casestudy-tokyo-tatemono",
+      "www-freee-co-jp-cases-dot-jp",
+      "www-freee-co-jp-cases-east-e",
+      "www-freee-co-jp-cases-nacsj",
+      "www-freee-co-jp-cases-studyplus",
+      "www-freee-co-jp-cases-takagi",
+      "www-intra-mart-jp-case-study-005781-html",
+      "kb2-sbi-bs-co-jp-case-audio-technica",
+      "kb2-sbi-bs-co-jp-case-indo-sakura",
+      "next-sfa-jp-next-iccard-casestudy-604",
+      "www-spe-soft-co-jp-seisan-casestudy-01",
+      "staple-jp-ja-case-msc",
+      "staple-jp-ja-case-ownersagent",
+      "biz-moneyforward-com-case-14512"
+    ],
+    "query": "経費精算"
+  },
   "relatedSlugs": [
     "ed5061d7-23b3-4d2e-a8e5-558fdc207eb7",
     "499bc233-3d57-42b8-b403-fa6719d0b605"

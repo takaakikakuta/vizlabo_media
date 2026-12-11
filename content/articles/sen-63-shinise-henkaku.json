@@ -78,6 +78,24 @@
   ],
   "outroTitle": "看板は変えず、暗黙だったものを数字にした",
   "outro": "10社は、看板も、主力の商品も変えていない。変えたのは、客への届け方（01から04）、作る手順（05から07）、会社の中の仕事（08から10）だった。共通するのは、変える前に、人の頭の中にあったものを数字や言葉にしていることだ。04は一緒に買われる商品、05は来客数、06はレシピ、08は所長に必要な経験、09は船便が遅れる割合。長く続いた会社の強みは人の経験の中にあり、そのままでは次の代に渡せない。数字にすると、守るものと、たまたま続いていただけの手段を分けられる。この10本の範囲では、変えたのはどれも手段のほうである。\n\n次の一歩は、自社で一番長く続いているやり方を一つ選び、それが守るべき中身なのか、たまたま続いている手段なのかを分けること。手段だとわかれば、近い事例のやり方をそのまま借りられる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "kintone-sol-cybozu-co-jp-cases-nakae-hp-html",
+      "sales-joqr-co-jp-case-kikuya",
+      "r25-jp-companies-ebilab-interview-907200701359194112",
+      "re-v-co-jp-voice-shimazaki-shuzo",
+      "www-freee-co-jp-cases-kobori-kakoujo",
+      "www-freee-co-jp-cases-sakaneya",
+      "cashmo-jp-case-teji",
+      "minshoku-jp-case-kisuke",
+      "techsword-co-jp-case-study-eitarosouhonpo",
+      "www-freee-co-jp-cases-gunmo-pharmacy",
+      "www-freee-co-jp-cases-tosa-hp",
+      "www-tryeting-jp-umwelt-case-study"
+    ],
+    "query": "老舗"
+  },
   "relatedSlugs": [
     "c5538ca4-04a7-4e23-a659-b7ef8bd62926",
     "89210e33-77cc-417b-b47d-5fa9e1ea0909"

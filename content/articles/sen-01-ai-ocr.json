@@ -75,6 +75,37 @@
   ],
   "outroTitle": "減ったのは、入力の時間だけではなかった",
   "outro": "10本を並べて見えるのは、減った時間の中身の多様さだ。入力（日清食品HD・村上市）だけでなく、照合（ゴンチャ）、チェック（早稲田大学）、採点（建設産業振興センター）、そして紙を集めて運ぶ工程そのもの（ジャストヒューマンネットワーク）。共通していたのは、どの事例も「読ませて終わり」ではなく、読み取った後のデータの行き先——経費システム、承認フロー、チェックルール——まで一緒に設計していることだ。また、インテックとガリバーの精度の数字（50〜60%→95%）が示すとおり、かつて「試してダメだった」領域が読める領域に変わりつつある。次の一歩は製品比較ではなく、自社で「人が読んでいる紙」を枚数の多い順に数えること。その紙の行き先まで含めて考えたとき、この10本のどれかが、自社の未来図に一番近いはずだ。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "biz-moneyforward-com-case-14380",
+      "cloud-ace-jp-case-detail95",
+      "ielove-cloud-jp-case-detail135",
+      "www-fastaccounting-jp-case-20221007-10359",
+      "www-fastaccounting-jp-case-20230116-10010",
+      "www-fastaccounting-jp-case-20240125-12376",
+      "www-smartocr-jp-cases-case003-html",
+      "www-smartocr-jp-cases-case004-html",
+      "www-smartocr-jp-cases-case005-html",
+      "www-smartocr-jp-cases-case017-html",
+      "www-smartocr-jp-cases-case019-html",
+      "www-smartread-jp-case-hankyu-travel",
+      "kb2-sbi-bs-co-jp-case-alc-security",
+      "kb2-sbi-bs-co-jp-case-hatacon",
+      "www-firstcontact-co-jp-casestudy-case02-html",
+      "www-freee-co-jp-cases-dricos",
+      "www-mjs-co-jp-products-case-azure",
+      "www-mjs-co-jp-products-case-kasashima",
+      "www-mjs-co-jp-products-case-sunfoot",
+      "www-quest-co-jp-case-rpa-02-html",
+      "www-wanbishi-co-jp-datasolution-case-nittsu-it-html",
+      "mediadrive-jp-case-sol-case08",
+      "www-intra-mart-jp-case-study-006325-html",
+      "p4next-co-jp-cases-tokin",
+      "rpa-technologies-com-case-case068"
+    ],
+    "query": "AI-OCR"
+  },
   "relatedSlugs": [
     "c5a2b35b-c9d2-48ba-bfc2-650fb1626660",
     "f81e3555-45b6-449c-a532-7e0d67421601"

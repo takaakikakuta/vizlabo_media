@@ -74,6 +74,33 @@
   ],
   "outroTitle": "受注は、リードの数ではなく後工程で決まる",
   "outro": "10本を並べると、「広告費が受注にならない」の内訳が見えてくる。まず、広告費そのものの使い方。買う流入を育つ流入に置き換え（I-House）、着地ページの試行回数を増やす（識学）。次に、獲ったリードの整備。名寄せと紐付けを自動化しないと、リードは動ける形にならない（レバレジーズ・コンカー・AGC）。そして育成。獲得と育成を同じ仕組みに載せ（パナソニック）、ホットな訪問者を抽出し（マルホ発條工業）、ウェビナーの翌週を設計する（5日間のタスク）。最後に、営業への接続。誰がいつ電話するかを決める（第一印刷所・新菱）。次の一歩は、先月獲得したリードが今どこにあるかを追跡してみることだ。「整理待ちの名刺の山」「誰かのExcel」「配信されないリスト」——答えに詰まったなら、それは広告費の問題ではない。この10本の型は、すべて広告費を増やさずに受注を増やしている。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "saleslab-jp-case-01",
+      "saleslab-jp-case-02",
+      "saleslab-jp-case-03",
+      "saleslab-jp-case-04",
+      "salesrenovation-jp-casestudy-08",
+      "tsumugu-works-co-jp-case-study-3691",
+      "magicmoment-jp-case-studies-e3-82-a2-e3-83-ab-e3-83-86-e3-82",
+      "sales-marker-jp-case-study-mitsubishi-estate-hometact",
+      "satori-marketing-case-neosystem-202204",
+      "satori-marketing-case-taiyoparts",
+      "www-saaske-com-443-case-p0236-htm",
+      "service-plainer-co-jp-case-canary",
+      "growthseed-jp-case-casestudy-beyocon-onlinestorage",
+      "leadre-co-jp-interview-1848",
+      "www-openpage-jp-case-case021-canon-is",
+      "xaiondata-co-jp-sales-case-umu",
+      "xaiondata-co-jp-sales-case-logic-brain",
+      "usonar-co-jp-case-20260824-1838-html",
+      "www-wit-inc-jp-case-dcs-html",
+      "www-wit-inc-jp-case-tkc-html",
+      "ok-design-co-jp-voice-category-web"
+    ],
+    "query": "リード 商談"
+  },
   "relatedSlugs": [
     "b2097cda-0cd2-48a9-802f-c35fa51abd51",
     "0b70a33d-35b5-4997-b1e9-8cbf23424865"

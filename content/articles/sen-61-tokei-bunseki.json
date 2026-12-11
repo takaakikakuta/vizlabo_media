@@ -74,6 +74,24 @@
   ],
   "outroTitle": "手法より先に、答えたい問いが決まっていた",
   "outro": "10社が統計をあてた問いは、三つに分かれる。なぜそうなったのかを探したのが01から04、次に何が起きるかを読んだのが05と06、差や兆候が本物かを確かめたのが07から10だ。共通するのは、手法より先に、答えたい問いが決まっていたことである。活躍する社員は何が違うのか、作業はなぜばらつくのか、改修でいくら減ったのか、この施策は効いたのか。問いが決まれば、要るデータと手法は絞られる。もう一つ共通するのは、分析の結果が次の判断に使われていることだ。01は活躍する社員の特徴を採用の基準に移し、03は施策の順番を入れ替え、06は買い足す前に回し、09は広げるかどうかの根拠にした。この10本の範囲では、統計は報告書のためではなく、決めるために使われている。\n\n次の一歩は、自社で勘のまま答えている問いを一つ書き出し、それが原因の問いか、予測の問いか、効果の問いかを分けること。分けられれば、近い事例と、要るデータが見える。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-nint-jp-cases-hmit",
+      "www-tryeting-jp-case-1971",
+      "r25-jp-companies-ebilab-interview-963326389837103106",
+      "www-ecfs-jp-eckaizenlab-website-improvement-column-abtest-ca",
+      "www-ptengine-jp-casestudies-smart-camp",
+      "ui-userlocal-jp-document-casestudy-mti",
+      "www-ptengine-jp-casestudies-epson",
+      "milize-co-jp-case-05-trn-g",
+      "www-tryeting-jp-case-2706",
+      "www-tryeting-jp-case-7675",
+      "www-tryeting-jp-umwelt-case-study",
+      "www-datawise-co-jp-case-tullys-coffee"
+    ],
+    "query": "データ分析"
+  },
   "relatedSlugs": [
     "95c3cd55-86ab-4a35-9f7a-78dd56e8fcc6",
     "38c6da45-a55e-47a0-b499-7e16b6ce23a4",

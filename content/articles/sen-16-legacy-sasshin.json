@@ -75,6 +75,36 @@
   ],
   "outroTitle": "「動いている」と「維持できる」は、違う",
   "outro": "10本を並べると、レガシーの本当のリスクは「止まること」ではなく「直せないこと」だと分かる。アドオン5,000本（カルビー）、メンテ人員の減少（村田機械）、作った本人の離脱（アップシードビーンズ）、ブラックボックス化した会計（アウローラ）——どれも、システムは動いたまま、変更できる人だけが消えていった。抜け出す道は3つある。業務ごと標準に合わせて全面刷新する道（カルビー・ゆこゆこ・静岡銀行）、コードや機能を新しい環境へ移す道（北陸電機商会・デンソー・チェスコム）、そして人と体制ごと作り直す道（アウローラ・アップシードビーンズ）。共通の教訓は、レガシーを生んだ犯人がカスタマイズだということだ。次にブラックボックスを作らないために、標準機能に業務を合わせる（静岡銀行・ネクスウェイ）。次の一歩は、社内のシステムを「直せる人の人数」で棚卸しすること。1人以下のシステムがレガシー予備軍であり、その1人が辞める前なら、この10本のどの道も選べる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-anasyste",
+      "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-city",
+      "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-jfc",
+      "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-nipponpa",
+      "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-nrg",
+      "www-amc-rocketsoftware-co-jp-mfproducts-cobol-cases-yokohama",
+      "fastseries-jp-casestudy-000806-html",
+      "fastseries-jp-casestudy-001077-html",
+      "www-dal-co-jp-casestudies-42nestle",
+      "www-freee-co-jp-cases-commerce21",
+      "www-inet-co-jp-product-case-oitasekiyu-html",
+      "www-intra-mart-jp-case-study-004571-html",
+      "www-intra-mart-jp-case-study-006428-01-html",
+      "www-intra-mart-jp-case-study-004424-html",
+      "www-kobelcosys-co-jp-casestudies-detail-20220101",
+      "www-mjs-co-jp-products-case-daiichikeiei",
+      "www-mjs-co-jp-products-case-zojirushi",
+      "www-nhs-co-jp-package-paples-cases-morinagamilk-case-html",
+      "www-nhs-co-jp-package-paples-cases-housetec-case-html",
+      "www-ntt-tx-co-jp-case-ana-1201",
+      "www-ogis-ri-co-jp-casestudy-e-01-01-html",
+      "www-serverworks-co-jp-case-jairs-html",
+      "www-serverworks-co-jp-case-senshukai-1-html",
+      "www-softes-co-jp-customer-stories13"
+    ],
+    "query": "基幹システム 刷新"
+  },
   "relatedSlugs": [
     "c5538ca4-04a7-4e23-a659-b7ef8bd62926",
     "c9bf031f-e5ee-4612-8361-c3c9bda34638"

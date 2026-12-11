@@ -79,6 +79,31 @@
   ],
   "outroTitle": "売れた数だけ増える仕事を、仕組みに渡す",
   "outro": "10本を並べると、ECの裏側の仕事に共通する性質が見える。売れた数に比例して増えることだ。受注の確認（02・ジェイアール東日本企画）、発送と再配達（久米仙酒造・Rise UP）、返品（ジョイックスコーポレーション）、問い合わせ（Mizkan）。人手のまま成長すれば、その分がそのまま残業と機会損失になる。仕組みに渡せば、売れても仕事は増えない——1日1時間で月商200万円を回す個人ショップは、その極端な証明だ。もうひとつの発見は「売る前」にも裏側があること。サイズへの不安（アルペン）、認証でのかご落ち（ゴルフ・ドゥ）、押されないボタン（ブックオフオンライン）は、来ていたはずの売上が静かに漏れていた場所だった。次の一歩は、自店の業務を「注文が2倍になったら破綻する順」に並べること。比例で増える仕事から先に、この10本の型で仕組みに渡す。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "cross-mall-jp-case-ysfree-html",
+      "logikura-jp-case-in",
+      "logikura-jp-case-office48",
+      "logikura-jp-case-ogishi",
+      "logikura-jp-case-earth-reborn",
+      "logikura-jp-case-abeko",
+      "www-nskint-co-jp-interview-ec-aoki",
+      "www-cammacs-jp-case-5",
+      "www-power-pos-jp-case-dreamgate",
+      "www-itaku-unso-co-jp-voice-index5-php",
+      "www-sagawa-exp-co-jp-business-casestudy-08-html",
+      "www-post-japanpost-jp-bizpost-case-case24-html",
+      "www-post-japanpost-jp-bizpost-case-case22-html",
+      "cl-unisize-makip-co-jp-case-pages-clasic-html",
+      "www-dgft-jp-cashpost-case-selectsquare-html",
+      "form-run-home-blog-media-cases-interior",
+      "biztel-jp-case-cs-19387",
+      "www-zendesk-co-jp-customer-zendesk-andsthd",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-how-st"
+    ],
+    "query": "EC 受注"
+  },
   "relatedSlugs": [
     "93bc5906-d6fa-48cc-b4c8-037c7a4313cb",
     "b2097cda-0cd2-48a9-802f-c35fa51abd51"

@@ -44,6 +44,24 @@
   ],
   "outroTitle": "朝にしかできない仕事は、思っているより少ない",
   "outro": "5本に共通しているのは、早番や前夜の仕事そのものを減らしたというより、その時刻にしかできないと思われていた条件を外したことだ。01から03の厨房では、盛り付けて温める仕事は残っていて、前日の午後や、小さくした厨房で続いている。消えたのは、朝の早い時刻にそこに人がいなければならないという条件だけだ。04は人事異動の前夜に人が残っていた作業を、予約した夜間の自動処理に渡した。05は夜通しかかっていた棚卸を、読み取りの道具を替えて開店前に収めた。どの会社も、人を増やすことでも求人の条件を変えることでもなく、朝や前夜の時間割のほうを書き換えている。\n\n早番が採れないとき、見るべきは求人票ではなく、朝の時間割のほうだ。始業や開店の前に書いてある仕事を一つずつ、前日の午後にできないか、夜間に機械に渡せないか、道具を替えれば短くならないかと問う。本当にその時刻にしかできない仕事がいくつ残るかが、早番の正体になる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-fujimak-co-jp-works-case-jcho-yugawara-hospital-html",
+      "www-narikoma-group-co-jp-case-c10218-html",
+      "www-narikoma-group-co-jp-case-c10232-html",
+      "www-narikoma-group-co-jp-case-c10235-html",
+      "www-narikoma-group-co-jp-case-c10443-html",
+      "www-narikoma-group-co-jp-case-c10650-html",
+      "www-narikoma-group-co-jp-case-c11133-html",
+      "www-tele-nishi-co-jp-biz-ittenko-case-20",
+      "www-tele-nishi-co-jp-biz-ittenko-case-16",
+      "www-tele-nishi-co-jp-biz-ittenko-case-09",
+      "www-tokai-denshi-co-jp-customers-detail-23",
+      "www-tokai-denshi-co-jp-customers-detail-19"
+    ],
+    "query": "早朝"
+  },
   "relatedSlugs": [
     "1c991228-7d1e-4726-86ad-02533320a64e",
     "5778bb95-ebec-4be1-8274-d9e8ddcc6fa6",

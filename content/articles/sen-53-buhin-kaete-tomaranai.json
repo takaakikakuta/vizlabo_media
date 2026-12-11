@@ -44,6 +44,27 @@
   ],
   "outroTitle": "傷める原因に合わせて、選び直した",
   "outro": "5本に共通するのは、部品を傷める原因に合わせて、部品や方式を選び直したことだ。01は水が入るオイルシールの形と材質を、02はスパッタが付きにくい表面のセンサを、03は軸受に流れる電流をアースへ逃がすリングを、04は摩耗の少ない塗布の方式を、05は酸に強い材料のシールを選んだ。どれも、何が部品を傷めているかを課題の段階で突き止めている。01と03は、傷む部品そのものではなく、それを守る側に手を入れた。\n\n次の一歩は、自社でいちばん多く替えている部品を一つ挙げ、何が原因で傷んでいるかを書くこと。水か、火花か、電気か、摩耗か、酸か。原因が書ければ、同じ部品を注文する前に、提供元に別の選択肢を聞ける。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "koyo-jtekt-co-jp-case-study-vol006",
+      "koyo-jtekt-co-jp-case-study-vol014",
+      "koyo-jtekt-co-jp-case-study-vol017",
+      "koyo-jtekt-co-jp-case-study-vol020",
+      "koyo-jtekt-co-jp-case-study-vol022",
+      "koyo-jtekt-co-jp-case-study-vol025",
+      "www-fa-omron-co-jp-prosuct-applications-case-ap10081-html",
+      "www-fa-omron-co-jp-prosuct-applications-case-ap10072-html",
+      "www-kwn-co-jp-casestudy-detail-46",
+      "www-kwn-co-jp-casestudy-detail-43",
+      "www-sunnyltd-co-jp-case-3666",
+      "www-sunnyltd-co-jp-case-3801",
+      "www-sunnyltd-co-jp-case-5627",
+      "www-asahi-yukizai-co-jp-product-ppm-voice1",
+      "www-ushio-co-jp-jp-technology-casestudy-500095-html"
+    ],
+    "query": "寿命"
+  },
   "relatedSlugs": [
     "38c6da45-a55e-47a0-b499-7e16b6ce23a4",
     "b04aab30-7217-4ec6-a7de-e61c92beff82",
