@@ -92,6 +92,10 @@
     "logo": "https://acuity-inc.co.jp/favicon.ico",
     "name": "アキュイティー株式会社"
   },
+  "ad-nagata.com": {
+    "logo": "https://ad-nagata.com/hubfs/raw_assets/public/nagata-corporate/images/homeicon.png",
+    "name": "長田広告株式会社"
+  },
   "add-more.co.jp": {
     "logo": "https://www.add-more.co.jp/wp-content/themes/add-more/images/apple-touch-icon.png",
     "name": "株式会社add more"
@@ -392,6 +396,10 @@
   },
   "autodesk.jp": {
     "logo": "https://autodesk.jp/favicon.ico"
+  },
+  "automationanywhere.com": {
+    "logo": "https://www.automationanywhere.com/themes/custom/aai_cohesion/favicon.ico",
+    "name": "Automation Anywhere, Inc."
   },
   "averydennison.jp": {
     "logo": "https://averydennison.jp/wp-content/uploads/2025/03/cropped-AD_V1_Logo_Red_RGB-180x180.png",
@@ -806,6 +814,9 @@
   "cloud-ace.jp": {
     "logo": "https://cloud-ace.jp/wp-content/themes/cloudace_official/apple-touch-icon.png",
     "name": "クラウドエース株式会社"
+  },
+  "cloud-line.com": {
+    "logo": "https://cloud-line.com/favicon.ico?f=1796909379"
   },
   "cloudassist.jp": {
     "logo": "https://cloudassist.jp/wp-content/uploads/2025/04/cropped-cloud_logo-1-180x180.png",
@@ -1832,9 +1843,17 @@
     "logo": "https://cdn.graat.co.jp/assets/icons/apple-touch-icon.png",
     "name": "グロース・アーキテクチャ＆チームス株式会社"
   },
+  "gratica.jp": {
+    "logo": "https://cdn.getshifter.co/2ad285f259d083a9066efbc2a1f08147250659b9/uploads/2026/04/cropped-cropped-favicon-180x180.png",
+    "name": "株式会社オーケーウェブ"
+  },
   "greenwich.co.jp": {
     "logo": "https://www.greenwich.co.jp/wp-content/themes/greenwich2021/images/layout/header/favicon.ico",
     "name": "グリニッジ株式会社"
+  },
+  "greenworksjp.com": {
+    "logo": "https://greenworksjp.com/img/favicon/favicon-192.ico",
+    "name": "株式会社グリーンワークス"
   },
   "growth-tokyo.jp": {
     "logo": "https://cdn.prd.api.growth-tokyo.jp/wp-content/uploads/TouchIcon.png"
@@ -2322,6 +2341,9 @@
   "itto-create.co.jp": {
     "logo": "https://www.itto-create.co.jp/apple-touch-icon.png",
     "name": "株式会社イット"
+  },
+  "itutor.jp": {
+    "logo": "https://itutor.jp/cms/wp-content/themes/itutor/img/common/apple-touch-icon.png"
   },
   "iwatsu.co.jp": {
     "logo": "https://www.iwatsu.co.jp/wp-content/themes/iwatsu/favicon.ico",
@@ -2866,6 +2888,10 @@
   "linkage-inc.co.jp": {
     "logo": "https://linkage-inc.co.jp/wp-content/themes/linkage/assets/images/common/touchicon.png",
     "name": "株式会社リンケージ"
+  },
+  "linkcom.com": {
+    "logo": "https://www.linkcom.com/favicon.ico",
+    "name": "株式会社リンコム"
   },
   "linkprocessing.co.jp": {
     "logo": "https://linkprocessing.co.jp/favicon.ico",
@@ -3484,6 +3510,10 @@
     "logo": "https://www.newcom07.jp/common/images/apple-touch-icon.png",
     "name": "株式会社ニューコム"
   },
+  "newrelic.com": {
+    "logo": "https://newrelic.com/themes/custom/erno/assets/images/metadata/apple-touch-icon.png",
+    "name": "New Relic, Inc."
+  },
   "next-iccard.jp": {
     "logo": "https://next-sfa.jp/next-iccard/favicon.ico",
     "name": "株式会社ジオコード"
@@ -3495,6 +3525,10 @@
   "nexway.co.jp": {
     "logo": "https://www.nexway.co.jp/wp-content/themes/nexway-html/dist/assets/images/web-clipicon.png",
     "name": "株式会社ネクスウェイ"
+  },
+  "nhn-techorus.com": {
+    "logo": "https://storage.googleapis.com/production-os-assets/assets/5a532e4d-7a5b-4974-90f8-a5a17613bbc7",
+    "name": "NHN テコラス株式会社"
   },
   "nhs.co.jp": {
     "logo": "https://www.nhs.co.jp/hubfs/common/favicon/apple-touch-icon.png",
@@ -4011,6 +4045,10 @@
     "logo": "https://prodotto.co.jp/wp-content/uploads/2024/07/cropped-fav-180x180.png",
     "name": "Prodotto合同会社"
   },
+  "progress.com": {
+    "logo": "https://www.progress.com/favicon.ico?v=2",
+    "name": "Progress Software Corporation"
+  },
   "prometex.jp": {
     "logo": "https://prometex.jp/wp-content/uploads/2025/11/cropped-logo-180x180.png",
     "name": "株式会社プロメテクス"
@@ -4021,6 +4059,10 @@
   "prum.jp": {
     "logo": "https://prum.jp/favicon.ico",
     "name": "株式会社PRUM"
+  },
+  "psc-smartwork.com": {
+    "logo": "https://psc-smartwork.com/assets/img/favicon.ico",
+    "name": "株式会社ピーエスシー"
   },
   "psp.co.jp": {
     "logo": "https://psp.co.jp/img/apple-touch-icon.png",
@@ -4382,6 +4424,10 @@
   "satotekko-cfs.jp": {
     "logo": "https://www.satotekko-cfs.jp/wp-content/uploads/favicon.png",
     "name": "佐藤鉄工株式会社"
+  },
+  "saviynt.com": {
+    "logo": "https://saviynt.com/hubfs/apple-touch-icon.png",
+    "name": "Saviynt"
   },
   "say-tech.co.jp": {
     "logo": "https://www.say-tech.co.jp/hubfs/%E5%9B%B31.jpg",
@@ -4887,6 +4933,9 @@
     "logo": "https://www.suffix.co.jp/common/images/apple-touch-icon.png",
     "name": "株式会社サフィックス"
   },
+  "sugano-k.com": {
+    "name": "株式会社菅野企画設計"
+  },
   "sugarllc.co.jp": {
     "logo": "https://sugarllc.co.jp/wp-content/uploads/2023/12/cropped-SUGAR-LLC　ロゴ文字入り-180x180.png",
     "name": "合同会社SUGAR"
@@ -5368,6 +5417,9 @@
     "logo": "https://tsumugu-works.co.jp/wp-content/uploads/2022/06/cropped-tsumugu-works_logo-180x180.png",
     "name": "ツムグワークス株式会社"
   },
+  "tsutaeru.cloud": {
+    "name": "アルファサード株式会社"
+  },
   "tsuzuki.jp": {
     "logo": "https://tsuzuki.jp/common/img/apple-touch-icon.png",
     "name": "都築電気株式会社"
@@ -5727,6 +5779,10 @@
   "yz-consulting.jp": {
     "logo": "https://yz-consulting.jp/wp-content/themes/yz/apple-touch-icon.png",
     "name": "株式会社ワイズコンサルティング"
+  },
+  "zaikokanri.com": {
+    "logo": "https://zaikokanri.com/favicon.ico?v=678b3ef3892639dac8d1b217391d27e2",
+    "name": "株式会社アトムエンジニアリング"
   },
   "zeku.co.jp": {
     "logo": "https://zeku.co.jp/wp/wp-content/themes/zeku_corp/assets/images/common/favicon.png",
