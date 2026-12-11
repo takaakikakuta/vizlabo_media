@@ -763,7 +763,8 @@
           "products": [
             "ANDPAD遠隔臨場"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -1109,7 +1110,8 @@
         "BIZTEL コールセンター",
         "BIZTEL コールセンター / BIZTEL モバイル",
         "BIZTEL shouin",
-        "BIZTEL コールセンター アウトソーシングオプション"
+        "BIZTEL コールセンター アウトソーシングオプション",
+        "BIZTEL コールセンター × Google Cloud Speech API"
       ],
       "articles": [
         {
@@ -1198,6 +1200,20 @@
           "products": [
             "BIZTEL コールセンター"
           ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社北の達人コーポレーション"
+          ],
+          "products": [
+            "BIZTEL コールセンター × Google Cloud Speech API"
+          ],
           "notified": false
         }
       ],
@@ -1261,8 +1277,8 @@
     {
       "domain": "bluememe.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "OutSystems"
@@ -1279,7 +1295,8 @@
           "products": [
             "OutSystems"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -1312,9 +1329,9 @@
     },
     {
       "domain": "break-smoke.jp",
-      "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "company": "株式会社コソド",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "BREAK"
@@ -1331,7 +1348,8 @@
           "products": [
             "BREAK"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -1605,6 +1623,32 @@
       "memo": "2026-12-04 事例ページ・用語#014: 提供元（森下氏）から、東京理科大学の導入事例は諸事情により現在は積極的な紹介を控えているとして掲載削除の依頼を受けた。東京理科大学の2事例（www-canon-its-co-jp-case-detail-education-11-html、同 education-15-html）を hidden にし、用語#014 の09は glexa.jp の事例（glexa-jp-case-07）に差し替えた。対応は東京理科大学の事例に限り、掲載禁止ベンダーには登録していない（提供元のほかの事例は今後も掲載できる）"
     },
     {
+      "domain": "carebook.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "CAREBOOK"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "社会医療法人ジャパンメディカルアライアンス 海老名総合病院"
+          ],
+          "products": [
+            "CAREBOOK"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "cashmo.jp",
       "company": "",
       "status": "no-objection",
@@ -1752,7 +1796,8 @@
           "products": [
             "CastingONE"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -1924,8 +1969,8 @@
     },
     {
       "domain": "cgworld.jp",
-      "company": "",
-      "status": "no-objection",
+      "company": "CGWORLD（ボーンデジタル）",
+      "status": "intro",
       "notifiedAt": "2026-12-08",
       "notifiedAtEstimated": false,
       "products": [
@@ -1947,7 +1992,8 @@
           "notifiedAt": "2026-12-08"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-10 CG・映像の専門メディアで提供元ではない可能性が高いため紹介元（intro_sources.json）に移した。#062 の掲載通知は 12/8 に送付済み",
+      "introReason": "CG・映像の専門メディアの事例記事（#062 FC町田ゼルビア）。製品の提供元ではない可能性が高いため、とりあえず紹介元として扱う"
     },
     {
       "domain": "ciftr.jp",
@@ -2182,7 +2228,8 @@
         "Gemini Enterprise Agent Platform",
         "Google Cloud Agent Development Kit / Vertex AI / Cloud Run",
         "Google Cloud",
-        "Amazon Bedrock、GenU"
+        "Amazon Bedrock、GenU",
+        "Google Cloud Agent Development Kit"
       ],
       "articles": [
         {
@@ -2267,6 +2314,19 @@
           ],
           "products": [
             "Amazon Bedrock、GenU"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "KDDIアイレット株式会社"
+          ],
+          "products": [
+            "Google Cloud Agent Development Kit"
           ],
           "notified": false
         }
@@ -2862,7 +2922,8 @@
           "products": [
             "ALTA"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3152,6 +3213,32 @@
       "memo": ""
     },
     {
+      "domain": "duplo-seiko.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "RECOTiO PM-1000"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-16",
+          "label": "記念日12/16",
+          "title": "紙の記念日（記念日ポスト 12/16）",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "テルモ株式会社"
+          ],
+          "products": [
+            "RECOTiO PM-1000"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "e-falcon.co.jp",
       "company": "",
       "status": "pending",
@@ -3401,7 +3488,8 @@
           "products": [
             "プロジェクションマッピングシステム・映像音響設備"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -4287,7 +4375,8 @@
           "products": [
             "ferret One"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -4507,7 +4596,8 @@
           "products": [
             "formrun"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
@@ -4534,7 +4624,8 @@
           "products": [
             "formrun"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4557,7 +4648,9 @@
         "freee人事労務、freee勤怠管理Plus",
         "freee人事労務アウトソース",
         "freee人事評価、freeeサーベイ、freee Eラーニング",
-        "freee会計、freee人事労務、freeeカード"
+        "freee会計、freee人事労務、freeeカード",
+        "freee請求書",
+        "freee人事労務、チャットで勤怠"
       ],
       "articles": [
         {
@@ -4682,6 +4775,19 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
+          "slug": "day-2026-12-16",
+          "label": "記念日12/16",
+          "title": "紙の記念日（記念日ポスト 12/16）",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "キンキダンボール株式会社"
+          ],
+          "products": [
+            "freee請求書"
+          ],
+          "notified": false
+        },
+        {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
           "label": "#063",
           "title": "老舗だって、時代とともに変わる。老舗企業の変革事例10選",
@@ -4691,6 +4797,20 @@
           ],
           "products": [
             "freee会計、freee人事労務、freeeカード"
+          ],
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社インク"
+          ],
+          "products": [
+            "freee人事労務、チャットで勤怠"
           ],
           "notified": false
         }
@@ -4814,10 +4934,11 @@
           "products": [
             "ジェットプレスト"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": "2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
+      "memo": "2026-12-11 #063: 問い合わせ窓口がファックスと電話のみ ／ 2026-12-04 #060: 問い合わせ窓口がファックスと電話のみ"
     },
     {
       "domain": "fukudaco.co.jp",
@@ -5201,7 +5322,8 @@
           "products": [
             "Instagramコンサルティングサービス"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -5214,7 +5336,8 @@
           "products": [
             "Webサイト改善サービス「デフォイキ」"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -5491,7 +5614,7 @@
     },
     {
       "domain": "hr-prime.jp",
-      "company": "",
+      "company": "株式会社パワーエッジ",
       "status": "no-objection",
       "notifiedAt": "2026-10-15",
       "notifiedAtEstimated": true,
@@ -5537,7 +5660,8 @@
           "products": [
             "HR PRIME"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -5629,8 +5753,8 @@
     {
       "domain": "hrmos.co",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "HRMOSシリーズ"
@@ -5647,7 +5771,8 @@
           "products": [
             "HRMOSシリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -6601,7 +6726,8 @@
         "ゆうパケットパフ",
         "ゆうパック",
         "ゆうパケット、拠点受取サービス、指定場所ダイレクト",
-        "UGX"
+        "UGX",
+        "ゆうパック、ゆうパケット、指定場所ダイレクト"
       ],
       "articles": [
         {
@@ -6657,6 +6783,19 @@
             "UGX"
           ],
           "notified": true
+        },
+        {
+          "slug": "day-2026-12-15",
+          "label": "記念日12/15",
+          "title": "年賀郵便特別扱い開始日（記念日ポスト 12/15）",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "タワーレコード株式会社"
+          ],
+          "products": [
+            "ゆうパック、ゆうパケット、指定場所ダイレクト"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -6897,7 +7036,8 @@
           "products": [
             "バーチャル・ラーニング・プラットフォーム"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -6905,8 +7045,8 @@
     {
       "domain": "jobsuite.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "ジョブスイート キャリア"
@@ -6923,7 +7063,8 @@
           "products": [
             "ジョブスイート キャリア"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -7063,6 +7204,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "jugaad.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Jugaad"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社拓工"
+          ],
+          "products": [
+            "Jugaad"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7301,6 +7468,32 @@
       "memo": "2026-12-08 #061: 問い合わせフォームの文字数制限（300字）に合わせた短い文面で送付",
       "removedAt": "2026-12-08",
       "removedReason": "#061 の掲載連絡に対し、第三者メディアでの導入事例の掲載はお客様との契約上の都合により許諾できないとして、#061 の同社および英進館に関する記載の至急削除と、今後の同社事例の掲載の見合わせを依頼された（2026-12-08）。リンクのみも含めて掲載せず、全6事例を hidden にした。#061 の 01 はテクノスジャパン（イー・ファルコン eF-1G）の事例に差し替え、11/2 の記念日ポストは主役を P&G India（コグネックス）に替えて Lumileds（コグネックス）を足し、福地製薬が主役のイラストは外した"
+    },
+    {
+      "domain": "kickflow.com",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "kickflow"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "JPロジスティクス株式会社"
+          ],
+          "products": [
+            "kickflow"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "kiscl.co.jp",
@@ -8034,7 +8227,8 @@
           "products": [
             "LiveOn Wearable"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -8320,7 +8514,8 @@
       "notifiedAt": "2026-11-09",
       "notifiedAtEstimated": false,
       "products": [
-        "ころやわマット"
+        "ころやわマット",
+        "ころやわ®フロア"
       ],
       "articles": [
         {
@@ -8336,6 +8531,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-09"
+        },
+        {
+          "slug": "day-2026-12-17",
+          "label": "記念日12/17",
+          "title": "介護保険法 公布の日（記念日ポスト 12/17）",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "もみの樹・練馬（大和ハウスグループ）"
+          ],
+          "products": [
+            "ころやわ®フロア"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -9373,6 +9581,19 @@
           "notified": false
         },
         {
+          "slug": "day-2026-12-15",
+          "label": "記念日12/15",
+          "title": "年賀郵便特別扱い開始日（記念日ポスト 12/15）",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "協和紙工株式会社"
+          ],
+          "products": [
+            "MujinRobotデパレタイザー"
+          ],
+          "notified": false
+        },
+        {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",
           "label": "#060",
           "title": "腰を痛める前に、仕事のほうを軽くした。力仕事を、誰でもできる仕事にした事例10選",
@@ -9985,6 +10206,32 @@
       "memo": ""
     },
     {
+      "domain": "nsksystem.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Artios CAD、Kongsberg XL44"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-16",
+          "label": "記念日12/16",
+          "title": "紙の記念日（記念日ポスト 12/16）",
+          "publishedAt": "2026-12-16",
+          "customers": [
+            "有限会社ツルミ梱包資材"
+          ],
+          "products": [
+            "Artios CAD、Kongsberg XL44"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "ntt-tx.co.jp",
       "company": "",
       "status": "no-objection",
@@ -10218,7 +10465,8 @@
           "products": [
             "VR"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -10603,8 +10851,8 @@
     {
       "domain": "openpage.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "openpage"
@@ -10634,7 +10882,8 @@
           "products": [
             "openpage"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -10950,7 +11199,8 @@
           "products": [
             "タレントパレット"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
@@ -10963,7 +11213,8 @@
           "products": [
             "タレントパレット"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -11200,8 +11451,8 @@
     {
       "domain": "plainer.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "PLAINER"
@@ -11218,7 +11469,8 @@
           "products": [
             "PLAINER"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -11511,7 +11763,8 @@
       "notifiedAt": "2026-11-06",
       "notifiedAtEstimated": true,
       "products": [
-        "Victory-ONE【検収照合】"
+        "Victory-ONE【検収照合】",
+        "V-ONEクラウド"
       ],
       "articles": [
         {
@@ -11526,6 +11779,19 @@
             "Victory-ONE【検収照合】"
           ],
           "notified": true
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社クラウドワークス"
+          ],
+          "products": [
+            "V-ONEクラウド"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -11533,8 +11799,8 @@
     {
       "domain": "r25.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "来客予測システム・POSレジ・IoTセンサー・BI分析ツール"
@@ -11551,7 +11817,8 @@
           "products": [
             "来客予測システム・POSレジ・IoTセンサー・BI分析ツール"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -12043,6 +12310,32 @@
       "memo": ""
     },
     {
+      "domain": "ryogeisya.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "LINE WORKS"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社フィール・アド"
+          ],
+          "products": [
+            "LINE WORKS"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "saeilo.co.jp",
       "company": "",
       "status": "no-objection",
@@ -12237,8 +12530,8 @@
     {
       "domain": "salesrobotics.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "SALES ROBOTICSのインサイドセールス組織構築支援サービス",
@@ -12256,7 +12549,8 @@
           "products": [
             "SALES ROBOTICSのインサイドセールス組織構築支援サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         },
         {
           "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
@@ -12498,7 +12792,8 @@
           "products": [
             "SATORI"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         },
         {
           "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
@@ -13218,7 +13513,8 @@
           "products": [
             "EGB-6020ATCe"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
@@ -13231,7 +13527,8 @@
           "products": [
             "LC-VALSTER-6225AJ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13376,7 +13673,8 @@
           "products": [
             "Shippio Cargo"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -13663,10 +13961,11 @@
             "sonar ATS",
             "sonar ATS by HRMOS"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 用語#020: 問い合わせフォームが URL を受け付けないため、URL を抜いた文面で送付"
     },
     {
       "domain": "sony.jp",
@@ -13838,7 +14137,8 @@
           "products": [
             "SPOKES"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -14951,6 +15251,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-17",
+          "label": "記念日12/17",
+          "title": "介護保険法 公布の日（記念日ポスト 12/17）",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "一般財団法人日本老人福祉財団　介護付有料老人ホーム佐倉<ゆうゆうの里>"
+          ],
+          "products": [
+            "見守りライフ"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -15234,8 +15547,8 @@
     {
       "domain": "truedata.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "Eagle Eye"
@@ -15252,7 +15565,8 @@
           "products": [
             "Eagle Eye"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -15912,6 +16226,32 @@
       "memo": ""
     },
     {
+      "domain": "wiseman.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "MeLL+"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-17",
+          "label": "記念日12/17",
+          "title": "介護保険法 公布の日（記念日ポスト 12/17）",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "医療法人社団 英世会 介護老人保健施設カトレア"
+          ],
+          "products": [
+            "MeLL+"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "wisora.jp",
       "company": "",
       "status": "no-objection",
@@ -15959,10 +16299,11 @@
           "products": [
             "BtoBウェブマーケティングコンサルティング"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 #064: 問い合わせフォームの送信ボタンを押しても反応がなく送れなかった"
     },
     {
       "domain": "works-hi.co.jp",
@@ -16075,6 +16416,33 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "wowtalk.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "WowTalk"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社庫や",
+            "マツハヤ・コーポレーション株式会社"
+          ],
+          "products": [
+            "WowTalk"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -16380,7 +16748,8 @@
           "products": [
             "溶接伝承マスター"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -16406,10 +16775,11 @@
           "products": [
             "YOTPO"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 #063: 未送付（理由未確認）"
     },
     {
       "domain": "yu-jin.co.jp",
@@ -16440,8 +16810,8 @@
     {
       "domain": "zeku.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "RPM"
@@ -16458,7 +16828,8 @@
           "products": [
             "RPM"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -16542,6 +16913,19 @@
             "クラウドトーマス"
           ],
           "notified": true
+        },
+        {
+          "slug": "day-2026-12-15",
+          "label": "記念日12/15",
+          "title": "年賀郵便特別扱い開始日（記念日ポスト 12/15）",
+          "publishedAt": "2026-12-15",
+          "customers": [
+            "株式会社オーレック"
+          ],
+          "products": [
+            "クラウドトーマス"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
