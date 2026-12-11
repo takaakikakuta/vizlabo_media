@@ -17,7 +17,9 @@
  *     比較を二度言う「〜中で、…ここだけ／ほかにない」
  *   - よくある質問（faq。任意）：その用語について読者が検索しそうな問いを3〜5問。回答は2〜4文で、記事の「〇〇とは」と向き不向きに書いた範囲で答え、
  *     裏付けの事例ページへのリンク [表示名](/cases/<id>) が最低1本あり（用語記事へのリンク [表示名](/terms/<slug>) も使える）、
- *     リンク先がこの記事の事例で、リンクのみ・非表示・掲載禁止の事例ではないこと。回答の数字が、リンク先の事例データにあること
+ *     リンク先がこの記事の事例で、リンクのみ・非表示・掲載禁止の事例ではないこと。回答の数字が、リンク先の事例データにあること。
+ *     data/term_case_sets/ に記事と同じ slug の事例一覧があれば、一覧の事例にもリンクでき、一覧から数え直した件数（会社単位）と時点の年月も
+ *     回答に書ける。一覧の事例が非表示・リンクのみ・掲載禁止になったら NG（件数を直す合図）
  * 拾えないもの：文の意味、比較（「ここだけ」「01が〜のに対し」）の正しさ、数字のない事実の裏付け。読んで確かめる。 */
 import fs from "node:fs";
 import path from "node:path";
@@ -70,6 +72,40 @@ for (const f of picked) {
     const loS = fs.readFileSync(path.join(root, "data/link_only_vendors.json"), "utf-8");
     const blS = JSON.stringify(JSON.parse(fs.readFileSync(path.join(root, "data/blocked_vendors.json"), "utf-8")).vendors);
     const itemIds = new Set(a.items.map((it) => it.caseId));
+    // 件数の元になる事例の一覧（data/term_case_sets/*.json の slug が記事と同じもの）。あれば、記事の事例以外にもリンクでき、件数を回答に書ける
+    const setDir = path.join(root, "data/term_case_sets");
+    const caseSet = fs.existsSync(setDir) ? fs.readdirSync(setDir).filter((x) => x.endsWith(".json"))
+      .map((x) => JSON.parse(fs.readFileSync(path.join(setDir, x), "utf-8"))).find((x) => x.slug === a.slug) : null;
+    const setIds = new Set(caseSet?.cases || []);
+    const setNums = new Set();
+    if (caseSet) {
+      const usable = (id, label) => {
+        const c = byId.get(id);
+        if (!c) { out.push(`[事例一覧] ${label}: ${id} が data/cases.json にない`); return false; }
+        const v = c.vendor.replace(/^www\./, "").split(".")[0];
+        if (c.hidden || c.linkOnly || loS.includes(v) || blS.includes(v)) { out.push(`[事例一覧] ${label}: ${id} は非表示・リンクのみ・掲載禁止のどれか（件数に使えない）`); return false; }
+        return true;
+      };
+      const company = (id) => { const n = byId.get(id)?.customer?.name; return n ? n.replace(/（.*|株式会社|\s/g, "") : id; };
+      const companies = (ids) => new Set(ids.filter((id) => byId.has(id)).map(company)).size;
+      caseSet.cases.forEach((id) => usable(id, "cases"));
+      const total = companies(caseSet.cases);
+      setNums.add(String(total));
+      const [y, m] = (caseSet.asOf || "").split("-");
+      if (y) setNums.add(y); if (m) setNums.add(String(+m));
+      for (const [label, cnt] of Object.entries(caseSet.counts || {})) {
+        let n;
+        if (cnt.rule === "hasNumbers") {
+          const ok = caseSet.cases.filter((id) => byId.get(id)?.hasNumbers);
+          n = companies(ok);
+        } else {
+          cnt.ids.forEach((id) => { if (!setIds.has(id)) out.push(`[事例一覧] ${label}: ${id} が cases にない`); usable(id, label); });
+          n = companies(cnt.ids);
+        }
+        if (n !== cnt.n) out.push(`[事例一覧] ${label}: 数え直すと ${n} 社（書いてあるのは ${cnt.n} 社）`);
+        setNums.add(String(n));
+      }
+    }
     if (a.faq.length < 3 || a.faq.length > 5) out.push(`[FAQ] ${a.faq.length}問（3〜5問）`);
     a.faq.forEach((f, i) => {
       const q = `[FAQ Q${i + 1}]`;
@@ -89,7 +125,7 @@ for (const f of picked) {
       for (const id of links) {
         const c = byId.get(id);
         if (!c) { out.push(`${q} リンク先 ${id} が data/cases.json にない`); continue; }
-        if (!itemIds.has(id)) out.push(`${q} リンク先 ${id} がこの記事の事例ではない`);
+        if (!itemIds.has(id) && !setIds.has(id)) out.push(`${q} リンク先 ${id} がこの記事の事例でも事例一覧の事例でもない`);
         const v = c.vendor.replace(/^www\./, "").split(".")[0];
         if (c.hidden) out.push(`${q} リンク先 ${id} は非表示`);
         if (c.linkOnly || loS.includes(v)) out.push(`${q} リンク先 ${id} はリンクのみ（要約不可）`);
@@ -99,7 +135,7 @@ for (const f of picked) {
       }
       const hay = norm(hayParts.join(" "));
       const nums = [...new Set((norm(plain).match(/\d[\d.]*/g) || []))];
-      const bad = nums.filter((n) => !ALLOW.has(n) && !hay.includes(n));
+      const bad = nums.filter((n) => !ALLOW.has(n) && !hay.includes(n) && !setNums.has(n));
       if (bad.length) out.push(`${q} リンク先の事例データにない数字 → ${bad.join(", ")}`);
     });
   }

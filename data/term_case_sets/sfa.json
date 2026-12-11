@@ -1,0 +1,120 @@
+{
+  "term": "SFA",
+  "slug": "2b1af7c8-19aa-4437-86d6-9d0e64bf3af7",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたSFAの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "upward-jp-case-akira",
+    "upward-jp-case-daihatsu",
+    "upward-jp-case-nipponliquor",
+    "upward-jp-case-saint-care",
+    "upward-jp-case-toso",
+    "usonar-co-jp-case-20260824-1838-html",
+    "www-creativehope-co-jp-case-hubspot-crm-email-marketing-exce",
+    "www-creativehope-co-jp-case-hubspot-optimization-ai",
+    "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e",
+    "www-creativehope-co-jp-case-hubspot-sales-crm-visualization",
+    "www-creativehope-co-jp-case-hubspot-sales-cs-integration",
+    "www-quanz-co-jp-case-implementation-662",
+    "upward-jp-case-industry-ads-info-telecommunications",
+    "upward-jp-case-industry-consumer-goods",
+    "www-hitachi-solutions-co-jp-cases-case14",
+    "www-intra-mart-jp-case-study-006448-01-html",
+    "www-intra-mart-jp-case-study-006450-01-html",
+    "www-intra-mart-jp-case-study-006476-01-html",
+    "si-mitani-corp-co-jp-solution-case-nttwest-bf-html",
+    "upward-jp-case-asahikizai",
+    "upward-jp-case-hanamaru",
+    "upward-jp-case-ryugin",
+    "upward-jp-case-sansei-landic",
+    "www-takumi-ose-co-jp-products-cases-e3-82-b9-e3-83-9e-e3-83-",
+    "magicmoment-jp-case-studies-mmp-nttdata-ccs",
+    "upward-jp-case",
+    "upward-jp-case-industry-medical-welfare-2",
+    "www-ccinnovation-co-jp-case-kintone-maruyasu",
+    "www-crosshead-co-jp-case-teamworking-d1c",
+    "www-intra-mart-jp-case-study-006424-html",
+    "www-intra-mart-jp-case-study-006443-html",
+    "www-intra-mart-jp-case-study-006445-html",
+    "www-intra-mart-jp-case-study-006453-01-html",
+    "www-jbs-co-jp-case-dynamicscrmonline-nissay",
+    "www-salesforce-assistant-com-jirei-c3-81-html",
+    "www-salesforce-assistant-com-jirei-c3-82-html",
+    "atsumel-jp-case-sumarch",
+    "www-openpage-jp-case-case020-jcs"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 18
+    },
+    "手間や時間が減った会社（半数超）": {
+      "ids": [
+        "upward-jp-case-saint-care",
+        "upward-jp-case-toso",
+        "www-creativehope-co-jp-case-hubspot-crm-email-marketing-exce",
+        "www-creativehope-co-jp-case-hubspot-optimization-ai",
+        "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e",
+        "www-creativehope-co-jp-case-hubspot-sales-crm-visualization",
+        "upward-jp-case-industry-ads-info-telecommunications",
+        "www-hitachi-solutions-co-jp-cases-case14",
+        "www-intra-mart-jp-case-study-006448-01-html",
+        "www-intra-mart-jp-case-study-006450-01-html",
+        "www-openpage-jp-case-case020-jcs",
+        "usonar-co-jp-case-20260824-1838-html"
+      ],
+      "n": 12
+    },
+    "営業の活動量が増えた会社": {
+      "ids": [
+        "upward-jp-case-akira",
+        "upward-jp-case-nipponliquor",
+        "upward-jp-case-toso",
+        "upward-jp-case-industry-ads-info-telecommunications"
+      ],
+      "n": 4
+    },
+    "受注や売上が伸びた会社": {
+      "ids": [
+        "upward-jp-case-akira",
+        "upward-jp-case-daihatsu",
+        "www-hitachi-solutions-co-jp-cases-case14",
+        "atsumel-jp-case-sumarch",
+        "www-openpage-jp-case-case020-jcs"
+      ],
+      "n": 5
+    },
+    "従業員300名以下の会社": {
+      "ids": [
+        "upward-jp-case-akira",
+        "upward-jp-case-nipponliquor",
+        "www-quanz-co-jp-case-implementation-662",
+        "upward-jp-case-sansei-landic",
+        "www-ccinnovation-co-jp-case-kintone-maruyasu",
+        "www-openpage-jp-case-case020-jcs"
+      ],
+      "n": 6
+    },
+    "スマートフォンで外出先から記録する会社": {
+      "ids": [
+        "upward-jp-case-akira",
+        "upward-jp-case-daihatsu",
+        "upward-jp-case-nipponliquor",
+        "upward-jp-case-saint-care",
+        "upward-jp-case-toso",
+        "upward-jp-case-industry-ads-info-telecommunications",
+        "upward-jp-case-asahikizai",
+        "upward-jp-case-hanamaru"
+      ],
+      "n": 8
+    },
+    "一度入れたSFAがうまく使われなかった会社": {
+      "ids": [
+        "www-hitachi-solutions-co-jp-cases-case14",
+        "usonar-co-jp-case-20260824-1838-html"
+      ],
+      "n": 2
+    }
+  }
+}
