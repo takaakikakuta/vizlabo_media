@@ -1,0 +1,125 @@
+{
+  "term": "DWH",
+  "slug": "e8c6141f-afb3-4be8-800a-46575659595a",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたDWHの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（分析のために複数の仕組みのデータを一か所に集める置き場（DWH・データレイク・BigQuery／Redshift／Snowflake などを分析の置き場として使ったもの）を作った・使った事例。アプリの裏で BigQuery を使っただけの事例、製品として分析サービスを作った事例、MA・人事・経営管理の SaaS が主で置き場が脇役の事例は入れていない）。件数は会社単位で数える。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "cloud-ace-jp-case-detail80",
+    "www-xcat-co-jp-ja-service-case-godai-html",
+    "www-quest-co-jp-case-cloud-aws-01-html",
+    "www-ntt-tx-co-jp-case-nttdocomo-201502",
+    "www-serverworks-co-jp-case-shi-html",
+    "www-totec-sangyo-jp-case-study-shibaura-machine",
+    "cloud-ace-jp-case-detail93",
+    "forecastflow-jp-case-yomiuri",
+    "loglass-jp-case-study-sbpayment",
+    "www-tinkermode-jp-casestudy-aioinissaydowa",
+    "cloud-ace-jp-case-detail40",
+    "cloud-ace-jp-case-detail61",
+    "cloudmiko-jp-case-1406",
+    "www-hitachi-solutions-co-jp-cases-case14",
+    "cloud-ace-jp-case-detail57",
+    "cloud-ace-jp-case-detail64",
+    "cloud-ace-jp-case-detail88",
+    "cloud-ace-jp-case-detail92",
+    "cloudpack-jp-casestudy-25-52-tohan-html",
+    "g-gen-co-jp-case-studies-006",
+    "www-ntt-tx-co-jp-case-ushio1903",
+    "cloudmiko-jp-case-1093",
+    "www-climb-co-jp-soft-dbmoto-case-case07-html",
+    "www-jbs-co-jp-case-azuresynapseanalytics-shueisha",
+    "www-kobelcosys-co-jp-casestudies-detail-20260301",
+    "www-ntt-tx-co-jp-case-jreast1603",
+    "www-quest-co-jp-case-rfid-system-development-html",
+    "www-techvan-co-jp-casestudy-edwin",
+    "serverless-co-jp-works-my5i5euzo-c"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 11
+    },
+    "集計や表示が速くなった会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail80",
+        "www-serverworks-co-jp-case-shi-html",
+        "cloud-ace-jp-case-detail40",
+        "cloud-ace-jp-case-detail61"
+      ],
+      "n": 4
+    },
+    "データの加工や報告の手間が減った会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail80",
+        "www-totec-sangyo-jp-case-study-shibaura-machine",
+        "loglass-jp-case-study-sbpayment"
+      ],
+      "n": 3
+    },
+    "費用が下がった会社": {
+      "ids": [
+        "www-quest-co-jp-case-cloud-aws-01-html",
+        "cloud-ace-jp-case-detail61",
+        "www-hitachi-solutions-co-jp-cases-case14"
+      ],
+      "n": 3
+    },
+    "Excelや表計算で集計していた会社": {
+      "ids": [
+        "www-ntt-tx-co-jp-case-nttdocomo-201502",
+        "www-totec-sangyo-jp-case-study-shibaura-machine",
+        "cloud-ace-jp-case-detail93",
+        "loglass-jp-case-study-sbpayment",
+        "cloud-ace-jp-case-detail64",
+        "cloud-ace-jp-case-detail88",
+        "cloudpack-jp-casestudy-25-52-tohan-html",
+        "g-gen-co-jp-case-studies-006",
+        "www-ntt-tx-co-jp-case-ushio1903",
+        "www-ntt-tx-co-jp-case-jreast1603",
+        "serverless-co-jp-works-my5i5euzo-c"
+      ],
+      "n": 11
+    },
+    "小売の会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail80",
+        "www-xcat-co-jp-ja-service-case-godai-html",
+        "cloud-ace-jp-case-detail40",
+        "cloud-ace-jp-case-detail61"
+      ],
+      "n": 4
+    },
+    "製造業の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "manufacturing"
+        ]
+      },
+      "ids": [],
+      "n": 4
+    },
+    "構築の期間が書かれた会社": {
+      "ids": [
+        "www-ntt-tx-co-jp-case-nttdocomo-201502",
+        "loglass-jp-case-study-sbpayment",
+        "cloud-ace-jp-case-detail57",
+        "forecastflow-jp-case-yomiuri",
+        "www-tinkermode-jp-casestudy-aioinissaydowa"
+      ],
+      "n": 5
+    },
+    "研修やセルフサービスで現場が自分でデータを引けるようにした会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail80",
+        "www-ntt-tx-co-jp-case-nttdocomo-201502",
+        "www-ntt-tx-co-jp-case-ushio1903",
+        "cloud-ace-jp-case-detail61",
+        "www-quest-co-jp-case-cloud-aws-01-html",
+        "www-serverworks-co-jp-case-shi-html"
+      ],
+      "n": 6
+    }
+  }
+}

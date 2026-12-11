@@ -1,0 +1,155 @@
+{
+  "term": "RAG",
+  "slug": "7e7fbf1e-b8bc-4409-ac79-d91b06610034",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたRAGの事例〇社」のように件数を出すときの元になる事例の一覧。生成AIが社内の文書（規程・マニュアル・技術文書・商品資料・過去の対応記録など）を検索し、その内容をもとに答える仕組みを入れた事例に限る（文書の検索を伴わない生成AIチャットの導入、顧客向けのFAQボット、生成AIを使うか読み取れないFAQ検索は入れない）。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "cloud-ace-jp-case-detail90",
+    "cloudpack-jp-casestudy-25-34-engi-sanix-html",
+    "ncdc-co-jp-cases-9538",
+    "www-serverworks-co-jp-case-zacros-html",
+    "www-cp-info-co-jp-case-kajima",
+    "cloudpack-jp-casestudy-26-06-36flip-html",
+    "www-conoris-jp-case-hammock",
+    "cloudpack-jp-casestudy-25-30-iret-html",
+    "cloudpack-jp-casestudy-25-42-iret-html",
+    "cloudpack-jp-casestudy-26-04-kddiiret-html",
+    "cloudpack-jp-casestudy-25-38-lactojapan-html",
+    "cloudpack-jp-casestudy-25-33-lactojapan-html",
+    "www-jbs-co-jp-case-daiku-denso",
+    "www-serverworks-co-jp-case-mee-html",
+    "www-serverworks-co-jp-case-mhi-html",
+    "www-serverworks-co-jp-case-chemipaz-html",
+    "polarisai-co-jp-case-case-012",
+    "officebot-jp-case-cecnet",
+    "sparkplus-co-jp-case-002",
+    "www-cp-info-co-jp-case-ragchat-case1",
+    "www-kdl-co-jp-case-ai-dx-rag-support",
+    "www-science-co-jp-case-mufg-manual",
+    "www-serverworks-co-jp-case-eac-inc-html",
+    "cloudpack-jp-casestudy-25-29-kddi-html",
+    "www-cp-info-co-jp-service-ragchat-case-3",
+    "www-kobelcosys-co-jp-casestudies-detail-20260401",
+    "cloudpack-jp-casestudy-24-30-html",
+    "officebot-jp-case-mol-logistics",
+    "winactor-com-case-kokyo-ama-city-202603",
+    "www-flywheel-jp-case-case-densoten",
+    "cloud-ace-jp-case-detail96",
+    "officebot-jp-case-chugoku-sc",
+    "officebot-jp-case-sotetsu-hotels",
+    "officebot-jp-case-shinonome-shinkin",
+    "www-fcs-co-jp-case-post0470",
+    "officebot-jp-interview-kinkos",
+    "www-wowtalk-jp-case-kamaboko-wowtalk-ai"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 18
+    },
+    "問い合わせ対応の手間が減った会社（効果を数字で示した中）": {
+      "ids": [
+        "cloudpack-jp-casestudy-25-34-engi-sanix-html",
+        "cloudpack-jp-casestudy-26-06-36flip-html",
+        "officebot-jp-interview-kinkos",
+        "cloudpack-jp-casestudy-26-04-kddiiret-html",
+        "www-serverworks-co-jp-case-chemipaz-html"
+      ],
+      "n": 5
+    },
+    "調べものの時間が縮んだ会社（効果を数字で示した中）": {
+      "ids": [
+        "www-jbs-co-jp-case-daiku-denso",
+        "www-flywheel-jp-case-case-densoten",
+        "officebot-jp-interview-kinkos"
+      ],
+      "n": 3
+    },
+    "回答の精度を割合で示した会社（いずれも8割以上）": {
+      "ids": [
+        "www-serverworks-co-jp-case-mee-html",
+        "polarisai-co-jp-case-case-012",
+        "officebot-jp-case-mol-logistics",
+        "www-flywheel-jp-case-case-densoten"
+      ],
+      "n": 4
+    },
+    "AIに読ませる元の文書の側に手を入れた会社": {
+      "ids": [
+        "cloudpack-jp-casestudy-25-34-engi-sanix-html",
+        "www-science-co-jp-case-mufg-manual",
+        "www-kobelcosys-co-jp-casestudies-detail-20260401",
+        "www-conoris-jp-case-hammock",
+        "www-flywheel-jp-case-case-densoten"
+      ],
+      "n": 5
+    },
+    "従業員が数百名の会社（customer.size で確認）": {
+      "ids": [
+        "www-serverworks-co-jp-case-chemipaz-html",
+        "officebot-jp-case-cecnet",
+        "officebot-jp-case-shinonome-shinkin",
+        "officebot-jp-interview-kinkos",
+        "www-wowtalk-jp-case-kamaboko-wowtalk-ai"
+      ],
+      "n": 5
+    },
+    "社員ごとに見てよい文書を分けた会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-zacros-html",
+        "www-serverworks-co-jp-case-chemipaz-html",
+        "www-jbs-co-jp-case-daiku-denso"
+      ],
+      "n": 3
+    },
+    "メーカー": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "manufacturing"
+        ]
+      },
+      "ids": [],
+      "n": 12
+    },
+    "IT・通信の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "it"
+        ]
+      },
+      "ids": [],
+      "n": 8
+    },
+    "建設の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "construction"
+        ]
+      },
+      "ids": [],
+      "n": 3
+    },
+    "作り始めから使い始めまでの期間を示した会社（約3週間〜4か月）": {
+      "ids": [
+        "cloud-ace-jp-case-detail90",
+        "www-cp-info-co-jp-case-kajima",
+        "www-serverworks-co-jp-case-mee-html",
+        "www-serverworks-co-jp-case-eac-inc-html"
+      ],
+      "n": 4
+    },
+    "経験の少ない社員が支援を受けて自分で作れるようになった会社": {
+      "ids": [
+        "ncdc-co-jp-cases-9538",
+        "www-serverworks-co-jp-case-mee-html",
+        "www-serverworks-co-jp-case-mhi-html",
+        "www-kdl-co-jp-case-ai-dx-rag-support"
+      ],
+      "n": 4
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "term": "文書管理システム",
+  "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた文書管理システムの事例〇社」のように件数を出すときの元になる事例の一覧。会社の文書（契約書・社内の規程・決裁の書類・ISO文書・技術文書・図面・国税関係の帳簿書類など）を電子の形で一か所に保管し、検索・閲覧の権限・版の履歴・保存の期限のいずれかを管理する仕組みを入れた事例に限る。契約管理（MyQuick・MNTSQ・リーガレッジ・クラウドサイン カンリ・kintoneの契約書管理）、電子帳簿保存法に沿った書類の保存（Connected Base・ClimberCloud・Paples・MJS e-ドキュメント・SPA）、規程管理（KiteRa Bizのうち、規程の一元管理・最新版・履歴・検索・閲覧のいずれかが事例データにあるもの）、文書・図面・決裁の管理（intra-mart・EIMANAGER・DocuWorks・ゲンバト・PDM・e-決裁plus・Box など）を含む。電子契約の締結だけの事例、経費精算・会計のSaaS、スキャン代行だけの事例、グループウェアやファイル共有の導入、電子カルテ、ワークフローだけの製品、提供元が自社の製品を作った事例は入れない。リーガレッジの社名非公開の2件（case-963・case-964）は会社名で区別できず1社に数えられてしまうため、case-963 だけを入れた。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-mjs-co-jp-products-case-kaji",
+    "www-myquick-jp-case-contract-582",
+    "www-myquick-jp-case-contract-155",
+    "www-cloudsign-jp-case-2026-04-01-find",
+    "www-intra-mart-jp-case-study-006422-html",
+    "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
+    "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+    "connected-base-jp-contents-case-study-casestudy-umix-html",
+    "www-cloudgate-jp-casestudy-sophia-promotion-html",
+    "www-layers-co-jp-voice-yokowo01",
+    "www-myquick-jp-case-contract-620",
+    "www-myquick-jp-case-contract-621",
+    "www-myquick-jp-case-contract-354",
+    "www-myquick-jp-case-research-341",
+    "mntsq-co-jp-case-isk",
+    "mntsq-co-jp-case-nitori",
+    "mntsq-co-jp-case-ntn",
+    "mntsq-co-jp-case-furuno",
+    "mntsq-co-jp-case-gs-yuasa",
+    "mntsq-co-jp-case-kuraray",
+    "mntsq-co-jp-case-mcg",
+    "mntsq-co-jp-case-mitsubishi-motors",
+    "mntsq-co-jp-case-mufg",
+    "mntsq-co-jp-case-nidec",
+    "mntsq-co-jp-case-panasonic",
+    "mntsq-co-jp-case-towayakuhin",
+    "legaledge-jp-case-toyotanso",
+    "legaledge-jp-case-case-942",
+    "legaledge-jp-case-case-963",
+    "www-cloudsign-jp-case-2026-05-07-dvx",
+    "kintone-stec-co-jp-case-case01-html",
+    "kintone-stec-co-jp-case-case02-html",
+    "kintone-stec-co-jp-case-case04-html",
+    "connected-base-jp-contents-case-study-casestudy-aplanning-ht",
+    "pandora-climber-jp-cases-ati-html",
+    "pandora-climber-jp-cases-wave-html",
+    "pandora-climber-jp-cases-bridgestone-html",
+    "www-nhs-co-jp-package-paples-cases-janagano-case-html",
+    "www-nhs-co-jp-package-paples-cases-naito-case-html",
+    "www-nhs-co-jp-package-paples-cases-reciphd-case-html",
+    "www-mjs-co-jp-products-case-fil-et-cucire",
+    "www-techvan-co-jp-casestudy-waseda",
+    "www-mjs-co-jp-products-case-harashima",
+    "genbato-jp-case-study-0003-html",
+    "www-ctc-eimanager-jp-case-mebs-html",
+    "www-ctc-eimanager-jp-case-casio-html",
+    "www-intra-mart-jp-case-study-006339-html",
+    "www-intra-mart-jp-case-study-006457-01-html",
+    "www-intra-mart-jp-case-study-006477-01-html",
+    "kitera-cloud-jp-biz-voice-aiki-ph",
+    "kitera-cloud-jp-biz-voice-bestlife",
+    "kitera-cloud-jp-biz-voice-criax",
+    "kitera-cloud-jp-biz-voice-dreamincubator",
+    "kitera-cloud-jp-biz-voice-ikyu",
+    "kitera-cloud-jp-biz-voice-kagayaki-grp",
+    "kitera-cloud-jp-biz-voice-maedakosen",
+    "kitera-cloud-jp-biz-voice-marukome",
+    "kitera-cloud-jp-biz-voice-moriroku",
+    "kitera-cloud-jp-biz-voice-nippon-foundation",
+    "kitera-cloud-jp-biz-voice-nittobo2",
+    "kitera-cloud-jp-biz-voice-onomichi",
+    "kitera-cloud-jp-biz-voice-segasammy-hd",
+    "kitera-cloud-jp-biz-voice-tanita",
+    "kitera-cloud-jp-biz-voice-watchnian",
+    "kitera-cloud-jp-biz-voice-daisei",
+    "kitera-cloud-jp-biz-voice-handsman",
+    "kitera-cloud-jp-biz-voice-hondacars-kumamotohigashi",
+    "kitera-cloud-jp-biz-voice-hyas-co",
+    "kitera-cloud-jp-biz-voice-justauto",
+    "kitera-cloud-jp-biz-voice-liberty",
+    "kitera-cloud-jp-biz-voice-nankai",
+    "kitera-cloud-jp-biz-voice-nomurakohsan",
+    "kitera-cloud-jp-biz-voice-planb",
+    "kitera-cloud-jp-biz-voice-sansan",
+    "kitera-cloud-jp-biz-voice-seavac",
+    "kitera-cloud-jp-biz-voice-shibuyarex",
+    "kitera-cloud-jp-biz-voice-shinjuku-law",
+    "kitera-cloud-jp-biz-voice-superstudio",
+    "kitera-cloud-jp-biz-voice-think-nature",
+    "kitera-cloud-jp-biz-voice-toho",
+    "kitera-cloud-jp-biz-voice-utoniq"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 37
+    },
+    "文書を探す時間を前と後の数字で示した会社（効果を数字で示した中）": {
+      "ids": [
+        "www-myquick-jp-case-contract-582",
+        "www-myquick-jp-case-contract-620",
+        "mntsq-co-jp-case-nitori",
+        "mntsq-co-jp-case-ntn",
+        "genbato-jp-case-study-0003-html"
+      ],
+      "n": 5
+    },
+    "契約書の管理に使った会社": {
+      "ids": [
+        "www-myquick-jp-case-contract-155",
+        "www-myquick-jp-case-contract-582",
+        "www-myquick-jp-case-contract-620",
+        "www-myquick-jp-case-contract-621",
+        "www-myquick-jp-case-contract-354",
+        "mntsq-co-jp-case-isk",
+        "mntsq-co-jp-case-nitori",
+        "mntsq-co-jp-case-ntn",
+        "mntsq-co-jp-case-furuno",
+        "mntsq-co-jp-case-gs-yuasa",
+        "mntsq-co-jp-case-kuraray",
+        "mntsq-co-jp-case-mcg",
+        "mntsq-co-jp-case-mitsubishi-motors",
+        "mntsq-co-jp-case-mufg",
+        "mntsq-co-jp-case-nidec",
+        "mntsq-co-jp-case-panasonic",
+        "mntsq-co-jp-case-towayakuhin",
+        "legaledge-jp-case-toyotanso",
+        "legaledge-jp-case-case-942",
+        "legaledge-jp-case-case-963",
+        "kintone-stec-co-jp-case-case01-html",
+        "kintone-stec-co-jp-case-case02-html",
+        "kintone-stec-co-jp-case-case04-html",
+        "www-cloudsign-jp-case-2026-04-01-find",
+        "www-cloudsign-jp-case-2026-05-07-dvx"
+      ],
+      "n": 25
+    },
+    "契約の期限の管理に使った会社（契約書の管理に使った中）": {
+      "ids": [
+        "www-myquick-jp-case-contract-155",
+        "www-myquick-jp-case-contract-582",
+        "www-myquick-jp-case-contract-620",
+        "www-myquick-jp-case-contract-621",
+        "mntsq-co-jp-case-isk",
+        "legaledge-jp-case-case-942",
+        "legaledge-jp-case-case-963",
+        "kintone-stec-co-jp-case-case02-html"
+      ],
+      "n": 8
+    },
+    "入れる前は文書を共有のフォルダやオンラインストレージで持っていた会社": {
+      "ids": [
+        "www-cloudsign-jp-case-2026-04-01-find",
+        "mntsq-co-jp-case-towayakuhin",
+        "kitera-cloud-jp-biz-voice-dreamincubator",
+        "kitera-cloud-jp-biz-voice-kagayaki-grp",
+        "kitera-cloud-jp-biz-voice-sansan",
+        "kitera-cloud-jp-biz-voice-shinjuku-law",
+        "kitera-cloud-jp-biz-voice-superstudio"
+      ],
+      "n": 7
+    },
+    "電子帳簿保存法への対応を目的や成果に挙げた会社": {
+      "ids": [
+        "connected-base-jp-contents-case-study-casestudy-umix-html",
+        "connected-base-jp-contents-case-study-casestudy-aplanning-ht",
+        "mntsq-co-jp-case-mufg",
+        "pandora-climber-jp-cases-ati-html",
+        "pandora-climber-jp-cases-wave-html",
+        "pandora-climber-jp-cases-bridgestone-html",
+        "www-nhs-co-jp-package-paples-cases-naito-case-html",
+        "www-nhs-co-jp-package-paples-cases-reciphd-case-html",
+        "www-mjs-co-jp-products-case-fil-et-cucire"
+      ],
+      "n": 9
+    },
+    "社内の規程の管理に使った会社": {
+      "ids": [
+        "kitera-cloud-jp-biz-voice-aiki-ph",
+        "kitera-cloud-jp-biz-voice-bestlife",
+        "kitera-cloud-jp-biz-voice-criax",
+        "kitera-cloud-jp-biz-voice-dreamincubator",
+        "kitera-cloud-jp-biz-voice-ikyu",
+        "kitera-cloud-jp-biz-voice-kagayaki-grp",
+        "kitera-cloud-jp-biz-voice-maedakosen",
+        "kitera-cloud-jp-biz-voice-marukome",
+        "kitera-cloud-jp-biz-voice-moriroku",
+        "kitera-cloud-jp-biz-voice-nippon-foundation",
+        "kitera-cloud-jp-biz-voice-nittobo2",
+        "kitera-cloud-jp-biz-voice-onomichi",
+        "kitera-cloud-jp-biz-voice-segasammy-hd",
+        "kitera-cloud-jp-biz-voice-tanita",
+        "kitera-cloud-jp-biz-voice-watchnian",
+        "kitera-cloud-jp-biz-voice-daisei",
+        "kitera-cloud-jp-biz-voice-handsman",
+        "kitera-cloud-jp-biz-voice-hondacars-kumamotohigashi",
+        "kitera-cloud-jp-biz-voice-hyas-co",
+        "kitera-cloud-jp-biz-voice-justauto",
+        "kitera-cloud-jp-biz-voice-liberty",
+        "kitera-cloud-jp-biz-voice-nankai",
+        "kitera-cloud-jp-biz-voice-nomurakohsan",
+        "kitera-cloud-jp-biz-voice-planb",
+        "kitera-cloud-jp-biz-voice-sansan",
+        "kitera-cloud-jp-biz-voice-seavac",
+        "kitera-cloud-jp-biz-voice-shibuyarex",
+        "kitera-cloud-jp-biz-voice-shinjuku-law",
+        "kitera-cloud-jp-biz-voice-superstudio",
+        "kitera-cloud-jp-biz-voice-think-nature",
+        "kitera-cloud-jp-biz-voice-toho",
+        "kitera-cloud-jp-biz-voice-utoniq"
+      ],
+      "n": 32
+    },
+    "新旧対照表を作る時間を数字で示した会社（規程の管理に使った中）": {
+      "ids": [
+        "kitera-cloud-jp-biz-voice-criax",
+        "kitera-cloud-jp-biz-voice-dreamincubator",
+        "kitera-cloud-jp-biz-voice-onomichi",
+        "kitera-cloud-jp-biz-voice-segasammy-hd",
+        "kitera-cloud-jp-biz-voice-tanita",
+        "kitera-cloud-jp-biz-voice-watchnian"
+      ],
+      "n": 6
+    },
+    "閲覧や編集の権限を社員ごとに分けた会社": {
+      "ids": [
+        "www-cloudgate-jp-casestudy-sophia-promotion-html",
+        "www-myquick-jp-case-contract-621",
+        "www-myquick-jp-case-contract-354",
+        "pandora-climber-jp-cases-bridgestone-html",
+        "www-intra-mart-jp-case-study-006457-01-html",
+        "kitera-cloud-jp-biz-voice-moriroku",
+        "kitera-cloud-jp-biz-voice-nankai",
+        "kitera-cloud-jp-biz-voice-sansan"
+      ],
+      "n": 8
+    },
+    "図面の管理に使った会社": {
+      "ids": [
+        "genbato-jp-case-study-0003-html",
+        "www-layers-co-jp-voice-yokowo01",
+        "www-intra-mart-jp-case-study-006457-01-html"
+      ],
+      "n": 3
+    },
+    "従業員が数名から数十名の会社（customer.size で確認。常勤25名・非常勤111名の尾道海技学院は入れない）": {
+      "ids": [
+        "www-mjs-co-jp-products-case-kaji",
+        "pandora-climber-jp-cases-ati-html",
+        "www-mjs-co-jp-products-case-harashima",
+        "genbato-jp-case-study-0003-html",
+        "kitera-cloud-jp-biz-voice-aiki-ph",
+        "kitera-cloud-jp-biz-voice-shibuyarex",
+        "kitera-cloud-jp-biz-voice-think-nature",
+        "kitera-cloud-jp-biz-voice-utoniq"
+      ],
+      "n": 8
+    },
+    "それまでの契約書や規程を新しい仕組みに移した経緯がある会社": {
+      "ids": [
+        "mntsq-co-jp-case-isk",
+        "mntsq-co-jp-case-ntn",
+        "mntsq-co-jp-case-furuno",
+        "mntsq-co-jp-case-kuraray",
+        "mntsq-co-jp-case-nidec",
+        "mntsq-co-jp-case-panasonic",
+        "mntsq-co-jp-case-gs-yuasa",
+        "kintone-stec-co-jp-case-case01-html",
+        "kitera-cloud-jp-biz-voice-moriroku"
+      ],
+      "n": 9
+    }
+  }
+}

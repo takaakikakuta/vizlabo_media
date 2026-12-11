@@ -1,0 +1,229 @@
+{
+  "term": "LMS・eラーニング",
+  "slug": "022f8f74-8a8a-45e9-bf41-627d5dae9b97",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたLMS・eラーニングの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "glexa-jp-case-01",
+    "glexa-jp-case-02",
+    "glexa-jp-case-03",
+    "glexa-jp-case-04",
+    "glexa-jp-case-06",
+    "glexa-jp-case-07",
+    "glexa-jp-case-08",
+    "www-chieru-co-jp-ict-casestudies-university-ict-casestudies-",
+    "manebi-co-jp-case-10745",
+    "manebi-co-jp-case-11066",
+    "manebi-co-jp-case-11453",
+    "manebi-co-jp-case-12014",
+    "manebi-co-jp-case-15217",
+    "manebi-co-jp-case-2000",
+    "manebi-co-jp-case-2024",
+    "manebi-co-jp-case-2053",
+    "manebi-co-jp-case-10898",
+    "manebi-co-jp-case-10933",
+    "manebi-co-jp-case-11855",
+    "manebi-co-jp-case-13203",
+    "manebi-co-jp-case-14298",
+    "manebi-co-jp-case-14706",
+    "manebi-co-jp-case-15944",
+    "manebi-co-jp-case-1987",
+    "manebi-co-jp-case-1990",
+    "all-e-support-jp-customers-planet-van",
+    "all-e-support-jp-customers-taiho",
+    "all-e-support-jp-customers-university-of-nagasaki",
+    "all-e-support-jp-customers-bluebottlecoffee",
+    "all-e-support-jp-customers-nhkspg",
+    "all-e-support-jp-customers-page-2",
+    "all-e-support-jp-customers-udtrucks",
+    "all-e-support-jp-customers-sansan",
+    "all-e-support-jp-customers-sekisuijushi",
+    "all-e-support-jp-customers-shimane-unv",
+    "all-e-support-jp-customers-thr",
+    "biztel-jp-case-shouin-13409",
+    "biztel-jp-case-shouin-18012",
+    "biztel-jp-case-shouin-20042",
+    "biztel-jp-case-shouin-16122",
+    "jaf-training-jp-case-study-kankyo",
+    "jaf-training-jp-case-study-kubota",
+    "jaf-training-jp-case-study-om-taxi",
+    "jaf-training-jp-case-study-html",
+    "jaf-training-jp-case-study-nakanishi",
+    "owlcast-jp-interview-exia-html",
+    "owlcast-jp-interview-adjust-html",
+    "www-gsx-co-jp-casestudy-jcho-001-html",
+    "www-jrc-co-jp-casestudy-case-vts-system",
+    "www-nttexc-co-jp-case-n009",
+    "www-nttexc-co-jp-case-n025",
+    "www-recipe-co-jp-case-study01",
+    "www-pa-consul-co-jp-talentpalette-case-details-imhds-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-lixil-as-html",
+    "k-manabonect-co-jp-case-kanko-html",
+    "leanonme-co-jp-case-slfb-b-assist",
+    "leanonme-co-jp-case-slfb-mitsubishi-mw",
+    "njc-co-jp-case-school-kana-kango-html",
+    "www-welearn-co-jp-ja-case-study-meiji-yasuda",
+    "www-media-gather-jp-case-case04-html",
+    "www-media-gather-jp-case-case06-html",
+    "www-science-co-jp-case-tuc-moodle",
+    "www-science-co-jp-case-housou-osslms1",
+    "www-science-co-jp-case-housou-osslms2",
+    "www-science-co-jp-case-arisglobal-elearning",
+    "www-science-co-jp-case-autobacs-html5",
+    "www-science-co-jp-case-awstage-elearning",
+    "www-science-co-jp-case-densetsuko-contents",
+    "www-science-co-jp-case-oist-contents",
+    "www-science-co-jp-case-valtes-elearning",
+    "www-science-co-jp-case-wingarc1st-elearning",
+    "corp-miidas-jp-case-e-industry-11-2357",
+    "service-edulinx-co-jp-case-case-sc-hakodate-nct",
+    "service-edulinx-co-jp-case-case-sc-mukogawa-womens-universit",
+    "vi-e-teras-co-jp-works-prime-college-works-28",
+    "www-digital-knowledge-co-jp-product-studypad-service-studyma",
+    "www-eisyun-jp-education-casestudy-01-html",
+    "www-ntt-tx-co-jp-case-kirari2010",
+    "www-uicommons-co-jp-uishare-case-case-item2",
+    "www-uicommons-co-jp-uishare-case-case-item8",
+    "www-source-pod-co-jp-cases-20251114-html",
+    "www-source-pod-co-jp-cases-20251209-html",
+    "www-dga-co-jp-case-study-manufacture-fujicco",
+    "www-dga-co-jp-case-study-manufacture-nok",
+    "exawizards-com-works-24925",
+    "service-precena-co-jp-training-case-nidec"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "n": 29,
+      "ids": []
+    },
+    "研修やその準備・運営にかかる時間が減った会社（数字あり）": {
+      "ids": [
+        "glexa-jp-case-03",
+        "glexa-jp-case-04",
+        "glexa-jp-case-08",
+        "manebi-co-jp-case-2024",
+        "biztel-jp-case-shouin-13409",
+        "biztel-jp-case-shouin-20042",
+        "owlcast-jp-interview-exia-html",
+        "www-science-co-jp-case-tuc-moodle",
+        "www-jrc-co-jp-casestudy-case-vts-system",
+        "manebi-co-jp-case-15217"
+      ],
+      "n": 10
+    },
+    "従業員が数十名の会社": {
+      "ids": [
+        "manebi-co-jp-case-10898",
+        "manebi-co-jp-case-10933",
+        "manebi-co-jp-case-14298",
+        "corp-miidas-jp-case-e-industry-11-2357"
+      ],
+      "n": 4
+    },
+    "受講率や履修率を数字で示した会社": {
+      "ids": [
+        "glexa-jp-case-01",
+        "glexa-jp-case-02",
+        "manebi-co-jp-case-10745",
+        "manebi-co-jp-case-11066",
+        "all-e-support-jp-customers-planet-van",
+        "www-nttexc-co-jp-case-n009",
+        "all-e-support-jp-customers-taiho",
+        "all-e-support-jp-customers-university-of-nagasaki",
+        "manebi-co-jp-case-2053"
+      ],
+      "n": 9
+    },
+    "受講率や履修率が100%に達したか、100%を保っている会社": {
+      "ids": [
+        "glexa-jp-case-01",
+        "glexa-jp-case-02",
+        "manebi-co-jp-case-10745",
+        "manebi-co-jp-case-11066",
+        "all-e-support-jp-customers-planet-van",
+        "www-nttexc-co-jp-case-n009"
+      ],
+      "n": 6
+    },
+    "ハラスメント防止やコンプライアンスの研修に使った会社": {
+      "ids": [
+        "glexa-jp-case-01",
+        "manebi-co-jp-case-11066",
+        "manebi-co-jp-case-10898",
+        "manebi-co-jp-case-10933",
+        "all-e-support-jp-customers-planet-van",
+        "all-e-support-jp-customers-taiho",
+        "all-e-support-jp-customers-university-of-nagasaki",
+        "all-e-support-jp-customers-bluebottlecoffee",
+        "all-e-support-jp-customers-nhkspg",
+        "all-e-support-jp-customers-udtrucks",
+        "all-e-support-jp-customers-sansan",
+        "all-e-support-jp-customers-sekisuijushi",
+        "all-e-support-jp-customers-shimane-unv",
+        "all-e-support-jp-customers-thr",
+        "www-nttexc-co-jp-case-n025",
+        "www-science-co-jp-case-oist-contents"
+      ],
+      "n": 16
+    },
+    "交通安全のeラーニングのあと交通事故が減った会社": {
+      "ids": [
+        "jaf-training-jp-case-study-kankyo",
+        "jaf-training-jp-case-study-kubota",
+        "jaf-training-jp-case-study-om-taxi",
+        "jaf-training-jp-case-study-html"
+      ],
+      "n": 4
+    },
+    "前のLMSやeラーニング、学習用の動画配信の仕組みから乗り換えた会社": {
+      "ids": [
+        "glexa-jp-case-04",
+        "glexa-jp-case-08",
+        "manebi-co-jp-case-15217",
+        "manebi-co-jp-case-14706",
+        "manebi-co-jp-case-15944",
+        "www-pa-consul-co-jp-talentpalette-case-details-imhds-html",
+        "www-welearn-co-jp-ja-case-study-meiji-yasuda",
+        "owlcast-jp-interview-exia-html",
+        "www-science-co-jp-case-densetsuko-contents",
+        "www-ntt-tx-co-jp-case-kirari2010",
+        "www-media-gather-jp-case-case06-html",
+        "www-uicommons-co-jp-uishare-case-case-item2"
+      ],
+      "n": 12
+    },
+    "授業や学生の学習に使う大学・高校・専門学校・塾": {
+      "ids": [
+        "glexa-jp-case-06",
+        "glexa-jp-case-07",
+        "www-chieru-co-jp-ict-casestudies-university-ict-casestudies-",
+        "www-science-co-jp-case-tuc-moodle",
+        "www-science-co-jp-case-housou-osslms1",
+        "service-edulinx-co-jp-case-case-sc-hakodate-nct",
+        "service-edulinx-co-jp-case-case-sc-mukogawa-womens-universit",
+        "www-ntt-tx-co-jp-case-kirari2010",
+        "www-eisyun-jp-education-casestudy-01-html",
+        "www-digital-knowledge-co-jp-product-studypad-service-studyma",
+        "www-media-gather-jp-case-case06-html"
+      ],
+      "n": 11
+    },
+    "スマートフォンやタブレットで受けられる形にした会社": {
+      "ids": [
+        "manebi-co-jp-case-2024",
+        "www-gsx-co-jp-casestudy-jcho-001-html",
+        "glexa-jp-case-07",
+        "www-media-gather-jp-case-case06-html",
+        "service-edulinx-co-jp-case-case-sc-mukogawa-womens-universit",
+        "www-ntt-tx-co-jp-case-kirari2010",
+        "www-digital-knowledge-co-jp-product-studypad-service-studyma"
+      ],
+      "n": 7
+    }
+  },
+  "companyOf": {
+    "glexa-jp-case-02": "住友電設",
+    "glexa-jp-case-03": "住友電設"
+  }
+}
