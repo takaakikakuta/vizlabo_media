@@ -112,9 +112,69 @@
     "一度入れたSFAがうまく使われなかった会社": {
       "ids": [
         "www-hitachi-solutions-co-jp-cases-case14",
-        "usonar-co-jp-case-20260824-1838-html"
+        "usonar-co-jp-case-20260824-1838-html",
+        "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e"
       ],
-      "n": 2
+      "n": 3
+    },
+    "Excelで営業情報を管理していた会社": {
+      "ids": [
+        "upward-jp-case-saint-care",
+        "www-creativehope-co-jp-case-hubspot-crm-email-marketing-exce",
+        "www-creativehope-co-jp-case-hubspot-sales-crm-visualization",
+        "www-intra-mart-jp-case-study-006448-01-html",
+        "www-intra-mart-jp-case-study-006450-01-html",
+        "upward-jp-case-ryugin",
+        "www-ccinnovation-co-jp-case-kintone-maruyasu",
+        "www-crosshead-co-jp-case-teamworking-d1c",
+        "www-intra-mart-jp-case-study-006443-html",
+        "www-intra-mart-jp-case-study-006453-01-html",
+        "www-salesforce-assistant-com-jirei-c3-81-html"
+      ],
+      "n": 11
+    },
+    "Excel以外の古い仕組みから入れ替えた会社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006424-html",
+        "www-quanz-co-jp-case-implementation-662",
+        "www-jbs-co-jp-case-dynamicscrmonline-nissay",
+        "www-intra-mart-jp-case-study-006453-01-html"
+      ],
+      "n": 4
+    },
+    "SFAをほかの仕組みとつないだ会社": {
+      "ids": [
+        "upward-jp-case-akira",
+        "usonar-co-jp-case-20260824-1838-html",
+        "www-creativehope-co-jp-case-hubspot-optimization-ai",
+        "www-creativehope-co-jp-case-hubspot-sales-crm-visualization",
+        "upward-jp-case-industry-ads-info-telecommunications",
+        "upward-jp-case-hanamaru",
+        "www-crosshead-co-jp-case-teamworking-d1c",
+        "www-intra-mart-jp-case-study-006424-html",
+        "www-intra-mart-jp-case-study-006445-html"
+      ],
+      "n": 9
+    },
+    "メーカー": {
+      "ids": [
+        "upward-jp-case-daihatsu",
+        "upward-jp-case-toso",
+        "www-intra-mart-jp-case-study-006424-html",
+        "www-salesforce-assistant-com-jirei-c3-81-html",
+        "www-intra-mart-jp-case-study-006448-01-html"
+      ],
+      "n": 5
+    },
+    "不動産の会社": {
+      "ids": [
+        "upward-jp-case-akira",
+        "www-creativehope-co-jp-case-hubspot-sales-crm-visualization",
+        "www-creativehope-co-jp-case-hubspot-sales-cs-integration",
+        "upward-jp-case-sansei-landic",
+        "atsumel-jp-case-sumarch"
+      ],
+      "n": 5
     }
   }
 }
