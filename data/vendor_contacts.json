@@ -3229,8 +3229,8 @@
     {
       "domain": "duplo-seiko.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "RECOTiO PM-1000"
@@ -3247,7 +3247,8 @@
           "products": [
             "RECOTiO PM-1000"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -4827,7 +4828,8 @@
           "products": [
             "freee請求書"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
@@ -10306,8 +10308,8 @@
     {
       "domain": "nsksystem.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "Artios CAD、Kongsberg XL44"
@@ -10324,7 +10326,8 @@
           "products": [
             "Artios CAD、Kongsberg XL44"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""

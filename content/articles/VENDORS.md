@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 343 社（うち連絡日が推定のもの 164 社）
-- 未連絡: 58 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 345 社（うち連絡日が推定のもの 164 社）
+- 未連絡: 56 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 18 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 2 社
 - 会社名: あり 366 社 ／ 未登録 55 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
@@ -39,13 +39,12 @@
 | creativehope.co.jp | 株式会社クリエイティブホープ | HubSpot | 用語#022（（非公開）） |
 | cybozu.co.jp | サイボウズ株式会社 | kintone | #032（株式会社京都紋付、株式会社京屋染物店）<br>用語#003（株式会社京都紋付、株式会社京屋染物店） |
 | dexi.jp | **未登録** | オフィスデザイン・空間設計サービス | 用語#021（テガラ株式会社） |
-| duplo-seiko.co.jp | デュプロ精工株式会社 | RECOTiO PM-1000 | 記念日12/16（テルモ株式会社） |
 | dyn.co.jp | **未登録** | DYNA PMS | #022（OF HOTEL(オブホテル)） |
 | e-falcon.co.jp | 株式会社イー・ファルコン | eF-1G | #061（株式会社テクノスジャパン） |
 | effectual.co.jp | 株式会社エフェクチュアル | Googleマイビジネス | #065（株式会社ヤンサンド） |
 | ev-charge-enechange.jp | Miraiz ENECHANGE Ltd. | EV充電エネチェンジ | #031（株式会社アスター（盛岡つなぎ温泉 ホテル紫苑））<br>記念日12/14（株式会社アスター（盛岡つなぎ温泉 ホテル紫苑）） |
 | factoria.jp | 株式会社タカヤ | 工場建築・建設設計施工サービス | 記念日12/12（安岡蒲鉾店） |
-| freee.co.jp | freee株式会社 | freee人事労務、freee会計・freee人事労務・freee人事労務アウトソース・freee請求書・freee人事労務、チャットで勤怠 | #045（株式会社ファームシップ、（リンクのみ）、EMオノエ株式会社）<br>記念日12/16（キンキダンボール株式会社）<br>用語#026（株式会社インク） |
+| freee.co.jp | freee株式会社 | freee人事労務、freee会計・freee人事労務・freee人事労務アウトソース・freee人事労務、チャットで勤怠 | #045（株式会社ファームシップ、（リンクのみ）、EMオノエ株式会社）<br>用語#026（株式会社インク） |
 | fujimak.co.jp | 株式会社フジマック | ニュークックチルシステム、ライスプロ、コンビオーブン、厨房管理システム「キッチンリンク」ほか・ジェットプレスト | #060（福岡大学病院）<br>#063（金谷ホテル（ザ・金谷テラス）） |
 | geekplus.jp | 株式会社ギークプラス | 搬送型AMR・Geek+ Pシリーズ ピッキングロボット・ピッキングロボット | #033（トヨタ自動車、Walmart、Jointown製薬グループ） |
 | glexa.jp | チエルネクサス株式会社 | GLEXA | 用語#014（ELICビジネス＆公務員専門学校） |
@@ -84,7 +83,6 @@
 | myquick.jp | **未登録** | MyQuickクラウド | 用語#025（コーア商事ホールディングス株式会社、株式会社スコープ） |
 | narikoma-group.co.jp | **未登録** | ナリコマ | #031（特別養護老人ホーム アルテイル宮町） |
 | ncdc.co.jp | NCDC株式会社 | Amazon Bedrockを用いたRAGアプリケーション | 用語#024（三菱電機株式会社） |
-| nsksystem.co.jp | 日本製図器工業株式会社 | Artios CAD、Kongsberg XL44 | 記念日12/16（有限会社ツルミ梱包資材） |
 | okuma.co.jp | オークマ株式会社 | MULTUS | #031（株式会社しらかわ、（リンクのみ）） |
 | openpage.jp | 株式会社openpage | openpage | 用語#022（株式会社ジャパンコンピューターサービス）<br>#065（株式会社内田洋行ITソリューションズ） |
 | optex.co.jp | オプテックス株式会社 | OAM-EXPLORER J、LINK-BT2 | #033（（非公開）） |
@@ -194,6 +192,7 @@
 | dpsj.co.jp | 日本デジタル・プロセシング・システムズ株式会社 | 2026-10-22（推定） | Wowza ClearCaster | #019（株式会社ブルーノート・ジャパン（BLUE NOTE TOKYO）） |
 | dsk-ec.jp | 株式会社電算システム | 2026-11-30 | コンビニ収納代行サービス、ゆうちょ振替MT代行サービス | #055（株式会社日本生物科学） |
 | dts.co.jp | 株式会社ＤＴＳ | 2026-11-20 | SAP SuccessFactors | 用語#007（ホシザキ株式会社） |
+| duplo-seiko.co.jp | デュプロ精工株式会社 | 2026-12-11 | RECOTiO PM-1000 | 記念日12/16（テルモ株式会社） |
 | ecomeeting.jp | 株式会社STEC | 2026-10-08（推定） | ECO Meeting CLOUD・ECO Meeting PRO・ECO Meeting | #009（学校法人東北学院）<br>#010（日本赤十字社 大津赤十字病院）<br>#020（本庄市役所）<br>#021（京都府立医科大学） |
 | emotion-tech.co.jp | 株式会社エモーションテック | 2026-09-29（推定） | TopicScan・EmotionTech | #002（株式会社インターネットイニシアティブ）<br>#036（株式会社北國銀行（株式会社CCIグループ傘下））<br>用語#018（株式会社北國銀行（株式会社CCIグループ傘下）） |
 | endingcareer.co.jp | 株式会社エンディングキャリア | 2026-11-02（推定） | 組織開発コンサルティング | #026（（非公開））<br>#041（T社（情報通信サービス会社）） |
@@ -214,7 +213,7 @@
 | forbis.jp | 株式会社フォービス | 2026-11-13 | Vegas | 用語#005（株式会社DECENCIA）<br>用語#002（株式会社DECENCIA） |
 | forecastflow.jp | **未登録** | 2026-11-30 | yomiuri ONE | 用語#011（読売新聞社） |
 | form.run | Basic Inc. | 2026-11-03（推定） | formrun | #027（株式会社トモダ企画）<br>用語#020（株式会社うるる）<br>#062（有限会社雅興産）<br>#064（株式会社Hubble） |
-| freee.co.jp | freee株式会社 | 2026-09-30（推定） | freee会計、freee人事労務、freeeカー Unlimited、freee-mcp・freee会計、freee人事労務、freeeカード Unlimited・freee人事労務・freee会計、freee給与、freee税務申告・freee会計、freee人事労務、freee申告・freee会計、freee人事労務、freee業務委託管理、freee販売、freee工数管理、freeeIT管理・freee人事労務、freee勤怠管理Plus・freee人事評価、freeeサーベイ、freee Eラーニング・freee会計、freee人事労務、freeeカード | #003（レンジャーシステムズ株式会社、（リンクのみ））<br>#006（斐紋中央建工株式会社、（リンクのみ）、札幌中野冷機株式会社）<br>#034（西老資税理士事務所、（リンクのみ）、西村賀彦税理士事務所）<br>用語#004（株式会社LIG、（リンクのみ））<br>用語#009（社会福祉法人ハマノ愛生会）<br>#054（レンジャーシステムズ株式会社）<br>用語#018（株式会社ダイナモアミューズメント）<br>#063（株式会社小善本店） |
+| freee.co.jp | freee株式会社 | 2026-09-30（推定） | freee会計、freee人事労務、freeeカー Unlimited、freee-mcp・freee会計、freee人事労務、freeeカード Unlimited・freee人事労務・freee会計、freee給与、freee税務申告・freee会計、freee人事労務、freee申告・freee会計、freee人事労務、freee業務委託管理、freee販売、freee工数管理、freeeIT管理・freee人事労務、freee勤怠管理Plus・freee人事評価、freeeサーベイ、freee Eラーニング・freee請求書・freee会計、freee人事労務、freeeカード | #003（レンジャーシステムズ株式会社、（リンクのみ））<br>#006（斐紋中央建工株式会社、（リンクのみ）、札幌中野冷機株式会社）<br>#034（西老資税理士事務所、（リンクのみ）、西村賀彦税理士事務所）<br>用語#004（株式会社LIG、（リンクのみ））<br>用語#009（社会福祉法人ハマノ愛生会）<br>#054（レンジャーシステムズ株式会社）<br>用語#018（株式会社ダイナモアミューズメント）<br>記念日12/16（キンキダンボール株式会社）<br>#063（株式会社小善本店） |
 | fs-farm.co.jp | 株式会社フレックスシステムファーム | 2026-10-02（推定） | 検品君 | #005（株式会社マキノ）<br>#024（株式会社マキノ）<br>用語#017（株式会社久慈食品） |
 | fujimak.co.jp | 株式会社フジマック | 2026-10-28（推定） | コンビオーブン iCombi Pro・ニュークックチルシステム | #023（株式会社タケエイ）<br>#028（社会福祉法人 桜ヶ丘社会事業協会 桜ヶ丘記念病院） |
 | fukudaco.co.jp | 福田交易株式会社 | 2026-11-27 | イージス® SGR | #053（（非公開）） |
@@ -336,6 +335,7 @@
 | noc-net.co.jp | 芙蓉アウトソーシング&コンサルティング株式会社 | 2026-11-19 | 給与計算・人事アウトソーシングサービス・経理アウトソーシングサービス | 用語#004（アメアスポーツジャパン株式会社、株式会社viviON） |
 | nock-design.com | 株式会社ノックデザイン |  | TikTok運用代行「ニチヨウビ」 | #051（製造業の工場（社名非公開）） |
 | nr1.co.jp | 株式会社ブルーエンジニアリング | 2026-11-19 | NR-1100 | 記念日11/25（株式会社メガロ静岡） |
+| nsksystem.co.jp | 日本製図器工業株式会社 | 2026-12-11 | Artios CAD、Kongsberg XL44 | 記念日12/16（有限会社ツルミ梱包資材） |
 | ntt-tx.co.jp | NTTテクノクロス株式会社 | 2026-10-06（推定） | BizFront/SmartUI・データブリッジ・Yellowfin・ProgOffice Enterprise・CTBASE/Connect Cloud・Salesforce、CTBASE/JointPro、DataSpider Servista・Salesforce / SkyOnDemand・Yellowfin、Amazon Redshift・BUJIDAS | #007（株式会社TMJ）<br>#010（医療法人篠原湘南クリニック　クローバーホスピタル）<br>#016（株式会社デンソー）<br>#018（日本航空株式会社）<br>#029（株式会社NTT ExCパートナー）<br>用語#005（パナソニック保険サービス株式会社、株式会社博報堂コネクト）<br>用語#006（日新火災海上保険株式会社）<br>用語#010（旭化成不動産レジデンス株式会社）<br>用語#011（株式会社NTTドコモ）<br>#056（パナソニック保険サービス株式会社）<br>#060（合同会社きたやつファーム） |
 | nttdata-bizsys.co.jp | 株式会社NTTデータビジネスシステムズ | 2026-12-01 | PentaSenser® | 用語#012（株式会社ツルハホールディングス） |
 | nttexc.co.jp | NTT ExCパートナー株式会社 | 2026-12-03 | ELNO・VR | 用語#014（倉敷市）<br>用語#019（台東区社会福祉協議会） |
