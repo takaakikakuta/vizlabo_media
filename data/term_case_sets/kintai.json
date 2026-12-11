@@ -419,5 +419,9 @@
       ],
       "n": 6
     }
+  },
+  "companyOf": {
+    "baisoku-co-jp-voice-case01": "C社（baisoku）",
+    "www-amano-co-jp-tis-case-other-05": "C社（amano）"
   }
 }

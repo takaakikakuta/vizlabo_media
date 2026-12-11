@@ -64,5 +64,143 @@
     "carebook-jp-case-oq02tvu8hv9",
     "carebook-jp-case-s90g7jtdp1hk"
   ],
-  "counts": {}
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 26
+    },
+    "電話の回数や時間が減った病院": {
+      "ids": [
+        "carebook-jp-case-8efm0hy5t",
+        "carebook-jp-case-92r16sh5d3x",
+        "carebook-jp-case-ntpa2oyjj",
+        "carebook-jp-case-x49orbf82i",
+        "carebook-jp-case-xjbmosez7pal",
+        "carebook-jp-case-qm02mzxovz4j"
+      ],
+      "n": 6
+    },
+    "申請や勤怠まわりの事務の時間が縮んだ会社": {
+      "ids": [
+        "www-wowtalk-jp-case-matsuhaya",
+        "www-freee-co-jp-cases-inc",
+        "www-freee-co-jp-cases-satake",
+        "www-freee-co-jp-cases-flatheart"
+      ],
+      "n": 4
+    },
+    "病院": {
+      "ids": [
+        "carebook-jp-case-nlgy-mlaxz",
+        "carebook-jp-case-1k7yj3bjgcvm",
+        "carebook-jp-case-5us1n3r0882r",
+        "carebook-jp-case-6n42g3k6nrv",
+        "carebook-jp-case-8efm0hy5t",
+        "carebook-jp-case-92r16sh5d3x",
+        "carebook-jp-case-gcj4evwuo",
+        "carebook-jp-case-ntpa2oyjj",
+        "carebook-jp-case-qm02mzxovz4j",
+        "carebook-jp-case-x49orbf82i",
+        "carebook-jp-case-xjbmosez7pal",
+        "carebook-jp-case-04lst62yk8",
+        "carebook-jp-case-5ghv6xga-6",
+        "carebook-jp-case-7y8jen1ba",
+        "carebook-jp-case-c574ydetbb56",
+        "carebook-jp-case-f7gnyirgwqf0",
+        "carebook-jp-case-hm-o-du85ncp",
+        "carebook-jp-case-i2ugtchtkde",
+        "carebook-jp-case-n3p1lftc8pg",
+        "carebook-jp-case-oq02tvu8hv9",
+        "carebook-jp-case-s90g7jtdp1hk",
+        "www-ehime-medicaldx-jp-casestudy-88",
+        "www-ehime-medicaldx-jp-casestudy-320"
+      ],
+      "n": 23
+    },
+    "転院の相談をほかの病院や施設とチャットでやり取りする病院": {
+      "ids": [
+        "carebook-jp-case-nlgy-mlaxz",
+        "carebook-jp-case-1k7yj3bjgcvm",
+        "carebook-jp-case-5us1n3r0882r",
+        "carebook-jp-case-6n42g3k6nrv",
+        "carebook-jp-case-8efm0hy5t",
+        "carebook-jp-case-92r16sh5d3x",
+        "carebook-jp-case-gcj4evwuo",
+        "carebook-jp-case-ntpa2oyjj",
+        "carebook-jp-case-qm02mzxovz4j",
+        "carebook-jp-case-x49orbf82i",
+        "carebook-jp-case-xjbmosez7pal",
+        "carebook-jp-case-04lst62yk8",
+        "carebook-jp-case-5ghv6xga-6",
+        "carebook-jp-case-7y8jen1ba",
+        "carebook-jp-case-c574ydetbb56",
+        "carebook-jp-case-f7gnyirgwqf0",
+        "carebook-jp-case-hm-o-du85ncp",
+        "carebook-jp-case-i2ugtchtkde",
+        "carebook-jp-case-n3p1lftc8pg",
+        "carebook-jp-case-oq02tvu8hv9",
+        "carebook-jp-case-s90g7jtdp1hk"
+      ],
+      "n": 21
+    },
+    "従業員100名未満の会社や団体": {
+      "ids": [
+        "lineworks-blog-ryogeisya-co-jp-case-38-frescoball-lineworks",
+        "carez-jp-voice-case-day-service-aozora-php",
+        "www-wowtalk-jp-case-matsubanosono",
+        "www-wowtalk-jp-case-kuraya-group",
+        "jugaad-co-jp-case-takko",
+        "www-wowtalk-jp-case-houeikakou",
+        "www-freee-co-jp-cases-satake",
+        "www-wowtalk-jp-case-tokyotower",
+        "www-freee-co-jp-cases-hukusia"
+      ],
+      "n": 9
+    },
+    "店舗や現場、訪問先など事務所の外で働くスタッフとの連絡に使う会社": {
+      "ids": [
+        "www-wowtalk-jp-case-kuraya-group",
+        "www-wowtalk-jp-case-matsuhaya",
+        "www-wowtalk-jp-case-leilian",
+        "www-wowtalk-jp-case-skylark",
+        "www-wowtalk-jp-case-tokyotower",
+        "www-wowtalk-jp-case-shimz-first",
+        "www-wowtalk-jp-case-i-pharmacy",
+        "www-wowtalk-jp-case-rakuou",
+        "www-wowtalk-jp-case-sanki-wowtalk-ai",
+        "www-tele-nishi-co-jp-biz-mobile-case-02",
+        "lineworks-blog-ryogeisya-co-jp-case-1132-okamoto",
+        "www-freee-co-jp-cases-inc",
+        "jugaad-co-jp-case-kitanihon-autobacs",
+        "www-wowtalk-jp-case-naar-wowtalkai",
+        "lineworks-blog-ryogeisya-co-jp-case-228-salonsjapan",
+        "lineworks-blog-ryogeisya-co-jp-case-680-newteles"
+      ],
+      "n": 16
+    },
+    "申請と承認や勤怠の打刻をチャットとつないだ会社": {
+      "ids": [
+        "www-wowtalk-jp-case-matsuhaya",
+        "kickflow-com-casestudy-jp-logistics",
+        "jugaad-co-jp-case-takko",
+        "jugaad-co-jp-case-kitanihon-autobacs",
+        "kickflow-com-casestudy-kindai-university",
+        "www-freee-co-jp-cases-inc",
+        "www-freee-co-jp-cases-hukusia",
+        "www-freee-co-jp-cases-flatheart",
+        "www-freee-co-jp-cases-satake"
+      ],
+      "n": 9
+    },
+    "チャットの上でAIを使えるようにした会社": {
+      "ids": [
+        "cloudpack-jp-casestudy-26-04-kddiiret-html",
+        "www-wowtalk-jp-case-naar-wowtalkai",
+        "www-wowtalk-jp-case-kamaboko-wowtalk-ai",
+        "www-wowtalk-jp-case-sanki-wowtalk-ai"
+      ],
+      "n": 4
+    }
+  }
 }
