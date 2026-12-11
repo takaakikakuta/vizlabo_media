@@ -1,0 +1,231 @@
+{
+  "term": "ATS（採用管理システム）",
+  "slug": "86531d28-49b1-4fde-aec0-80f0b305f9d3",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたATSの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "casting-one-jp-castingone-haken-casestudy-bellsystem24",
+    "casting-one-jp-castingone-haken-casestudy-brave",
+    "casting-one-jp-castingone-haken-casestudy-galifecare",
+    "casting-one-jp-castingone-haken-casestudy-h4",
+    "casting-one-jp-castingone-haken-casestudy-likeworks",
+    "casting-one-jp-castingone-haken-casestudy-maxsupport",
+    "casting-one-jp-castingone-haken-casestudy-ut-agent",
+    "hr-prime-jp-case-1169",
+    "hr-prime-jp-case-1180",
+    "hr-prime-jp-case-331",
+    "hr-prime-jp-case-335",
+    "hr-prime-jp-case-334",
+    "hr-prime-jp-case-568",
+    "hr-prime-jp-case-628",
+    "hr-prime-jp-case-863",
+    "hr-prime-jp-case-903",
+    "hr-prime-jp-case-905",
+    "hr-prime-jp-case-982",
+    "hr-prime-jp-case-604",
+    "sonar-ats-jp-case-daiso",
+    "sonar-ats-jp-case-osg",
+    "sonar-ats-jp-case-hitocom",
+    "sonar-ats-jp-case-jamitsuilease",
+    "sonar-ats-jp-case-kanagawa-hospital",
+    "sonar-ats-jp-case-mclogi",
+    "sonar-ats-jp-case-members",
+    "sonar-ats-jp-case-nomura-un",
+    "sonar-ats-jp-case-tecnos",
+    "sonar-ats-jp-case-trenders",
+    "jobsuite-jp-media-case-case-202512-ajinomoto",
+    "jobsuite-jp-media-case-case-202008-exmotion",
+    "jobsuite-jp-media-case-case-202011-casareal",
+    "jobsuite-jp-media-case-case-202108-hobonichi",
+    "hrmos-co-info-customers-toyoshiki-fudousan",
+    "hrmos-co-info-customers-bigm2y",
+    "zeku-co-jp-product-rpm-jisseki-shosai01-html",
+    "form-run-home-blog-media-cases-uluru",
+    "casty-app-jp-cases-one-to-one-tokyo",
+    "uhuru-co-jp-case-gkids",
+    "www-scskserviceware-co-jp-casestudy-case03-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-maruhan-html"
+  ],
+  "counts": {
+    "応募者への連絡や選考の事務の手間が減った会社": {
+      "ids": [
+        "casting-one-jp-castingone-haken-casestudy-h4",
+        "casting-one-jp-castingone-haken-casestudy-likeworks",
+        "casting-one-jp-castingone-haken-casestudy-maxsupport",
+        "casting-one-jp-castingone-haken-casestudy-bellsystem24",
+        "casting-one-jp-castingone-haken-casestudy-ut-agent",
+        "hr-prime-jp-case-1169",
+        "hr-prime-jp-case-1180",
+        "hr-prime-jp-case-331",
+        "hr-prime-jp-case-335",
+        "hr-prime-jp-case-568",
+        "hr-prime-jp-case-628",
+        "hr-prime-jp-case-863",
+        "hr-prime-jp-case-903",
+        "hr-prime-jp-case-982",
+        "hr-prime-jp-case-604",
+        "sonar-ats-jp-case-daiso",
+        "sonar-ats-jp-case-osg",
+        "sonar-ats-jp-case-hitocom",
+        "sonar-ats-jp-case-jamitsuilease",
+        "sonar-ats-jp-case-kanagawa-hospital",
+        "sonar-ats-jp-case-mclogi",
+        "sonar-ats-jp-case-members",
+        "sonar-ats-jp-case-nomura-un",
+        "jobsuite-jp-media-case-case-202512-ajinomoto",
+        "jobsuite-jp-media-case-case-202011-casareal",
+        "jobsuite-jp-media-case-case-202108-hobonichi",
+        "hrmos-co-info-customers-bigm2y",
+        "zeku-co-jp-product-rpm-jisseki-shosai01-html",
+        "form-run-home-blog-media-cases-uluru",
+        "casty-app-jp-cases-one-to-one-tokyo",
+        "uhuru-co-jp-case-gkids"
+      ],
+      "n": 31
+    },
+    "採用にかかる費用が下がった会社": {
+      "ids": [
+        "casting-one-jp-castingone-haken-casestudy-bellsystem24",
+        "casting-one-jp-castingone-haken-casestudy-brave",
+        "casting-one-jp-castingone-haken-casestudy-galifecare",
+        "casting-one-jp-castingone-haken-casestudy-h4",
+        "casting-one-jp-castingone-haken-casestudy-likeworks",
+        "casting-one-jp-castingone-haken-casestudy-ut-agent",
+        "casting-one-jp-castingone-haken-casestudy-maxsupport",
+        "hr-prime-jp-case-1180",
+        "hrmos-co-info-customers-toyoshiki-fudousan",
+        "www-pa-consul-co-jp-talentpalette-case-details-maruhan-html"
+      ],
+      "n": 10
+    },
+    "複数の求人サイトや紹介会社などから入る応募者の情報を一つにまとめた会社": {
+      "ids": [
+        "hr-prime-jp-case-1169",
+        "jobsuite-jp-media-case-case-202011-casareal",
+        "www-scskserviceware-co-jp-casestudy-case03-html",
+        "hr-prime-jp-case-903",
+        "hr-prime-jp-case-982"
+      ],
+      "n": 5
+    },
+    "従業員100名未満の会社": {
+      "ids": [
+        "jobsuite-jp-media-case-case-202008-exmotion",
+        "jobsuite-jp-media-case-case-202011-casareal",
+        "hrmos-co-info-customers-toyoshiki-fudousan"
+      ],
+      "n": 3
+    },
+    "従業員100〜299名の会社": {
+      "ids": [
+        "jobsuite-jp-media-case-case-202108-hobonichi",
+        "hrmos-co-info-customers-bigm2y"
+      ],
+      "n": 2
+    },
+    "Excelやスプレッドシートでの応募者管理から移った会社": {
+      "ids": [
+        "hr-prime-jp-case-331",
+        "hr-prime-jp-case-568",
+        "sonar-ats-jp-case-osg",
+        "sonar-ats-jp-case-members",
+        "sonar-ats-jp-case-trenders",
+        "form-run-home-blog-media-cases-uluru",
+        "uhuru-co-jp-case-gkids"
+      ],
+      "n": 7
+    },
+    "応募者や登録者との連絡にLINEを使う会社": {
+      "ids": [
+        "hr-prime-jp-case-1169",
+        "hr-prime-jp-case-1180",
+        "hr-prime-jp-case-331",
+        "hr-prime-jp-case-335",
+        "hr-prime-jp-case-334",
+        "hr-prime-jp-case-568",
+        "hr-prime-jp-case-628",
+        "hr-prime-jp-case-863",
+        "hr-prime-jp-case-903",
+        "hr-prime-jp-case-905",
+        "hr-prime-jp-case-982",
+        "hr-prime-jp-case-604",
+        "sonar-ats-jp-case-daiso",
+        "casty-app-jp-cases-one-to-one-tokyo",
+        "casting-one-jp-castingone-haken-casestudy-galifecare",
+        "casting-one-jp-castingone-haken-casestudy-h4",
+        "casting-one-jp-castingone-haken-casestudy-likeworks"
+      ],
+      "n": 17
+    },
+    "面接や説明会の日程の案内を自動にしたか、応募者が自分で予約する形にした会社": {
+      "ids": [
+        "zeku-co-jp-product-rpm-jisseki-shosai01-html",
+        "sonar-ats-jp-case-hitocom",
+        "sonar-ats-jp-case-jamitsuilease",
+        "hr-prime-jp-case-1180",
+        "hr-prime-jp-case-335",
+        "sonar-ats-jp-case-tecnos"
+      ],
+      "n": 6
+    },
+    "選考途中の離脱や辞退が減った、または次の選考に進む割合が上がった会社": {
+      "ids": [
+        "hr-prime-jp-case-335",
+        "hr-prime-jp-case-905",
+        "hr-prime-jp-case-628",
+        "hr-prime-jp-case-604",
+        "hr-prime-jp-case-982",
+        "sonar-ats-jp-case-osg",
+        "sonar-ats-jp-case-nomura-un",
+        "casty-app-jp-cases-one-to-one-tokyo",
+        "zeku-co-jp-product-rpm-jisseki-shosai01-html",
+        "hr-prime-jp-case-568"
+      ],
+      "n": 10
+    },
+    "面接の評価や応募者とのやり取りを採用担当以外とも共有した会社": {
+      "ids": [
+        "sonar-ats-jp-case-tecnos",
+        "sonar-ats-jp-case-kanagawa-hospital",
+        "hr-prime-jp-case-568",
+        "hr-prime-jp-case-903",
+        "sonar-ats-jp-case-osg",
+        "form-run-home-blog-media-cases-uluru"
+      ],
+      "n": 6
+    },
+    "人材派遣の会社": {
+      "ids": [
+        "casting-one-jp-castingone-haken-casestudy-bellsystem24",
+        "casting-one-jp-castingone-haken-casestudy-brave",
+        "casting-one-jp-castingone-haken-casestudy-galifecare",
+        "casting-one-jp-castingone-haken-casestudy-h4",
+        "casting-one-jp-castingone-haken-casestudy-likeworks",
+        "casting-one-jp-castingone-haken-casestudy-maxsupport",
+        "zeku-co-jp-product-rpm-jisseki-shosai01-html",
+        "hr-prime-jp-case-982"
+      ],
+      "n": 8
+    },
+    "人材派遣のうち登録者や過去の応募者を掘り起こした会社": {
+      "ids": [
+        "casting-one-jp-castingone-haken-casestudy-bellsystem24",
+        "casting-one-jp-castingone-haken-casestudy-brave",
+        "casting-one-jp-castingone-haken-casestudy-galifecare",
+        "casting-one-jp-castingone-haken-casestudy-h4",
+        "casting-one-jp-castingone-haken-casestudy-likeworks",
+        "casting-one-jp-castingone-haken-casestudy-maxsupport"
+      ],
+      "n": 6
+    },
+    "病院・社会福祉法人・介護派遣の会社": {
+      "ids": [
+        "sonar-ats-jp-case-kanagawa-hospital",
+        "hr-prime-jp-case-863",
+        "hr-prime-jp-case-1180",
+        "casting-one-jp-castingone-haken-casestudy-galifecare"
+      ],
+      "n": 4
+    }
+  }
+}
