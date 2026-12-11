@@ -3239,6 +3239,32 @@
       "memo": ""
     },
     {
+      "domain": "dyn.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "DYNA PMS"
+      ],
+      "articles": [
+        {
+          "slug": "9f697960-a5ea-46eb-b738-031334b09ce7",
+          "label": "#022",
+          "title": "「背中を見て覚えろ」は、教え方ではない。研修・マニュアルのDX事例10選",
+          "publishedAt": "2026-10-27",
+          "customers": [
+            "OF HOTEL(オブホテル)"
+          ],
+          "products": [
+            "DYNA PMS"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "e-falcon.co.jp",
       "company": "",
       "status": "pending",
@@ -3455,8 +3481,8 @@
     },
     {
       "domain": "eizo-system.co.jp",
-      "company": "",
-      "status": "no-objection",
+      "company": "株式会社映像システム",
+      "status": "removed",
       "notifiedAt": "2026-10-27",
       "notifiedAtEstimated": true,
       "products": [
@@ -3492,7 +3518,9 @@
           "notifiedAt": "2026-12-11"
         }
       ],
-      "memo": ""
+      "memo": "",
+      "removedAt": "2026-12-11",
+      "removedReason": "お問い合わせフォームから、マーケティング室より同社の事例をすべて削除してほしいとの依頼を受けた（2026-12-11）。理由の記載はなし。リンクのみも含めて掲載せず、全15事例を hidden にした。#022 の 10（武蔵野大学）は OF HOTEL（DYNA PMS）の事例に差し替えて outro を直し、用語#019 の 10（リトルユニバース）は比叡山延暦寺（iPresence）の事例に差し替えた"
     },
     {
       "domain": "emotion-tech.co.jp",
@@ -6531,6 +6559,32 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "ipresence.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "iPresence AR・デジタルツイン技術"
+      ],
+      "articles": [
+        {
+          "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+          "label": "用語#019",
+          "title": "AR・VR・MRとは｜10の事例でわかる",
+          "publishedAt": "2026-12-17",
+          "customers": [
+            "比叡山延暦寺"
+          ],
+          "products": [
+            "iPresence AR・デジタルツイン技術"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
