@@ -87,7 +87,7 @@ for (const f of picked) {
         if (c.hidden || c.linkOnly || loS.includes(v) || blS.includes(v)) { out.push(`[事例一覧] ${label}: ${id} は非表示・リンクのみ・掲載禁止のどれか（件数に使えない）`); return false; }
         return true;
       };
-      const company = (id) => { const n = byId.get(id)?.customer?.name; return n ? n.replace(/（.*|株式会社|\s/g, "") : id; };
+      const company = (id) => { if (caseSet.companyOf?.[id]) return caseSet.companyOf[id]; const n = byId.get(id)?.customer?.name; return n ? n.replace(/（.*|株式会社|\s/g, "") : id; };
       const companies = (ids) => new Set(ids.filter((id) => byId.has(id)).map(company)).size;
       caseSet.cases.forEach((id) => usable(id, "cases"));
       const total = companies(caseSet.cases);

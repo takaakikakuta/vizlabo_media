@@ -11,7 +11,7 @@ const set = JSON.parse(fs.readFileSync(process.argv[2], "utf-8"));
 const cases = JSON.parse(fs.readFileSync(path.join(root, "data/cases.json"), "utf-8"));
 const F = JSON.parse(fs.readFileSync(path.join(root, "data/case_facets.json"), "utf-8"));
 const byId = new Map(cases.map((c) => [c.id, c]));
-const company = (id) => { const n = byId.get(id)?.customer?.name; return n ? n.replace(/（.*|株式会社|\s/g, "") : id; };
+const company = (id) => { if (set.companyOf?.[id]) return set.companyOf[id]; const n = byId.get(id)?.customer?.name; return n ? n.replace(/（.*|株式会社|\s/g, "") : id; };
 // 会社ごとに1件（数字のある事例を優先）
 const reps = new Map();
 for (const id of set.cases) {

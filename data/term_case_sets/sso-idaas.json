@@ -1,0 +1,255 @@
+{
+  "term": "SSO・IDaaS",
+  "slug": "8935555b-3224-46b0-8097-07bcf94b084e",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたSSO・IDaaSの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-serverworks-co-jp-case-payme-html",
+    "ip3-co-jp-case-3378",
+    "www-swj-co-jp-business-cases-sompohimawari",
+    "www-swj-co-jp-business-cases",
+    "www-techvan-co-jp-casestudy-keioac",
+    "ip3-co-jp-case-8556",
+    "www-ogis-ri-co-jp-casestudy-e-01-37-html",
+    "www-cloudgate-jp-casestudy-aob-html",
+    "www-ryobi-co-jp-security-case-kambara",
+    "www-works-hi-co-jp-customer-skk",
+    "www-techvan-co-jp-casestudy-tfc",
+    "ip3-co-jp-case-242",
+    "ip3-co-jp-case-2625",
+    "ip3-co-jp-case-966",
+    "www-serverworks-co-jp-case-valuencetechnologies-html",
+    "www-serverworks-co-jp-case-marubeni-itr-html",
+    "www-cloudgate-jp-casestudy-ma-research-institute",
+    "www-cloudgate-jp-casestudy-aruhi-html",
+    "www-cloudgate-jp-casestudy-co-op-mutual-aid-assosication-htm",
+    "www-cloudgate-jp-casestudy-kamakura-toshin-html",
+    "www-cloudgate-jp-casestudy-kccs-html",
+    "www-cloudgate-jp-casestudy-kcon-html",
+    "www-cloudgate-jp-casestudy-kikumasamune-html",
+    "www-cloudgate-jp-casestudy-shochiku-html",
+    "www-cloudgate-jp-casestudy-shozemi-html",
+    "www-cloudgate-jp-casestudy-yoho-brewing",
+    "www-cloudgate-jp-casestudy-yokohama-rubber",
+    "www-techvan-co-jp-casestudy-bushugas",
+    "www-techvan-co-jp-casestudy-post-1",
+    "www-ogis-ri-co-jp-casestudy-1206164-7541-html",
+    "www-ogis-ri-co-jp-casestudy-1273515-7541-html",
+    "www-ntt-tx-co-jp-case-okinawa-bank",
+    "www-ntt-tx-co-jp-case-osaka-u",
+    "www-ntt-tx-co-jp-case-tiat",
+    "www-uniadex-co-jp-service-casestudy-tuat2-html",
+    "www-fielding-co-jp-jirei-169-html",
+    "si-mitani-corp-co-jp-solution-case-nishitech-html",
+    "www-soliton-co-jp-case-study-iwate-html",
+    "www-soliton-co-jp-case-study-coopkyosai-html",
+    "clo-flight-co-jp-case-introduction-development001",
+    "clo-flight-co-jp-case-introduction002",
+    "clo-flight-co-jp-case-introduction005",
+    "www-jbs-co-jp-case-exchangeonline-rizap",
+    "www-softcreate-co-jp-case-sfit",
+    "www-softcreate-co-jp-case-yoshimoto-administration",
+    "www-freee-co-jp-cases-koshidaka"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 10
+    },
+    "セキュリティの強化を効果に挙げた会社": {
+      "rule": {
+        "facet": "effects",
+        "in": [
+          "risk"
+        ]
+      },
+      "ids": [
+        "www-serverworks-co-jp-case-payme-html",
+        "www-swj-co-jp-business-cases-sompohimawari",
+        "www-techvan-co-jp-casestudy-keioac",
+        "ip3-co-jp-case-8556",
+        "www-ryobi-co-jp-security-case-kambara",
+        "www-techvan-co-jp-casestudy-tfc",
+        "ip3-co-jp-case-242",
+        "ip3-co-jp-case-2625",
+        "www-serverworks-co-jp-case-marubeni-itr-html",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-cloudgate-jp-casestudy-aruhi-html",
+        "www-cloudgate-jp-casestudy-co-op-mutual-aid-assosication-htm",
+        "www-cloudgate-jp-casestudy-kamakura-toshin-html",
+        "www-cloudgate-jp-casestudy-kccs-html",
+        "www-cloudgate-jp-casestudy-kcon-html",
+        "www-cloudgate-jp-casestudy-kikumasamune-html",
+        "www-cloudgate-jp-casestudy-shozemi-html",
+        "www-cloudgate-jp-casestudy-yoho-brewing",
+        "www-cloudgate-jp-casestudy-yokohama-rubber",
+        "www-techvan-co-jp-casestudy-bushugas",
+        "www-techvan-co-jp-casestudy-post-1",
+        "www-ogis-ri-co-jp-casestudy-1206164-7541-html",
+        "www-ntt-tx-co-jp-case-okinawa-bank",
+        "www-ntt-tx-co-jp-case-osaka-u",
+        "www-ntt-tx-co-jp-case-tiat",
+        "www-uniadex-co-jp-service-casestudy-tuat2-html",
+        "www-fielding-co-jp-jirei-169-html",
+        "www-soliton-co-jp-case-study-iwate-html",
+        "clo-flight-co-jp-case-introduction002",
+        "clo-flight-co-jp-case-introduction005",
+        "www-jbs-co-jp-case-exchangeonline-rizap",
+        "www-softcreate-co-jp-case-sfit",
+        "www-softcreate-co-jp-case-yoshimoto-administration",
+        "www-freee-co-jp-cases-koshidaka"
+      ],
+      "n": 34
+    },
+    "運用の手間や時間が減った会社": {
+      "rule": {
+        "facet": "effects",
+        "in": [
+          "time"
+        ]
+      },
+      "ids": [
+        "www-serverworks-co-jp-case-payme-html",
+        "ip3-co-jp-case-3378",
+        "www-swj-co-jp-business-cases-sompohimawari",
+        "www-techvan-co-jp-casestudy-keioac",
+        "ip3-co-jp-case-8556",
+        "www-ogis-ri-co-jp-casestudy-e-01-37-html",
+        "www-cloudgate-jp-casestudy-aob-html",
+        "www-ryobi-co-jp-security-case-kambara",
+        "www-works-hi-co-jp-customer-skk",
+        "www-techvan-co-jp-casestudy-tfc",
+        "ip3-co-jp-case-242",
+        "www-serverworks-co-jp-case-valuencetechnologies-html",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-cloudgate-jp-casestudy-kamakura-toshin-html",
+        "www-cloudgate-jp-casestudy-kcon-html",
+        "www-cloudgate-jp-casestudy-kikumasamune-html",
+        "www-cloudgate-jp-casestudy-shochiku-html",
+        "www-ntt-tx-co-jp-case-okinawa-bank",
+        "www-ntt-tx-co-jp-case-osaka-u",
+        "www-ntt-tx-co-jp-case-tiat",
+        "www-uniadex-co-jp-service-casestudy-tuat2-html",
+        "si-mitani-corp-co-jp-solution-case-nishitech-html",
+        "www-soliton-co-jp-case-study-iwate-html",
+        "www-soliton-co-jp-case-study-coopkyosai-html",
+        "clo-flight-co-jp-case-introduction005",
+        "www-softcreate-co-jp-case-sfit",
+        "www-softcreate-co-jp-case-yoshimoto-administration",
+        "www-freee-co-jp-cases-koshidaka"
+      ],
+      "n": 28
+    },
+    "入社・退職・異動のアカウント処理の手間が減った会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-payme-html",
+        "ip3-co-jp-case-3378",
+        "ip3-co-jp-case-8556",
+        "www-cloudgate-jp-casestudy-aob-html",
+        "www-works-hi-co-jp-customer-skk",
+        "www-serverworks-co-jp-case-valuencetechnologies-html",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-ntt-tx-co-jp-case-tiat",
+        "www-swj-co-jp-business-cases-sompohimawari",
+        "www-cloudgate-jp-casestudy-kcon-html",
+        "www-freee-co-jp-cases-koshidaka"
+      ],
+      "n": 11
+    },
+    "パスワードやログインの問い合わせが減った・なくなった会社": {
+      "ids": [
+        "www-swj-co-jp-business-cases-sompohimawari",
+        "ip3-co-jp-case-8556",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-cloudgate-jp-casestudy-kcon-html",
+        "www-soliton-co-jp-case-study-iwate-html"
+      ],
+      "n": 5
+    },
+    "SSOと合わせて多要素認証を入れた会社": {
+      "ids": [
+        "www-swj-co-jp-business-cases-sompohimawari",
+        "www-techvan-co-jp-casestudy-keioac",
+        "www-ryobi-co-jp-security-case-kambara",
+        "ip3-co-jp-case-242",
+        "ip3-co-jp-case-2625",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-cloudgate-jp-casestudy-co-op-mutual-aid-assosication-htm",
+        "www-cloudgate-jp-casestudy-kamakura-toshin-html",
+        "www-cloudgate-jp-casestudy-kcon-html",
+        "www-techvan-co-jp-casestudy-post-1",
+        "www-uniadex-co-jp-service-casestudy-tuat2-html",
+        "www-soliton-co-jp-case-study-iwate-html"
+      ],
+      "n": 12
+    },
+    "パスワードを打たない形（パスワードレス）まで進めた会社": {
+      "ids": [
+        "www-techvan-co-jp-casestudy-keioac",
+        "ip3-co-jp-case-2625",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-soliton-co-jp-case-study-iwate-html"
+      ],
+      "n": 4
+    },
+    "認めた端末や場所からしかログインできないようにした会社": {
+      "ids": [
+        "www-techvan-co-jp-casestudy-tfc",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-cloudgate-jp-casestudy-aruhi-html",
+        "www-cloudgate-jp-casestudy-co-op-mutual-aid-assosication-htm",
+        "www-cloudgate-jp-casestudy-kamakura-toshin-html",
+        "www-cloudgate-jp-casestudy-kccs-html",
+        "www-cloudgate-jp-casestudy-kcon-html",
+        "www-cloudgate-jp-casestudy-kikumasamune-html",
+        "www-cloudgate-jp-casestudy-shozemi-html",
+        "www-cloudgate-jp-casestudy-yoho-brewing"
+      ],
+      "n": 10
+    },
+    "Google WorkspaceやMicrosoft 365への移行と同時にSSO・ID管理を整えた会社": {
+      "ids": [
+        "www-cloudgate-jp-casestudy-kccs-html",
+        "www-cloudgate-jp-casestudy-shochiku-html",
+        "www-cloudgate-jp-casestudy-shozemi-html",
+        "www-cloudgate-jp-casestudy-kamakura-toshin-html",
+        "www-soliton-co-jp-case-study-iwate-html",
+        "www-jbs-co-jp-case-exchangeonline-rizap",
+        "clo-flight-co-jp-case-introduction002",
+        "clo-flight-co-jp-case-introduction005",
+        "www-swj-co-jp-business-cases-sompohimawari"
+      ],
+      "n": 9
+    },
+    "既存のSSOや自前の認証基盤から乗り換えた会社": {
+      "ids": [
+        "www-ogis-ri-co-jp-casestudy-e-01-37-html",
+        "www-cloudgate-jp-casestudy-ma-research-institute",
+        "www-techvan-co-jp-casestudy-tfc",
+        "www-techvan-co-jp-casestudy-keioac",
+        "www-uniadex-co-jp-service-casestudy-tuat2-html",
+        "www-softcreate-co-jp-case-yoshimoto-administration"
+      ],
+      "n": 6
+    },
+    "大学": {
+      "ids": [
+        "www-techvan-co-jp-casestudy-keioac",
+        "ip3-co-jp-case-2625",
+        "www-ntt-tx-co-jp-case-osaka-u",
+        "www-uniadex-co-jp-service-casestudy-tuat2-html",
+        "si-mitani-corp-co-jp-solution-case-nishitech-html"
+      ],
+      "n": 5
+    },
+    "管理者が把握していないアカウントを整理した会社": {
+      "ids": [
+        "clo-flight-co-jp-case-introduction005",
+        "clo-flight-co-jp-case-introduction002",
+        "www-freee-co-jp-cases-koshidaka"
+      ],
+      "n": 3
+    }
+  }
+}
