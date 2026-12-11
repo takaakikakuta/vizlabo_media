@@ -376,7 +376,7 @@
         "www-softes-co-jp-customer-stories11",
         "www-softes-co-jp-customer-stories14"
       ],
-      "n": 42
+      "n": 43
     },
     "メインフレーム・オフコンなどの古い基幹から移った": {
       "ids": [
@@ -488,5 +488,9 @@
       ],
       "n": 8
     }
+  },
+  "companyOf": {
+    "www-chepro-co-jp-kensetsu-wao-case-159": "A社（建設WAO）",
+    "www-kobelcosys-co-jp-casestudies-detail-140303": "A社（コベルコシステム）"
   }
 }

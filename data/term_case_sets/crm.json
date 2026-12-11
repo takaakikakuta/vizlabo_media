@@ -13,7 +13,6 @@
     "fastseries-jp-casestudy-000352",
     "www-improve-co-jp-case-maeda-ironworks",
     "biztel-jp-case-cs-5925",
-    "www-100inc-co-jp-case-study-kyoto-art",
     "bitstar-jp-works-41597",
     "casting-one-jp-castingone-haken-casestudy-bellsystem24",
     "casting-one-jp-castingone-haken-casestudy-galifecare",
@@ -102,5 +101,234 @@
     "atsumel-jp-case-case1",
     "www-ntt-tx-co-jp-case-shi-ion"
   ],
-  "counts": {}
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "n": 43
+    },
+    "事務や応対の時間が減った": {
+      "ids": [
+        "ielove-cloud-jp-case-detail127",
+        "ielove-cloud-jp-case-detail103",
+        "casting-one-jp-castingone-haken-casestudy-likeworks",
+        "www-buddymarketing-co-jp-case-recomot",
+        "fastseries-jp-casestudy-000352",
+        "bitstar-jp-works-41597",
+        "ielove-cloud-jp-case-detail121",
+        "ielove-cloud-jp-case-detail126",
+        "ielove-cloud-jp-case-detail86",
+        "uhuru-co-jp-case-mizkan",
+        "usonar-co-jp-case-20260925-1892-html",
+        "www-creativehope-co-jp-case-hubspot-crm-ma-rebuild",
+        "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e",
+        "www-ebica-jp-casestudy-akinai",
+        "www-ebica-jp-casestudy-yamato",
+        "fastseries-jp-casestudy-000413",
+        "fastseries-jp-casestudy-000806",
+        "fastseries-jp-casestudy-001077",
+        "fastseries-jp-casestudy-001087",
+        "www-flexcrm-jp-case-case-08",
+        "www-ntt-tx-co-jp-case-conexio",
+        "biztel-jp-case-cs-5925",
+        "ielove-cloud-jp-case-detail151"
+      ],
+      "n": 23
+    },
+    "反響・来店・成約など顧客の反応が上がった": {
+      "ids": [
+        "ielove-cloud-jp-case-detail125",
+        "ielove-cloud-jp-case-detail87",
+        "ielove-cloud-jp-case-detail151",
+        "ielove-cloud-jp-case-detail127",
+        "www-saaske-com-443-case-p0389-htm",
+        "www-ebica-jp-casestudy-nikugen",
+        "fastseries-jp-casestudy-000413",
+        "www-creativehope-co-jp-case-crh-media-hubspot-construction-s",
+        "www-msd-net-co-jp-jiseki-clientvoice002",
+        "www-buddymarketing-co-jp-case-recomot"
+      ],
+      "n": 10
+    },
+    "従業員が数名から数十名（customer.size で確認）": {
+      "ids": [
+        "ielove-cloud-jp-case-detail127",
+        "ielove-cloud-jp-case-detail125",
+        "ielove-cloud-jp-case-detail37",
+        "www-ntt-tx-co-jp-case-nttrental",
+        "biztel-jp-case-cs-3778",
+        "www-basesystem-co-jp-case-188",
+        "www-imura-js-jp-case-system05-html",
+        "atsumel-jp-case-case1"
+      ],
+      "n": 8
+    },
+    "不動産の仲介・管理・住宅の会社": {
+      "ids": [
+        "www-ntt-tx-co-jp-case-asahikasei-re",
+        "ielove-cloud-jp-case-detail127",
+        "ielove-cloud-jp-case-detail103",
+        "ielove-cloud-jp-case-detail121",
+        "ielove-cloud-jp-case-detail124",
+        "ielove-cloud-jp-case-detail125",
+        "ielove-cloud-jp-case-detail126",
+        "ielove-cloud-jp-case-detail151",
+        "ielove-cloud-jp-case-detail86",
+        "ielove-cloud-jp-case-detail87",
+        "ielove-cloud-jp-case-detail03",
+        "ielove-cloud-jp-case-detail06",
+        "ielove-cloud-jp-case-detail102",
+        "ielove-cloud-jp-case-detail129",
+        "ielove-cloud-jp-case-detail149",
+        "ielove-cloud-jp-case-detail37",
+        "ielove-cloud-jp-case-detail67",
+        "usonar-co-jp-case-20180309-4563-html",
+        "www-creativehope-co-jp-case-crh-media-hubspot-construction-s",
+        "www-creativehope-co-jp-case-hubspot-sales-cs-integration",
+        "www-flexcrm-jp-case-case-08",
+        "atsumel-jp-case-case1"
+      ],
+      "n": 22
+    },
+    "コールセンター・問い合わせ窓口": {
+      "ids": [
+        "fastseries-jp-casestudy-000352",
+        "biztel-jp-case-cs-5925",
+        "fastseries-jp-casestudy-sourcenext",
+        "uhuru-co-jp-case-mizkan",
+        "fastseries-jp-casestudy-000806",
+        "fastseries-jp-casestudy-001077",
+        "fastseries-jp-casestudy-001087",
+        "fastseries-jp-casestudy-000058-html",
+        "fastseries-jp-casestudy-000076",
+        "fastseries-jp-casestudy-000079",
+        "fastseries-jp-casestudy-000845",
+        "www-flexcrm-jp-case-case-07",
+        "www-ntt-tx-co-jp-case-conexio",
+        "www-ntt-tx-co-jp-case-e-design",
+        "www-ntt-tx-co-jp-case-nisshinfire-2011",
+        "www-ntt-tx-co-jp-case-nttrental",
+        "www-ntt-tx-co-jp-case-wowow",
+        "www-ntt-tx-co-jp-case-krimokukagu-2406",
+        "biztel-jp-case-cs-3732",
+        "biztel-jp-case-cs-7052",
+        "biztel-jp-case-cs-12595",
+        "biztel-jp-case-cs-3778",
+        "biztel-jp-case-cs-3933",
+        "biztel-jp-case-cs-6620",
+        "biztel-jp-case-cs-8384",
+        "www-hitachi-systems-es-co-jp-casestudy-case13-html",
+        "fastseries-jp-casestudy-000413"
+      ],
+      "n": 27
+    },
+    "Excel・紙の顧客管理から移った": {
+      "ids": [
+        "www-improve-co-jp-case-maeda-ironworks",
+        "www-creativehope-co-jp-case-crh-media-hubspot-construction-s",
+        "www-flexcrm-jp-case-case-08",
+        "www-msd-net-co-jp-jiseki-clientvoice001",
+        "www-msd-net-co-jp-jiseki-clientvoice004",
+        "www-basesystem-co-jp-case-188",
+        "www-crosshead-co-jp-case-teamworking-mymc",
+        "www-jbs-co-jp-case-dynamicscrm-relo",
+        "atsumel-jp-case-case1",
+        "ielove-cloud-jp-case-detail121",
+        "ielove-cloud-jp-case-detail06",
+        "ielove-cloud-jp-case-detail149",
+        "www-ebica-jp-casestudy-akinai",
+        "www-ebica-jp-casestudy-isshinzushi",
+        "www-ebica-jp-casestudy-nikugen",
+        "www-basesystem-co-jp-case-302",
+        "www-ebica-jp-casestudy-yamato"
+      ],
+      "n": 17
+    },
+    "前の顧客管理の仕組みから乗り換えた": {
+      "ids": [
+        "fastseries-jp-casestudy-000352",
+        "fastseries-jp-casestudy-sourcenext",
+        "uhuru-co-jp-case-mizkan",
+        "fastseries-jp-casestudy-000806",
+        "fastseries-jp-casestudy-001077",
+        "fastseries-jp-casestudy-001087",
+        "fastseries-jp-casestudy-000058-html",
+        "fastseries-jp-casestudy-000076",
+        "fastseries-jp-casestudy-000079",
+        "fastseries-jp-casestudy-000845",
+        "www-flexcrm-jp-case-case-07",
+        "www-ntt-tx-co-jp-case-nisshinfire-2011",
+        "www-ntt-tx-co-jp-case-wowow",
+        "www-saaske-com-443-case-p0389-htm",
+        "biztel-jp-case-cs-12595",
+        "biztel-jp-case-cs-3933",
+        "www-hitachi-systems-es-co-jp-casestudy-case13-html",
+        "www-itecs-co-jp-casestudy-jafco",
+        "www-basesystem-co-jp-case-175",
+        "www-flexcrm-jp-case-case-08",
+        "ielove-cloud-jp-case-detail87"
+      ],
+      "n": 21
+    },
+    "うち保守期限・老朽化がきっかけ": {
+      "ids": [
+        "fastseries-jp-casestudy-000352",
+        "uhuru-co-jp-case-mizkan",
+        "fastseries-jp-casestudy-000806",
+        "fastseries-jp-casestudy-001077",
+        "fastseries-jp-casestudy-000079",
+        "fastseries-jp-casestudy-000845",
+        "www-ntt-tx-co-jp-case-nisshinfire-2011",
+        "biztel-jp-case-cs-12595",
+        "biztel-jp-case-cs-3933"
+      ],
+      "n": 9
+    },
+    "重複の整理・名寄せ": {
+      "ids": [
+        "usonar-co-jp-case-20260925-1892-html",
+        "usonar-co-jp-case-20251204-1600-html",
+        "www-creativehope-co-jp-case-customer-data-cleansing-abm",
+        "www-creativehope-co-jp-case-hubspot-sales-cs-integration",
+        "ielove-cloud-jp-case-detail37",
+        "www-nttdata-bizsys-co-jp-imforcemedia-case-020",
+        "ielove-cloud-jp-case-detail121",
+        "usonar-co-jp-case-20180524-4631-html"
+      ],
+      "n": 8
+    },
+    "飲食・美容・整骨院・整備工場など店舗の商売": {
+      "ids": [
+        "www-ebica-jp-casestudy-akinai",
+        "www-ebica-jp-casestudy-isshinzushi",
+        "www-ebica-jp-casestudy-nikugen",
+        "www-ebica-jp-casestudy-yamato",
+        "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a-48bde0b0",
+        "think-ahead-jp-case-hair-stadium-bob-e2-80-8b-e6-a7-98",
+        "www-cs-next-jp-voice",
+        "www-msd-net-co-jp-jiseki-clientvoice001",
+        "www-msd-net-co-jp-jiseki-clientvoice002",
+        "www-msd-net-co-jp-jiseki-clientvoice004",
+        "info-ligua-jp-voice-human-adjust-html",
+        "www-basesystem-co-jp-case-15",
+        "www-basesystem-co-jp-case-175",
+        "www-basesystem-co-jp-case-188",
+        "www-basesystem-co-jp-case-262",
+        "www-basesystem-co-jp-case-302"
+      ],
+      "n": 16
+    },
+    "MAなど配信・追客の仕組みとつないだ": {
+      "ids": [
+        "www-buddymarketing-co-jp-case-recomot",
+        "www-creativehope-co-jp-case-hubspot-crm-ma-rebuild",
+        "atsumel-jp-case-case1",
+        "www-saaske-com-443-case-p0389-htm",
+        "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a-48bde0b0",
+        "writewired-jp-case-medical02-html",
+        "ielove-cloud-jp-case-detail103",
+        "ielove-cloud-jp-case-detail86"
+      ],
+      "n": 8
+    }
+  }
 }
