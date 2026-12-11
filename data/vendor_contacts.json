@@ -1198,7 +1198,8 @@
           "products": [
             "BIZTEL コールセンター"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -1313,8 +1314,8 @@
     {
       "domain": "break-smoke.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "BREAK"
@@ -1331,7 +1332,8 @@
           "products": [
             "BREAK"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -4314,7 +4316,8 @@
           "products": [
             "ferret One"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -4561,7 +4564,8 @@
           "products": [
             "formrun"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -5258,7 +5262,8 @@
           "products": [
             "Webサイト改善サービス「デフォイキ」"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -10714,8 +10719,8 @@
     {
       "domain": "openpage.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "openpage"
@@ -10745,7 +10750,8 @@
           "products": [
             "openpage"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -11312,8 +11318,8 @@
     {
       "domain": "plainer.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "PLAINER"
@@ -11330,7 +11336,8 @@
           "products": [
             "PLAINER"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -12350,8 +12357,8 @@
     {
       "domain": "salesrobotics.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "SALES ROBOTICSのインサイドセールス組織構築支援サービス",
@@ -12369,7 +12376,8 @@
           "products": [
             "SALES ROBOTICSのインサイドセールス組織構築支援サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         },
         {
           "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
@@ -13954,7 +13962,8 @@
           "products": [
             "SPOKES"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -16115,10 +16124,11 @@
           "products": [
             "BtoBウェブマーケティングコンサルティング"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 #064: 問い合わせフォームから送れなかった（理由不明）"
     },
     {
       "domain": "works-hi.co.jp",
