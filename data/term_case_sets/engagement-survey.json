@@ -49,5 +49,144 @@
     "where123-jp-exoffice-case-381",
     "achievement-hrs-co-jp-cases-033-oaksetsubi"
   ],
-  "counts": {}
+  "counts": {
+    "離職率が下がったことや離職を防げたことを結果に挙げた会社": {
+      "ids": [
+        "www-hrbrain-jp-case-hibiya-2",
+        "www-hrbrain-jp-case-human-adjust",
+        "motifyhr-jp-casestudy",
+        "survey-lafool-jp-case-study-progress",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "corp-miidas-jp-case-e5-b9-bc-e7-a8-9a-e5-9c-92-3146"
+      ],
+      "n": 6
+    },
+    "サーベイを行う間隔を示した会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-bandp",
+        "survey-lafool-jp-case-study-forval",
+        "survey-lafool-jp-case-study-kyodo-tv",
+        "survey-lafool-jp-case-study-n-plast",
+        "survey-lafool-jp-case-study-one-star",
+        "survey-lafool-jp-case-study-progress",
+        "www-armg-jp-case-toyotaconnected",
+        "www-freee-co-jp-cases-dynamoamusement",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+        "motifyhr-jp-casestudy-advance",
+        "www-pa-consul-co-jp-talentpalette-case-details-jp-bank-html",
+        "www-armg-jp-case-kiyohara",
+        "survey-lafool-jp-case-study-ogaki-tv"
+      ],
+      "n": 14
+    },
+    "サーベイを毎月行う会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-bandp",
+        "survey-lafool-jp-case-study-forval",
+        "survey-lafool-jp-case-study-kyodo-tv",
+        "survey-lafool-jp-case-study-n-plast",
+        "survey-lafool-jp-case-study-one-star",
+        "survey-lafool-jp-case-study-progress",
+        "www-armg-jp-case-toyotaconnected",
+        "www-freee-co-jp-cases-dynamoamusement",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+        "motifyhr-jp-casestudy-advance"
+      ],
+      "n": 11
+    },
+    "毎月の短い調査と数か月ごとの詳しい調査を組み合わせた会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-bandp",
+        "survey-lafool-jp-case-study-forval",
+        "survey-lafool-jp-case-study-n-plast",
+        "survey-lafool-jp-case-study-one-star",
+        "survey-lafool-jp-case-study-progress",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html"
+      ],
+      "n": 6
+    },
+    "回答率に触れた会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-bandp",
+        "survey-lafool-jp-case-study-forval",
+        "survey-lafool-jp-case-study-kyodo-tv",
+        "survey-lafool-jp-case-study-n-plast",
+        "survey-lafool-jp-case-study-progress",
+        "www-armg-jp-case-kiyohara",
+        "www-armg-jp-case-toyotaconnected",
+        "www-hrbrain-jp-case-33bank",
+        "www-hrbrain-jp-case-jamitsuilease-3",
+        "www-recruit-ms-co-jp-casestudy-aid-0000000095",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-hrbrain-jp-case-delta-i"
+      ],
+      "n": 12
+    },
+    "従業員が数十名規模まで（99名以下）の会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-blaublitz",
+        "survey-lafool-jp-case-study-utcareer",
+        "www-hrbrain-jp-case-delta-i",
+        "www-freee-co-jp-cases-dynamoamusement",
+        "motifyhr-jp-casestudy-advance",
+        "corp-miidas-jp-case-c-industry-27-2397",
+        "corp-miidas-jp-case-e-industry-11-2357",
+        "corp-miidas-jp-case-e-industry-11-2788",
+        "corp-miidas-jp-case-e5-b9-bc-e7-a8-9a-e5-9c-92-3146",
+        "toma-co-jp-interview-recyclenetwork"
+      ],
+      "n": 10
+    },
+    "新入社員や内定者の状態をつかむために使った会社": {
+      "ids": [
+        "motifyhr-jp-casestudy",
+        "motifyhr-jp-casestudy-canon-mj",
+        "motifyhr-jp-casestudy-saint-care",
+        "www-pa-consul-co-jp-talentpalette-case-details-adk-html"
+      ],
+      "n": 4
+    },
+    "人事評価や社員の情報をまとめるシステムの機能としてサーベイを行う会社": {
+      "ids": [
+        "www-hrbrain-jp-case-33bank",
+        "www-hrbrain-jp-case-delta-i",
+        "www-hrbrain-jp-case-human-adjust",
+        "www-hrbrain-jp-case-nagoya-grampus",
+        "www-hrbrain-jp-case-sadosogo-hp",
+        "www-freee-co-jp-cases-dynamoamusement",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-plenus-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-adk-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-jp-bank-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+        "www-pa-consul-co-jp-talentpalette-case-details-tohoku-epco-h",
+        "www-pa-consul-co-jp-talentpalette-case-details-did-daido-htm"
+      ],
+      "n": 13
+    },
+    "人的資本の経営や開示とサーベイを結びつけた会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-bandp",
+        "www-hrbrain-jp-case-jamitsuilease-3",
+        "emotion-tech-co-jp-case-2026-cci",
+        "www-pa-consul-co-jp-talentpalette-case-details-did-daido-htm"
+      ],
+      "n": 4
+    },
+    "年1回のストレスチェックだけでは足りないとしてサーベイを加えた・まとめた会社": {
+      "ids": [
+        "survey-lafool-jp-case-study-forval",
+        "survey-lafool-jp-case-study-kyodo-tv",
+        "survey-lafool-jp-case-study-progress",
+        "survey-lafool-jp-case-study-hokuriku-ccbc",
+        "survey-lafool-jp-case-study-km-group",
+        "survey-lafool-jp-case-study-ogaki-tv",
+        "www-armg-jp-case-kiyohara",
+        "www-armg-jp-case-toyotaconnected"
+      ],
+      "n": 8
+    }
+  }
 }
