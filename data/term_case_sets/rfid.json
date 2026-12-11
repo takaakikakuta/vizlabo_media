@@ -1,0 +1,158 @@
+{
+  "term": "RFID",
+  "slug": "b4f52a79-43c0-415b-b16c-722631790a48",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたRFIDの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-takachiho-kk-co-jp-case-rfid-aoki-holdings",
+    "www-hitachi-systems-es-co-jp-casestudy-case12-html",
+    "www-correos-co-jp-cases-saisys-tamashinkin",
+    "www-xeye-jp-case-toda",
+    "www-ehime-medicaldx-jp-casestudy-268",
+    "tagmatch-avnz-co-jp-voice-voice01",
+    "www-msk-co-jp-cases-rfid-cabinet",
+    "recopick-jp-case-medical-luke",
+    "rfid-tss21-co-jp-ex-casestudy-communication-kddi-html",
+    "rfid-tss21-co-jp-ex-casestudy-construction-truck-gatecheck-h",
+    "rfid-tss21-co-jp-ex-casestudy-manufacture-ricoh-industry-htm",
+    "rfid-tss21-co-jp-ex-casestudy-sier-say-html",
+    "www-asx-co-jp-info-casestudy-musasino-202401",
+    "www-asx-co-jp-info-casestudy-nmcam",
+    "www-know-net-co-jp-case-powersteel-case01",
+    "www-microtechnica-co-jp-whats-new-case-dounyu03",
+    "www-msk-co-jp-cases-rfid-cabinet02",
+    "www-msk-co-jp-cases-rfid-gadget",
+    "recopick-jp-case-medical-toranomon",
+    "rfid-averydennison-jp-jp-home-news-insights-case-studies-rfi",
+    "rfid-tss21-co-jp-ex-casestudy-education-child-daycare-html",
+    "rfid-tss21-co-jp-ex-casestudy-logistics-fuji-html",
+    "rfid-tss21-co-jp-ex-casestudy-sier-freedom-datacenter-html",
+    "rfid-tss21-co-jp-ex-casestudy-sier-freedom-shipping-html",
+    "rfid-tss21-co-jp-ex-casestudy-sier-hek-html",
+    "rfid-tss21-co-jp-ex-casestudy-sier-meitetsucom-html",
+    "rfid-tss21-co-jp-ex-casestudy-sier-rootcom-html",
+    "rfid-tss21-co-jp-ex-casestudy-sier-utec-html",
+    "www-dnp-ds-co-jp-works-library-system-html",
+    "www-dnp-ds-co-jp-works-rfid-equipment-html",
+    "www-intra-mart-jp-case-study-006430-01-html",
+    "www-mars-tohken-co-jp-case-products-cat-rfid",
+    "www-mars-tohken-co-jp-case-uhf-fork-casestudy",
+    "www-quest-co-jp-case-rfid-system-development-html",
+    "www-takachiho-kk-co-jp-case-rfid-sagawa-global-logistics",
+    "www-takachiho-kk-co-jp-case-risetsuboushi"
+  ],
+  "counts": {
+    "棚卸や備品の点検に使った会社": {
+      "ids": [
+        "www-takachiho-kk-co-jp-case-rfid-aoki-holdings",
+        "www-hitachi-systems-es-co-jp-casestudy-case12-html",
+        "www-correos-co-jp-cases-saisys-tamashinkin",
+        "www-ehime-medicaldx-jp-casestudy-268",
+        "tagmatch-avnz-co-jp-voice-voice01",
+        "rfid-tss21-co-jp-ex-casestudy-communication-kddi-html",
+        "rfid-tss21-co-jp-ex-casestudy-manufacture-ricoh-industry-htm",
+        "rfid-tss21-co-jp-ex-casestudy-sier-meitetsucom-html",
+        "rfid-tss21-co-jp-ex-casestudy-sier-freedom-datacenter-html",
+        "www-mars-tohken-co-jp-case-products-cat-rfid",
+        "www-dnp-ds-co-jp-works-library-system-html",
+        "www-know-net-co-jp-case-powersteel-case01"
+      ],
+      "n": 12
+    },
+    "うち棚卸や点検の時間の変化を示した会社": {
+      "ids": [
+        "www-takachiho-kk-co-jp-case-rfid-aoki-holdings",
+        "www-hitachi-systems-es-co-jp-casestudy-case12-html",
+        "tagmatch-avnz-co-jp-voice-voice01",
+        "rfid-tss21-co-jp-ex-casestudy-communication-kddi-html",
+        "rfid-tss21-co-jp-ex-casestudy-manufacture-ricoh-industry-htm",
+        "www-mars-tohken-co-jp-case-products-cat-rfid"
+      ],
+      "n": 6
+    },
+    "バーコードで読んでいた作業をRFIDに切り替えた会社": {
+      "ids": [
+        "www-takachiho-kk-co-jp-case-rfid-aoki-holdings",
+        "rfid-tss21-co-jp-ex-casestudy-sier-say-html",
+        "www-ehime-medicaldx-jp-casestudy-268",
+        "www-asx-co-jp-info-casestudy-nmcam",
+        "rfid-averydennison-jp-jp-home-news-insights-case-studies-rfi",
+        "rfid-tss21-co-jp-ex-casestudy-logistics-fuji-html",
+        "rfid-tss21-co-jp-ex-casestudy-sier-meitetsucom-html",
+        "www-mars-tohken-co-jp-case-products-cat-rfid"
+      ],
+      "n": 8
+    },
+    "物の置き場所をつかんで探す手間を減らした会社": {
+      "ids": [
+        "www-xeye-jp-case-toda",
+        "recopick-jp-case-medical-luke",
+        "www-mars-tohken-co-jp-case-uhf-fork-casestudy",
+        "www-quest-co-jp-case-rfid-system-development-html",
+        "www-mars-tohken-co-jp-case-products-cat-rfid",
+        "www-dnp-ds-co-jp-works-library-system-html"
+      ],
+      "n": 6
+    },
+    "持ち出しと返却の記録に使った会社": {
+      "ids": [
+        "tagmatch-avnz-co-jp-voice-voice01",
+        "www-msk-co-jp-cases-rfid-cabinet",
+        "www-msk-co-jp-cases-rfid-cabinet02",
+        "www-msk-co-jp-cases-rfid-gadget",
+        "www-asx-co-jp-info-casestudy-musasino-202401",
+        "rfid-tss21-co-jp-ex-casestudy-sier-hek-html",
+        "www-hitachi-systems-es-co-jp-casestudy-case12-html"
+      ],
+      "n": 7
+    },
+    "病院や介護施設": {
+      "ids": [
+        "www-ehime-medicaldx-jp-casestudy-268",
+        "recopick-jp-case-medical-luke",
+        "www-asx-co-jp-info-casestudy-nmcam",
+        "recopick-jp-case-medical-toranomon",
+        "www-takachiho-kk-co-jp-case-risetsuboushi"
+      ],
+      "n": 5
+    },
+    "建設にかかわる会社": {
+      "ids": [
+        "www-xeye-jp-case-toda",
+        "rfid-tss21-co-jp-ex-casestudy-construction-truck-gatecheck-h",
+        "rfid-tss21-co-jp-ex-casestudy-sier-hek-html",
+        "www-dnp-ds-co-jp-works-rfid-equipment-html",
+        "www-intra-mart-jp-case-study-006430-01-html"
+      ],
+      "n": 5
+    },
+    "倉庫や物流の現場で荷物やパレットを読んだ会社": {
+      "ids": [
+        "rfid-tss21-co-jp-ex-casestudy-sier-say-html",
+        "rfid-tss21-co-jp-ex-casestudy-logistics-fuji-html",
+        "www-mars-tohken-co-jp-case-uhf-fork-casestudy",
+        "www-quest-co-jp-case-rfid-system-development-html",
+        "www-takachiho-kk-co-jp-case-rfid-sagawa-global-logistics"
+      ],
+      "n": 5
+    },
+    "書類や本にタグを付けた会社": {
+      "ids": [
+        "www-correos-co-jp-cases-saisys-tamashinkin",
+        "tagmatch-avnz-co-jp-voice-voice01",
+        "www-dnp-ds-co-jp-works-library-system-html"
+      ],
+      "n": 3
+    },
+    "読んだデータを基幹システムなどほかの仕組みに送った会社": {
+      "ids": [
+        "www-ehime-medicaldx-jp-casestudy-268",
+        "rfid-tss21-co-jp-ex-casestudy-manufacture-ricoh-industry-htm",
+        "rfid-averydennison-jp-jp-home-news-insights-case-studies-rfi",
+        "www-dnp-ds-co-jp-works-rfid-equipment-html",
+        "www-quest-co-jp-case-rfid-system-development-html"
+      ],
+      "n": 5
+    }
+  }
+}

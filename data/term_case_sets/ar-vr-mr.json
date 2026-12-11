@@ -1,0 +1,219 @@
+{
+  "term": "AR・VR・MR",
+  "slug": "d4621a13-caaf-4ae9-8ccf-ad12e1a1d0b6",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたAR・VR・MRの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "web-liveon-ne-jp-case-iga",
+    "web-liveon-ne-jp-case-mhiair",
+    "web-liveon-ne-jp-case-ohnishi",
+    "web-liveon-ne-jp-case-iseki-polytech",
+    "web-liveon-ne-jp-case-c-nexco-hen",
+    "web-liveon-ne-jp-case-osaka-seikei",
+    "yk-yamamoto-co-jp-casestudy-detail-1",
+    "yk-yamamoto-co-jp-casestudy-detail-2",
+    "yk-yamamoto-co-jp-casestudy-detail-4",
+    "yk-yamamoto-co-jp-casestudy-detail-5",
+    "yk-yamamoto-co-jp-casestudy-detail-6",
+    "www-sheetmetal-amada-co-jp-column-case-case23",
+    "andpad-jp-cases-hiramatsu-kenchiku02",
+    "andpad-jp-cases-twoby",
+    "biz-ar-jp-casestudy-tunnel-remote-view-html",
+    "biz-ar-jp-casestudy-xr-watcher-html",
+    "biz-ar-jp-casestudy-kanna-dinosaur-ar-guide-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy08-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy11-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy14-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy21-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy27-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy28-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy30-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy35-html",
+    "www-megasoft-co-jp-3d-interview-7194",
+    "www-nttexc-co-jp-case-n006",
+    "www-bluememe-jp-case-studies-aoipro",
+    "www-bluememe-jp-outsystems-product-case-studies-aoipro-html",
+    "www-jmc-edu-co-jp-case-shinagawaku2510",
+    "www-jmc-edu-co-jp-case-kitaku2510",
+    "www-jmc-edu-co-jp-case-sizuoka2505",
+    "www-jmc-edu-co-jp-case-tokyo2312",
+    "www-jmc-edu-co-jp-case-tokyo2410",
+    "ipresence-jp-casestudy-cs-502",
+    "ipresence-jp-casestudy-cs-202201-5",
+    "ipresence-jp-casestudy-cs-202201-4",
+    "cloudpack-jp-casestudy-26-10-toyota-html",
+    "www-alphacode-co-jp-case-ehime-nissan",
+    "www-alphacode-co-jp-case-shimizu",
+    "www-alphacode-co-jp-case-tohogas-interview",
+    "www-alphacode-co-jp-case-kagacity",
+    "www-alphacode-co-jp-case-shinmeiwa-interview",
+    "www-alphacode-co-jp-case-sist",
+    "www-alphacode-co-jp-case-tama-tourism",
+    "www-dipro-co-jp-product-xphere-casestudy-01",
+    "www-coco-ar-jp-case-shibatashoten-html",
+    "cloud-ace-jp-case-detail18",
+    "www-mori-co-jp-urbanlab-case-study-case12-html",
+    "www-nohmi-service-jp-case-case001",
+    "tricaster-jp-case-study-e6-b5-b7-e5-a4-96-e5-b0-8e--5add1410",
+    "tricaster-jp-case-study-e6-b5-b7-e5-a4-96-e5-b0-8e--f495da2b",
+    "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-24942a7c",
+    "adworld-co-jp-voice-page-2",
+    "www-kacoms-co-jp-case-nagoyajc"
+  ],
+  "counts": {
+    "作られた空間に入り込むVRや仮想空間を使った会社": {
+      "ids": [
+        "www-cstnet-co-jp-archi-casestudy-casestudy08-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy11-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy21-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy27-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy28-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy30-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy35-html",
+        "www-megasoft-co-jp-3d-interview-7194",
+        "www-nttexc-co-jp-case-n006",
+        "www-bluememe-jp-outsystems-product-case-studies-aoipro-html",
+        "www-jmc-edu-co-jp-case-shinagawaku2510",
+        "www-jmc-edu-co-jp-case-kitaku2510",
+        "www-jmc-edu-co-jp-case-sizuoka2505",
+        "www-jmc-edu-co-jp-case-tokyo2410",
+        "ipresence-jp-casestudy-cs-502",
+        "ipresence-jp-casestudy-cs-202201-5",
+        "www-alphacode-co-jp-case-ehime-nissan",
+        "www-alphacode-co-jp-case-shimizu",
+        "www-alphacode-co-jp-case-tohogas-interview",
+        "www-alphacode-co-jp-case-kagacity",
+        "www-alphacode-co-jp-case-shinmeiwa-interview",
+        "www-alphacode-co-jp-case-sist",
+        "www-alphacode-co-jp-case-tama-tourism",
+        "www-dipro-co-jp-product-xphere-casestudy-01",
+        "www-mori-co-jp-urbanlab-case-study-case12-html",
+        "www-nohmi-service-jp-case-case001",
+        "tricaster-jp-case-study-e6-b5-b7-e5-a4-96-e5-b0-8e--5add1410",
+        "tricaster-jp-case-study-e6-b5-b7-e5-a4-96-e5-b0-8e--f495da2b",
+        "www-kacoms-co-jp-case-nagoyajc"
+      ],
+      "n": 29
+    },
+    "カメラ越しの景色に情報を重ねるARを使った会社": {
+      "ids": [
+        "www-sheetmetal-amada-co-jp-column-case-case23",
+        "biz-ar-jp-casestudy-kanna-dinosaur-ar-guide-html",
+        "ipresence-jp-casestudy-cs-502",
+        "cloudpack-jp-casestudy-26-10-toyota-html",
+        "www-coco-ar-jp-case-shibatashoten-html",
+        "cloud-ace-jp-case-detail18",
+        "www-mori-co-jp-urbanlab-case-study-case12-html",
+        "tricaster-jp-case-study-e6-b5-b7-e5-a4-96-e5-b0-8e--f495da2b",
+        "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-24942a7c",
+        "adworld-co-jp-voice-page-2"
+      ],
+      "n": 10
+    },
+    "現実の空間に立体の映像を置くMRに近い使い方をした会社": {
+      "ids": [
+        "biz-ar-jp-casestudy-xr-watcher-html"
+      ],
+      "n": 1
+    },
+    "スマートグラスの映像で離れた場所から現場を支援した会社": {
+      "ids": [
+        "web-liveon-ne-jp-case-iga",
+        "web-liveon-ne-jp-case-mhiair",
+        "web-liveon-ne-jp-case-ohnishi",
+        "web-liveon-ne-jp-case-iseki-polytech",
+        "web-liveon-ne-jp-case-c-nexco-hen"
+      ],
+      "n": 5
+    },
+    "うち出張にかかる費用の削減を金額で示した会社": {
+      "ids": [
+        "web-liveon-ne-jp-case-mhiair",
+        "web-liveon-ne-jp-case-ohnishi",
+        "web-liveon-ne-jp-case-iseki-polytech"
+      ],
+      "n": 3
+    },
+    "新人や学生の技能の訓練に使った会社": {
+      "ids": [
+        "yk-yamamoto-co-jp-casestudy-detail-1",
+        "yk-yamamoto-co-jp-casestudy-detail-2",
+        "yk-yamamoto-co-jp-casestudy-detail-4",
+        "yk-yamamoto-co-jp-casestudy-detail-5",
+        "yk-yamamoto-co-jp-casestudy-detail-6",
+        "www-alphacode-co-jp-case-ehime-nissan",
+        "web-liveon-ne-jp-case-osaka-seikei"
+      ],
+      "n": 7
+    },
+    "事故や火災の危なさを体験させる教育にVRを使った会社": {
+      "ids": [
+        "www-alphacode-co-jp-case-tohogas-interview",
+        "www-nohmi-service-jp-case-case001",
+        "www-alphacode-co-jp-case-kagacity",
+        "www-alphacode-co-jp-case-shinmeiwa-interview"
+      ],
+      "n": 4
+    },
+    "住宅やリフォームの提案で完成後の空間をVRで見せた会社": {
+      "ids": [
+        "www-cstnet-co-jp-archi-casestudy-casestudy08-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy11-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy21-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy27-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy28-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy30-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy35-html",
+        "www-megasoft-co-jp-3d-interview-7194"
+      ],
+      "n": 8
+    },
+    "建設や土木の現場を離れた場所から確かめた会社": {
+      "ids": [
+        "andpad-jp-cases-hiramatsu-kenchiku02",
+        "andpad-jp-cases-twoby",
+        "biz-ar-jp-casestudy-tunnel-remote-view-html",
+        "biz-ar-jp-casestudy-xr-watcher-html",
+        "web-liveon-ne-jp-case-iseki-polytech",
+        "web-liveon-ne-jp-case-c-nexco-hen"
+      ],
+      "n": 6
+    },
+    "観光地や博物館、寺、工場の見どころを伝えた会社": {
+      "ids": [
+        "biz-ar-jp-casestudy-kanna-dinosaur-ar-guide-html",
+        "ipresence-jp-casestudy-cs-502",
+        "www-mori-co-jp-urbanlab-case-study-case12-html",
+        "www-alphacode-co-jp-case-tama-tourism",
+        "ipresence-jp-casestudy-cs-202201-5"
+      ],
+      "n": 5
+    },
+    "不登校の子どもの学びや交流の場に仮想空間を使った会社": {
+      "ids": [
+        "www-jmc-edu-co-jp-case-shinagawaku2510",
+        "www-jmc-edu-co-jp-case-kitaku2510",
+        "www-jmc-edu-co-jp-case-sizuoka2505",
+        "www-jmc-edu-co-jp-case-tokyo2410"
+      ],
+      "n": 4
+    },
+    "広告やチラシの分野で使った会社": {
+      "ids": [
+        "www-coco-ar-jp-case-shibatashoten-html",
+        "adworld-co-jp-voice-page-2",
+        "www-bluememe-jp-outsystems-product-case-studies-aoipro-html"
+      ],
+      "n": 3
+    },
+    "従業員数が5名から95名と分かる会社": {
+      "ids": [
+        "yk-yamamoto-co-jp-casestudy-detail-1",
+        "www-cstnet-co-jp-archi-casestudy-casestudy08-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy21-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy35-html"
+      ],
+      "n": 4
+    }
+  }
+}
