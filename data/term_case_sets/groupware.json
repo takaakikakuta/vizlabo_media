@@ -1,0 +1,169 @@
+{
+  "term": "グループウェア",
+  "slug": "8316165a-2875-4e63-aff5-12fc8eb77f9b",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたグループウェアの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-ccinnovation-co-jp-case-dxsuishin-yamazaki",
+    "www-recipe-co-jp-case-study03",
+    "www-techvan-co-jp-casestudy-echo",
+    "www-ehime-medicaldx-jp-casestudy-88",
+    "www-kagoya-jp-case-anabuki",
+    "www-kagoya-jp-case-books-ogaki",
+    "macareux-co-jp-showcase-sii-interview",
+    "www-intra-mart-jp-case-study-006456-01-html",
+    "www-jbs-co-jp-case-infra0base-mitsubishiubecement",
+    "www-jbs-co-jp-case-microsoftexchangeonline-cityseiyoehime",
+    "g-gen-co-jp-case-studies-004",
+    "ksj-co-jp-knowledgesuite-case-case-tsu-html",
+    "www-crosshead-co-jp-case-aws-eikoh",
+    "www-salesforce-assistant-com-jirei-c3-79-html",
+    "cloud-ace-jp-case-detail70",
+    "www-jbs-co-jp-case-microsoft365-k-ktec",
+    "www-ccinnovation-co-jp-case-case-3311",
+    "www-ccinnovation-co-jp-case-marugen-groupware",
+    "www-ccinnovation-co-jp-case-bpr-ono",
+    "www-jmc-edu-co-jp-case-ooiso2403",
+    "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+    "www-jbs-co-jp-case-office365-meijiyasuda",
+    "www-jbs-co-jp-case-workstyle-meijiyasuda",
+    "www-jbs-co-jp-case-sharepointonline-chitosecorporation",
+    "www-kacoms-co-jp-case-dainippon-paint",
+    "www-kobelcosys-co-jp-casestudies-detail-20220201",
+    "www-techvan-co-jp-casestudy-bravecomputer",
+    "www-techvan-co-jp-casestudy-e-reverse",
+    "www-iftc-svc-co-jp-case-total-case-04-html",
+    "www-crosshead-co-jp-case-aws-daisue",
+    "www-crosshead-co-jp-case-teamworking-hochiki",
+    "www-fcs-co-jp-case-post0672",
+    "kosnetwork-co-jp-jirei-20180820",
+    "clo-flight-co-jp-case-development018",
+    "www-cloudgate-jp-casestudy-shozemi-html",
+    "in-share-jp-case-case-kyokuei-html",
+    "www-intra-mart-jp-case-study-006446-01-html",
+    "www-jbs-co-jp-case-exchangeonline-rizap",
+    "www-jbs-co-jp-case-office365-hdeone-akagi",
+    "www-cloudgate-jp-casestudy-shochiku-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 13
+    },
+    "費用が減った会社": {
+      "ids": [
+        "www-techvan-co-jp-casestudy-echo",
+        "www-kagoya-jp-case-anabuki",
+        "macareux-co-jp-showcase-sii-interview",
+        "www-salesforce-assistant-com-jirei-c3-79-html"
+      ],
+      "n": 4
+    },
+    "紙が減ったことを数字で示した会社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006456-01-html",
+        "g-gen-co-jp-case-studies-004",
+        "in-share-jp-case-case-kyokuei-html"
+      ],
+      "n": 3
+    },
+    "作業の時間が縮んだことを数字で示した会社": {
+      "ids": [
+        "g-gen-co-jp-case-studies-004",
+        "ksj-co-jp-knowledgesuite-case-case-tsu-html",
+        "www-jbs-co-jp-case-microsoftexchangeonline-cityseiyoehime"
+      ],
+      "n": 3
+    },
+    "従業員100名以下の会社": {
+      "ids": [
+        "www-ccinnovation-co-jp-case-dxsuishin-yamazaki",
+        "www-jbs-co-jp-case-microsoft365-k-ktec",
+        "www-ccinnovation-co-jp-case-case-3311",
+        "www-ccinnovation-co-jp-case-marugen-groupware",
+        "www-techvan-co-jp-casestudy-bravecomputer",
+        "in-share-jp-case-case-kyokuei-html"
+      ],
+      "n": 6
+    },
+    "自治体と教育委員会": {
+      "ids": [
+        "www-jbs-co-jp-case-microsoftexchangeonline-cityseiyoehime",
+        "www-ccinnovation-co-jp-case-bpr-ono",
+        "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+        "ksj-co-jp-knowledgesuite-case-case-tsu-html",
+        "www-jmc-edu-co-jp-case-ooiso2403"
+      ],
+      "n": 5
+    },
+    "紙の申請書や回覧、紙・ホワイトボードの予定表を置き換えた会社": {
+      "ids": [
+        "www-ccinnovation-co-jp-case-dxsuishin-yamazaki",
+        "www-recipe-co-jp-case-study03",
+        "www-intra-mart-jp-case-study-006456-01-html",
+        "g-gen-co-jp-case-studies-004",
+        "ksj-co-jp-knowledgesuite-case-case-tsu-html",
+        "www-jbs-co-jp-case-microsoft365-k-ktec",
+        "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+        "www-jbs-co-jp-case-office365-meijiyasuda",
+        "www-fcs-co-jp-case-post0672",
+        "kosnetwork-co-jp-jirei-20180820",
+        "in-share-jp-case-case-kyokuei-html",
+        "www-intra-mart-jp-case-study-006446-01-html"
+      ],
+      "n": 12
+    },
+    "スマートフォンやタブレットから使う会社": {
+      "ids": [
+        "www-ehime-medicaldx-jp-casestudy-88",
+        "g-gen-co-jp-case-studies-004",
+        "www-salesforce-assistant-com-jirei-c3-79-html",
+        "www-jbs-co-jp-case-office365-meijiyasuda",
+        "kosnetwork-co-jp-jirei-20180820",
+        "www-jbs-co-jp-case-exchangeonline-rizap",
+        "www-cloudgate-jp-casestudy-shochiku-html"
+      ],
+      "n": 7
+    },
+    "Notesから移った会社": {
+      "ids": [
+        "macareux-co-jp-showcase-sii-interview",
+        "www-intra-mart-jp-case-study-006456-01-html",
+        "www-kobelcosys-co-jp-casestudies-detail-20220201",
+        "www-cloudgate-jp-casestudy-shochiku-html"
+      ],
+      "n": 4
+    },
+    "サーバーの保守切れ・老朽化やサービス終了をきっかけに入れ替えた会社": {
+      "ids": [
+        "www-recipe-co-jp-case-study03",
+        "www-crosshead-co-jp-case-aws-eikoh",
+        "www-crosshead-co-jp-case-aws-daisue",
+        "www-cloudgate-jp-casestudy-shochiku-html",
+        "www-kacoms-co-jp-case-dainippon-paint",
+        "www-iftc-svc-co-jp-case-total-case-04-html",
+        "g-gen-co-jp-case-studies-004",
+        "www-jbs-co-jp-case-office365-meijiyasuda",
+        "macareux-co-jp-showcase-sii-interview"
+      ],
+      "n": 9
+    },
+    "運用のルールを決めて定着させた会社": {
+      "ids": [
+        "www-ccinnovation-co-jp-case-dxsuishin-yamazaki",
+        "www-ccinnovation-co-jp-case-marugen-groupware",
+        "www-ccinnovation-co-jp-case-bpr-ono",
+        "www-ccinnovation-co-jp-case-case-3311"
+      ],
+      "n": 4
+    },
+    "入れたグループウェアが十分に使われていなかった会社": {
+      "ids": [
+        "www-ccinnovation-co-jp-case-marugen-groupware",
+        "www-ccinnovation-co-jp-case-bpr-ono"
+      ],
+      "n": 2
+    }
+  }
+}
