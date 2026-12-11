@@ -216,6 +216,11 @@ export type YougoArticle = {
   }[];
   relatedTerms: { label: string; href: string }[];  // 関連する用語（用語記事があればそのURL、無ければ困りごとタグ・製品カテゴリのページ）
   relatedSlugs?: string[];  // 関連する事例セレクション
+  /* よくある質問（任意・3〜5問）。「関連する用語・事例セレクション」の直前に h2「よくある質問」、各問を h3 で出す。
+     回答は2〜4文。その記事に載せた事例の事実だけで答え、事例ページへのリンクを [表示名](/cases/<id>) の形で最低1本入れる。
+     リンクのみ（linkOnly）・非表示・掲載禁止の事例は使わない。構造化データ（FAQPage）は出さない（検索結果での表示が終了したため）。 */
+  faq?: { q: string; a: string }[];
+  updatedAt?: string;  // 公開後に中身を足した日（YYYY-MM-DD）。題字に「更新」として出し、構造化データの dateModified にも使う
 };
 
 /* 全型共通の任意フィールド。

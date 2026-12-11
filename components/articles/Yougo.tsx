@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { getCase, getLinkOnlyCase } from "../../lib/cases";
 import { getArticle, articleThumb, articleHref } from "../../lib/articles";
 import { industryLabel } from "../../lib/taxonomy";
@@ -19,6 +20,7 @@ import { hasVideo } from "../../lib/video";
 import { introSourceName } from "../../lib/introSources";
 import { withUtm } from "../../lib/source";
 import { ExternalLink } from "lucide-react";
+import { termBreadcrumbs, AUTHOR_NAME } from "../../lib/jsonld";
 
 /* 「事例でわかる技術用語」テンプレート。「〇〇とは」で検索した人向けに、
    用語の説明（何を解決するものか。向き不向きは1〜2文）→ その用語で課題を解いた事例（一言ラベル＋1段落＋読者向けの一言）
@@ -37,11 +39,28 @@ export default function Yougo({ article }: { article: YougoArticle }) {
     })
     .filter((e) => e !== undefined);
   const kan = ["一", "二", "三"];
+  const faq = article.faq ?? [];
+  // 章番号：一 用語とは → （二 よくある質問）→ 関連。FAQ が無い記事は今までどおり「二 関連」
+  const relatedNo = faq.length > 0 ? kan[2] : kan[1];
+  const crumbs = termBreadcrumbs(article);
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-12">
       {/* 枠の表示・クリックの計測（広告枠の販売根拠。/admin/slots で見る） */}
       <SlotTracker slug={article.slug} />
+      {/* ── パンくず（構造化データの BreadcrumbList と同じ並び・同じ名前。lib/jsonld.ts） ── */}
+      <nav aria-label="パンくずリスト" className="mb-6 text-[11.5px] text-muted">
+        <ol className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+          {crumbs.map((c, i) => (
+            <li key={c.path} className="flex items-center gap-1.5">
+              {i > 0 && <span aria-hidden>›</span>}
+              {i < crumbs.length - 1
+                ? <Link href={c.path} className="text-muted no-underline hover:text-ink">{c.name}</Link>
+                : <span aria-current="page" className="text-body">{c.name}</span>}
+            </li>
+          ))}
+        </ol>
+      </nav>
       {/* ── 題字 ── */}
       <div className="flex flex-wrap items-baseline justify-between gap-3">
         <div className="flex items-baseline gap-3">
@@ -53,6 +72,11 @@ export default function Yougo({ article }: { article: YougoArticle }) {
             <span className="border border-line px-2 py-0.5 text-[10px] font-bold tracking-widest text-muted">Sponsored</span>
           )}
           <span className="num text-[11px] text-muted">{article.publishedAt.replace(/-/g, ".")}</span>
+          {article.updatedAt && article.updatedAt !== article.publishedAt && (
+            <span className="num text-[11px] text-muted">更新 {article.updatedAt.replace(/-/g, ".")}</span>
+          )}
+          {/* 著者の表示（構造化データの author と同じ名前） */}
+          <span className="text-[11px] text-muted">文：{AUTHOR_NAME}</span>
         </div>
       </div>
 
@@ -90,7 +114,8 @@ export default function Yougo({ article }: { article: YougoArticle }) {
           id: `item${e.i + 1}`, no: String(e.i + 1).padStart(2, "0"),
           label: e.isLinkOnly ? (e.linkOnly?.headline ?? e.headline) : e.headline,
         })),
-        { id: "related", no: kan[1], label: "関連する用語・事例セレクション" },
+        ...(faq.length > 0 ? [{ id: "faq", no: kan[1], label: "よくある質問" }] : []),
+        { id: "related", no: relatedNo, label: "関連する用語・事例セレクション" },
       ]} />
 
       {/* ── 一 用語とは ── */}
@@ -204,10 +229,29 @@ export default function Yougo({ article }: { article: YougoArticle }) {
         })}
       </div>
 
+      {/* ── よくある質問（記事に載せた事例の事実だけで答え、事例ページへリンクする。構造化データ FAQPage は出さない） ── */}
+      {faq.length > 0 && (
+        <section id="faq" className="mt-14 scroll-mt-20 border-t-2 border-ink pt-6">
+          <h2 className="font-display text-[20px] leading-snug text-ink">
+            <span className="num mr-3 text-[16px] text-muted">{kan[1]}</span>よくある質問
+          </h2>
+          <div className="mt-2">
+            {faq.map((f, i) => (
+              <div key={i} className="mt-6">
+                <h3 className="flex items-baseline gap-3 text-[15px] font-bold leading-[1.6] text-ink">
+                  <span className="num shrink-0 text-[13px] text-muted">Q{i + 1}</span>{f.q}
+                </h3>
+                <p className="mt-2 ml-8 text-[13.5px] leading-[2.1] text-body">{faqAnswer(f.a)}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* ── 関連する用語・事例セレクション ── */}
       <section id="related" className="mt-14 scroll-mt-20 border-t-2 border-ink pt-6">
         <h2 className="font-display text-[20px] leading-snug text-ink">
-          <span className="num mr-3 text-[16px] text-muted">{kan[1]}</span>関連する用語・事例セレクション
+          <span className="num mr-3 text-[16px] text-muted">{relatedNo}</span>関連する用語・事例セレクション
         </h2>
         {article.relatedTerms.length > 0 && (
           <div className="mt-5">
@@ -277,6 +321,20 @@ export default function Yougo({ article }: { article: YougoArticle }) {
       </footer>
     </article>
   );
+}
+
+/** FAQ の回答文の [表示名](/cases/<id>) を事例ページへのリンクにする（それ以外の書式は使わない） */
+function faqAnswer(text: string) {
+  const parts: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\((\/cases\/[^)\s]+)\)/g;
+  let last = 0, m: RegExpExecArray | null, k = 0;
+  while ((m = re.exec(text))) {
+    if (m.index > last) parts.push(text.slice(last, m.index));
+    parts.push(<Link key={k++} href={m[2]} className="border-b border-ink/40 text-ink no-underline hover:border-ink">{m[1]}</Link>);
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
 }
 
 /** 元記事のドメイン（表示用。www. は外す） */

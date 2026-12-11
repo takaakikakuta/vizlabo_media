@@ -15,6 +15,8 @@
  *   - 「唯一」が記事内で3回以上
  *   - 読みにくい言い回し（2026-11-21 に全項目から外した）：「記録されて」「として読める」「読みどころ」「出来事で読む」「点がほか」、
  *     比較を二度言う「〜中で、…ここだけ／ほかにない」
+ *   - よくある質問（faq。任意）：3〜5問、回答は2〜4文。回答ごとに事例ページへのリンク [表示名](/cases/<id>) が最低1本あり、
+ *     リンク先がこの記事の事例で、リンクのみ・非表示・掲載禁止の事例ではないこと。回答の数字が、リンク先の事例データにあること
  * 拾えないもの：文の意味、比較（「ここだけ」「01が〜のに対し」）の正しさ、数字のない事実の裏付け。読んで確かめる。 */
 import fs from "node:fs";
 import path from "node:path";
@@ -62,6 +64,41 @@ for (const f of picked) {
     if (bad.length) out.push(`[${no}] ${c.customer?.name}: 事例データにない数字 → ${bad.join(", ")}`);
   });
   if (yuiitsu >= 3) out.push(`「唯一」が ${yuiitsu} 回（2回まで）`);
+  // ── よくある質問 ──
+  if (a.faq) {
+    const loS = fs.readFileSync(path.join(root, "data/link_only_vendors.json"), "utf-8");
+    const blS = JSON.stringify(JSON.parse(fs.readFileSync(path.join(root, "data/blocked_vendors.json"), "utf-8")).vendors);
+    const itemIds = new Set(a.items.map((it) => it.caseId));
+    if (a.faq.length < 3 || a.faq.length > 5) out.push(`[FAQ] ${a.faq.length}問（3〜5問）`);
+    a.faq.forEach((f, i) => {
+      const q = `[FAQ Q${i + 1}]`;
+      if (!f.q || !f.a) { out.push(`${q} 質問か回答が空`); return; }
+      const plain = f.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+      const sents = plain.split("。").filter((x) => x.trim()).length;
+      if (sents < 2 || sents > 4) out.push(`${q} 回答が${sents}文（2〜4文）`);
+      if (/「/.test(plain)) out.push(`${q} 「」がある`);
+      const links = [...f.a.matchAll(/\[[^\]]+\]\(\/cases\/([^)\s]+)\)/g)].map((m) => m[1]);
+      const otherLinks = [...f.a.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]).filter((u) => !u.startsWith("/cases/"));
+      if (!links.length) out.push(`${q} 事例ページへのリンクがない`);
+      if (otherLinks.length) out.push(`${q} 事例ページ以外へのリンク → ${otherLinks.join(", ")}`);
+      const hayParts = [];
+      for (const id of links) {
+        const c = byId.get(id);
+        if (!c) { out.push(`${q} リンク先 ${id} が data/cases.json にない`); continue; }
+        if (!itemIds.has(id)) out.push(`${q} リンク先 ${id} がこの記事の事例ではない`);
+        const v = c.vendor.replace(/^www\./, "").split(".")[0];
+        if (c.hidden) out.push(`${q} リンク先 ${id} は非表示`);
+        if (c.linkOnly || loS.includes(v)) out.push(`${q} リンク先 ${id} はリンクのみ（要約不可）`);
+        if (blS.includes(v)) out.push(`${q} リンク先 ${id} は掲載禁止の提供元`);
+        hayParts.push(c.title, c.summary, c.challengeDetail, c.actions, c.resultsQualitative, c.customer?.size, c.customer?.name, c.product,
+          ...(c.results || []).map((r) => r.metric + r.value), ...(c.scale || []).map((r) => r.metric + r.value));
+      }
+      const hay = norm(hayParts.join(" "));
+      const nums = [...new Set((norm(plain).match(/\d[\d.]*/g) || []))];
+      const bad = nums.filter((n) => !ALLOW.has(n) && !hay.includes(n));
+      if (bad.length) out.push(`${q} リンク先の事例データにない数字 → ${bad.join(", ")}`);
+    });
+  }
   if (out.length) { ng += out.length; console.log(`\n## ${f}（#${a.no} ${a.term}）`); out.forEach((l) => console.log("  NG " + l)); }
   else console.log(`${f}（#${a.no} ${a.term}）: OK`);
 }
