@@ -70,8 +70,138 @@
     "www-uniform-net-jp-example-voice-8026",
     "www-uniform-net-jp-example-voice-8538",
     "www-uniform-net-jp-example-voice-8804",
-    "www-hanaishouji-co-jp-case-2022-04-post-1-html",
     "www-hanaishouji-co-jp-case-2022-04-post-2-html"
   ],
-  "counts": {}
+  "counts": {
+    "理念の言葉やオフィス・ユニフォームを作る段階から社員が加わった会社": {
+      "ids": [
+        "toma-co-jp-interview-2506-dataleaf",
+        "toma-co-jp-interview-tcs",
+        "shikaku-kaigi-jp-case-jbat",
+        "workhappiness-co-jp-case-innovation-tgn",
+        "www-crack-inc-co-jp-works-procare-1",
+        "primis-co-jp-voice-support20211228",
+        "primis-co-jp-voice-support20210921",
+        "www-tds-g-co-jp-case-2572",
+        "www-mr-m-co-jp-case-study-80skip",
+        "www-bizpowers-jp-case-vitamindays-netone20220607-html",
+        "www-tds-g-co-jp-case-1591",
+        "www-uniform-net-jp-example-voice-23825",
+        "www-uniform-net-jp-example-voice-20105",
+        "www-uniform-net-jp-example-voice-21600",
+        "www-uniform-net-jp-example-voice-22982",
+        "www-uniform-net-jp-example-voice-23419",
+        "www-lilycolor-co-jp-ss-works-123861",
+        "office-uchida-co-jp-case-yanmar-html",
+        "design-dexi-jp-archives-voice-v227"
+      ],
+      "n": 19
+    },
+    "研修やワークショップで理念を伝えた会社": {
+      "ids": [
+        "www-businesscoach-co-jp-case-snc",
+        "www-tds-g-co-jp-case-2602",
+        "www-aand-co-jp-case-showanishikawa",
+        "survey-lafool-jp-case-study-one-star",
+        "manebi-co-jp-case-1990",
+        "new-one-co-jp-works-26296",
+        "service-alue-co-jp-case-daido-steel",
+        "solution-lmi-ne-jp-hr-development-case-1169",
+        "www-aand-co-jp-case-access",
+        "www-aand-co-jp-case-lita",
+        "www-aand-co-jp-case-wealth-management",
+        "www-crack-inc-co-jp-works-shalom-2",
+        "www-crack-inc-co-jp-works-yamani-package",
+        "www-tds-g-co-jp-case-1591",
+        "sdl-consulting-jp-archives-voice-acmos",
+        "www-caconsul-co-jp-voice-heiwado-html",
+        "achievement-hrs-co-jp-cases-012-watahan"
+      ],
+      "n": 17
+    },
+    "周年をきっかけにした会社": {
+      "ids": [
+        "www-uniform-net-jp-example-voice-23825",
+        "www-selects-jp-case-i-plug",
+        "service-alue-co-jp-case-daido-steel",
+        "toma-co-jp-interview-2506-dataleaf",
+        "toma-co-jp-interview-tcs",
+        "www-tds-g-co-jp-case-2083",
+        "office-uchida-co-jp-case-yanmar-html",
+        "workhappiness-co-jp-case-organizational-groupeseb-japan",
+        "takarush-co-jp-case-30329",
+        "www-selects-jp-case-furyu",
+        "www-uniform-net-jp-example-voice-21600",
+        "www-uniform-net-jp-example-voice-23419",
+        "www-uniform-net-jp-example-voice-8026",
+        "www-hanaishouji-co-jp-case-2022-04-post-2-html",
+        "primis-co-jp-voice-support20210921"
+      ],
+      "n": 15
+    },
+    "ユニフォームを一新した会社": {
+      "ids": [
+        "www-uniform-net-jp-example-voice-23825",
+        "www-hanaishouji-co-jp-case-2024-08-post-7-html",
+        "www-uniform-net-jp-example-voice-1507",
+        "www-uniform-net-jp-example-voice-20105",
+        "www-uniform-net-jp-example-voice-21600",
+        "www-uniform-net-jp-example-voice-22982",
+        "www-uniform-net-jp-example-voice-23107",
+        "www-uniform-net-jp-example-voice-23419",
+        "www-uniform-net-jp-example-voice-8026",
+        "www-uniform-net-jp-example-voice-8538",
+        "www-uniform-net-jp-example-voice-8804",
+        "www-hanaishouji-co-jp-case-2022-04-post-2-html"
+      ],
+      "n": 12
+    },
+    "オフィスに会社の考えや姿勢を表した会社": {
+      "ids": [
+        "www-lilycolor-co-jp-ss-works-123861",
+        "office-uchida-co-jp-case-hioki-html",
+        "office-uchida-co-jp-case-jal-html",
+        "office-uchida-co-jp-case-jsr-html",
+        "office-uchida-co-jp-case-yanmar-html",
+        "www-lilycolor-co-jp-ss-works-130949",
+        "design-dexi-jp-archives-voice-v227"
+      ],
+      "n": 7
+    },
+    "従業員が数十名以下（60名以下）の会社": {
+      "ids": [
+        "toma-co-jp-interview-lifesupport",
+        "www-crack-inc-co-jp-works-yushin-unyu",
+        "design-dexi-jp-archives-voice-tegara-interview",
+        "www-uniform-net-jp-example-voice-23825",
+        "toma-co-jp-interview-2506-dataleaf",
+        "toma-co-jp-interview-branding-bd",
+        "primis-co-jp-voice-support20211228",
+        "www-uniform-net-jp-example-voice-22982",
+        "www-uniform-net-jp-example-voice-23107"
+      ],
+      "n": 9
+    },
+    "採用にも効いたと書いた会社": {
+      "ids": [
+        "www-crack-inc-co-jp-works-yushin-unyu",
+        "www-crack-inc-co-jp-works-trust-ph",
+        "design-dexi-jp-archives-voice-tegara-interview",
+        "www-uniform-net-jp-example-voice-23825",
+        "union-company-jp-customer-reviews-okochi-clinic",
+        "www-hanaishouji-co-jp-case-2022-04-post-2-html"
+      ],
+      "n": 6
+    },
+    "社員に向けた取り組みが客や取引先からの評価にもつながった会社": {
+      "ids": [
+        "www-uniform-net-jp-example-voice-22982",
+        "www-uniform-net-jp-example-voice-8026",
+        "www-uniform-net-jp-example-voice-8804",
+        "www-uniform-net-jp-example-voice-23107",
+        "www-mr-m-co-jp-case-study-80skip"
+      ],
+      "n": 5
+    }
+  }
 }
