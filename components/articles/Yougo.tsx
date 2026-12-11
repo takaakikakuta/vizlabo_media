@@ -323,10 +323,10 @@ export default function Yougo({ article }: { article: YougoArticle }) {
   );
 }
 
-/** FAQ の回答文の [表示名](/cases/<id>) を事例ページへのリンクにする（それ以外の書式は使わない） */
+/** FAQ の回答文の [表示名](/cases/<id>) と [表示名](/terms/<slug>) をリンクにする（それ以外の書式は使わない） */
 function faqAnswer(text: string) {
   const parts: ReactNode[] = [];
-  const re = /\[([^\]]+)\]\((\/cases\/[^)\s]+)\)/g;
+  const re = /\[([^\]]+)\]\((\/(?:cases|terms)\/[^)\s]+)\)/g;
   let last = 0, m: RegExpExecArray | null, k = 0;
   while ((m = re.exec(text))) {
     if (m.index > last) parts.push(text.slice(last, m.index));

@@ -15,7 +15,8 @@
  *   - 「唯一」が記事内で3回以上
  *   - 読みにくい言い回し（2026-11-21 に全項目から外した）：「記録されて」「として読める」「読みどころ」「出来事で読む」「点がほか」、
  *     比較を二度言う「〜中で、…ここだけ／ほかにない」
- *   - よくある質問（faq。任意）：3〜5問、回答は2〜4文。回答ごとに事例ページへのリンク [表示名](/cases/<id>) が最低1本あり、
+ *   - よくある質問（faq。任意）：その用語について読者が検索しそうな問いを3〜5問。回答は2〜4文で、記事の「〇〇とは」と向き不向きに書いた範囲で答え、
+ *     裏付けの事例ページへのリンク [表示名](/cases/<id>) が最低1本あり（用語記事へのリンク [表示名](/terms/<slug>) も使える）、
  *     リンク先がこの記事の事例で、リンクのみ・非表示・掲載禁止の事例ではないこと。回答の数字が、リンク先の事例データにあること
  * 拾えないもの：文の意味、比較（「ここだけ」「01が〜のに対し」）の正しさ、数字のない事実の裏付け。読んで確かめる。 */
 import fs from "node:fs";
@@ -78,7 +79,10 @@ for (const f of picked) {
       if (sents < 2 || sents > 4) out.push(`${q} 回答が${sents}文（2〜4文）`);
       if (/「/.test(plain)) out.push(`${q} 「」がある`);
       const links = [...f.a.matchAll(/\[[^\]]+\]\(\/cases\/([^)\s]+)\)/g)].map((m) => m[1]);
-      const otherLinks = [...f.a.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]).filter((u) => !u.startsWith("/cases/"));
+      const otherLinks = [...f.a.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]).filter((u) => !u.startsWith("/cases/") && !u.startsWith("/terms/"));
+      for (const t of [...f.a.matchAll(/\]\(\/terms\/([^)\s]+)\)/g)].map((m) => m[1])) {
+        if (!files.some((ff) => load(ff).slug === t)) out.push(`${q} リンク先の用語記事 ${t} がない`);
+      }
       if (!links.length) out.push(`${q} 事例ページへのリンクがない`);
       if (otherLinks.length) out.push(`${q} 事例ページ以外へのリンク → ${otherLinks.join(", ")}`);
       const hayParts = [];
