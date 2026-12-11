@@ -47,14 +47,9 @@
   "breakdown": true,
   "more": {
     "caseIds": [
-      "www-nr1-co-jp-case",
       "www-astom-co-jp-case-case-03",
-      "www-saeilo-co-jp-media-case-simafinepress-cimatron",
-      "www-fujimfg-co-jp-service-knowledge-customervoice-post-14",
-      "www-yamanaka-eng-co-jp-business-sensor-case-case10-php",
       "www-yamanaka-eng-co-jp-business-sensor-case-case14-php",
-      "www-saeilo-co-jp-media-case-alpla",
-      "www-microtechnica-co-jp-whats-new-case-dounyu03"
+      "www-saeilo-co-jp-media-case-alpla"
     ],
     "query": "金型"
   },

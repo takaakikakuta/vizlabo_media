@@ -48,7 +48,6 @@
   "more": {
     "caseIds": [
       "loglass-jp-case-study-andfactory",
-      "loglass-jp-case-study-narumiya",
       "loglass-jp-case-study-tsstohoku",
       "ecomeeting-jp-case-detail-000044-php",
       "ecomeeting-jp-case-detail-000342-php",
@@ -59,15 +58,12 @@
       "tabletcart-jp-case-coop-mirai",
       "www-nicnet-co-jp-next-smartsession-voice-detail-ja-tsuruoka-",
       "handbook-jp-case-meeting",
-      "si-mitani-corp-co-jp-solution-case-kyotocoop-html",
       "www-sony-jp-digital-paper-casestudy-tochigi-city",
-      "www-crowdlog-jp-case-dps",
       "aismiley-co-jp-case-ex-japan-ai-case07",
       "serverless-co-jp-works-cm6e-yrqi63",
       "www-audio-technica-co-jp-proaudio-case-studies-sawayaka-shin",
       "vi-e-teras-co-jp-works-time-saving-hero-works-32",
-      "www-intra-mart-jp-case-study-006443-html",
-      "hosting-redmine-jp-casestudy-ishida-tec"
+      "www-intra-mart-jp-case-study-006443-html"
     ],
     "query": "会議"
   },
