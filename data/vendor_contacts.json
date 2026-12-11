@@ -1756,7 +1756,8 @@
           "products": [
             "CastingONE"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4541,7 +4542,8 @@
           "products": [
             "formrun"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "0a207911-3ac1-4f4b-b616-efdb9b33d985",
@@ -5590,7 +5592,8 @@
           "products": [
             "HR PRIME"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -5682,8 +5685,8 @@
     {
       "domain": "hrmos.co",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "HRMOSシリーズ"
@@ -5700,7 +5703,8 @@
           "products": [
             "HRMOSシリーズ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -6973,8 +6977,8 @@
     {
       "domain": "jobsuite.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "ジョブスイート キャリア"
@@ -6991,7 +6995,8 @@
           "products": [
             "ジョブスイート キャリア"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -11074,7 +11079,8 @@
           "products": [
             "タレントパレット"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
@@ -13795,10 +13801,11 @@
             "sonar ATS",
             "sonar ATS by HRMOS"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 用語#020: 問い合わせフォームが URL を受け付けないため、URL を抜いた文面で送付"
     },
     {
       "domain": "sony.jp",
@@ -16616,8 +16623,8 @@
     {
       "domain": "zeku.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "RPM"
@@ -16634,7 +16641,8 @@
           "products": [
             "RPM"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
