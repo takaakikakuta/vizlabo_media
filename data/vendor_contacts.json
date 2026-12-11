@@ -1110,7 +1110,8 @@
         "BIZTEL コールセンター",
         "BIZTEL コールセンター / BIZTEL モバイル",
         "BIZTEL shouin",
-        "BIZTEL コールセンター アウトソーシングオプション"
+        "BIZTEL コールセンター アウトソーシングオプション",
+        "BIZTEL コールセンター × Google Cloud Speech API"
       ],
       "articles": [
         {
@@ -1201,6 +1202,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社北の達人コーポレーション"
+          ],
+          "products": [
+            "BIZTEL コールセンター × Google Cloud Speech API"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -1315,7 +1329,7 @@
     },
     {
       "domain": "break-smoke.jp",
-      "company": "",
+      "company": "株式会社コソド",
       "status": "no-objection",
       "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
@@ -1607,6 +1621,32 @@
         }
       ],
       "memo": "2026-12-04 事例ページ・用語#014: 提供元（森下氏）から、東京理科大学の導入事例は諸事情により現在は積極的な紹介を控えているとして掲載削除の依頼を受けた。東京理科大学の2事例（www-canon-its-co-jp-case-detail-education-11-html、同 education-15-html）を hidden にし、用語#014 の09は glexa.jp の事例（glexa-jp-case-07）に差し替えた。対応は東京理科大学の事例に限り、掲載禁止ベンダーには登録していない（提供元のほかの事例は今後も掲載できる）"
+    },
+    {
+      "domain": "carebook.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "CAREBOOK"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "社会医療法人ジャパンメディカルアライアンス 海老名総合病院"
+          ],
+          "products": [
+            "CAREBOOK"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "cashmo.jp",
@@ -2188,7 +2228,8 @@
         "Gemini Enterprise Agent Platform",
         "Google Cloud Agent Development Kit / Vertex AI / Cloud Run",
         "Google Cloud",
-        "Amazon Bedrock、GenU"
+        "Amazon Bedrock、GenU",
+        "Google Cloud Agent Development Kit"
       ],
       "articles": [
         {
@@ -2273,6 +2314,19 @@
           ],
           "products": [
             "Amazon Bedrock、GenU"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "KDDIアイレット株式会社"
+          ],
+          "products": [
+            "Google Cloud Agent Development Kit"
           ],
           "notified": false
         }
@@ -4595,7 +4649,8 @@
         "freee人事労務アウトソース",
         "freee人事評価、freeeサーベイ、freee Eラーニング",
         "freee会計、freee人事労務、freeeカード",
-        "freee請求書"
+        "freee請求書",
+        "freee人事労務、チャットで勤怠"
       ],
       "articles": [
         {
@@ -4745,6 +4800,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社インク"
+          ],
+          "products": [
+            "freee人事労務、チャットで勤怠"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -7141,6 +7209,32 @@
       "memo": ""
     },
     {
+      "domain": "jugaad.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "Jugaad"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社拓工"
+          ],
+          "products": [
+            "Jugaad"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "k-intl.co.jp",
       "company": "",
       "status": "no-objection",
@@ -7374,6 +7468,32 @@
       "memo": "2026-12-08 #061: 問い合わせフォームの文字数制限（300字）に合わせた短い文面で送付",
       "removedAt": "2026-12-08",
       "removedReason": "#061 の掲載連絡に対し、第三者メディアでの導入事例の掲載はお客様との契約上の都合により許諾できないとして、#061 の同社および英進館に関する記載の至急削除と、今後の同社事例の掲載の見合わせを依頼された（2026-12-08）。リンクのみも含めて掲載せず、全6事例を hidden にした。#061 の 01 はテクノスジャパン（イー・ファルコン eF-1G）の事例に差し替え、11/2 の記念日ポストは主役を P&G India（コグネックス）に替えて Lumileds（コグネックス）を足し、福地製薬が主役のイラストは外した"
+    },
+    {
+      "domain": "kickflow.com",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "kickflow"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "JPロジスティクス株式会社"
+          ],
+          "products": [
+            "kickflow"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "kiscl.co.jp",
@@ -11643,7 +11763,8 @@
       "notifiedAt": "2026-11-06",
       "notifiedAtEstimated": true,
       "products": [
-        "Victory-ONE【検収照合】"
+        "Victory-ONE【検収照合】",
+        "V-ONEクラウド"
       ],
       "articles": [
         {
@@ -11658,6 +11779,19 @@
             "Victory-ONE【検収照合】"
           ],
           "notified": true
+        },
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社クラウドワークス"
+          ],
+          "products": [
+            "V-ONEクラウド"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12171,6 +12305,32 @@
           ],
           "notified": true,
           "notifiedAt": "2026-11-26"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "ryogeisya.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "LINE WORKS"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社フィール・アド"
+          ],
+          "products": [
+            "LINE WORKS"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -16256,6 +16416,33 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        }
+      ],
+      "memo": ""
+    },
+    {
+      "domain": "wowtalk.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "WowTalk"
+      ],
+      "articles": [
+        {
+          "slug": "018ec030-d4d6-4351-afda-aa00f25f3a73",
+          "label": "用語#026",
+          "title": "ビジネスチャットとは｜10の事例でわかる",
+          "publishedAt": "2026-12-28",
+          "customers": [
+            "株式会社庫や",
+            "マツハヤ・コーポレーション株式会社"
+          ],
+          "products": [
+            "WowTalk"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
