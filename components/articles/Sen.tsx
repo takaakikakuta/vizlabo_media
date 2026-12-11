@@ -109,10 +109,13 @@ export default function Sen({ article }: { article: SenArticle }) {
               <dt className="w-10 shrink-0 font-bold text-ink2">業種</dt>
               <dd>{breakdown.industry.map(([k, n]) => `${k} ${n}`).join("・")}</dd>
             </div>
-            <div className="flex gap-3">
-              <dt className="w-10 shrink-0 font-bold text-ink2">規模</dt>
-              <dd>{breakdown.size.map(([k, n]) => `${k} ${n}`).join("・")}</dd>
-            </div>
+            {/* 規模は自由記述から読むので、読めない事例が半分を超える記事では出さない */}
+            {(breakdown.size.find(([k]) => k === SIZE_BANDS[3])?.[1] ?? 0) * 2 <= breakdown.n && (
+              <div className="flex gap-3">
+                <dt className="w-10 shrink-0 font-bold text-ink2">規模</dt>
+                <dd>{breakdown.size.map(([k, n]) => `${k} ${n}`).join("・")}</dd>
+              </div>
+            )}
           </dl>
           {breakdown.n < entries.length && (
             <p className="mt-2 text-[11px] text-muted">掲載元の意向で企業の情報を出していない{entries.length - breakdown.n}件は、数に入れていません。</p>
@@ -328,18 +331,18 @@ export default function Sen({ article }: { article: SenArticle }) {
               <div key={industry}>
                 <p className="label mb-2 flex items-center gap-2.5"><span className="h-px w-5 bg-ink" />{industry}（{list.length}件）</p>
                 <ul className="divide-y divide-line2 border-y border-line2">
-                  {list.map((c) => {
-                    const r = (c.results ?? [])[0];
-                    return (
-                      <li key={c.id}>
-                        <Link href={`/cases/${c.id}`} className="group block py-2.5 no-underline">
-                          <span className="block text-[13px] leading-[1.7] text-ink group-hover:text-brand">{c.title}</span>
-                          {r && <span className="mt-0.5 block text-[11.5px] leading-[1.7] text-muted">{r.metric}：{r.value}</span>}
-                        </Link>
-                      </li>
-                    );
-                  })}
+                  {list.slice(0, MORE_HEAD).map((c) => <MoreRow key={c.id} c={c} />)}
                 </ul>
+                {list.length > MORE_HEAD && (
+                  <details className="group/more">
+                    <summary className="cursor-pointer list-none py-2.5 text-[12px] font-bold text-ink hover:text-brand group-open/more:hidden [&::-webkit-details-marker]:hidden">
+                      残り{list.length - MORE_HEAD}件を開く ＋
+                    </summary>
+                    <ul className="divide-y divide-line2 border-b border-line2">
+                      {list.slice(MORE_HEAD).map((c) => <MoreRow key={c.id} c={c} />)}
+                    </ul>
+                  </details>
+                )}
               </div>
             ))}
           </div>
@@ -379,6 +382,21 @@ export default function Sen({ article }: { article: SenArticle }) {
         </p>
       </footer>
     </article>
+  );
+}
+
+/** 「この選に入らなかった事例」で、業種ごとに最初から見せる件数。残りは「残り◯件を開く」（details。JS なしで開く）に畳む */
+const MORE_HEAD = 3;
+
+function MoreRow({ c }: { c: { id: string; title: string; results?: { metric: string; value: string }[] } }) {
+  const r = (c.results ?? [])[0];
+  return (
+    <li>
+      <Link href={`/cases/${c.id}`} className="group block py-2.5 no-underline">
+        <span className="block text-[13px] leading-[1.7] text-ink group-hover:text-brand">{c.title}</span>
+        {r && <span className="mt-0.5 block text-[11.5px] leading-[1.7] text-muted">{r.metric}：{r.value}</span>}
+      </Link>
+    </li>
   );
 }
 
