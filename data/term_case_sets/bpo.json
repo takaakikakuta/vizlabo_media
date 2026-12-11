@@ -182,5 +182,164 @@
     "www-atlas-is-co-jp-case": "自治体（健康管理システムの帳票入力・アトラス）",
     "www-atlas-is-co-jp-case-e3-82-af-e3-83-a9-e3-82-a6-e3-83-89-": "自治体（健康管理システムの帳票入力・アトラス）"
   },
-  "counts": {}
+  "counts": {
+    "従業員50名以下の会社": {
+      "ids": [
+        "cashmo-jp-case-areamarket",
+        "cashmo-jp-case-tabereru",
+        "cashmo-jp-case-upseedbeans",
+        "saleslab-jp-case-03",
+        "synups-jp-case-studies-eveautonomy",
+        "www-fondesk-jp-case-studies-7",
+        "bpsr-jp-case-casecopy-14",
+        "cashmo-jp-case-teji",
+        "cashmo-jp-case-takatsu",
+        "dx-merrybiz-jp-case-hakobune",
+        "keiribank-co-jp-customer-voices",
+        "cashmo-jp-case-starspirit",
+        "cashmo-jp-case-tachibanakogyo",
+        "www-freee-co-jp-cases-hotel-ichinose",
+        "www-noc-net-co-jp-case-1238"
+      ],
+      "n": 15
+    },
+    "社内の担当の人数や作業時間が減ったことを数字で示した会社": {
+      "ids": [
+        "cashmo-jp-case-aurora",
+        "cashmo-jp-case-teji",
+        "cashmo-jp-case-upseedbeans",
+        "www-noc-net-co-jp-case-1072",
+        "www-noc-net-co-jp-case-1229",
+        "www-noc-net-co-jp-case-513",
+        "max-com-co-jp-cases-e5-8c-bb-e7-99-82-e6-a9-9f-e5-99-a8-e3-8",
+        "www-crosshead-co-jp-case-josys-tv-asahipro",
+        "www-freee-co-jp-cases-hotel-ichinose",
+        "www-nttexc-co-jp-case-n003",
+        "www-hrone-co-jp-service-case-study-case02",
+        "media-invoice-ne-jp-case-lodging-zetton-html",
+        "www2-biznet-co-jp-case-2333"
+      ],
+      "n": 13
+    },
+    "委託と一緒に会計・勤怠・給与・人事のシステムを入れた会社": {
+      "ids": [
+        "cashmo-jp-case-areamarket",
+        "cashmo-jp-case-aurora",
+        "cashmo-jp-case-teji",
+        "cashmo-jp-case-starspirit",
+        "cashmo-jp-case-tabereru",
+        "cashmo-jp-case-takatsu",
+        "soukei-lab-jp-voice-cat-keiri-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-",
+        "soukei-lab-jp-voice-cat-soumu-e5-8c-bb-e7-99-82-e6-b3-95-e4-",
+        "soukei-lab-jp-voice-cat-soumu-e6-9c-89-e9-99-90-e4-bc-9a-e7-",
+        "soukei-lab-jp-voice-cat-soumu-e6-a0-aa-e5-bc-8f-e4--26376e52",
+        "soukei-lab-jp-voice-cat-soumu-e6-a0-aa-e5-bc-8f-e4--a6fa1a32",
+        "soukei-lab-jp-voice-cat-soumu-e6-a0-aa-e5-bc-8f-e4--f76f34dd",
+        "soukei-lab-jp-voice-cat-soumu-e6-9c-89-e9-99-90-e4--d532ac0a",
+        "dx-merrybiz-jp-case-mitobe",
+        "synups-jp-case-studies-eveautonomy",
+        "www-freee-co-jp-cases-hotel-ichinose",
+        "dx-merrybiz-jp-case-hakobune",
+        "dx-merrybiz-jp-case-reality-studios",
+        "s-paycial-shinwart-co-jp-case-daiichisankyo-ep",
+        "s-paycial-shinwart-co-jp-case-neos",
+        "s-paycial-shinwart-co-jp-case-tokyo-tatemono",
+        "www-hrone-co-jp-service-case-study-case02"
+      ],
+      "n": 22
+    },
+    "それまでの委託先（外注先）から別の委託先に替えた会社": {
+      "ids": [
+        "www-noc-net-co-jp-case-1262",
+        "max-com-co-jp-cases-npo-e6-b3-95-e4-ba-ba-e8-b3-87-e6-a0-bc-",
+        "www2-biznet-co-jp-case-2333",
+        "biztel-jp-case-cs-6878",
+        "ma-inc-jp-performance-interview002",
+        "www-it-serve-co-jp-case-case-partner-htm",
+        "salesgift-co-jp-rindo-interview"
+      ],
+      "n": 7
+    },
+    "電話の受付や問い合わせ対応を委託し、応答率が上がった・応答率の数字を示した会社": {
+      "ids": [
+        "max-com-co-jp-cases-e3-82-a4-e3-83-bc-e3-83-ac-e3-83-83-e3-8",
+        "max-com-co-jp-cases-e3-82-ac-e3-82-b9-e4-bc-9a-e7-a4-be-e3-8",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e9-ab-98-e9-b",
+        "max-com-co-jp-cases-e5-b0-8f-e5-a3-b2-e5-ba-97-e8-8-e47bbff1",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e5-b-9bd0b336",
+        "max-com-co-jp-cases-e5-b0-8f-e5-a3-b2-e5-ba-97-e8-88-97-e5-b",
+        "biztel-jp-case-cs-3710"
+      ],
+      "n": 7
+    },
+    "営業の電話（インサイドセールス・テレアポ・架電）を委託した会社": {
+      "ids": [
+        "saleslab-jp-case-01",
+        "saleslab-jp-case-02",
+        "saleslab-jp-case-03",
+        "saleslab-jp-case-04",
+        "tsumugu-works-co-jp-case-study-3691",
+        "tsumugu-works-co-jp-case-study-2131",
+        "tsumugu-works-co-jp-case-study-3569",
+        "tsumugu-works-co-jp-case-study-3608",
+        "salesgift-co-jp-rindo-interview",
+        "www-jp-jirei-tokyo-denki-b-html",
+        "www-scskserviceware-co-jp-casestudy-case10-html",
+        "www-scskserviceware-co-jp-casestudy-case16-html",
+        "max-com-co-jp-cases-e7-be-8e-e5-ae-b9-e5-93-81-e3-83-a1-e3-8"
+      ],
+      "n": 13
+    },
+    "情シスの仕事（社内のIT問い合わせ・PCや端末の設定と管理）を委託した会社": {
+      "ids": [
+        "www-crosshead-co-jp-case-josys-career-incubation",
+        "www-crosshead-co-jp-case-josys-casy",
+        "www-crosshead-co-jp-case-josys-clifix",
+        "www-crosshead-co-jp-case-josys-monotaro",
+        "www-crosshead-co-jp-case-josys-tv-asahipro",
+        "www-crosshead-co-jp-case-josys-karadanote",
+        "www-crosshead-co-jp-case-josys-yokohama-akarenga",
+        "www-jbs-co-jp-case-livesupport-mizuno",
+        "www-techvan-co-jp-casestudy-mandom",
+        "www-scskserviceware-co-jp-casestudy-case13-html",
+        "www-firstcontact-co-jp-casestudy-case01-html",
+        "pol-japan-co-jp-products-mobicontrol-case-omron-healthcare"
+      ],
+      "n": 12
+    },
+    "AI-OCRやRPA、AIと組み合わせて委託した会社": {
+      "ids": [
+        "www-nttdata-tokai-co-jp-casestudy-chuden-html",
+        "www-wanbishi-co-jp-datasolution-case-nittsu-it-html",
+        "www-fastaccounting-jp-case-20240125-12376",
+        "www-firstcontact-co-jp-casestudy-case01-html",
+        "www-scskserviceware-co-jp-casestudy-interview7-html",
+        "www-atlas-is-co-jp-case",
+        "andpad-jp-cases-giken"
+      ],
+      "n": 7
+    },
+    "自治体・官公庁・共済組合の事例": {
+      "ids": [
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e5-b8-82-e7-b",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e7-89-b9-e4-b",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e9-ab-98-e9-b",
+        "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-b-c6db025a",
+        "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e7-8-d9bdb9e4",
+        "max-com-co-jp-cases-e4-ba-8b-e6-a5-ad-e3-83-a2-e3-83-87-e3-8",
+        "max-com-co-jp-cases-e5-85-b1-e6-b8-88-e7-b5-84-e5-90-88-e5-8",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e3-83-9e-e3-8",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e5-87-ba-e7-9",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e5-ad-a6-e7-a",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e8-87-a8-e6-9",
+        "max-com-co-jp-cases-e9-83-bd-e9-81-93-e5-ba-9c-e7-9c-8c-e6-9",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e5-9-2dae45fc",
+        "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e9-8-03454059",
+        "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-8-9af534a6",
+        "csm-it-co-jp-case-case-03",
+        "www-atlas-is-co-jp-case"
+      ],
+      "n": 17
+    }
+  }
 }
