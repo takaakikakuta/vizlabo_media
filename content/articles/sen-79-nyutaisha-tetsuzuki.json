@@ -75,6 +75,27 @@
   ],
   "outroTitle": "紙の行き来と、アカウントの消し忘れ",
   "outro": "10件を並べると、入社と退職の手続きの手間は二つの場所にあった。一つは、入社の書類と契約だ。01は店長が紙でこなし、02は営業所と支店と本社が同じ内容を入力し直し、04は店舗と管理本部の間を契約書が郵送で行き来していた。01から05は、その紙をオンラインの申請や契約に替えている。03は、入社する本人が入れたデータを、そのまま人事のシステムに入れる形にした。もう一つは、仕事で使うアカウントだ。06と08は発行の手間を減らし、07は入社の日にサービスを使えるようにした。消すほうでは、08は削除の抜け漏れをなくし、09は退職者のアカウントが残らない形にし、10は削除の作業を自動にした。\n\n次の一歩は、自社で人が1人入社してから仕事を始めるまでに、誰が何をしているかを順に書き出すこと。退職についても同じように書き出すと、消し忘れているアカウントが見つかることがある。書類に手間がかかっていれば01から05、アカウントなら06から10を読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-works-hi-co-jp-customer-persol-hd",
+      "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+      "www-freee-co-jp-cases-kanemotogumi",
+      "ip3-co-jp-case-3378",
+      "www-freee-co-jp-cases-emberpoint",
+      "www-freee-co-jp-cases-ingage",
+      "www-freee-co-jp-cases-vivid-garden",
+      "www-swj-co-jp-business-cases-sompohimawari",
+      "www-freee-co-jp-cases-freee-bundle",
+      "www-freee-co-jp-cases-jtbcorp",
+      "smarthr-jp-case-tokyu-corporation",
+      "www-aand-co-jp-case-s-c-cement",
+      "www-smbc-cloudsign-co-jp-case-detail-0042-html",
+      "www-works-hi-co-jp-customer-skk",
+      "www-serverworks-co-jp-case-valuencetechnologies-html"
+    ],
+    "query": "入社手続き"
+  },
   "relatedSlugs": [
     "926360da-7f4c-4a04-aff7-36b2a074d2b9",
     "ed9c74a6-161b-401e-9aa4-2ddb5dd32aa1"

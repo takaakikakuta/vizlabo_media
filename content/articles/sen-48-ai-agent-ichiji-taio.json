@@ -44,6 +44,37 @@
   ],
   "outroTitle": "AIに渡したのは、答えではなく最初の一往復だった",
   "outro": "5本に共通するのは、問い合わせのすべてをAIに答えさせようとしていないことだ。01は受付の手続きを、02と03は決まった答えのある質問を、04は来店予約までのやり取りを、05は回答案の下書きをAIエージェントに渡し、答えられないもの、判断が要るものは人に戻している。02は渡す前に人の対応をルールに書き出し、03は引き継ぐときに会員情報をまとめ、05は書くAIとは別に確かめるAIを置いた。AIが一次対応を引き受けられるかどうかは、AIの性能よりも、どこまでを任せ、どこで人に戻すかを先に決めたかで変わっている。\n\n次の一歩は、自社の窓口に届く問い合わせを1週間分並べ、決まった答えのあるものと、人が判断しなければならないものに分けてみること。前者が多ければ02と03、やり取りの往復が長ければ01と04、答えを作るのに調べ物が要るなら05が近い。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "mobilus-co-jp-lab-tag-case-stady",
+      "wisora-jp-case-nature",
+      "fastseries-jp-casestudy-000061-html",
+      "biztel-jp-case-cs-15018",
+      "biztel-jp-case-cs-16024",
+      "www-ebica-jp-casestudy-ap-holdings",
+      "cloudpack-jp-casestudy-25-34-engi-sanix-html",
+      "exawizards-com-works-23348",
+      "biz-nuro-jp-case-togis",
+      "dx-nid-co-jp-cases-hepco",
+      "cloudpack-jp-casestudy-25-42-iret-html",
+      "cloudpack-jp-casestudy-26-04-kddiiret-html",
+      "fastseries-jp-casestudy-sourcenext",
+      "mobilus-co-jp-case-fancl-chatbot",
+      "www-zendesk-co-jp-customer-zendesk-andsthd",
+      "wisora-jp-case-misora-connect",
+      "www-serverworks-co-jp-case-mee-html",
+      "polarisai-co-jp-case-case-012",
+      "sparkplus-co-jp-case-e6-9d-b1-e5-a4-a7-e6-9d-be-e5-b0-be-e7-",
+      "officebot-jp-case-cecnet",
+      "officebot-jp-case-shinonome-shinkin",
+      "biz-hrbase-jp-voice-fastdoctor",
+      "cognigy-tdse-jp-works-kumamoto-city",
+      "www-wowtalk-jp-case-kamaboko-wowtalk-ai",
+      "cloud-ace-jp-case-detail22"
+    ],
+    "query": "AIエージェント"
+  },
   "relatedSlugs": [
     "b2097cda-0cd2-48a9-802f-c35fa51abd51"
   ]

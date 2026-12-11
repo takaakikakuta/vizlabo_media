@@ -75,6 +75,32 @@
   ],
   "outroTitle": "温度差の正体は、制度の差ではなく道具と設計の差だった",
   "outro": "10本を並べると、「うちの仕事は在宅無理」の中身が分解できる。まず、出社を強いていたのは業務ではなく道具だった。ハンコ（アイネス）、固定電話（日本航空）、オンプレの設備（ミスミ）がそれだ。道具を替えたら、その仕事は場所を選ばなくなった。次に、本当に現場を離れられない仕事には、在宅ではない柔軟性が設計できる。直行直帰と自己啓発の時間（アイペック）、使いやすいリモート環境そのもの（豊田自動織機）がその例だ。現場への公平は「同じ制度」ではなく「同じだけの配慮」だ。第三に、リモートは労働時間（MCEA）、心の変化（トヨタコネクティッド）、端末（ユーグレナ）を見えなくする——見えないままにせず、仕組みで見えるようにするのが運用の本体だった。最後に、オフィスの再設計（オリックス銀行・大樹生命）。出社かリモートかの二択ではなく、「出社する日に何をするか」を決めると温度差は縮む。次の一歩は、自社の「出社しなければできない業務」を現場と本社の両方で書き出すことだ。リストの中の何割かは、仕事の本質ではなく道具の都合でそこに載っている。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "biztel-jp-case-cs-3571",
+      "biztel-jp-case-cs-3800",
+      "biztel-jp-case-cs-9193",
+      "callcall-jp-case-case-gmofinancialgate",
+      "www-serverworks-co-jp-case-serverworks-connect-html",
+      "www-subline-jp-voice-3713",
+      "www-subline-jp-voice-3725",
+      "voicex-jp-case-case-fujilatex-html",
+      "dx-merrybiz-jp-case-urban-space",
+      "pandora-climber-jp-cases-ati-html",
+      "www-freee-co-jp-cases-lib",
+      "www-freee-co-jp-cases-loco-partners-2",
+      "www-freee-co-jp-cases-reteck",
+      "www-ryobi-co-jp-security-case-fuji",
+      "www-serverworks-co-jp-case-yokogawa-ws-html",
+      "www-serverworks-co-jp-case-senshukai-html",
+      "www-regus-office-jp-case-casestudies",
+      "office-uchida-co-jp-case-agrex-html",
+      "office-uchida-co-jp-case-nabtesco-html",
+      "office-uchida-co-jp-case-pro-bank-html"
+    ],
+    "query": "テレワーク"
+  },
   "relatedSlugs": [
     "ed5061d7-23b3-4d2e-a8e5-558fdc207eb7",
     "c9bf031f-e5ee-4612-8361-c3c9bda34638"

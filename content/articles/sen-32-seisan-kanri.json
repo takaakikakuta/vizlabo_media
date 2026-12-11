@@ -44,6 +44,28 @@
   ],
   "outroTitle": "先に動かしたのは人ではなく、判断の材料だった",
   "outro": "5社で人に付いていた仕事は、納期の返事、計画、進捗、実績、品質の記録と違うが、手の付け方の順番は同じに見える。01は注文情報を登録すれば委託先の画面に反映される形を作り、02は医薬品のルールをスケジューラに定義してから計画を任せ、03は受注確定の条件と指示書の形をそろえてから進捗を集め、04はラベルの発行という既にある作業に実績の登録を乗せ、05は作業手順をタブレットに置いてから履歴を残した。どの会社も、担当者の頭の中にあった判断の材料を、まず仕組みの側に置ける形にしている。属人化は流れの全部で起きていても、痛みは一か所に集まって出る。5社とも、人を増やしたり引き継ぎ書を書いたりする前に、その一か所にルールと記録の置き場所を作っている。\n\n次の一歩は、自社の生産管理で担当者の頭の中にある仕事を一つ書き出し、それが納期の返事か、計画か、進捗か、実績か、品質の記録かを決めること。決まった番号の事例を読むと、何を先に仕組みへ移すかの見当が付く。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-techs-s-com-case-show-135",
+      "www-totec-sangyo-jp-case-study-aikoku-alpha",
+      "www-totec-sangyo-jp-case-study-shibaura-machine-2",
+      "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--ab76cc2a",
+      "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--474c5807",
+      "assemble-rolanddg-co-jp-voice-e3-83-a2-e3-83-aa-e3-83-9e-e3-",
+      "www-totec-sangyo-jp-case-study-sanwa-corporation",
+      "assist-series-jp-case-case-1026",
+      "assist-series-jp-case-case-1031",
+      "assist-series-jp-case-case-1038",
+      "fmsolution-supportas-co-jp-case-07",
+      "www-totec-sangyo-jp-case-study-koyotechnos",
+      "www-qualica-co-jp-ja-case-sodaseisakusyo-202310-html",
+      "iot-robot-jp-case-c-suntec",
+      "www-ccinnovation-co-jp-case-kintone-eikoprint",
+      "palettecms-jp-case-respect"
+    ],
+    "query": "生産管理 属人化"
+  },
   "relatedSlugs": [
     "c5538ca4-04a7-4e23-a659-b7ef8bd62926",
     "6b0ca975-0ee5-441e-a196-f29090be7a8d"

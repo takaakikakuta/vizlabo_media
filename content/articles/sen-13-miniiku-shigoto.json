@@ -74,6 +74,36 @@
   ],
   "outroTitle": "「見に行く」は、仕事ではなく制約だった",
   "outro": "10本で消えたのは、確認や点検や修理そのものではない。そこへ行く時間だ。型は3つある。ひとつは、常に見えるようにする（高速道路の水質センサー・豊田自動織機の地震計）。ときどき見に行く目より、24時間のセンサーのほうがよく見ている。ひとつは、遠くから操作する（メディセオ・姫路医療生協・市原市）。直すために端末や人が移動する必要はなかった。最後が、行かずに会う（浪速運送の遠隔点呼・中国電力・東洋エンジニアリング・遠隔読影）——立ち会いも会議も診断も、その場にいることが本質ではなかった。次の一歩は、自社の「行く仕事」を移動時間×頻度×人数で書き出すことだ。掛け算がいちばん大きい移動から、この10本の型が当てはまる。行った先でやっていることが「見る・確認する・押す」だけなら、それはもう行かなくていい仕事かもしれない。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "andpad-jp-cases-hiramatsu-kenchiku02",
+      "andpad-jp-cases-nakajistu02",
+      "andpad-jp-cases-twoby",
+      "web-liveon-ne-jp-case-eikoukensetsukou",
+      "web-liveon-ne-jp-case-iseki-polytech",
+      "web-liveon-ne-jp-case-mhiair",
+      "web-liveon-ne-jp-case-ohnishi",
+      "web-liveon-ne-jp-case-tada-con",
+      "www-islonline-jp-case-case-infini-html",
+      "www-islonline-jp-case-case-sekisuihouse-html",
+      "www-islonline-jp-case-case-worldfamily-html",
+      "www-tele-nishi-co-jp-biz-ittenko-case-28",
+      "www-tinkermode-jp-casestudy-toda",
+      "www-totec-mlife-jp-case-case-rodankai",
+      "www-totec-mlife-jp-case-case-sakuranosato",
+      "www-helicam-jp-case-e3-80-90-e7-9f-b3-e7-8b-a9-e5-b8-82-e3-8",
+      "www-tele-nishi-co-jp-biz-ittenko-case-18",
+      "www-tele-nishi-co-jp-biz-ittenko-case-20",
+      "www-optex-co-jp-solutions-cases-yao-underpass-html",
+      "www-optex-co-jp-solutions-cases-iot-remote-monitoring-flood-",
+      "www-optex-co-jp-solutions-cases-iot-remote-monitoring-strawb",
+      "www-optex-co-jp-solutions-cases-aioi-iot-html",
+      "www-ecomott-co-jp-case-649",
+      "www-fa-omron-co-jp-solution-case-col-026"
+    ],
+    "query": "遠隔監視"
+  },
   "relatedSlugs": [
     "c01f3cb4-d1da-459d-9bf3-42ec69858311",
     "1c991228-7d1e-4726-86ad-02533320a64e"

@@ -75,6 +75,28 @@
   ],
   "outroTitle": "待たずに声をかけ、それを続けた",
   "outro": "10件を並べると、手の打ち方は四つに分かれた。一つ目は、客がもう一度来るのを待たずに、こちらから働きかけることだ。01は会計のときにクーポンを勧め、03は時期を決めて電話をかけ、04は近所にチラシを配り続けた。01と04は、単発で終わらせずに続けている。二つ目は、客への向き合い方を変えることで、02は客のタイプに合わせた接し方を学び、07はいまの取引先への提案を良くした。三つ目は会員を増やすことで、05はポイント、06はアプリを使った。四つ目は口コミで、08は集める体制を作り、09は投稿の案内を店の手順に組み込み、10は頼む文面まで工夫した。\n\n次の一歩は、自社の客が二度目に来るまでの間に、こちらから何回働きかけているかを数えること。一度もなければ03と04、来店したその場でできることを探すなら01と02、口コミが少なければ08から10を読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "vpoint-cccbiz-jp-case-service-hair-salon-7859",
+      "vpoint-cccbiz-jp-case-retail-sportsshop-6063",
+      "vpoint-cccbiz-jp-case-food-diningbar-2-7508",
+      "p-kachi-jp-case-11-html",
+      "p-kachi-jp-case-05-html",
+      "p-kachi-jp-case-04-html",
+      "www-dyn-co-jp-case-case-013",
+      "www-ebica-jp-casestudy-issei",
+      "myasp-jp-voice-voice39",
+      "myasp-jp-voice-voice49",
+      "www-spokes-online-jp-case-study-brothership",
+      "www-noa-group-co-jp-casestudy-detail-6",
+      "www-itto-create-co-jp-works",
+      "effectual-co-jp-location-connect-interview-gbpdx",
+      "effectual-co-jp-location-connect-interview-be-bloom",
+      "meo-tryhatch-co-jp-case-jireisyoukai"
+    ],
+    "query": "リピート"
+  },
   "relatedSlugs": [
     "fc04018b-7ce2-45ae-8242-8d264102502c",
     "89210e33-77cc-417b-b47d-5fa9e1ea0909"

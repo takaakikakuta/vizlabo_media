@@ -48,6 +48,27 @@
   ],
   "outroTitle": "年に一度だから、手順を仕組みの側に残した",
   "outro": "5本に共通するのは、年末調整の計算そのものを速くしようとしていないことだ。01は紙を配って集める工程を職員のスマホに移し、02は毎年同じ質問が出る画面に答えを置き、03は拠点ごとに集めてから直していた台帳を最初から一つにし、04は手入力をやめて給与計算を外に任せ、05は会計事務所と同じ帳簿を見られるようにした。どれも年末調整の前にある仕事、配る、答える、集める、直す、打ち込む、渡す、のどれかを消していて、年末調整はその結果として短くなっている。年に一度の仕事は担当者の手順の記憶に頼りやすく、その記憶は一年で薄れる。だから各社は手順を人ではなく仕組みの側に残した。\n\n次の一歩は、去年の年末調整で時間を取られた場面を一つ書き出すこと。紙を集めて回ったのか、同じ質問に答え続けたのか、記入の間違いを直したのか、会計事務所と書類を往復させたのか。場面が決まれば、5本のどれに近いかが決まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "smarthr-jp-case-konoike-unyu",
+      "smarthr-jp-case-mashgroup",
+      "www-freee-co-jp-cases-aquaignis",
+      "www-freee-co-jp-cases-asahi-life",
+      "www-freee-co-jp-cases-freee-004",
+      "www-freee-co-jp-cases-hamure",
+      "www-freee-co-jp-cases-medical-tomo",
+      "www-freee-co-jp-cases-musashikai",
+      "www-mjs-co-jp-products-case-aobakaikei",
+      "www-mks-jp-enen-case",
+      "www-mjs-co-jp-products-case-mjs",
+      "www-itecs-co-jp-casestudy-dts",
+      "www-mjs-co-jp-products-case-gluck",
+      "www-mjs-co-jp-products-case-tosagas",
+      "www-mjs-co-jp-products-case-seiwa"
+    ],
+    "query": "年末調整"
+  },
   "relatedSlugs": [
     "499bc233-3d57-42b8-b403-fa6719d0b605",
     "fd6ddb58-47ab-466a-84d7-e6259103dd81",

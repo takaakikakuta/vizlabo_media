@@ -78,6 +78,30 @@
   ],
   "outroTitle": "資料は、集める前に形を決めると動く",
   "outro": "10本を並べて見えるのは、資料のやり取りが速くなった事務所は、資料の形を先に決めていることだ。01は年末調整の申告をWebの入力に、02は顧問先の勤怠を業務ソフトに入る形に、04は会計に必要な資料の一覧に、10は就業規則を設問の答えに置き換えた。形が決まると、集める工程は追いかける仕事から確認する仕事に変わる。\n\nもうひとつの共通項は、相手が決まった形で出すものから先に自動化されていることだ。05は行政の通知書、06は銀行とカードの明細、07は自分の給与ソフトのデータ、09は給与明細。形の揃ったものが届く工程は、読み取りにも連携にも渡しやすい。顧問先から集める側は、相手の手元に紙が残る限り事務所だけでは変えられず、02や06のように顧問先に道具を渡すところから始まっている。\n\n次の一歩は、自社で一番多く往復している資料を一つ選び、それを誰がどんな形で渡しているかを書き出すこと。紙で届くのか、PDFか、システムの画面か。形が分かれば、この10本の中に同じ工程がある。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-mks-jp-shalom-case-interview38",
+      "www-mks-jp-shalom-case-interview41",
+      "www-fastaccounting-jp-case-20200821-811",
+      "www-freee-co-jp-cases-executivelink",
+      "www-freee-co-jp-cases-accounting-force",
+      "www-freee-co-jp-cases-akasaka-acc",
+      "www-freee-co-jp-cases-axlcpa",
+      "www-freee-co-jp-cases-sinko-rubber",
+      "www-freee-co-jp-cases-shonanss",
+      "www-mjs-co-jp-products-case-aobakaikei",
+      "www-mjs-co-jp-products-case-azure",
+      "www-mjs-co-jp-products-case-kasashima",
+      "www-mjs-co-jp-products-case-harashima",
+      "www-mjs-co-jp-products-case-endo",
+      "www-mjs-co-jp-products-case-kimura",
+      "www-islonline-jp-case-case-toma-html",
+      "www-mks-jp-shalom-case-interview40",
+      "bpsr-jp-case-casecopy-7"
+    ],
+    "query": "会計事務所 顧問先"
+  },
   "relatedSlugs": [
     "499bc233-3d57-42b8-b403-fa6719d0b605",
     "b2097cda-0cd2-48a9-802f-c35fa51abd51",

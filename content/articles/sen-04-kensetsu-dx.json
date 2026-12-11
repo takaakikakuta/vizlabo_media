@@ -75,6 +75,38 @@
   ],
   "outroTitle": "消えたのは、現場と事務所のあいだの仕事だった",
   "outro": "10本を並べると、建設業のDXが効いた場所がはっきり見える。紙を取りに行く移動（佐藤工業）、検査に行く移動（ナカジツ）、写真を持ち帰って整理する時間（乃一）、書類の山（桑原組・鹿島建設）、ハンコの往復（J.フロントプライムスペース）——どれも施工そのものではなく、現場と事務所のあいだで発生していた仕事だ。そして日報・契約・健診のように、現場を支える側の事務にも同じ構図が広がっている。規模の壁は薄い。従業員45名の佐藤工業とスーパーゼネコンの鹿島建設が、同じ「紙と移動を減らす」方向を向いていた。2024年問題で時間の上限が決まった今、次の一歩は、紙・写真・ハンコ・日報のように「自社で現場と事務所のあいだを往復しているモノ」を数えることから始まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "andpad-jp-cases-daikatsu",
+      "andpad-jp-cases-enehol",
+      "andpad-jp-cases-hiramatsu-kenchiku02",
+      "andpad-jp-cases-knsystem02",
+      "andpad-jp-cases-namiki",
+      "andpad-jp-cases-reforu",
+      "service-buildee-jp-customer-case-n-kokudo",
+      "service-buildee-jp-customer-case-satou",
+      "web-liveon-ne-jp-case-tada-con",
+      "web-liveon-ne-jp-case-eikoukensetsukou",
+      "web-liveon-ne-jp-case-iseki-polytech",
+      "www-smbc-cloudsign-co-jp-case-detail-0041-html",
+      "www-xeye-jp-case-toda",
+      "rfid-tss21-co-jp-ex-casestudy-construction-truck-gatecheck-h",
+      "www-fa-omron-co-jp-solution-case-col-016",
+      "www-freee-co-jp-cases-hoshibousui",
+      "www-freee-co-jp-cases-mamiyagijutsu",
+      "www-gsx-co-jp-casestudy-pentaocean-001-html",
+      "www-intra-mart-jp-case-study-004115-html",
+      "www-microlab-jp-jirei-usr-voice45-htm",
+      "www-tinkermode-jp-casestudy-nishimatsu-ba",
+      "www-tinkermode-jp-casestudy-jrestartup",
+      "www-tinkermode-jp-casestudy-toda",
+      "ecomeeting-jp-case-detail-000048-php",
+      "www-aisantec-geo-jp-interview-wingearth-3493",
+      "www-jfe-eng-co-jp-dx-case-2-html"
+    ],
+    "query": "建設業"
+  },
   "relatedSlugs": [
     "d1ee84d7-5318-4211-b039-3064c06f4d56",
     "499bc233-3d57-42b8-b403-fa6719d0b605"

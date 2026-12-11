@@ -43,6 +43,19 @@
   ],
   "outroTitle": "配車係の頭の中を、どこまで外に出したか",
   "outro": "5本に共通するのは、配車係を増やしていないことだ。どの会社も、配車係一人の頭と手元にあったものを、少しずつ外に出している。01は配車表そのものを一つの画面に、02は配車を組む場所を本社に、03は組んだ結果を全拠点で見える形に、04はシフトを組む手を自動生成に、05はルートを組む計算を機械に移した。外に出す範囲が広がるほど、人が組む前提は薄れ、配車係の仕事は組むことから、機械が組んだものを直すことへ変わっていく。もうひとつ共通するのは、02と03のように拠点をまたいで配車が見えるようになった会社で、空き車両や帰り便が会社全体のものになっていることだ。配車の効率は、組む人の腕より先に、見えている範囲で決まっている。\n\n次の一歩は、自社の配車係が明日休んだら、誰がどこまで組めるかを書き出すこと。書けない部分が、まだその人の頭の中にある部分で、外に出す順番はそこから決まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "i-team-co-jp-case-detail-information-dx-e7-94-9f-e6-88-90ai-",
+      "loogia-jp-cases-pasco",
+      "loogia-jp-cases-nihonyubin",
+      "www-trabox-ne-jp-carrier-interview023-html",
+      "www-jyot-co-jp-case-case-5",
+      "hacobu-jp-case-study-20112",
+      "vi-e-teras-co-jp-works-original-system-development-works-29"
+    ],
+    "query": "配車"
+  },
   "relatedSlugs": [
     "0e784788-dda1-4042-9111-e72986f75859",
     "ab85bf7f-7d18-4ff8-ab01-91266d712b8e",

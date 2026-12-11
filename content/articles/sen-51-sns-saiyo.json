@@ -74,6 +74,24 @@
   ],
   "outroTitle": "会社を見せる発信と、届く連絡",
   "outro": "01〜05はTikTokやInstagram、ホームページで職場と働く人を見せ、06と07はYouTubeやオンラインのイベントで学生に会社を知ってもらった。どちらも、求人票の条件を読む前の段階で会社を知る機会を作っている。01は関心をコメントとプロフィールへのアクセスで測り、02・04・05は応募や採用の人数、07は学生の関心の変化まで記録している。08〜10は、登録した人や学生への連絡にLINEを使った。08と09は働いていない登録者を呼び戻し、10はイベントに応募した学生のキャンセルを減らした。\n\n次の一歩は、自社の採用で人が離れている場所を一つ決めること。仕事の印象で応募の前に外れているなら発信を、応募や登録の後に連絡が途切れているならLINEでのやり取りを見直す。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "hr-prime-jp-case-331",
+      "casting-one-jp-castingone-haken-casestudy-maxsupport",
+      "casty-app-jp-cases-one-to-one-tokyo",
+      "ceo-online-jp-voice-voice-986",
+      "reclive-jp-article-uservoice-nowvillage",
+      "service-branu-jp-case-faith-recruit",
+      "re-v-co-jp-voice-nikkane",
+      "crevo-jp-interviews-15",
+      "crevo-jp-interviews-27",
+      "crevo-jp-interviews-29",
+      "hr-prime-jp-case-982",
+      "hr-prime-jp-case-568"
+    ],
+    "query": "採用サイト"
+  },
   "relatedSlugs": [
     "bd64ce85-a3ed-4766-aed5-cc4a24075035",
     "ed9c74a6-161b-401e-9aa4-2ddb5dd32aa1"

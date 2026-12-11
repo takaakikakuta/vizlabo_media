@@ -47,6 +47,32 @@
   ],
   "outroTitle": "人は隣に残り、手の動きだけが渡った",
   "outro": "5社とも、工程の全部を機械に替えたのではなく、人の作業のうち機械に渡せる部分を切り出している。01は貼る手と供給する手、02は下ろして読む工程、04は組立の中の拾って押し込むところまで、05は詰めて巻いて箱に入れる後工程で、その前後には人が残っている。渡す範囲が広がるほど、機械は自分たちで組む協働アームから既製のロボット、設計から作る専用の自動機へ移り、組む人も社内から社外へ移る。もうひとつ共通するのは、機械を置く前後に現場へ説明する手間をかけていることだ。安全の説明や見える化で運用を定着させ、設計の前に現場の要望を伝えて改善を重ねている。\n\n次の一歩は、自社でいちばん時間を取られている手作業を一つ選び、その前後に人がどう残るかを描くこと。残る人の仕事が描けた範囲が、機械に渡せる範囲になる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "meisei-web-co-jp-customer-c",
+      "www-cognex-com-ja-why-cognex-customer-success-stori-28b73650",
+      "www-fa-omron-co-jp-solution-case-col-014",
+      "www-fa-omron-co-jp-solution-case-col-017",
+      "www-fa-omron-co-jp-solution-case-col-018",
+      "www-fa-omron-co-jp-solution-case-col-019",
+      "www-fa-omron-co-jp-solution-case-col-020",
+      "www-sheetmetal-amada-co-jp-column-case-case12",
+      "www-sheetmetal-amada-co-jp-column-case-case24",
+      "www-mujin-co-jp-case-aisinaw",
+      "www-finetech-ltd-co-jp-casestudy",
+      "www-thinker-robotics-co-jp-casestudy",
+      "www-fa-omron-co-jp-solution-case-col-015",
+      "www-parker-eng-co-jp-case-parker-processing",
+      "fujisanso-co-jp-smart-factory-case",
+      "www-mujin-co-jp-example-subaru",
+      "www-mujin-co-jp-example-yagikogyo",
+      "www-mujin-co-jp-example-nukabe-binpicking",
+      "www-mujin-co-jp-example-hikawaseiko",
+      "www-musashi-engineering-co-jp-case-case-c-html"
+    ],
+    "query": "ロボット 自動化"
+  },
   "relatedSlugs": [
     "5778bb95-ebec-4be1-8274-d9e8ddcc6fa6",
     "0e784788-dda1-4042-9111-e72986f75859",

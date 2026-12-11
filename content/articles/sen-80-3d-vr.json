@@ -75,6 +75,32 @@
   ],
   "outroTitle": "実物がなくても、見て確かめられるようにした",
   "outro": "10件のうち01から05は、まだ出来ていないものを見せた事例だ。01、02、04は、家が建つ前に客に姿を見せて、打合せを進めやすくした。05は、設備を作る前に関係者に確かめてもらい、指摘を設計の段階に前倒しした。03は同じ3Dを、集客のための動画にも使っている。06と07は、建物や現場はあるのにそのままでは見せられない場面で、改修中の本堂の完成形と、写真を出せない現場の仕組みを別の形で見せた。08は手で描いていた部品の図を、3Dのデータから作るようにした。09と10は、火の扱いや整備の作業を、VRで繰り返し体験できるようにしている。\n\n次の一歩は、自社の営業や教育の中で、「見てもらえれば早いのに」と思う場面を一つ挙げること。まだ出来ていないものなら01から05、見せにくいものなら06と07、体験の機会が少ない作業なら09と10を読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+      "www-cstnet-co-jp-archi-casestudy-casestudy05-html",
+      "www-cstnet-co-jp-archi-casestudy-casestudy03-html",
+      "www-megasoft-co-jp-3d-interview-5728",
+      "www-alphacode-co-jp-case-shimizu",
+      "www-megasoft-co-jp-3d-interview-7194",
+      "www-megasoft-co-jp-3d-interview-7157",
+      "www-megasoft-co-jp-3d-interview-5015",
+      "www-megasoft-co-jp-3d-interview-7095",
+      "www-megasoft-co-jp-3d-interview-5276",
+      "www-cstnet-co-jp-archi-casestudy-casestudy21-html",
+      "www-cstnet-co-jp-archi-casestudy-casestudy08-html",
+      "www-cstnet-co-jp-archi-casestudy-casestudy10-html",
+      "3ds-co-jp-keyshot-casestudy-p1909",
+      "www-mori-co-jp-urbanlab-case-study-case12-html",
+      "www-lattice-co-jp-case-2025-0918-furuno",
+      "www-alphacode-co-jp-case-shinmeiwa-interview",
+      "www-alphacode-co-jp-case-kagacity",
+      "www-nohmi-service-jp-case-case001",
+      "www-nttexc-co-jp-case-n006"
+    ],
+    "query": "VR"
+  },
   "relatedSlugs": [
     "5ca28356-6788-48d9-8111-740fa0434494",
     "fc04018b-7ce2-45ae-8242-8d264102502c"

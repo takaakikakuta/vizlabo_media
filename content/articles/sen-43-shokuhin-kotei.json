@@ -47,6 +47,29 @@
   ],
   "outroTitle": "人を増やす代わりに、品種が増えても止まらない機械を選んでいた",
   "outro": "5社が機械に渡した工程はばらばらだが、選んだ機械には共通点がある。01の充填機は小ロット多品種に対応し、02の蓋かぶせ機は型替えが要らず、03のAI検査は正常品を数個撮るだけで新しい品種を覚え、04のローラーは必要なときだけ回り、05の検査装置は1日に回せる検体の数に余裕がある。どの会社も、品種や量が増えたときに人を足さずに済む機械を選んでいる。もう一つ共通するのは、人が残る場所がはっきりしていることだ。充填機への供給、包装機への投入、検査モデルの登録、ラインの監視、検体の前処理。機械に渡したのは繰り返す手の動きで、判断と段取りは人に残っている。\n\nただし、工程と手の対応はこの5本の範囲での観察で、同じ工程が詰まっていれば同じ手が正しいことを示すものではない。02と03は導入企業名が公開されておらず、03は人員の数字も公開されていない。04は英国の工場の事例で、ラインの詰まりをローラー側の制御で解いた手の置き方を読む。\n\nこの5本の範囲では、食品工場の自動化は工場全体ではなく、人手が詰まっている一つの工程から始まっている。次の一歩は、自社の工場で残業や応援が一番多い工程を一つ書き出すこと。それが詰める、包む、見る、運ぶ、待つのどれに当たるかが決まれば、読む事例も決まる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-naomi-co-jp-case-geropurin",
+      "www-naomi-co-jp-case-hatakenomikata-babyfood",
+      "www-naomi-co-jp-case-merryfarm",
+      "www-naomi-co-jp-case-nitonya",
+      "www-naomi-co-jp-case-nova",
+      "www-naomi-co-jp-case-ogawayuzu",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-knorr-",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-readin",
+      "fuji-seiki-co-jp-case",
+      "www-toa-industry-co-jp-case-small-00001",
+      "meisei-web-co-jp-customer-m",
+      "techsword-co-jp-case-study-eitarosouhonpo",
+      "www-mars-tohken-co-jp-case-assemblyinspection",
+      "www-mars-tohken-co-jp-case-sort-check",
+      "www-maruyasukikai-co-jp-product-solutions-case-examples-case",
+      "www-maruyasukikai-co-jp-product-solutions-case-examples",
+      "www-topack-co-jp-case-02-php"
+    ],
+    "query": "食品 自動化"
+  },
   "relatedSlugs": [
     "2ee01b44-0fc7-4d07-9c17-a6ec4aa77d0d",
     "c01f3cb4-d1da-459d-9bf3-42ec69858311",

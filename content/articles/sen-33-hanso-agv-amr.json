@@ -74,6 +74,25 @@
   ],
   "outroTitle": "最初に替えたのは、いちばん長い往復だった",
   "outro": "10本を並べて見えるのは、どの会社も搬送の全部を一度に替えていないことだ。01は検品担当者の歩きを、07は1階から2階への1本の垂直搬送を、08は実証用に区切った一画を、10は下膳だけを替えた。02は既存の設備に手を加えず、ロボットの側に自社でリフターを足している。全面導入の前に、往復がいちばん長い一か所を切り出している。\n\nもうひとつの共通項は、搬送を自動化したあとに次の仕事が出てくることだ。06ではAGVが通るたびに冷凍庫のドアが開き、05ではAGVが運んだものをどこに置いたかを管理するシステムが要った。04では走行データが貯まり、在庫の動きが見える副産物になった。運ぶ仕事を機械に渡すと、運ぶものを識別する仕事と、機械が通る道を整える仕事が残る。\n\n次の一歩は、自社でいちばん長い往復を一つ測ること。検品担当者の歩数か、洗い場への回数か、フォークリフトの待機時間か。数字が一つ出れば、この10本の中に同じ形がある。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "hakuou-co-jp-case-logistics-case001",
+      "www-geekplus-jp-case-neclogistics",
+      "www-fa-omron-co-jp-solution-case-col-007",
+      "www-sizsan-co-jp-case-case-11",
+      "www-geekplus-jp-case-3091",
+      "www-geekplus-jp-case-as1-poppick",
+      "www-mujin-co-jp-example-sango",
+      "toyota-lf-okayama-jp-users-voice01",
+      "hakuou-co-jp-case-logistics-case003",
+      "www-mujin-co-jp-example-screen-ss",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-mobile",
+      "www-geekplus-jp-case-hitachi",
+      "www-itohdenki-co-jp-case-p389"
+    ],
+    "query": "搬送 自動化"
+  },
   "relatedSlugs": [
     "93bc5906-d6fa-48cc-b4c8-037c7a4313cb",
     "5778bb95-ebec-4be1-8274-d9e8ddcc6fa6",

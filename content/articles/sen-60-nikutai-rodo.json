@@ -74,6 +74,31 @@
   ],
   "outroTitle": "軽くしたのは、体に一番こたえる一つの動作だった",
   "outro": "10社が軽くしたのは、仕事の全部ではなく、体に一番こたえる一つの動作だった。運ぶ、汲む、空ける、かがむ、破る、解体する、下ろす。その動作を、01は装置の力で補い、02から04は道具と設備の形を替えてなくし、05と06は機械に、07から09はロボットに渡した。10は、人が駆けつける仕事そのものが起きないようにしている。もう一つ共通するのは、体が楽になっただけで終わっていないことだ。02は燃料代が下がり、09は検品の作業がなくなった。力の要る作業は、できる人を限り、時間とミスも生んでいた。\n\n次の一歩は、自社の現場で、できる人が限られている力仕事を一つ書き出し、その中のどの動作が一番きついかを見ること。動作が一つに絞れれば、力を補うか、道具を替えるか、機械に渡すかを選べる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-ckd-co-jp-kiki-jp-paw-case-case05",
+      "www-mujin-co-jp-case-aisinaw",
+      "www-mujin-co-jp-case-paltac2",
+      "www-sg-systems-co-jp-casestudy-sanwa",
+      "www-upr-net-co-jp-articles-case-page-6",
+      "www-ckd-co-jp-kiki-jp-paw-case-case01",
+      "www-ckd-co-jp-kiki-jp-paw-case-case02",
+      "www-mujin-co-jp-example-depalletizing-supermarket",
+      "www-mujin-co-jp-example-home-center-logistics",
+      "www-mujin-co-jp-example-sakaba-shouten",
+      "www-finetech-ltd-co-jp-casestudy",
+      "www-cognex-com-ja-why-cognex-customer-success-stori-603753a6",
+      "www-hasegawa-kogyo-co-jp-ordermade-casestudy-factory-07-html",
+      "www-asada-co-jp-voice-22-html",
+      "www-erecta-co-jp-media-case-bonpizza",
+      "4on-jp-case",
+      "fujisanso-co-jp-smart-factory-case",
+      "www-itohdenki-co-jp-case-p14646",
+      "jpvn-co-jp-casestudies"
+    ],
+    "query": "重量物"
+  },
   "relatedSlugs": [
     "0e784788-dda1-4042-9111-e72986f75859",
     "2ee01b44-0fc7-4d07-9c17-a6ec4aa77d0d",

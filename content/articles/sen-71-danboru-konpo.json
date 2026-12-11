@@ -75,6 +75,25 @@
   ],
   "outroTitle": "手間は、詰める工程の外にもあった",
   "outro": "10件は、箱を作る、詰める、箱や梱包材そのものを見直す、使い終わった後、の四つに分かれる。作る側では、01と02が箱をその場で作って資材の種類や置き場所を減らし、03は木枠を段ボールに替えて荷物を軽くした。詰める側では、04が装置をつなげて人を減らし、05が作業ごと外に出した。06は輸送箱を売場の什器に兼ね、07は調達先から届く梱包材を再利用できるものに替えようとしている。使い終わった後では、08が段ボールを刻んで緩衝材にし、09が圧縮機で片付ける人手を減らし、10が緩衝材をリサイクル原料に変えた。\n\n次の一歩は、自社の倉庫で梱包材が占めている場所と、段ボールを片付けるのに毎日かかっている時間を一度測ること。箱の種類や置き場所、商品に合う箱がないことで困っているなら01から03、詰める人手なら04と05、箱や梱包材そのものを見直すなら06と07、使い終わった段ボールや緩衝材の片付けなら08から10を読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "justfitbox-jp-case-01",
+      "www-orwak-co-jp-cases-view-143",
+      "www-orwak-co-jp-cases-view-165",
+      "www-techno-tools-co-jp-hsm-casestudy2-html",
+      "www-yamamoto-ss-co-jp-sp-recycle-case-case-37-html",
+      "www-yamamoto-ss-co-jp-sp-recycle-case-case-5-html",
+      "www-yamamoto-ss-co-jp-sp-recycle-case-case-51-html",
+      "www-yamamoto-ss-co-jp-sp-recycle-case-case-54-html",
+      "justfitbox-jp-case-04",
+      "www-orwak-co-jp-cases-view-141",
+      "www-sizsan-co-jp-case-case-17",
+      "www-cognex-com-ja-why-cognex-customer-success-stories-ima-e-",
+      "www-orikane-co-jp-case-14696"
+    ],
+    "query": "段ボール"
+  },
   "relatedSlugs": [
     "11f66006-1849-4617-ad04-9aaa01b72ce2",
     "4b9706a5-b773-4f33-a33d-62c542ab330c"

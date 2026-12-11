@@ -75,6 +75,38 @@
   ],
   "outroTitle": "見えたあとで、動き方が変わった",
   "outro": "10件を並べると、原価を見えるようにする仕事は三つの段に分かれた。一段目は、元になる数字を集めることだ。01と02は、作業時間や工数を紙やExcelから仕組みに移した。二段目は、集めた数字を使える形に整えることで、03、04、06、07がここに当たる。03はプロジェクトごとの利益を出し、04は案件ごとの収支を見る体制づくりを進めている。06は原価の数字を待つ日数を縮め、07は会計と合わない数字を直す作業をなくした。三段目は、見えた数字で動き方を変えることだ。05は粗利益の高い案件に営業を集め、08は実行予算の管理と合わせて利益への意識を変え、09は原価のデータを販売の戦略に使えるようにし、10は商品別と取引先別に対策を打った。\n\n次の一歩は、自社でいちばん売上の大きい案件か商品を一つ選び、その原価を出すのに必要な数字がどこにあるかを書き出すこと。数字がそろわなければ01と02、そろっているのに使える形になっていなければ03、04、06、07、数字はあるのに動き方が変わっていなければ05と08から10を読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "www-crowdlog-jp-case-logizard",
+      "www-crowdlog-jp-case-mediado",
+      "www-unifinity-co-jp-case-study-k-sinsei",
+      "products-sint-co-jp-obpm-case-okaya-system",
+      "www-freee-co-jp-cases-onemedia",
+      "www-freee-co-jp-cases-avance-kumamoto",
+      "service-branu-jp-case-katsudensetsu",
+      "andpad-jp-cases-takarabe",
+      "www-kobelcosys-co-jp-casestudies-detail-20190302",
+      "www-mjs-co-jp-products-case-daishin",
+      "www-teamspirit-com-case-dmm",
+      "www-freee-co-jp-cases-active-retech",
+      "www-freee-co-jp-cases-aoi-fas",
+      "www-freee-co-jp-cases-architect-taitan",
+      "loglass-jp-case-study-tohkai-engineer",
+      "www-gandg-co-jp-case-7570",
+      "andpad-jp-cases-hikari-kikaku",
+      "www-chepro-co-jp-kensetsu-wao-case-156",
+      "www-ccinnovation-co-jp-case-genka-builtplace",
+      "www-ccinnovation-co-jp-case-genka-jousai",
+      "www-freee-co-jp-cases-kowa",
+      "www-ccinnovation-co-jp-case-genka-okadakenma",
+      "www-ccinnovation-co-jp-case-genka-sougoinsatsu",
+      "www-ccinnovation-co-jp-case-case-4625",
+      "www-kobelcosys-co-jp-casestudies-detail-20180201",
+      "www-kobelcosys-co-jp-casestudies-detail-20210102"
+    ],
+    "query": "原価管理"
+  },
   "relatedSlugs": [
     "c27f3468-94c4-41f6-9b8d-b9b6e016d570",
     "f07d7c8e-7027-4cb2-8775-19a486346ad4"
