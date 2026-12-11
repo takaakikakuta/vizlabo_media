@@ -1026,7 +1026,8 @@
       "notifiedAtEstimated": true,
       "products": [
         "建物被害モニタリングシステム",
-        "制震補強設計・シミュレーション"
+        "制震補強設計・シミュレーション",
+        "動的解析による耐震補強設計コンサルティング"
       ],
       "articles": [
         {
@@ -1069,6 +1070,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-18",
+          "label": "記念日12/18",
+          "title": "東京駅完成記念日（記念日ポスト 12/18）",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "三菱電機株式会社"
+          ],
+          "products": [
+            "動的解析による耐震補強設計コンサルティング"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -3215,8 +3229,8 @@
     {
       "domain": "duplo-seiko.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "RECOTiO PM-1000"
@@ -3233,7 +3247,8 @@
           "products": [
             "RECOTiO PM-1000"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -4813,7 +4828,8 @@
           "products": [
             "freee請求書"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b68fe7a7-32b3-4b7c-af6a-3710f692aff8",
@@ -6849,10 +6865,11 @@
           "products": [
             "ゆうパック、ゆうパケット、指定場所ダイレクト"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-11 記念日12/15: 問い合わせフォームなし"
     },
     {
       "domain": "jbs.co.jp",
@@ -9493,7 +9510,8 @@
       "notifiedAt": "2026-12-02",
       "notifiedAtEstimated": false,
       "products": [
-        "TSフィルタ"
+        "TSフィルタ",
+        "個別注文復元リニューアル、高速ワイヤ、サポート契約"
       ],
       "articles": [
         {
@@ -9509,6 +9527,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-02"
+        },
+        {
+          "slug": "day-2026-12-18",
+          "label": "記念日12/18",
+          "title": "東京駅完成記念日（記念日ポスト 12/18）",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "株式会社ブローチ研削工業所"
+          ],
+          "products": [
+            "個別注文復元リニューアル、高速ワイヤ、サポート契約"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -9659,7 +9690,8 @@
           "products": [
             "MujinRobotデパレタイザー"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "4b9706a5-b773-4f33-a33d-62c542ab330c",
@@ -10276,8 +10308,8 @@
     {
       "domain": "nsksystem.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
         "Artios CAD、Kongsberg XL44"
@@ -10294,7 +10326,8 @@
           "products": [
             "Artios CAD、Kongsberg XL44"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
@@ -12650,6 +12683,32 @@
       "memo": "",
       "removedAt": "2026-12-11",
       "removedReason": "#064 の掲載連絡に対し、マーケティング部から、同社および導入企業との契約・情報管理方針により外部メディアへの事例の二次掲載・要約掲載は一律で控えているとして、#064 の同社関連箇所と事例ページの掲載停止・削除と、今後の同社・同社サービス（SALES BASE 等）の事例・関連情報の掲載を一切控えるよう依頼された（2026-12-11）。リンクのみも含めて掲載せず、全事例を hidden にした。#064 の 07（ジーニー）、#065 の 08（名簿への架電）、#066 の 03（既存顧客の深耕）を別の事例に差し替えた"
+    },
+    {
+      "domain": "sankou-setsubi.co.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "高架水槽更新工事"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-18",
+          "label": "記念日12/18",
+          "title": "東京駅完成記念日（記念日ポスト 12/18）",
+          "publishedAt": "2026-12-18",
+          "customers": [
+            "サンライトマンション管理組合"
+          ],
+          "products": [
+            "高架水槽更新工事"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
     },
     {
       "domain": "sato.co.jp",
@@ -17008,7 +17067,8 @@
           "products": [
             "クラウドトーマス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-11"
         }
       ],
       "memo": ""
