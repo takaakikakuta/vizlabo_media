@@ -75,6 +75,38 @@
   ],
   "outroTitle": "集める手間と、組む手間は別だった",
   "outro": "10件を並べると、シフト表づくりの手間は二つに分かれた。一つは、希望を集める手間だ。01、03、06、10は、スタッフが自分のスマホなどから希望を出せるようにし、02は回収から転記までを自動にした。もう一つは、条件を満たすように組む手間で、05から09は自動で作る形に替えている。06は条件をルールにして、どの店でも同じように作れるようにした。自動で作ることで、05と06では不公平感も減った。04は、人数の過不足を見ながら組んで、人件費を抑えている。\n\n次の一歩は、自社のシフト表を作っている人に、希望を集めるのと、条件を満たすように組むのと、どちらに時間がかかっているかを聞くこと。集めるほうなら01から03と10、組むほうなら05から09を読むとよい。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "rakushifu-jp-case-food-service-laughgroup",
+      "www-ciftr-jp-case-0003",
+      "www-ciftr-jp-case-0004",
+      "www-ciftr-jp-case-0005",
+      "www-ciftr-jp-case-0006",
+      "www-ciftr-jp-case-0009",
+      "www-ciftr-jp-case-0012",
+      "www-ciftr-jp-case-0015",
+      "www-ciftr-jp-case-food",
+      "www-otasukeman-jp-case-sato",
+      "rakushifu-jp-case-other-sn-hotels",
+      "www-otasukeman-jp-case-apa",
+      "www-tryeting-jp-case-1971",
+      "rakushifu-jp-case-care-inovecare",
+      "www-rakurakukintai-jp-case-20230317-php",
+      "rakushifu-jp-case-other-fishing-you",
+      "www-itecs-co-jp-casestudy-fukudaya",
+      "www-otasukeman-jp-case-jaccs",
+      "www-otasukeman-jp-case-sonybank",
+      "www-otasukeman-jp-case-tomotetsu",
+      "rakushifu-jp-case-other-choco-securesite",
+      "www-otasukeman-jp-case-tag",
+      "www-ciftr-jp-case-0001",
+      "www-ciftr-jp-case-0011",
+      "casty-app-jp-cases-one-to-one-tokyo",
+      "i-team-co-jp-case-detail-information-dx-e7-94-9f-e6-88-90ai-"
+    ],
+    "query": "シフト"
+  },
   "relatedSlugs": [
     "ad1e63df-35fb-4c41-b5da-013ddb7fed91",
     "2fe1ae2a-bd01-4e5c-8adb-f9b12b59bc4e"

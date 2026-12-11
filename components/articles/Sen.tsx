@@ -51,6 +51,15 @@ export default function Sen({ article }: { article: SenArticle }) {
     };
   });
   const compare = article.compare && article.compare.rows.length > 0 ? article.compare : undefined;
+  /* 内訳（任意）。リンクのみの事例は業種・規模を出さない決まりなので数えない */
+  const shown = entries.filter((e) => !e.linkOnly);
+  const breakdown = article.breakdown && shown.length > 0
+    ? { n: shown.length, industry: tally(shown.map((e) => industryLabel(e.c.customer.industry))), size: tally(shown.map((e) => sizeBand(e.c.customer.size)), SIZE_BANDS) }
+    : undefined;
+  /* この選に入らなかった事例（任意）。getCase はリンクのみ・非表示の事例を返さないので、依頼が来たら自動で消える */
+  const inArticle = new Set(article.items.map((it) => it.caseId));
+  const moreCases = (article.more?.caseIds ?? []).filter((id) => !inArticle.has(id)).map((id) => getCase(id)).filter((c) => c !== undefined);
+  const moreGroups = groupBy(moreCases, (c) => industryLabel(c.customer.industry));
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-12">
@@ -91,6 +100,29 @@ export default function Sen({ article }: { article: SenArticle }) {
         <p className="mt-6 text-[14px] leading-[2.1] text-body">{article.lead}</p>
       </header>
 
+      {/* ── この◯件の内訳（任意）。読者が「自社に近い会社が入っているか」を先に確かめる帯 ── */}
+      {breakdown && (
+        <aside className="mt-8 border border-line2 px-4 py-3.5 sm:px-5">
+          <p className="label mb-2.5">この{breakdown.n}件の内訳</p>
+          <dl className="space-y-1.5 text-[12.5px] leading-[1.9] text-body">
+            <div className="flex gap-3">
+              <dt className="w-10 shrink-0 font-bold text-ink2">業種</dt>
+              <dd>{breakdown.industry.map(([k, n]) => `${k} ${n}`).join("・")}</dd>
+            </div>
+            {/* 規模は自由記述から読むので、読めない事例が半分を超える記事では出さない */}
+            {(breakdown.size.find(([k]) => k === SIZE_BANDS[3])?.[1] ?? 0) * 2 <= breakdown.n && (
+              <div className="flex gap-3">
+                <dt className="w-10 shrink-0 font-bold text-ink2">規模</dt>
+                <dd>{breakdown.size.map(([k, n]) => `${k} ${n}`).join("・")}</dd>
+              </div>
+            )}
+          </dl>
+          {breakdown.n < entries.length && (
+            <p className="mt-2 text-[11px] text-muted">掲載元の意向で企業の情報を出していない{entries.length - breakdown.n}件は、数に入れていません。</p>
+          )}
+        </aside>
+      )}
+
       {/* ── 背景の知識（任意）。事例に入る前に、制度や技術など事例の外にある前提を押さえる ── */}
       {article.trivia && (
         <aside id="trivia" className="mt-10 scroll-mt-20 border border-line bg-soft/40 px-5 py-5 sm:px-6">
@@ -117,6 +149,7 @@ export default function Sen({ article }: { article: SenArticle }) {
           id: `item${e.i + 1}`, no: String(e.i + 1).padStart(2, "0"), label: e.headline,
         })),
         ...(compare ? [{ id: "compare", no: "比", label: compare.title ?? `${entries.length}社を比べる` }] : []),
+        ...(moreCases.length > 0 ? [{ id: "more", no: "他", label: `この選に入らなかった事例（${moreCases.length}件）` }] : []),
       ]} />
 
       {/* ── 10本（5選なら5本） ── */}
@@ -286,6 +319,43 @@ export default function Sen({ article }: { article: SenArticle }) {
         )}
       </section>
 
+      {/* ── この選に入らなかった事例（任意）。同じテーマの事例を件数ごと見せ、事例ページへ送る ── */}
+      {moreCases.length > 0 && (
+        <section id="more" className="mt-14 scroll-mt-20 border-t-2 border-ink pt-6">
+          <h2 className="font-display text-[20px] leading-snug text-ink">この選に入らなかった事例</h2>
+          <p className="mt-4 text-[13.5px] leading-[2.1] text-body">
+            同じテーマの事例は、上の{entries.length}件のほかに{moreCases.length}件あります。業種ごとに並べました。
+          </p>
+          <div className="mt-6 space-y-6">
+            {moreGroups.map(([industry, list]) => (
+              <div key={industry}>
+                <p className="label mb-2 flex items-center gap-2.5"><span className="h-px w-5 bg-ink" />{industry}（{list.length}件）</p>
+                <ul className="divide-y divide-line2 border-y border-line2">
+                  {list.slice(0, MORE_HEAD).map((c) => <MoreRow key={c.id} c={c} />)}
+                </ul>
+                {list.length > MORE_HEAD && (
+                  <details className="group/more">
+                    <summary className="cursor-pointer list-none py-2.5 text-[12px] font-bold text-ink hover:text-brand group-open/more:hidden [&::-webkit-details-marker]:hidden">
+                      残り{list.length - MORE_HEAD}件を開く ＋
+                    </summary>
+                    <ul className="divide-y divide-line2 border-b border-line2">
+                      {list.slice(MORE_HEAD).map((c) => <MoreRow key={c.id} c={c} />)}
+                    </ul>
+                  </details>
+                )}
+              </div>
+            ))}
+          </div>
+          {article.more?.query && (
+            <p className="mt-6 text-[12.5px]">
+              <Link href={`/cases?q=${encodeURIComponent(article.more.query)}`} className="border-b border-line pb-0.5 text-ink no-underline hover:border-ink">
+                「{article.more.query}」で事例を探す →
+              </Link>
+            </p>
+          )}
+        </section>
+      )}
+
       {/* 読み終わりの読者に、自社ごと化してもらう仕掛け（メール獲得を兼ねる） */}
       {SUGGEST_ENABLED && (
         <div className="mt-12">
@@ -313,6 +383,49 @@ export default function Sen({ article }: { article: SenArticle }) {
       </footer>
     </article>
   );
+}
+
+/** 「この選に入らなかった事例」で、業種ごとに最初から見せる件数。残りは「残り◯件を開く」（details。JS なしで開く）に畳む */
+const MORE_HEAD = 3;
+
+function MoreRow({ c }: { c: { id: string; title: string; results?: { metric: string; value: string }[] } }) {
+  const r = (c.results ?? [])[0];
+  return (
+    <li>
+      <Link href={`/cases/${c.id}`} className="group block py-2.5 no-underline">
+        <span className="block text-[13px] leading-[1.7] text-ink group-hover:text-brand">{c.title}</span>
+        {r && <span className="mt-0.5 block text-[11.5px] leading-[1.7] text-muted">{r.metric}：{r.value}</span>}
+      </Link>
+    </li>
+  );
+}
+
+/** 規模の帯。customer.size は自由記述（「従業員約750名」「大企業」「8店舗展開」など）なので、人数が読めるものだけ人数で分ける */
+const SIZE_BANDS = ["100名以下", "101〜1,000名", "1,001名以上・大企業", "記載なし"];
+function sizeBand(size?: string): string {
+  const s = (size ?? "").replace(/[,，]/g, "");
+  const man = s.match(/(\d+(?:\.\d+)?)\s*万\s*[名人]/);
+  const m = s.match(/(\d+)\s*[名人]/g);
+  /* 「従業員101〜300名」「200名未満」は大きいほうの数で分ける */
+  const n = man ? Number(man[1]) * 10000 : m ? Math.max(...m.map((x) => Number(x.replace(/[^\d]/g, "")))) : undefined;
+  if (n !== undefined) return n <= 100 ? SIZE_BANDS[0] : n <= 1000 ? SIZE_BANDS[1] : SIZE_BANDS[2];
+  if (/大企業|大規模|上場/.test(s)) return SIZE_BANDS[2];
+  return SIZE_BANDS[3];
+}
+
+/** 値ごとの件数。order があればその順、なければ多い順（同数は出てきた順） */
+function tally(values: string[], order?: string[]): [string, number][] {
+  const m = new Map<string, number>();
+  for (const v of values) m.set(v, (m.get(v) ?? 0) + 1);
+  const rows = [...m.entries()];
+  return order ? rows.sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])) : rows.sort((a, b) => b[1] - a[1]);
+}
+
+/** キーごとにまとめる。件数の多い組から並べる（同数は出てきた順） */
+function groupBy<T>(list: T[], key: (x: T) => string): [string, T[]][] {
+  const m = new Map<string, T[]>();
+  for (const x of list) m.set(key(x), [...(m.get(key(x)) ?? []), x]);
+  return [...m.entries()].sort((a, b) => b[1].length - a[1].length);
 }
 
 /** 元記事のドメイン（表示用。www. は外す） */
