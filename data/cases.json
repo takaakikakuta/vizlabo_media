@@ -36521,7 +36521,8 @@
       "名刺情報の死蔵",
       "リード獲得の停滞",
       "一次対応の属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-2574",
@@ -36570,7 +36571,8 @@
       "商談化しない",
       "追客の漏れ",
       "営業プロセスの属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-264",
@@ -36631,7 +36633,8 @@
       "追客の漏れ",
       "業務の属人化",
       "名刺情報の死蔵"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-3585",
@@ -36674,7 +36677,8 @@
       "名刺情報の死蔵",
       "業務の属人化",
       "Excel管理の限界"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-3792",
@@ -36727,7 +36731,8 @@
       "追客の漏れ",
       "業務の属人化",
       "部署間の情報共有"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-3845",
@@ -36783,7 +36788,8 @@
       "リード獲得の停滞",
       "商談化しない",
       "追客の漏れ"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-3943",
@@ -36839,7 +36845,8 @@
       "追客の漏れ",
       "営業プロセスの属人化",
       "リード獲得の停滞"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-4194",
@@ -36895,7 +36902,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "営業ノウハウの属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-4870",
@@ -36945,7 +36953,8 @@
     "tags": [
       "リード獲得の停滞",
       "追客の漏れ"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-5246",
@@ -36998,7 +37007,8 @@
       "Excel管理の限界",
       "名刺情報の死蔵",
       "繁忙期の人員不足"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-5271",
@@ -37054,7 +37064,8 @@
       "リード獲得の停滞",
       "商談化しない",
       "市場検証の長期化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-5272",
@@ -37110,7 +37121,8 @@
       "追客の漏れ",
       "情報が分散",
       "営業プロセスの属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-733",
@@ -37174,7 +37186,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "新規開拓ノウハウの不足"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-804",
@@ -37222,7 +37235,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "進捗が見えない"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-815",
@@ -37278,7 +37292,8 @@
       "追客の漏れ",
       "リード獲得の停滞",
       "営業リソースの不足"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-816",
@@ -37330,7 +37345,8 @@
       "追客の漏れ",
       "名刺情報の死蔵",
       "一次対応の属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-822",
@@ -37381,7 +37397,8 @@
       "リード獲得の停滞",
       "名刺情報の死蔵",
       "追客の漏れ"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-825",
@@ -37425,7 +37442,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "営業リソースの不足"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "sangyohokensupport-jp-interview-4453",
@@ -263241,7 +263259,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "顧客情報の一元管理"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-3304",
@@ -263280,7 +263299,8 @@
       "リード獲得の停滞",
       "顧客ニーズの把握不足",
       "アウトバウンド活動のノウハウ不足"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-4891",
@@ -263332,7 +263352,8 @@
       "市場知見の不足",
       "顧客理解の不足",
       "追客の漏れ"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-4969",
@@ -263380,7 +263401,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "営業リソースの不足"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-818",
@@ -263419,7 +263441,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "営業プロセスの属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-828",
@@ -263456,7 +263479,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "営業リソースの分散"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "salesrobotics-co-jp-case-831",
@@ -263503,7 +263527,8 @@
       "リード獲得の停滞",
       "追客の漏れ",
       "営業プロセスの属人化"
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "sangyohokensupport-jp-interview-4138",

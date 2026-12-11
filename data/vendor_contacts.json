@@ -8542,7 +8542,8 @@
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
-        "Magic Moment Playbook"
+        "Magic Moment Playbook",
+        "Revenue BPaaS"
       ],
       "articles": [
         {
@@ -8555,6 +8556,19 @@
           ],
           "products": [
             "Magic Moment Playbook"
+          ],
+          "notified": false
+        },
+        {
+          "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
+          "label": "#064",
+          "title": "その見込み客、どこで消えた？セールスファネルの各段階を直した事例10選",
+          "publishedAt": "2026-12-24",
+          "customers": [
+            "ラクスル株式会社"
+          ],
+          "products": [
+            "Revenue BPaaS"
           ],
           "notified": false
         }
@@ -10938,6 +10952,19 @@
           ],
           "notified": true,
           "notifiedAt": "2026-12-11"
+        },
+        {
+          "slug": "8c283dbd-db24-4320-8ce2-3d9a25025fba",
+          "label": "#065",
+          "title": "ピンチをチャンスに。コロナ禍で事業を変えた事例10選",
+          "publishedAt": "2026-12-25",
+          "customers": [
+            "株式会社内田洋行ITソリューションズ"
+          ],
+          "products": [
+            "openpage"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -12583,8 +12610,8 @@
     },
     {
       "domain": "salesrobotics.co.jp",
-      "company": "",
-      "status": "no-objection",
+      "company": "SALES ROBOTICS株式会社（SALES BASE／インサイドセールス組織構築支援など）",
+      "status": "removed",
       "notifiedAt": "2026-12-11",
       "notifiedAtEstimated": false,
       "products": [
@@ -12620,7 +12647,9 @@
           "notified": false
         }
       ],
-      "memo": ""
+      "memo": "",
+      "removedAt": "2026-12-11",
+      "removedReason": "#064 の掲載連絡に対し、マーケティング部から、同社および導入企業との契約・情報管理方針により外部メディアへの事例の二次掲載・要約掲載は一律で控えているとして、#064 の同社関連箇所と事例ページの掲載停止・削除と、今後の同社・同社サービス（SALES BASE 等）の事例・関連情報の掲載を一切控えるよう依頼された（2026-12-11）。リンクのみも含めて掲載せず、全事例を hidden にした。#064 の 07（ジーニー）、#065 の 08（名簿への架電）、#066 の 03（既存顧客の深耕）を別の事例に差し替えた"
     },
     {
       "domain": "sato.co.jp",
