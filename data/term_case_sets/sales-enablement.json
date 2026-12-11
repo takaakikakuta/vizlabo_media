@@ -1,0 +1,204 @@
+{
+  "term": "セールスイネーブルメント",
+  "slug": "4243cdc9-d9d1-4c01-afb5-48d5cbecaeed",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたセールスイネーブルメントの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（営業資料を配る仕組み、提案資料を作る道具や提案資料の型づくり・動画化、商談の進め方の型化、ロープレや営業研修など、営業や代理店が成果を出し続けられるように会社として仕組みを整えた事例に限る。商談記録・案件管理が中心のSFAの事例、住宅プレゼンの道具で営業が使うと書かれていない事例、コンタクトセンターの応対研修、閲覧ログでの見込み客の絞り込みだけの事例は入れない。同じ会社の事例が複数あってよい。件数は会社単位で数える）。companyOf は匿名で同じ会社と見られる事例を1社にまとめるためのもの。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "handbook-jp-case-salesworker-sanwa-ss",
+    "handbook-jp-case-partner",
+    "handbook-jp-case-sales",
+    "handbook-jp-case-salesenablement",
+    "handbook-jp-case-salestech",
+    "www-cstnet-co-jp-archi-casestudy-casestudy02-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy03-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy05-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy10-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy32-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy33-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy36-html",
+    "patme-co-jp-voice-reihoudou",
+    "patme-co-jp-voice-principalco",
+    "www-virtual-planner-com-case-22338",
+    "www-virtual-planner-com-case-22696",
+    "contentsmanagement-jp-voice-05",
+    "www-cp-info-co-jp-case-ragchat-case1",
+    "milize-co-jp-case-07-tr-daiichi",
+    "www-spokes-online-jp-case-study-m-and-a-dx",
+    "www-spokes-online-jp-case-study-edaha",
+    "www-spokes-online-jp-case-study-objective-code",
+    "www-spokes-online-jp-case-study-ric",
+    "www-spokes-online-jp-case-study-cs-9",
+    "www-spokes-online-jp-case-study-hitachi-document",
+    "www-spokes-online-jp-case-study-vortex",
+    "www-spokes-online-jp-case-study-yamagchi-insurance-service",
+    "www-spokes-online-jp-case-study-prored-partners",
+    "www-spokes-online-jp-case-study-nippon-express-holdings",
+    "www-spokes-online-jp-case-study-tsukuba-bank",
+    "www-spokes-online-jp-case-study-kort-valuta",
+    "www-spokes-online-jp-case-study-oak",
+    "www-spokes-online-jp-case-study-kouei-constraction",
+    "www-spokes-online-jp-case-study-tokio-marine-millea-sast-ins",
+    "www-openpage-jp-case-case014-salesasset",
+    "www-openpage-jp-case-case015-maroo",
+    "www-openpage-jp-case-case020-jcs",
+    "www-openpage-jp-case-case016-mmsouken",
+    "www-openpage-jp-case-case022-canon-fs",
+    "www-openpage-jp-case-case023-ewel",
+    "www-coleta-jp-case-svn",
+    "videotouch-jp-case-6385",
+    "videotouch-jp-case-6967",
+    "www-welearn-co-jp-ja-case-study-meiji-yasuda",
+    "www-marketvivid-co-jp-case-ana-cargo",
+    "www-marketvivid-co-jp-case-ashisuto",
+    "www-marketvivid-co-jp-case-iij",
+    "www-marketvivid-co-jp-case-kel",
+    "www-marketvivid-co-jp-case-nos",
+    "www-marketvivid-co-jp-case-toshiba-tec",
+    "www-marketvivid-co-jp-case-yamato",
+    "www-marketvivid-co-jp-case-imperialhotel",
+    "www-marketvivid-co-jp-case-kyocera",
+    "achievement-hrs-co-jp-cases-031-sekisui-house",
+    "achievement-hrs-co-jp-cases-003-hujitsujapan",
+    "achievement-hrs-co-jp-cases-037-xsol",
+    "insightsales-jp-works-1926",
+    "insightsales-jp-works-2204",
+    "insightsales-jp-works-2207",
+    "insightsales-jp-works-2528",
+    "insightsales-jp-works-2554",
+    "insightsales-jp-works-3670",
+    "insightsales-jp-works-4446",
+    "pablo-co-jp-case-study-268",
+    "www-caconsul-co-jp-voice-03-html",
+    "info-ligua-jp-voice-martha-medical-html",
+    "www-mr-m-co-jp-case-study-bestplanet"
+  ],
+  "companyOf": {
+    "handbook-jp-case-salesenablement": "営業資料を配信した匿名の会社（Handbook）",
+    "handbook-jp-case-salestech": "営業資料を配信した匿名の会社（Handbook）",
+    "insightsales-jp-works-2204": "中堅ITシステムA社",
+    "insightsales-jp-works-2207": "中堅ITシステムA社"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 35
+    },
+    "受注や成約、売上が伸びた会社（数字で示したもの）": {
+      "ids": [
+        "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+        "www-openpage-jp-case-case014-salesasset",
+        "www-openpage-jp-case-case015-maroo",
+        "www-openpage-jp-case-case020-jcs",
+        "www-openpage-jp-case-case022-canon-fs",
+        "www-coleta-jp-case-svn",
+        "www-spokes-online-jp-case-study-cs-9",
+        "www-mr-m-co-jp-case-study-bestplanet"
+      ],
+      "n": 8
+    },
+    "商談の準備や説明、提案資料づくりの時間が減った会社": {
+      "ids": [
+        "contentsmanagement-jp-voice-05",
+        "www-openpage-jp-case-case014-salesasset",
+        "www-openpage-jp-case-case015-maroo",
+        "www-openpage-jp-case-case020-jcs",
+        "www-openpage-jp-case-case016-mmsouken",
+        "www-spokes-online-jp-case-study-tsukuba-bank",
+        "www-cstnet-co-jp-archi-casestudy-casestudy05-html"
+      ],
+      "n": 7
+    },
+    "トップセールスやベテランのやり方を型・資料・研修にした会社": {
+      "ids": [
+        "www-openpage-jp-case-case015-maroo",
+        "www-openpage-jp-case-case016-mmsouken",
+        "www-openpage-jp-case-case023-ewel",
+        "www-spokes-online-jp-case-study-yamagchi-insurance-service",
+        "achievement-hrs-co-jp-cases-037-xsol",
+        "handbook-jp-case-salesenablement",
+        "www-openpage-jp-case-case022-canon-fs"
+      ],
+      "n": 7
+    },
+    "新人や若手の営業の育成を目的にした会社": {
+      "ids": [
+        "achievement-hrs-co-jp-cases-003-hujitsujapan",
+        "achievement-hrs-co-jp-cases-031-sekisui-house",
+        "achievement-hrs-co-jp-cases-037-xsol",
+        "www-marketvivid-co-jp-case-kel",
+        "www-marketvivid-co-jp-case-nos",
+        "insightsales-jp-works-2554",
+        "pablo-co-jp-case-study-268",
+        "handbook-jp-case-salesenablement",
+        "www-spokes-online-jp-case-study-yamagchi-insurance-service"
+      ],
+      "n": 9
+    },
+    "ロープレを研修や日々の練習に取り入れた会社": {
+      "ids": [
+        "videotouch-jp-case-6385",
+        "videotouch-jp-case-6967",
+        "insightsales-jp-works-1926",
+        "insightsales-jp-works-2204",
+        "insightsales-jp-works-2528",
+        "insightsales-jp-works-3670",
+        "achievement-hrs-co-jp-cases-003-hujitsujapan",
+        "www-mr-m-co-jp-case-study-bestplanet",
+        "info-ligua-jp-voice-martha-medical-html",
+        "milize-co-jp-case-07-tr-daiichi"
+      ],
+      "n": 10
+    },
+    "AIを相手にロープレした会社": {
+      "ids": [
+        "videotouch-jp-case-6385",
+        "videotouch-jp-case-6967"
+      ],
+      "n": 2
+    },
+    "研修のあとも現場で続ける仕組みを作った会社": {
+      "ids": [
+        "www-marketvivid-co-jp-case-ana-cargo",
+        "www-marketvivid-co-jp-case-kel",
+        "www-marketvivid-co-jp-case-kyocera",
+        "www-marketvivid-co-jp-case-yamato",
+        "www-marketvivid-co-jp-case-toshiba-tec",
+        "www-marketvivid-co-jp-case-ashisuto",
+        "achievement-hrs-co-jp-cases-003-hujitsujapan",
+        "insightsales-jp-works-2554",
+        "www-mr-m-co-jp-case-study-bestplanet"
+      ],
+      "n": 9
+    },
+    "営業資料や提案書の作成を外部に頼んだ会社": {
+      "ids": [
+        "patme-co-jp-voice-reihoudou",
+        "patme-co-jp-voice-principalco",
+        "www-virtual-planner-com-case-22338",
+        "www-virtual-planner-com-case-22696",
+        "contentsmanagement-jp-voice-05"
+      ],
+      "n": 5
+    },
+    "代理店や取扱店の営業を支えた会社": {
+      "ids": [
+        "handbook-jp-case-partner",
+        "www-spokes-online-jp-case-study-tokio-marine-millea-sast-ins",
+        "www-welearn-co-jp-ja-case-study-meiji-yasuda"
+      ],
+      "n": 3
+    },
+    "従業員50名未満の会社（customer.size で確認）": {
+      "ids": [
+        "www-cstnet-co-jp-archi-casestudy-casestudy03-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy05-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy10-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+        "www-openpage-jp-case-case014-salesasset"
+      ],
+      "n": 5
+    }
+  }
+}

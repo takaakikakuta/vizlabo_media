@@ -1,0 +1,131 @@
+{
+  "term": "OMO",
+  "slug": "9d67231b-6215-4957-92d3-0eee6dcb7477",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたOMOの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（店舗とネット・アプリのあいだで、会員のID・在庫・購買の履歴やデータ、予約などの体験をつないだ事例に限る。ECを始めただけ、アプリを作っただけ、ECモールどうしの在庫連携だけ、店内のモバイルオーダーだけの事例は入れない。同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-nttdata-bizsys-co-jp-imforcemedia-case-020",
+    "www-geekplus-jp-case-202605-puma",
+    "www-connecty-co-jp-case-20220418154724-html",
+    "fs2x-future-shop-jp-cases",
+    "www-power-pos-jp-case-dreamgate",
+    "digiclue-jp-voices-aoki",
+    "digiclue-jp-voices-ichiyamamart",
+    "digiclue-jp-voices-coop-aizu",
+    "digiclue-jp-voices-ellena",
+    "digiclue-jp-voices",
+    "logikura-jp-case-office48",
+    "logikura-jp-case-pinole",
+    "mgre-jp-interview-agete-owlscape",
+    "mgre-jp-interview-goldwin",
+    "smaregi-jp-casestudy-retail-yutori-php",
+    "smaregi-jp-casestudy-food-retail-aes-japon-php",
+    "www-power-pos-jp-case-rakuzanso",
+    "www-moov-jp-casestudy-kaitoriokokuminato",
+    "www-moov-jp-casestudy-seibado-tonarie-creo-tsukuba",
+    "www-moov-jp-casestudy-cbnipponbashi",
+    "zaiko-greenwich-co-jp-case-ishimaru",
+    "www-nskint-co-jp-interview-hardoff",
+    "prismatix-jp-casestudies-muji"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 12
+    },
+    "売上や来店予約が伸びた会社": {
+      "ids": [
+        "www-connecty-co-jp-case-20220418154724-html",
+        "fs2x-future-shop-jp-cases",
+        "digiclue-jp-voices-ellena",
+        "smaregi-jp-casestudy-food-retail-aes-japon-php",
+        "www-nskint-co-jp-interview-hardoff"
+      ],
+      "n": 5
+    },
+    "会員やLINEの登録が増えた会社": {
+      "ids": [
+        "digiclue-jp-voices-aoki",
+        "digiclue-jp-voices-ichiyamamart",
+        "digiclue-jp-voices-coop-aizu",
+        "mgre-jp-interview-agete-owlscape",
+        "fs2x-future-shop-jp-cases"
+      ],
+      "n": 5
+    },
+    "店とネットの会員や顧客のデータを一つにした会社": {
+      "ids": [
+        "www-nttdata-bizsys-co-jp-imforcemedia-case-020",
+        "fs2x-future-shop-jp-cases",
+        "mgre-jp-interview-agete-owlscape",
+        "smaregi-jp-casestudy-retail-yutori-php",
+        "prismatix-jp-casestudies-muji",
+        "www-moov-jp-casestudy-kaitoriokokuminato"
+      ],
+      "n": 6
+    },
+    "店とECの在庫を一つにした会社": {
+      "ids": [
+        "www-geekplus-jp-case-202605-puma",
+        "www-power-pos-jp-case-dreamgate",
+        "logikura-jp-case-office48",
+        "logikura-jp-case-pinole",
+        "www-power-pos-jp-case-rakuzanso",
+        "www-moov-jp-casestudy-seibado-tonarie-creo-tsukuba",
+        "www-moov-jp-casestudy-cbnipponbashi",
+        "zaiko-greenwich-co-jp-case-ishimaru"
+      ],
+      "n": 8
+    },
+    "店の会員証やポイントカードをアプリやLINEに載せた会社": {
+      "ids": [
+        "digiclue-jp-voices-aoki",
+        "digiclue-jp-voices-ichiyamamart",
+        "digiclue-jp-voices-coop-aizu",
+        "mgre-jp-interview-agete-owlscape",
+        "mgre-jp-interview-goldwin"
+      ],
+      "n": 5
+    },
+    "ネットやLINEで予約を受けて店につなげた会社": {
+      "ids": [
+        "www-connecty-co-jp-case-20220418154724-html",
+        "digiclue-jp-voices-ellena",
+        "digiclue-jp-voices-aoki",
+        "smaregi-jp-casestudy-food-retail-aes-japon-php"
+      ],
+      "n": 4
+    },
+    "店舗の数が一桁の会社（customer.size・scale の店舗数で確認）": {
+      "ids": [
+        "www-power-pos-jp-case-rakuzanso",
+        "logikura-jp-case-office48",
+        "www-moov-jp-casestudy-seibado-tonarie-creo-tsukuba",
+        "zaiko-greenwich-co-jp-case-ishimaru",
+        "smaregi-jp-casestudy-food-retail-aes-japon-php",
+        "fs2x-future-shop-jp-cases",
+        "digiclue-jp-voices-coop-aizu",
+        "www-power-pos-jp-case-dreamgate",
+        "digiclue-jp-voices-aoki"
+      ],
+      "n": 9
+    },
+    "実店舗が1店舗の会社": {
+      "ids": [
+        "www-power-pos-jp-case-rakuzanso",
+        "logikura-jp-case-office48"
+      ],
+      "n": 2
+    },
+    "アパレルの会社": {
+      "ids": [
+        "fs2x-future-shop-jp-cases",
+        "logikura-jp-case-office48",
+        "smaregi-jp-casestudy-retail-yutori-php",
+        "mgre-jp-interview-goldwin"
+      ],
+      "n": 4
+    }
+  }
+}
