@@ -15,7 +15,7 @@
  *   - 「唯一」が記事内で3回以上
  *   - 読みにくい言い回し（2026-11-21 に全項目から外した）：「記録されて」「として読める」「読みどころ」「出来事で読む」「点がほか」、
  *     比較を二度言う「〜中で、…ここだけ／ほかにない」
- *   - よくある質問（faq。任意）：その用語について読者が検索しそうな問いを3〜5問。回答は2〜4文で、記事の「〇〇とは」と向き不向きに書いた範囲で答え、
+ *   - よくある質問（faq。任意）：その用語について読者が検索しそうな問いを3〜10問。回答は2〜4文で、記事の「〇〇とは」と向き不向きに書いた範囲で答え、
  *     裏付けの事例ページへのリンク [表示名](/cases/<id>) が最低1本あり（用語記事へのリンク [表示名](/terms/<slug>) も使える）、
  *     リンク先がこの記事の事例で、リンクのみ・非表示・掲載禁止の事例ではないこと。回答の数字が、リンク先の事例データにあること。
  *     data/term_case_sets/ に記事と同じ slug の事例一覧があれば、一覧の事例にもリンクでき、一覧から数え直した件数（会社単位）と時点の年月も
@@ -38,6 +38,7 @@ else { console.error("記事番号・ファイル名・--all のいずれかを�
 
 const cases = JSON.parse(fs.readFileSync(path.join(root, "data/cases.json"), "utf-8"));
 const byId = new Map(cases.map((c) => [c.id, c]));
+const FACETS = JSON.parse(fs.readFileSync(path.join(root, "data/case_facets.json"), "utf-8"));
 const norm = (s) => String(s ?? "").replace(/[，,]/g, "").replace(/[０-９]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 0xfee0));
 // 数字そのものではない語（項目番号・「一つ」などの表現・この記事の本数）
 const ALLOW = new Set(["1", "2", "3", "5", "10"]);
@@ -98,6 +99,11 @@ for (const f of picked) {
         if (cnt.rule === "hasNumbers") {
           const ok = caseSet.cases.filter((id) => byId.get(id)?.hasNumbers);
           n = companies(ok);
+        } else if (cnt.rule?.facet) {
+          // facet で数える型（規模・効果の種類・部署・業種）。scripts/faq/set-stats.mjs と同じ数え方
+          const { facet, in: vals } = cnt.rule;
+          const hit = (id) => { const v = facet === "industry" ? byId.get(id)?.customer?.industry : FACETS[id]?.[facet]; return Array.isArray(v) ? v.some((x) => vals.includes(x)) : vals.includes(v); };
+          n = companies(caseSet.cases.filter(hit));
         } else {
           cnt.ids.forEach((id) => { if (!setIds.has(id)) out.push(`[事例一覧] ${label}: ${id} が cases にない`); usable(id, label); });
           n = companies(cnt.ids);
@@ -106,7 +112,7 @@ for (const f of picked) {
         setNums.add(String(n));
       }
     }
-    if (a.faq.length < 3 || a.faq.length > 5) out.push(`[FAQ] ${a.faq.length}問（3〜5問）`);
+    if (a.faq.length < 3 || a.faq.length > 10) out.push(`[FAQ] ${a.faq.length}問（3〜10問。10問を超えるなら、弱い問いや言い換えを削る）`);
     a.faq.forEach((f, i) => {
       const q = `[FAQ Q${i + 1}]`;
       if (!f.q || !f.a) { out.push(`${q} 質問か回答が空`); return; }
