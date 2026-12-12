@@ -179,7 +179,7 @@
 - 浅川学園台在宅クリニック（rpa-technologies.com）: #24(hidden), #10, #23
 - 株式会社カスケホーム（andpad.jp）: #25(hidden), #29(hidden), #9
 - 株式会社大創産業（sonar-ats.jp）: #26(hidden), #14, #20
-- 有限会社裕進運輸（crack-inc.co.jp）: #51, #69(draft), #21
+- 有限会社裕進運輸（crack-inc.co.jp）: #51, #69, #21
 - 日本光電工業株式会社（shippio.io）: #26(hidden), #25(hidden)
 - 社会福祉法人さくら会（freee.co.jp）: #26(hidden), #28(hidden)
 - 林総事株式会社（amano.co.jp）: #24(hidden), #7
@@ -221,7 +221,7 @@
 - 三重県伊賀市 上下水道部（liveon.ne.jp）: #24, #19
 - 近江鉄道株式会社（mysite-ai.jp）: #25, #82(draft)
 - 株式会社グレープストーン（timerep.jp）: #25, #82(draft)
-- 第一三共株式会社（pigeonhearts.co.jp）: #26, #68(draft)
+- 第一三共株式会社（pigeonhearts.co.jp）: #26, #68
 - 伊賀市立上野総合市民病院（medikiki.co.jp）: #27, #17
 - 株式会社セルメスタ（transact.ne.jp）: #27, #17
 - 株式会社大塚商会（expoline.jp）: #27, #17
@@ -247,7 +247,7 @@
 - 都市住建株式会社（ielove-cloud.jp）: #56, #10
 - 株式会社利久（unifinity.co.jp）: #56, #3
 - パナソニック保険サービス株式会社（ntt-tx.co.jp）: #56, #5
-- 株式会社sumarch（atsumel.jp）: #66(draft), #22
+- 株式会社sumarch（atsumel.jp）: #66, #22
 - 株式会社スコープ（myquick.jp）: #74(draft), #25
 - コーア商事ホールディングス株式会社（myquick.jp）: #74(draft), #25
 - 株式会社ペイミー（serverworks.co.jp）: #79(draft), #8
