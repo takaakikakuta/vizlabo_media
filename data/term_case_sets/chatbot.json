@@ -47,5 +47,94 @@
     "cloudpack-jp-casestudy-25-29-kddi-html",
     "cloudpack-jp-casestudy-25-33-lactojapan-html"
   ],
-  "counts": {}
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 21
+    },
+    "社員からの質問に答える社内向け": {
+      "ids": [
+        "exawizards-com-works-23348",
+        "officebot-jp-interview-kinkos",
+        "dx-nid-co-jp-cases-hepco",
+        "www-mi-chat-jp-case-case1",
+        "fastseries-jp-casestudy-000057-html",
+        "wisora-jp-case-misora-connect",
+        "officebot-jp-case-mol-logistics",
+        "officebot-jp-case-sotetsu-hotels",
+        "officebot-jp-case-t-tpm",
+        "officebot-jp-case-shinonome-shinkin",
+        "officebot-jp-case-cecnet",
+        "officebot-jp-case-bisoh",
+        "cloud-ace-jp-case-detail22",
+        "cloudpack-jp-casestudy-26-04-kddiiret-html",
+        "www-mi-chat-jp-case",
+        "cloudpack-jp-casestudy-24-30-html",
+        "sparkplus-co-jp-case-002",
+        "cloudpack-jp-casestudy-25-29-kddi-html",
+        "cloudpack-jp-casestudy-25-33-lactojapan-html"
+      ],
+      "n": 19
+    },
+    "シナリオ型・キーワード型からAI型に替えた会社": {
+      "ids": [
+        "mobilus-co-jp-case-fancl-chatbot",
+        "dx-nid-co-jp-cases-hepco",
+        "wisora-jp-case-nature"
+      ],
+      "n": 3
+    },
+    "Slack・Teams・LINEの上に置いた会社": {
+      "ids": [
+        "dx-nid-co-jp-cases-hepco",
+        "wisora-jp-case-misora-connect",
+        "cloudpack-jp-casestudy-26-04-kddiiret-html",
+        "fastseries-jp-casestudy-000061-html",
+        "officebot-jp-case-higashikawa-town"
+      ],
+      "n": 5
+    },
+    "解決しない問い合わせを担当者や窓口に引き継ぐ会社": {
+      "ids": [
+        "www-jams-co-jp-case-railway-chatbot",
+        "www-zendesk-co-jp-customer-qantas-loyalty",
+        "fastseries-jp-casestudy-000057-html",
+        "cloudpack-jp-casestudy-26-04-kddiiret-html"
+      ],
+      "n": 4
+    },
+    "自治体": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "public"
+        ]
+      },
+      "ids": [],
+      "n": 3
+    },
+    "問い合わせや成約を増やした会社": {
+      "ids": [
+        "chat-sinclo-jp-case-sagasiki",
+        "chat-sinclo-jp-case-dna-nipt",
+        "sinclo-medialink-ml-co-jp-case-a3",
+        "chat-sinclo-jp-case-industry-human-resources",
+        "chat-sinclo-jp-case-industry-it-tool-vendor",
+        "ui-userlocal-jp-document-casestudy-fujifilm"
+      ],
+      "n": 6
+    },
+    "RAGや生成AIで社内の資料を読ませた会社": {
+      "ids": [
+        "cloudpack-jp-casestudy-24-30-html",
+        "sparkplus-co-jp-case-002",
+        "cloudpack-jp-casestudy-25-29-kddi-html",
+        "cloudpack-jp-casestudy-25-42-iret-html",
+        "cloudpack-jp-casestudy-25-33-lactojapan-html",
+        "officebot-jp-case-cecnet"
+      ],
+      "n": 6
+    }
+  }
 }

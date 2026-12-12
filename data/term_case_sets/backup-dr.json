@@ -39,5 +39,76 @@
     "www-iodata-jp-biz-case-2015-03-index-htm",
     "www-softcreate-co-jp-case-nip-co",
     "biz-nuro-jp-case-taiseiengineering"
-  ]
+  ],
+  "counts": {
+    "効果を数字で示した会社（対象台数だけの和歌山県教育委員会、実施頻度だけの日鉄住金テックスエンジを除く）": {
+      "ids": [
+        "www-climb-co-jp-soft-veeam-case-ex01-html",
+        "www-jbs-co-jp-case-managedbackup-82bank",
+        "www-serverworks-co-jp-case-sasaki-html",
+        "www-climb-co-jp-soft-dbmoto-case-case10-html",
+        "www-jbs-co-jp-case-aws-rokitechno",
+        "www-iftc-svc-co-jp-case-total-case-03-html",
+        "www-serverworks-co-jp-case-jairs-html",
+        "www-abkss-jp-case-0009",
+        "bccs-sios-jp-customers-janagano-html",
+        "www-tis-jp-casestudy-casestudy-92-html"
+      ],
+      "n": 10
+    },
+    "ランサムウェアへの備えとしてバックアップを位置づけた会社": {
+      "ids": [
+        "www-updata-co-jp-case-wakayama-kyoiku",
+        "www-barracuda-co-jp-works-asuka",
+        "www-barracuda-co-jp-works-js-communication",
+        "www-hitachi-systems-es-co-jp-casestudy-case08-html",
+        "www-hitachi-systems-es-co-jp-casestudy-case09-html",
+        "si-mitani-corp-co-jp-solution-case-kuma-h-html",
+        "biz-nuro-jp-case-taiseiengineering"
+      ],
+      "n": 7
+    },
+    "Microsoft 365のデータを別のサービスにバックアップした会社": {
+      "ids": [
+        "www-jbs-co-jp-case-managedbackup-82bank",
+        "www-barracuda-co-jp-works-asuka",
+        "www-barracuda-co-jp-works-js-communication",
+        "www-barracuda-co-jp-works-pasco"
+      ],
+      "n": 4
+    },
+    "従業員が数名から数十名の会社や事務所": {
+      "ids": [
+        "www-abkss-jp-case-0009",
+        "www-mjs-co-jp-products-case-nishiyama",
+        "www-hitachi-systems-es-co-jp-casestudy-case08-html",
+        "www-cybertrust-co-jp-case-miracle-system-savior"
+      ],
+      "n": 4
+    },
+    "病院や医療のグループ（動物病院を含む）": {
+      "ids": [
+        "www-climb-co-jp-soft-veeam-case-ex01-html",
+        "www-ntt-tx-co-jp-case-kogahosp2024",
+        "www-j-mac-co-jp-case-06",
+        "bccs-sios-jp-customers-janagano-html",
+        "si-mitani-corp-co-jp-solution-case-kuma-h-html"
+      ],
+      "n": 5
+    },
+    "本番と別の拠点・地域・国外にバックアップや予備を置いた会社": {
+      "ids": [
+        "www-climb-co-jp-soft-veeam-case-ex01-html",
+        "www-serverworks-co-jp-case-sasaki-html",
+        "www-serverworks-co-jp-case-nisshinbo-microdevices-html",
+        "www-cybertrust-co-jp-case-clusterpro-ctj-html",
+        "bccs-sios-jp-customers-janagano-html",
+        "www-tis-jp-casestudy-casestudy-92-html",
+        "www-iodata-jp-biz-case-2015-03-index-htm",
+        "www-hitachi-systems-es-co-jp-casestudy-case09-html",
+        "www-iftc-svc-co-jp-case-bcp-case-01-html"
+      ],
+      "n": 9
+    }
+  }
 }

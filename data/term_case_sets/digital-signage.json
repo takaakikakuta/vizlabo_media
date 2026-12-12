@@ -1,0 +1,190 @@
+{
+  "term": "デジタルサイネージ",
+  "slug": "c8e354c9-e5fd-4f82-b6e5-5d8c03b84e98",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたデジタルサイネージの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、液晶やLEDの画面で情報や広告を流す仕組みを自分で置いたか入れ替えた事例（タッチ式の案内、LEDビジョン、工事現場のサイネージを含む）、サイネージの配信の仕組みを作った運営者の事例、駅・喫煙所・タクシーなどのサイネージ媒体に広告を出した事例。オフィスや施設の改装で画面がいくつかの設備の一つにとどまる事例、会議室の大画面や監視室のマルチ画面、窓口の呼び出し表示、サイネージ以外の施策が成果の中心の事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "usen-com-case-digital-signage-case-parismiki-html",
+    "www-ntt-tx-co-jp-case-y-koutuu1901",
+    "service-buildee-jp-customer-case-fukudagumi",
+    "www-serverworks-co-jp-case-medip-html",
+    "www-kyoceradocumentsolutions-co-jp-solution-digital-signage-",
+    "www-towaeng-co-jp-case-study-case78",
+    "www-fanbright-jp-case-areawatch-202206",
+    "break-smoke-jp-casestudy-nissinshokuhin",
+    "break-smoke-jp-casestudy-ieho",
+    "growth-tokyo-jp-casestudy-ferretone",
+    "avix-co-jp-case-8785",
+    "office-uchida-co-jp-case-ao-re-html",
+    "office-uchida-co-jp-case-hioki-html",
+    "cpcam-jp-signage-case-detail-ku-ana-hotel-html",
+    "cpcam-jp-signage-case-detail-ok-bus-station-html",
+    "www-fielding-co-jp-jirei-132-html",
+    "www-mediaplus-co-jp-casestudy-digital-hallywood",
+    "www-towaeng-co-jp-case-study-case160",
+    "www-towaeng-co-jp-case-study-case156",
+    "www-towaeng-co-jp-case-study-case165",
+    "www-flywheel-jp-case-case-adera",
+    "andpad-jp-cases-obayashi-bim",
+    "avix-co-jp-case-6293",
+    "avix-co-jp-case-686",
+    "avix-co-jp-case-8836",
+    "avix-co-jp-case-9607",
+    "ledusvision-jp-case-cube-axes",
+    "ledusvision-jp-case-cube-sapporo-chuou-ku",
+    "ledusvision-jp-case-hokkaido-noboribetsu",
+    "ledusvision-jp-case-kutchan-led",
+    "ledusvision-jp-case-oosakafu-sakai-shi-led",
+    "ledusvision-jp-case-poster-led-hokkaido-school20260710",
+    "ledusvision-jp-case-poster-rental-sapporo",
+    "ledusvision-jp-case-susukino-lounge",
+    "www-ledusvision-jp-case-jikuhana",
+    "rfid-tss21-co-jp-ex-casestudy-sier-rootcom-html",
+    "www-kagoya-jp-case-tdi",
+    "break-smoke-jp-casestudy-7now",
+    "break-smoke-jp-casestudy-brainsleep",
+    "break-smoke-jp-casestudy-digital-wallet-bt",
+    "break-smoke-jp-casestudy-horiemonaischool",
+    "break-smoke-jp-casestudy-readycrew",
+    "break-smoke-jp-casestudy-tabio-bt",
+    "break-smoke-jp-casestudy-wevnal-bt",
+    "break-smoke-jp-casestudy-bt-tential",
+    "break-smoke-jp-casestudy-rebase",
+    "liveboard-co-jp-case-202302001900-html",
+    "liveboard-co-jp-case-202304001992-html",
+    "liveboard-co-jp-case-202304001998-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 15
+    },
+    "広告を出して認知や検索が増えた会社": {
+      "ids": [
+        "break-smoke-jp-casestudy-7now",
+        "break-smoke-jp-casestudy-brainsleep",
+        "break-smoke-jp-casestudy-digital-wallet-bt",
+        "break-smoke-jp-casestudy-horiemonaischool",
+        "break-smoke-jp-casestudy-readycrew",
+        "break-smoke-jp-casestudy-tabio-bt",
+        "break-smoke-jp-casestudy-wevnal-bt",
+        "break-smoke-jp-casestudy-nissinshokuhin",
+        "break-smoke-jp-casestudy-ieho",
+        "growth-tokyo-jp-casestudy-ferretone"
+      ],
+      "n": 10
+    },
+    "配信や運営の手間・費用が減った会社": {
+      "ids": [
+        "usen-com-case-digital-signage-case-parismiki-html",
+        "www-ntt-tx-co-jp-case-y-koutuu1901",
+        "service-buildee-jp-customer-case-fukudagumi",
+        "www-serverworks-co-jp-case-medip-html",
+        "www-kagoya-jp-case-tdi"
+      ],
+      "n": 5
+    },
+    "サイネージの媒体に広告を出した会社": {
+      "ids": [
+        "break-smoke-jp-casestudy-7now",
+        "break-smoke-jp-casestudy-brainsleep",
+        "break-smoke-jp-casestudy-digital-wallet-bt",
+        "break-smoke-jp-casestudy-horiemonaischool",
+        "break-smoke-jp-casestudy-ieho",
+        "break-smoke-jp-casestudy-nissinshokuhin",
+        "break-smoke-jp-casestudy-readycrew",
+        "break-smoke-jp-casestudy-tabio-bt",
+        "break-smoke-jp-casestudy-wevnal-bt",
+        "break-smoke-jp-casestudy-bt-tential",
+        "break-smoke-jp-casestudy-rebase",
+        "liveboard-co-jp-case-202302001900-html",
+        "liveboard-co-jp-case-202304001992-html",
+        "liveboard-co-jp-case-202304001998-html",
+        "growth-tokyo-jp-casestudy-ferretone"
+      ],
+      "n": 15
+    },
+    "LEDビジョンを置いた会社や団体": {
+      "ids": [
+        "avix-co-jp-case-6293",
+        "avix-co-jp-case-686",
+        "avix-co-jp-case-8836",
+        "avix-co-jp-case-9607",
+        "ledusvision-jp-case-cube-axes",
+        "ledusvision-jp-case-cube-sapporo-chuou-ku",
+        "ledusvision-jp-case-hokkaido-noboribetsu",
+        "ledusvision-jp-case-kutchan-led",
+        "ledusvision-jp-case-oosakafu-sakai-shi-led",
+        "ledusvision-jp-case-poster-led-hokkaido-school20260710",
+        "ledusvision-jp-case-poster-rental-sapporo",
+        "ledusvision-jp-case-susukino-lounge",
+        "www-ledusvision-jp-case-jikuhana",
+        "www-towaeng-co-jp-case-study-case156",
+        "www-towaeng-co-jp-case-study-case165",
+        "office-uchida-co-jp-case-ao-re-html"
+      ],
+      "n": 16
+    },
+    "店や商業施設が店頭や館内に置いた": {
+      "ids": [
+        "usen-com-case-digital-signage-case-parismiki-html",
+        "www-fielding-co-jp-jirei-132-html",
+        "avix-co-jp-case-8785",
+        "avix-co-jp-case-8836",
+        "avix-co-jp-case-9607",
+        "ledusvision-jp-case-cube-sapporo-chuou-ku",
+        "ledusvision-jp-case-kutchan-led",
+        "www-ledusvision-jp-case-jikuhana",
+        "rfid-tss21-co-jp-ex-casestudy-sier-rootcom-html",
+        "ledusvision-jp-case-oosakafu-sakai-shi-led"
+      ],
+      "n": 10
+    },
+    "離れた場所から配信したり手軽に更新したりできるようにした": {
+      "ids": [
+        "usen-com-case-digital-signage-case-parismiki-html",
+        "www-ntt-tx-co-jp-case-y-koutuu1901",
+        "avix-co-jp-case-8785",
+        "cpcam-jp-signage-case-detail-ku-ana-hotel-html",
+        "cpcam-jp-signage-case-detail-ok-bus-station-html",
+        "office-uchida-co-jp-case-hioki-html",
+        "www-towaeng-co-jp-case-study-case78",
+        "www-serverworks-co-jp-case-medip-html",
+        "office-uchida-co-jp-case-ao-re-html",
+        "www-towaeng-co-jp-case-study-case160",
+        "service-buildee-jp-customer-case-fukudagumi"
+      ],
+      "n": 11
+    },
+    "学校や大学が校内に置いた": {
+      "ids": [
+        "www-towaeng-co-jp-case-study-case78",
+        "www-towaeng-co-jp-case-study-case156",
+        "www-mediaplus-co-jp-casestudy-digital-hallywood",
+        "avix-co-jp-case-686",
+        "ledusvision-jp-case-poster-led-hokkaido-school20260710"
+      ],
+      "n": 5
+    },
+    "タッチ式のサイネージを置いた": {
+      "ids": [
+        "avix-co-jp-case-8785",
+        "www-kyoceradocumentsolutions-co-jp-solution-digital-signage-",
+        "office-uchida-co-jp-case-hioki-html",
+        "office-uchida-co-jp-case-ao-re-html"
+      ],
+      "n": 4
+    },
+    "固定の看板や手で差し替える掲示から替えた": {
+      "ids": [
+        "avix-co-jp-case-8785",
+        "avix-co-jp-case-686",
+        "ledusvision-jp-case-kutchan-led",
+        "ledusvision-jp-case-oosakafu-sakai-shi-led",
+        "ledusvision-jp-case-susukino-lounge"
+      ],
+      "n": 5
+    }
+  }
+}
