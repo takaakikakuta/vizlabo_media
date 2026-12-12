@@ -1,0 +1,164 @@
+{
+  "term": "生成AI",
+  "slug": "0585b41b-dbcb-49cb-957a-4a5ddeec45c4",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた生成AIの事例〇社」のように件数を出すときの元になる事例の一覧。生成AI（大規模言語モデルや画像・動画を作るAI）に、文章・要約・資料・コード・画像や動画・分析の下書きを作らせた事例と、社員が汎用の生成AIを業務で使えるように全社や部署に入れた事例に限る。社内の文書を検索して答えるRAGの事例（data/term_case_sets/rag.json にあるもの）、顧客向けのチャットボットやボイスボット、生成AIを使うと読み取れないAI要約・AI翻訳、生成AIが計画や構想の段階にとどまる事例、研修やコンサルティングだけで生成AIを業務に入れたと読めない事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "aismiley-co-jp-case-ex-japan-ai-case05",
+    "aismiley-co-jp-case-ex-japan-ai-case04",
+    "aismiley-co-jp-case-ex-japan-ai-case07",
+    "aismiley-co-jp-case-ex-japan-ai-case06",
+    "biz-nuro-jp-case-togis",
+    "biz-nuro-jp-case",
+    "cloud-ace-jp-case-detail95",
+    "cloud-ace-jp-case-detail97",
+    "cloudpack-jp-casestudy-interview-25-36-organo-html",
+    "exawizards-com-works-25843",
+    "exawizards-com-works-27107",
+    "exawizards-com-works-27151",
+    "exawizards-com-works-25784",
+    "fastseries-jp-casestudy-kitac",
+    "fastseries-jp-casestudy-sourcenext",
+    "gakken-bb-co-jp-case-gakken",
+    "lychee-redmine-jp-case-case10",
+    "mobilus-co-jp-case-gogin",
+    "peakstate-jp-next-wave-labo-cases-design",
+    "peakstate-jp-next-wave-labo-cases-real-estate",
+    "peakstate-jp-next-wave-labo-cases-legal",
+    "peakstate-jp-next-wave-labo-cases-sales",
+    "serverless-co-jp-works-cm6e-yrqi63",
+    "serverless-co-jp-works-r423hqwzcn",
+    "sparkresearch-jp-case-asahibeer",
+    "winactor-com-case-service-humanresocia-202603",
+    "winactor-com-case-kinyu-dify-mizuho202610",
+    "www-creativehope-co-jp-case-hubspot-optimization-ai",
+    "www-kdl-co-jp-case",
+    "www-kdl-co-jp-case-case-7891",
+    "www-opt-ne-jp-casestudy-11589",
+    "www-opt-ne-jp-casestudy-12181",
+    "www-opt-ne-jp-casestudy-12197",
+    "www-serverworks-co-jp-case-daimaru-matsuzakaya-2-html",
+    "www-serverworks-co-jp-case-senshukai-2-html",
+    "www-serverworks-co-jp-case-yaoko-amazon-connect-html",
+    "www-serverworks-co-jp-case-halmek-3-html",
+    "www-wowtalk-jp-case-naar-wowtalkai",
+    "altam-ease-jp-case-studies",
+    "biztel-jp-case-cs-15748",
+    "cloudpack-jp-casestudy-25-30-iret-html",
+    "cloudpack-jp-casestudy-25-45-iret-html",
+    "cloudpack-jp-casestudy-26-16-kddiiret-html",
+    "cloudpack-jp-casestudy-25-39-iret-html",
+    "cloudpack-jp-casestudy-25-46-iret-html",
+    "cloudpack-jp-casestudy-26-05-kddiiret-html",
+    "cloudpack-jp-casestudy-25-53-metro-ad-html",
+    "cloudpack-jp-casestudy-24-18-html",
+    "cloudpack-jp-casestudy-26-02-kddi-html",
+    "cloudpack-jp-casestudy-25-17-mori-html",
+    "cloudpack-jp-casestudy-25-35-vertex-c-html",
+    "cloudpack-jp-casestudy-25-50-ihi-ims-html",
+    "cloudpack-jp-casestudy-26-09-bandainamcoent-html",
+    "i-team-co-jp-case-detail-information-dx-e7-94-9f-e6-88-90ai-",
+    "www-cp-info-co-jp-case-iyakukeizai",
+    "www-hitachi-solutions-co-jp-cases-case15",
+    "www-hitachi-solutions-co-jp-cases-case16",
+    "www-jbs-co-jp-case-microsoft365copilot-denso",
+    "www-jbs-co-jp-case-azureopenai-segasammy",
+    "www-jbs-co-jp-case-edxunitext-nttedx",
+    "www-skygroup-jp-case-005",
+    "emotion-tech-co-jp-case-2025-yamaha",
+    "fmsolution-supportas-co-jp-case-12",
+    "www-pa-consul-co-jp-talentpalette-case-details-optage-html",
+    "case-jrwest-boots-co-jp",
+    "clo-flight-co-jp-case-development012",
+    "www-fcs-co-jp-case-post0470",
+    "www-mikasa-ne-jp-case-case-study-noda",
+    "www-mikasa-ne-jp-case-case-study-noda-2",
+    "www-mikasa-ne-jp-case-funabashihasama-j",
+    "www-softcreate-co-jp-case-fusokk",
+    "www-softcreate-co-jp-case-yamatozaitaku"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 39
+    },
+    "情報漏えいを防ぐ環境を整えてから使い始めた会社や団体": {
+      "ids": [
+        "cloudpack-jp-casestudy-interview-25-36-organo-html",
+        "exawizards-com-works-25784",
+        "www-wowtalk-jp-case-naar-wowtalkai",
+        "www-jbs-co-jp-case-azureopenai-segasammy",
+        "www-skygroup-jp-case-005",
+        "www-softcreate-co-jp-case-fusokk",
+        "www-fcs-co-jp-case-post0470",
+        "cloudpack-jp-casestudy-26-05-kddiiret-html"
+      ],
+      "n": 8
+    },
+    "研修や勉強会、ワークショップで社内に広げた会社や団体": {
+      "ids": [
+        "aismiley-co-jp-case-ex-japan-ai-case06",
+        "biz-nuro-jp-case-togis",
+        "cloud-ace-jp-case-detail97",
+        "exawizards-com-works-27151",
+        "www-kdl-co-jp-case-case-7891",
+        "www-wowtalk-jp-case-naar-wowtalkai",
+        "www-jbs-co-jp-case-microsoft365copilot-denso",
+        "www-softcreate-co-jp-case-yamatozaitaku",
+        "www-mikasa-ne-jp-case-case-study-noda",
+        "www-mikasa-ne-jp-case-funabashihasama-j",
+        "case-jrwest-boots-co-jp",
+        "www-skygroup-jp-case-005"
+      ],
+      "n": 12
+    },
+    "コールセンターや問い合わせ窓口で使った会社": {
+      "ids": [
+        "fastseries-jp-casestudy-kitac",
+        "fastseries-jp-casestudy-sourcenext",
+        "mobilus-co-jp-case-gogin",
+        "www-serverworks-co-jp-case-daimaru-matsuzakaya-2-html",
+        "www-serverworks-co-jp-case-senshukai-2-html",
+        "www-serverworks-co-jp-case-yaoko-amazon-connect-html",
+        "www-serverworks-co-jp-case-halmek-3-html",
+        "biztel-jp-case-cs-15748",
+        "cloudpack-jp-casestudy-24-18-html"
+      ],
+      "n": 9
+    },
+    "会議の議事録を作らせた会社や団体": {
+      "ids": [
+        "serverless-co-jp-works-cm6e-yrqi63",
+        "aismiley-co-jp-case-ex-japan-ai-case06",
+        "aismiley-co-jp-case-ex-japan-ai-case07"
+      ],
+      "n": 3
+    },
+    "プログラムを書いたり直したりする仕事に使った会社": {
+      "ids": [
+        "www-hitachi-solutions-co-jp-cases-case15",
+        "cloudpack-jp-casestudy-25-46-iret-html",
+        "exawizards-com-works-25784",
+        "biz-nuro-jp-case-togis"
+      ],
+      "n": 4
+    },
+    "販促の画像や広告の動画を作らせた会社": {
+      "ids": [
+        "www-opt-ne-jp-casestudy-12181",
+        "www-opt-ne-jp-casestudy-11589",
+        "peakstate-jp-next-wave-labo-cases-design"
+      ],
+      "n": 3
+    },
+    "中学・高校や教育委員会": {
+      "ids": [
+        "www-skygroup-jp-case-005",
+        "www-mikasa-ne-jp-case-case-study-noda",
+        "www-mikasa-ne-jp-case-funabashihasama-j"
+      ],
+      "n": 3
+    }
+  }
+}

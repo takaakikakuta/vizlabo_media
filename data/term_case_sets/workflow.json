@@ -1,0 +1,217 @@
+{
+  "term": "ワークフローシステム",
+  "slug": "d71483f7-1bea-43ba-ac4b-3cbbc879c8ce",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたワークフローシステムの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、稟議書や申請書、決裁、回覧など社内の申請と承認の流れを、ワークフローシステムや電子決裁の仕組みに載せた事例。経費・旅費の精算が中心の事例（経費精算システムの記事で扱う）、取引先との契約の締結が中心の事例、ワークフローを積んだ基盤のサーバー移行やID管理だけの事例、チラシ制作や営業管理の道具に承認機能が付いているだけの事例、取引先に出す書類への押印だけの事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "jugaad-co-jp-case-raft",
+    "kickflow-com-casestudy-jp-logistics",
+    "kickflow-com-casestudy-kobayashi-pharmaceutical",
+    "www-r3it-com-case-hoshinoresorts",
+    "cloudpack-jp-casestudy-25-18-metro-ad-html",
+    "si-mitani-corp-co-jp-solution-case-fukuicoop-html",
+    "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
+    "www-createwebflow-jp-case",
+    "www-createwebflow-jp-case-aosdata-detail-html",
+    "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
+    "www-createwebflow-jp-case-hondamobility-minamikanto-detail-h",
+    "www-createwebflow-jp-case-inochio-detail-html",
+    "www-createwebflow-jp-case-isuzu-motors-sales-detail-html",
+    "www-createwebflow-jp-case-ja-kagoshimakimotsuki-detail-html",
+    "www-createwebflow-jp-case-kitakikai-detail-html",
+    "www-createwebflow-jp-case-st-c-detail-html",
+    "www-createwebflow-jp-case-sus-detail-html",
+    "www-createwebflow-jp-case-takasakicci-detail-html",
+    "www-createwebflow-jp-case-takata-seiyaku-detail-html",
+    "www-createwebflow-jp-case-tsuruta-denki-detail-html",
+    "www-createwebflow-jp-case-wetmaster-detail-html",
+    "www-ctc-eimanager-jp-case-paypayginkou-html",
+    "www-iftc-svc-co-jp-case-total-case-03-html",
+    "www-intra-mart-jp-case-study-001742-html",
+    "www-intra-mart-jp-case-study-006127-html",
+    "www-intra-mart-jp-case-study-006277-html",
+    "www-intra-mart-jp-case-study-006421-html",
+    "www-intra-mart-jp-case-study-006422-html",
+    "www-intra-mart-jp-case-study-006425-01-html",
+    "www-intra-mart-jp-case-study-006449-html",
+    "www-intra-mart-jp-case-study-006456-01-html",
+    "www-intra-mart-jp-case-study-006463-01-html",
+    "www-intra-mart-jp-case-study-006471-01-html",
+    "www-intra-mart-jp-case-study-006482-01-html",
+    "www-itfit-co-jp-kintone-workflow-case-study-202109-001",
+    "www-softcreate-co-jp-case-aeonpet-workflow",
+    "jugaad-co-jp-case-fan-pro",
+    "jugaad-co-jp-case-kitanihon-autobacs",
+    "jugaad-co-jp-case-takko",
+    "kickflow-com-casestudy-kindai-university",
+    "kintone-sol-cybozu-co-jp-cases-nissin-html",
+    "kintone-sol-cybozu-co-jp-cases-persolcareer-html",
+    "www-utc-net-co-jp-case-study-case-sanshokaken",
+    "kb2-sbi-bs-co-jp-case-aetcs",
+    "www-createwebflow-jp-case-atc-co-detail-html",
+    "www-createwebflow-jp-case-nittsushoji-detail-html",
+    "www-createwebflow-jp-case-tjmdesign-detail-html",
+    "www-intra-mart-jp-case-study-004411-html",
+    "www-intra-mart-jp-case-study-005551-html",
+    "www-intra-mart-jp-case-study-006429-01-html",
+    "www-intra-mart-jp-case-study-006434-01-html",
+    "www-intra-mart-jp-case-study-006435-01-html",
+    "www-intra-mart-jp-case-study-006439-01-html",
+    "www-intra-mart-jp-case-study-006441-01-html",
+    "www-intra-mart-jp-case-study-006444-01-html",
+    "www-intra-mart-jp-case-study-006446-01-html",
+    "www-intra-mart-jp-case-study-006454-01-html",
+    "www-intra-mart-jp-case-study-006455-01-html",
+    "www-intra-mart-jp-case-study-006458-01-html",
+    "www-intra-mart-jp-case-study-006466-01-html",
+    "www-intra-mart-jp-case-study-006468-01-html",
+    "www-intra-mart-jp-case-study-006472-01-html",
+    "www-intra-mart-jp-case-study-006477-01-html",
+    "www-intra-mart-jp-case-study-006478-01-html",
+    "www-kacoms-co-jp-case-flowplus-co-b",
+    "www-nhs-co-jp-sap-cases",
+    "www-techvan-co-jp-casestudy-hirano-tec",
+    "www-techvan-co-jp-casestudy-suntory-bf",
+    "www-createform-jp-case-paf-detail-html",
+    "www-intra-mart-jp-case-study-004558-html",
+    "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+    "www-wowtalk-jp-case-matsuhaya"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 38
+    },
+    "承認・決裁までの日数を前後で比べた会社": {
+      "ids": [
+        "jugaad-co-jp-case-raft",
+        "si-mitani-corp-co-jp-solution-case-fukuicoop-html",
+        "www-createwebflow-jp-case-aosdata-detail-html",
+        "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
+        "www-createwebflow-jp-case-inochio-detail-html",
+        "www-createwebflow-jp-case-isuzu-motors-sales-detail-html",
+        "www-createwebflow-jp-case-ja-kagoshimakimotsuki-detail-html",
+        "www-createwebflow-jp-case-kitakikai-detail-html",
+        "www-createwebflow-jp-case-sus-detail-html",
+        "www-ctc-eimanager-jp-case-paypayginkou-html",
+        "www-intra-mart-jp-case-study-006127-html",
+        "www-intra-mart-jp-case-study-006471-01-html",
+        "www-createform-jp-case-paf-detail-html",
+        "www-intra-mart-jp-case-study-004558-html",
+        "www-wowtalk-jp-case-matsuhaya"
+      ],
+      "n": 15
+    },
+    "従業員が数十名と分かる会社": {
+      "ids": [
+        "www-createwebflow-jp-case-aosdata-detail-html",
+        "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
+        "www-createwebflow-jp-case-takasakicci-detail-html",
+        "www-createwebflow-jp-case-tsuruta-denki-detail-html",
+        "jugaad-co-jp-case-takko",
+        "www-utc-net-co-jp-case-study-case-sanshokaken",
+        "kb2-sbi-bs-co-jp-case-aetcs",
+        "www-createwebflow-jp-case-atc-co-detail-html"
+      ],
+      "n": 8
+    },
+    "ワークフローや申請の様式を整理して減らすか一つにまとめた会社": {
+      "ids": [
+        "kickflow-com-casestudy-jp-logistics",
+        "kickflow-com-casestudy-kobayashi-pharmaceutical",
+        "www-r3it-com-case-hoshinoresorts",
+        "www-createwebflow-jp-case-hondamobility-minamikanto-detail-h",
+        "www-createwebflow-jp-case-st-c-detail-html",
+        "www-intra-mart-jp-case-study-006449-html",
+        "www-intra-mart-jp-case-study-006471-01-html",
+        "www-itfit-co-jp-kintone-workflow-case-study-202109-001",
+        "www-softcreate-co-jp-case-aeonpet-workflow",
+        "www-intra-mart-jp-case-study-006454-01-html",
+        "www-intra-mart-jp-case-study-006458-01-html",
+        "www-intra-mart-jp-case-study-006422-html",
+        "www-intra-mart-jp-case-study-006466-01-html",
+        "kintone-sol-cybozu-co-jp-cases-persolcareer-html"
+      ],
+      "n": 14
+    },
+    "スマートフォンやタブレットから申請・承認できるようにした会社": {
+      "ids": [
+        "jugaad-co-jp-case-raft",
+        "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
+        "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
+        "www-createwebflow-jp-case-inochio-detail-html",
+        "www-createwebflow-jp-case-kitakikai-detail-html",
+        "www-createwebflow-jp-case-st-c-detail-html",
+        "www-createwebflow-jp-case-sus-detail-html",
+        "www-createwebflow-jp-case-takata-seiyaku-detail-html",
+        "www-createwebflow-jp-case-tsuruta-denki-detail-html",
+        "jugaad-co-jp-case-kitanihon-autobacs",
+        "www-createwebflow-jp-case-tjmdesign-detail-html",
+        "www-intra-mart-jp-case-study-004558-html"
+      ],
+      "n": 12
+    },
+    "ワークフローをビジネスチャットとつないだ会社": {
+      "ids": [
+        "kickflow-com-casestudy-jp-logistics",
+        "jugaad-co-jp-case-kitanihon-autobacs",
+        "jugaad-co-jp-case-takko",
+        "kickflow-com-casestudy-kindai-university",
+        "www-kacoms-co-jp-case-flowplus-co-b",
+        "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+        "www-wowtalk-jp-case-matsuhaya"
+      ],
+      "n": 7
+    },
+    "基幹・会計・業務システムとつないだ会社": {
+      "ids": [
+        "kickflow-com-casestudy-jp-logistics",
+        "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
+        "www-createwebflow-jp-case-inochio-detail-html",
+        "www-createwebflow-jp-case",
+        "www-intra-mart-jp-case-study-006456-01-html",
+        "www-createwebflow-jp-case-tjmdesign-detail-html",
+        "www-intra-mart-jp-case-study-006468-01-html",
+        "www-nhs-co-jp-sap-cases",
+        "www-techvan-co-jp-casestudy-suntory-bf"
+      ],
+      "n": 9
+    },
+    "紙の削減を数字で示した会社": {
+      "ids": [
+        "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
+        "www-createwebflow-jp-case-sus-detail-html",
+        "www-createwebflow-jp-case-takasakicci-detail-html",
+        "www-intra-mart-jp-case-study-006456-01-html",
+        "www-intra-mart-jp-case-study-006277-html",
+        "www-intra-mart-jp-case-study-006425-01-html",
+        "www-createwebflow-jp-case-kitakikai-detail-html"
+      ],
+      "n": 7
+    },
+    "介護・福祉・調剤薬局の事業者": {
+      "ids": [
+        "jugaad-co-jp-case-raft",
+        "www-iftc-svc-co-jp-case-total-case-03-html",
+        "www-createform-jp-case-paf-detail-html",
+        "www-intra-mart-jp-case-study-006434-01-html",
+        "www-intra-mart-jp-case-study-006444-01-html",
+        "www-intra-mart-jp-case-study-006454-01-html"
+      ],
+      "n": 6
+    },
+    "自治体・大学・商工会議所": {
+      "ids": [
+        "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
+        "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
+        "www-intra-mart-jp-case-study-005551-html",
+        "kickflow-com-casestudy-kindai-university",
+        "www-intra-mart-jp-case-study-004558-html",
+        "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
+        "www-createwebflow-jp-case-takasakicci-detail-html"
+      ],
+      "n": 7
+    }
+  }
+}

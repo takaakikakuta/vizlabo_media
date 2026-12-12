@@ -1,0 +1,140 @@
+{
+  "term": "生産管理システム",
+  "slug": "bba3c67f-f6ae-4742-b46c-27785ab2ea8c",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた生産管理システムの事例〇社」のように件数を出すときの元になる事例の一覧。「生産管理」「生産計画」「生産スケジューラ」「工程管理」「進捗」「MES」「製造実績」「作業実績」「実績収集」などで全事例を拾い、要約を読んで、工場の生産計画を立てる仕組み、工程の進み具合を追う仕組み、製造の実績を集めて計画や納期の管理に戻す仕組み（生産管理パッケージ、生産スケジューラ、MES、業務アプリやデータベースで組んだ工程・進捗の管理）を入れた事例だけを一件ずつ選んだ。会計や販売が中心のERP、原価計算だけの仕組み、設備の稼働を監視するだけのIoT、建設工事の工程表、プロジェクト管理の道具、作業手順書や点検表だけのデジタル化、生産管理システムを支えるサーバーの冗長化、拠点間の需給をつなぐSCMは入れない。cases は事例ごと（同じ会社の事例は companyOf で1社にまとめる）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "www-totec-sangyo-jp-case-study-kyowa-pharmaceutical-industry",
+    "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--ab76cc2a",
+    "www-kobelcosys-co-jp-casestudies-detail-20261001",
+    "kintone-sol-cybozu-co-jp-cases-kyoya-html",
+    "palettecms-jp-case-respect",
+    "assist-series-jp-case-case-1026",
+    "assist-series-jp-case-case-1031",
+    "assist-series-jp-case-case-1033",
+    "assist-series-jp-case-case-1038",
+    "assist-series-jp-case-takumi",
+    "assist-series-jp-case-yoshiharu",
+    "www-totec-sangyo-jp-case-study-aikoku-alpha",
+    "www-totec-sangyo-jp-case-study-shibaura-machine-2",
+    "www-totec-sangyo-jp-case-study-iizuka",
+    "www-totec-sangyo-jp-case-study-koyotechnos",
+    "www-kobelcosys-co-jp-casestudies-detail-20181001",
+    "www-kobelcosys-co-jp-casestudies-detail-20250801",
+    "www-kobelcosys-co-jp-casestudies-detail-20210102",
+    "www-daiko-xtech-co-jp-case-mitsu-tec",
+    "www-daiko-xtech-co-jp-case-mazdaace",
+    "www-daiko-xtech-co-jp-case-yamamotokeiki",
+    "www-qualica-co-jp-ja-case-sodaseisakusyo-202310-html",
+    "www-system-exe-co-jp-case",
+    "products-system-exe-co-jp-case",
+    "iot-robot-jp-case-kimura-ei",
+    "iot-robot-jp-case-srss",
+    "iot-robot-jp-case-c-suntec",
+    "fmsolution-supportas-co-jp-case-07",
+    "fmsolution-supportas-co-jp-case-02",
+    "www-tisi-jp-casestudy-20091016-html",
+    "www-fitec-co-jp-casestudy-uath-html",
+    "www-nci-co-jp-works-work03",
+    "www-fa-omron-co-jp-solution-case-our-006",
+    "miki-info-co-jp-works",
+    "www-techs-s-com-case-show-133",
+    "www-unifinity-co-jp-case-study-atsumitec",
+    "www-bluememe-jp-case-studies-hitachikenki"
+  ],
+  "companyOf": {
+    "www-kobelcosys-co-jp-casestudies-detail-20181001": "ノーリツ",
+    "www-kobelcosys-co-jp-casestudies-detail-20250801": "ノーリツ",
+    "www-system-exe-co-jp-case": "VIETNAM WASHIN",
+    "products-system-exe-co-jp-case": "VIETNAM WASHIN"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 13
+    },
+    "計画づくり・進捗の確認・実績の入力・報告資料づくりの時間が減った会社": {
+      "ids": [
+        "www-totec-sangyo-jp-case-study-kyowa-pharmaceutical-industry",
+        "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--ab76cc2a",
+        "www-kobelcosys-co-jp-casestudies-detail-20261001",
+        "www-totec-sangyo-jp-case-study-aikoku-alpha",
+        "www-totec-sangyo-jp-case-study-shibaura-machine-2",
+        "www-system-exe-co-jp-case"
+      ],
+      "n": 6
+    },
+    "中小企業（従業員数から確かめた）": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 12
+    },
+    "紙・Excel・ホワイトボードから移った会社": {
+      "ids": [
+        "www-totec-sangyo-jp-case-study-kyowa-pharmaceutical-industry",
+        "assemble-rolanddg-co-jp-voice-e6-a0-aa-e5-bc-8f-e4--ab76cc2a",
+        "www-kobelcosys-co-jp-casestudies-detail-20261001",
+        "palettecms-jp-case-respect",
+        "assist-series-jp-case-case-1026",
+        "assist-series-jp-case-case-1038",
+        "assist-series-jp-case-takumi",
+        "assist-series-jp-case-yoshiharu",
+        "www-totec-sangyo-jp-case-study-koyotechnos",
+        "www-kobelcosys-co-jp-casestudies-detail-20210102",
+        "www-qualica-co-jp-ja-case-sodaseisakusyo-202310-html",
+        "www-system-exe-co-jp-case",
+        "iot-robot-jp-case-srss",
+        "iot-robot-jp-case-c-suntec",
+        "fmsolution-supportas-co-jp-case-07",
+        "fmsolution-supportas-co-jp-case-02",
+        "www-techs-s-com-case-show-133"
+      ],
+      "n": 17
+    },
+    "古い生産管理・基幹のシステムから入れ替えた会社": {
+      "ids": [
+        "www-totec-sangyo-jp-case-study-aikoku-alpha",
+        "assist-series-jp-case-case-1031",
+        "www-totec-sangyo-jp-case-study-iizuka",
+        "www-kobelcosys-co-jp-casestudies-detail-20181001",
+        "www-daiko-xtech-co-jp-case-mitsu-tec",
+        "www-daiko-xtech-co-jp-case-mazdaace",
+        "iot-robot-jp-case-srss",
+        "www-tisi-jp-casestudy-20091016-html",
+        "www-unifinity-co-jp-case-study-atsumitec",
+        "www-bluememe-jp-case-studies-hitachikenki",
+        "iot-robot-jp-case-kimura-ei"
+      ],
+      "n": 11
+    },
+    "生産計画を仕組みに移した会社": {
+      "ids": [
+        "www-totec-sangyo-jp-case-study-kyowa-pharmaceutical-industry",
+        "www-totec-sangyo-jp-case-study-aikoku-alpha",
+        "www-totec-sangyo-jp-case-study-shibaura-machine-2",
+        "www-qualica-co-jp-ja-case-sodaseisakusyo-202310-html",
+        "www-fitec-co-jp-casestudy-uath-html"
+      ],
+      "n": 5
+    },
+    "タブレットやスマートフォンで実績・進捗を入れる会社": {
+      "ids": [
+        "assist-series-jp-case-yoshiharu",
+        "kintone-sol-cybozu-co-jp-cases-kyoya-html",
+        "miki-info-co-jp-works",
+        "fmsolution-supportas-co-jp-case-07",
+        "fmsolution-supportas-co-jp-case-02",
+        "www-unifinity-co-jp-case-study-atsumitec"
+      ],
+      "n": 6
+    }
+  }
+}

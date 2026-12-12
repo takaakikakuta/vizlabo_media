@@ -1,0 +1,87 @@
+{
+  "term": "予知保全・異常検知",
+  "slug": "d8b232b4-daa0-4cf0-a101-4d77736efed5",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた予知保全・異常検知の事例〇社」のように件数を出すときの元になる事例の一覧。「予兆」「予知保全」「予防保全」「異常検知」「状態監視」「CBM」「故障の予測・未然」「振動データ」「劣化の検知」「保全」「突発停止」「変化点」などで全事例を拾い、要約を読んで、設備の状態をデータ（振動・電流・温度・画像・稼働データ・点検の記録）で集め、故障の兆しや異常を止まる前か早いうちに見つける仕組みを入れた事例だけを一件ずつ選んだ。停止や警報を知らせるだけの遠隔監視、稼働率の見える化だけの仕組み、部品や方式の変更で故障を減らした例、人が行う定期点検の代行、サーバーやアプリ・セキュリティの監視、介護の見守りセンサー、製品の外観検査、製造条件や品質の監視は入れない。cases は事例ごと（同じ会社の事例は companyOf で1社にまとめる。今回は該当なし）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "www-fa-omron-co-jp-solution-case-our-007",
+    "www-tdse-jp-case-tepco",
+    "biz-teachme-jp-casestudy-mishimasyokuhin",
+    "www-catana-co-jp-cases-case04",
+    "www-mki-co-jp-solution-case-starzen-assetwatch-html",
+    "www-tdse-jp-case-konicaminolta",
+    "www-mki-co-jp-solution-case-sumitomoelectricsinteredalloy-as",
+    "www-jams-co-jp-case-production-line-motor-monitoring",
+    "www-ntt-tx-co-jp-case-ntp-k",
+    "cloudpack-jp-casestudy-25-16-bellows-html",
+    "cloudpack-jp-casestudy-25-27-tn-sanso-html",
+    "cloudassist-jp-case-mitsuimiike",
+    "www-cognex-com-ja-why-cognex-customer-success-stories-detect",
+    "www-kdl-co-jp-case-case-7536",
+    "cloud-ace-jp-case-detail72",
+    "www-optex-co-jp-solutions-cases-kameoka-streetlight-html",
+    "www-kobelcosys-co-jp-casestudies-detail-20250901"
+  ],
+  "counts": {
+    "効果や目標を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 5
+    },
+    "振動のデータを使った会社": {
+      "ids": [
+        "www-fa-omron-co-jp-solution-case-our-007",
+        "www-mki-co-jp-solution-case-starzen-assetwatch-html",
+        "www-mki-co-jp-solution-case-sumitomoelectricsinteredalloy-as",
+        "www-jams-co-jp-case-production-line-motor-monitoring",
+        "www-ntt-tx-co-jp-case-ntp-k"
+      ],
+      "n": 5
+    },
+    "電流のデータを使った会社": {
+      "ids": [
+        "www-jams-co-jp-case-production-line-motor-monitoring",
+        "www-ntt-tx-co-jp-case-ntp-k",
+        "cloudpack-jp-casestudy-25-16-bellows-html",
+        "www-optex-co-jp-solutions-cases-kameoka-streetlight-html"
+      ],
+      "n": 4
+    },
+    "壊れてから直す保全から切り替えた会社": {
+      "ids": [
+        "www-mki-co-jp-solution-case-starzen-assetwatch-html",
+        "www-mki-co-jp-solution-case-sumitomoelectricsinteredalloy-as",
+        "www-jams-co-jp-case-production-line-motor-monitoring",
+        "www-kdl-co-jp-case-case-7536"
+      ],
+      "n": 4
+    },
+    "熟練者の経験や目に頼っていた判断をデータに移した会社": {
+      "ids": [
+        "www-fa-omron-co-jp-solution-case-our-007",
+        "www-tdse-jp-case-tepco",
+        "biz-teachme-jp-casestudy-mishimasyokuhin",
+        "www-ntt-tx-co-jp-case-ntp-k"
+      ],
+      "n": 4
+    },
+    "AI・機械学習を使った会社": {
+      "ids": [
+        "www-tdse-jp-case-tepco",
+        "www-mki-co-jp-solution-case-sumitomoelectricsinteredalloy-as",
+        "www-catana-co-jp-cases-case04"
+      ],
+      "n": 3
+    },
+    "工場の外の設備（送電線・ビルの排水管・街路灯・施設の放送設備・在宅の医療機器）": {
+      "ids": [
+        "www-tdse-jp-case-tepco",
+        "www-kdl-co-jp-case-case-7536",
+        "www-optex-co-jp-solutions-cases-kameoka-streetlight-html",
+        "cloud-ace-jp-case-detail72",
+        "cloudpack-jp-casestudy-25-27-tn-sanso-html"
+      ],
+      "n": 5
+    }
+  }
+}

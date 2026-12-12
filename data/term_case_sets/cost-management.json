@@ -1,0 +1,193 @@
+{
+  "term": "原価管理システム",
+  "slug": "34137843-48c2-4b91-be8b-51901bc01a41",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた原価管理システムの事例〇社」のように件数を出すときの元になる事例の一覧。「原価管理」「原価計算」「実際原価」「工事原価」「粗利管理」「案件別の収支・粗利」「工事台帳」などで全事例を拾い、要約を読んで、製品・工程・工事・案件ごとの原価や粗利を集めてつかむ仕組み（原価管理システム、工事の原価管理、生産管理や基幹システムの原価の機能、工数と売上をつないで案件の収支を出す仕組み、会計のタグで現場ごとの原価を集める使い方）を入れた事例だけを一件ずつ選んだ。仕組みを入れずに原価計算の方法だけを見直したコンサルティング、会計や経営管理だけで原価に触れていない事例、工数を集めるだけで原価や収支につないでいない事例は入れない。cases は事例ごと（同じ会社の事例は companyOf で1社にまとめる）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "www-kobelcosys-co-jp-casestudies-detail-20220701",
+    "www-kobelcosys-co-jp-casestudies-detail-20180201",
+    "www-kobelcosys-co-jp-casestudies-detail-20190302",
+    "www-kobelcosys-co-jp-casestudies-detail-20181001",
+    "www-kobelcosys-co-jp-casestudies-detail-20250801",
+    "www-kobelcosys-co-jp-casestudies-detail-20210102",
+    "www-kobelcosys-co-jp-casestudies-detail-131128",
+    "www-layers-co-jp-voice-nihon-dempa-kogyo",
+    "www-nci-co-jp-works-work03",
+    "www-daiko-xtech-co-jp-case-yamamotokeiki",
+    "p4next-co-jp-cases-shibuya-tosou",
+    "solution-keng-co-jp-case-e6-a3-9a-e5-9c-a8-e5-ba-ab-e3-80-81",
+    "corp-ba-net-co-jp-case-study-006",
+    "corp-ba-net-co-jp-case-study-015",
+    "www-cammacs-jp-case-7",
+    "www-miraimil-jp-case-study-miyagiyanmar-php",
+    "www-sunplan-co-jp-case-4621",
+    "si-mitani-corp-co-jp-solution-case-nek-eng-html",
+    "si-mitani-corp-co-jp-solution-case-setoken-html",
+    "si-mitani-corp-co-jp-solution-case-ap-world-html",
+    "si-mitani-corp-co-jp-solution-case-shimizukensetsu-html",
+    "si-mitani-corp-co-jp-solution-case-web-unicon-html",
+    "www-chepro-co-jp-kensetsu-wao-case-159",
+    "www-chepro-co-jp-kensetsu-wao-case-156",
+    "andpad-jp-cases-hikari-kikaku",
+    "andpad-jp-cases-gennou",
+    "andpad-jp-cases-takarabe",
+    "service-branu-jp-case-katsudensetsu",
+    "www-ccinnovation-co-jp-case-genka-builtplace",
+    "www-freee-co-jp-cases-sougodenki",
+    "www-freee-co-jp-cases-kowa",
+    "www-freee-co-jp-cases-avance-kumamoto",
+    "www-freee-co-jp-cases-ever-con",
+    "loglass-jp-case-study-nomura-rp",
+    "www-intra-mart-jp-case-study-004424-html",
+    "products-sint-co-jp-obpm-case-unirita",
+    "products-sint-co-jp-obpm-case-dacs",
+    "products-sint-co-jp-obpm-case-sg-systems",
+    "www-crowdlog-jp-case-sato",
+    "www-freee-co-jp-cases-cdps",
+    "www-freee-co-jp-cases-lig-inc",
+    "www-freee-co-jp-cases-active-retech",
+    "www-freee-co-jp-cases-architect-taitan",
+    "www-freee-co-jp-cases-mic",
+    "www-freee-co-jp-cases-starland",
+    "www-freee-co-jp-cases-ame-kaze-taiyo",
+    "www-freee-co-jp-cases-kashoo",
+    "www-freee-co-jp-cases-zen-accounting-office"
+  ],
+  "companyOf": {
+    "www-kobelcosys-co-jp-casestudies-detail-20181001": "ノーリツ",
+    "www-kobelcosys-co-jp-casestudies-detail-20250801": "ノーリツ"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 19
+    },
+    "手間や時間が減った会社": {
+      "ids": [
+        "www-kobelcosys-co-jp-casestudies-detail-20190302",
+        "www-sunplan-co-jp-case-4621",
+        "si-mitani-corp-co-jp-solution-case-nek-eng-html",
+        "si-mitani-corp-co-jp-solution-case-setoken-html",
+        "andpad-jp-cases-gennou",
+        "www-freee-co-jp-cases-sougodenki",
+        "www-freee-co-jp-cases-ever-con",
+        "www-crowdlog-jp-case-sato",
+        "www-freee-co-jp-cases-cdps",
+        "www-freee-co-jp-cases-lig-inc",
+        "www-freee-co-jp-cases-starland"
+      ],
+      "n": 11
+    },
+    "粗利率や利益が上がった会社": {
+      "ids": [
+        "www-kobelcosys-co-jp-casestudies-detail-20220701",
+        "andpad-jp-cases-takarabe",
+        "service-branu-jp-case-katsudensetsu",
+        "www-freee-co-jp-cases-ame-kaze-taiyo"
+      ],
+      "n": 4
+    },
+    "従業員が数十名までの会社（customer.size で確認）": {
+      "ids": [
+        "si-mitani-corp-co-jp-solution-case-setoken-html",
+        "andpad-jp-cases-gennou",
+        "andpad-jp-cases-takarabe",
+        "service-branu-jp-case-katsudensetsu",
+        "www-freee-co-jp-cases-sougodenki",
+        "www-freee-co-jp-cases-avance-kumamoto",
+        "www-freee-co-jp-cases-ever-con",
+        "www-freee-co-jp-cases-architect-taitan",
+        "www-freee-co-jp-cases-starland",
+        "www-freee-co-jp-cases-kashoo",
+        "www-freee-co-jp-cases-zen-accounting-office",
+        "www-ccinnovation-co-jp-case-genka-builtplace"
+      ],
+      "n": 12
+    },
+    "従業員20名以下の会社": {
+      "ids": [
+        "andpad-jp-cases-gennou",
+        "andpad-jp-cases-takarabe",
+        "service-branu-jp-case-katsudensetsu",
+        "www-freee-co-jp-cases-kashoo",
+        "www-freee-co-jp-cases-zen-accounting-office",
+        "www-ccinnovation-co-jp-case-genka-builtplace"
+      ],
+      "n": 6
+    },
+    "Excelや表計算から移った会社": {
+      "ids": [
+        "www-kobelcosys-co-jp-casestudies-detail-20210102",
+        "www-cammacs-jp-case-7",
+        "www-sunplan-co-jp-case-4621",
+        "andpad-jp-cases-takarabe",
+        "loglass-jp-case-study-nomura-rp",
+        "www-intra-mart-jp-case-study-004424-html",
+        "products-sint-co-jp-obpm-case-unirita",
+        "products-sint-co-jp-obpm-case-dacs",
+        "www-crowdlog-jp-case-sato",
+        "www-freee-co-jp-cases-cdps",
+        "www-freee-co-jp-cases-active-retech",
+        "www-freee-co-jp-cases-starland",
+        "www-freee-co-jp-cases-kashoo",
+        "products-sint-co-jp-obpm-case-sg-systems"
+      ],
+      "n": 14
+    },
+    "建設・工事の会社": {
+      "ids": [
+        "si-mitani-corp-co-jp-solution-case-nek-eng-html",
+        "si-mitani-corp-co-jp-solution-case-setoken-html",
+        "si-mitani-corp-co-jp-solution-case-ap-world-html",
+        "si-mitani-corp-co-jp-solution-case-shimizukensetsu-html",
+        "si-mitani-corp-co-jp-solution-case-web-unicon-html",
+        "www-chepro-co-jp-kensetsu-wao-case-159",
+        "andpad-jp-cases-hikari-kikaku",
+        "andpad-jp-cases-gennou",
+        "andpad-jp-cases-takarabe",
+        "service-branu-jp-case-katsudensetsu",
+        "www-ccinnovation-co-jp-case-genka-builtplace",
+        "www-freee-co-jp-cases-sougodenki",
+        "www-freee-co-jp-cases-kowa",
+        "www-freee-co-jp-cases-avance-kumamoto",
+        "www-freee-co-jp-cases-ever-con"
+      ],
+      "n": 15
+    },
+    "メーカー": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "manufacturing"
+        ]
+      },
+      "ids": [],
+      "n": 11
+    },
+    "工数を案件・プロジェクトの原価や収支につないだ会社": {
+      "ids": [
+        "products-sint-co-jp-obpm-case-unirita",
+        "products-sint-co-jp-obpm-case-dacs",
+        "products-sint-co-jp-obpm-case-sg-systems",
+        "www-crowdlog-jp-case-sato",
+        "www-freee-co-jp-cases-cdps",
+        "www-freee-co-jp-cases-lig-inc",
+        "www-freee-co-jp-cases-active-retech",
+        "www-freee-co-jp-cases-architect-taitan",
+        "www-freee-co-jp-cases-ame-kaze-taiyo",
+        "www-freee-co-jp-cases-zen-accounting-office"
+      ],
+      "n": 10
+    },
+    "原価計算の方法を決め直した会社": {
+      "ids": [
+        "www-kobelcosys-co-jp-casestudies-detail-20220701",
+        "www-layers-co-jp-voice-nihon-dempa-kogyo",
+        "www-kobelcosys-co-jp-casestudies-detail-20181001",
+        "www-kobelcosys-co-jp-casestudies-detail-20180201"
+      ],
+      "n": 4
+    }
+  }
+}

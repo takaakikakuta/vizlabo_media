@@ -1,0 +1,189 @@
+{
+  "term": "MA（マーケティングオートメーション）",
+  "slug": "7e3aef2c-a93c-475e-9808-54b289ed52c5",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたMAの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、MAツール（SATORI、HubSpotのMarketing Hub、Account Engagement、Marketo、SHANON MA、Probance、Repro MA、Salesforce Marketing Cloud など）か、それと同じ働きの仕組み（サイト訪問者の検知、行動に応じた自動メール、シナリオ配信、見込み度のスコアリング、不動産の自動追客）を入れて、見込み客や会員に情報を送り続けた事例。人の電話だけで追うインサイドセールスの代行、CRM・SFAとして顧客や商談を管理するだけの事例、メール配信の作業だけを代行・連携する事例、個人の情報発信やコンテンツ販売のためのメール配信スタンド（MyASP）の事例、MAツールの提供元自身が他社のサービスを使った事例は入れていない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "digima-cocoo-co-jp-case-nam",
+    "ferret-one-com-cases-api",
+    "ma-jin-jp-customers",
+    "ma-jin-jp-customers-example03",
+    "salesrenovation-jp-casestudy-08",
+    "satori-marketing-case-chibatv",
+    "satori-marketing-case-jeki-202207",
+    "satori-marketing-case-kanto-seisakusyo",
+    "satori-marketing-case-maruho-htj",
+    "satori-marketing-case-mizunosomekojo-marketingunit",
+    "satori-marketing-case-panasonic",
+    "satori-marketing-case-plus-jointex",
+    "satori-marketing-case-recomot-buddymarketing",
+    "www-buddymarketing-co-jp-case-recomot",
+    "satori-marketing-case-smdam",
+    "satori-marketing-case-taiyoparts",
+    "usonar-co-jp-case-20250617-1490-html",
+    "www-creativehope-co-jp-case-202501-000357-html",
+    "www-creativehope-co-jp-case-hubspot-crm-ma-rebuild",
+    "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e",
+    "www-creativehope-co-jp-case-tag",
+    "www-shanon-co-jp-case-software-logical-studio",
+    "satori-marketing-case-neosystem-202204",
+    "www-hai2mail-jp-bridge-case-n-asset-berry-php",
+    "www-lancers-jp-443-showcase-industry-2158",
+    "www-probance-jp-case-08",
+    "www-shanon-co-jp-case-trading-raymay",
+    "digima-cocoo-co-jp-case-smbc",
+    "digima-cocoo-co-jp-case-stockmark",
+    "ferret-one-com-cases-excite",
+    "repro-io-casestudy-jrkyushu",
+    "satori-marketing-case-foodsupportshikoku",
+    "satori-marketing-case-fukoku",
+    "satori-marketing-case-vis",
+    "tobem-jp-contents-case-mc-kyowa-html",
+    "usonar-co-jp-case-20260911-1860-html",
+    "www-buddymarketing-co-jp-case-cm-marketing",
+    "www-buddymarketing-co-jp-case-satori-databrain",
+    "atsumel-jp-case-case1",
+    "hp-shizuoka-jp-voice-token-network",
+    "www-connecty-co-jp-case-20220425154417-html",
+    "www-connecty-co-jp-case-20240521190432-html",
+    "www-probance-jp-case-004",
+    "www-scskserviceware-co-jp-casestudy-case16-html",
+    "www-scskserviceware-co-jp-casestudy-case17-html",
+    "www-scskserviceware-co-jp-casestudy-case18-html",
+    "www-scskserviceware-co-jp-casestudy-case19-html",
+    "www-shanon-co-jp-case-manufacturing-steeretail",
+    "www-techvan-co-jp-casestudy-japanpost",
+    "www-techvan-co-jp-casestudy-smflc",
+    "ielove-cloud-jp-case-detail103",
+    "uhuru-co-jp-case-jal"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 26
+    },
+    "見込み客や問い合わせ、商談、売上の数が増えた会社": {
+      "ids": [
+        "ferret-one-com-cases-api",
+        "salesrenovation-jp-casestudy-08",
+        "satori-marketing-case-jeki-202207",
+        "satori-marketing-case-kanto-seisakusyo",
+        "satori-marketing-case-maruho-htj",
+        "satori-marketing-case-mizunosomekojo-marketingunit",
+        "satori-marketing-case-panasonic",
+        "satori-marketing-case-plus-jointex",
+        "satori-marketing-case-smdam",
+        "satori-marketing-case-taiyoparts",
+        "satori-marketing-case-neosystem-202204",
+        "www-hai2mail-jp-bridge-case-n-asset-berry-php",
+        "www-lancers-jp-443-showcase-industry-2158"
+      ],
+      "n": 13
+    },
+    "手間や時間が減った会社": {
+      "ids": [
+        "satori-marketing-case-chibatv",
+        "satori-marketing-case-recomot-buddymarketing",
+        "usonar-co-jp-case-20250617-1490-html",
+        "www-creativehope-co-jp-case-hubspot-crm-ma-rebuild",
+        "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e",
+        "www-shanon-co-jp-case-trading-raymay",
+        "ielove-cloud-jp-case-detail103"
+      ],
+      "n": 7
+    },
+    "展示会のリードや眠っていた名刺をMAに入れた会社": {
+      "ids": [
+        "ferret-one-com-cases-api",
+        "usonar-co-jp-case-20250617-1490-html",
+        "www-scskserviceware-co-jp-casestudy-case16-html",
+        "www-shanon-co-jp-case-trading-raymay",
+        "usonar-co-jp-case-20260911-1860-html",
+        "satori-marketing-case-chibatv",
+        "www-shanon-co-jp-case-software-logical-studio",
+        "satori-marketing-case-taiyoparts"
+      ],
+      "n": 8
+    },
+    "名前の分からないサイト訪問者に近づいた会社": {
+      "ids": [
+        "satori-marketing-case-jeki-202207",
+        "satori-marketing-case-kanto-seisakusyo",
+        "satori-marketing-case-maruho-htj",
+        "satori-marketing-case-mizunosomekojo-marketingunit",
+        "satori-marketing-case-panasonic",
+        "satori-marketing-case-taiyoparts",
+        "www-shanon-co-jp-case-software-logical-studio",
+        "satori-marketing-case-neosystem-202204",
+        "www-hai2mail-jp-bridge-case-n-asset-berry-php",
+        "satori-marketing-case-smdam",
+        "satori-marketing-case-vis"
+      ],
+      "n": 11
+    },
+    "セミナーやウェビナーにMAを使った会社": {
+      "ids": [
+        "satori-marketing-case-chibatv",
+        "satori-marketing-case-panasonic",
+        "satori-marketing-case-plus-jointex",
+        "satori-marketing-case-smdam",
+        "www-scskserviceware-co-jp-casestudy-case19-html",
+        "www-connecty-co-jp-case-20240521190432-html",
+        "satori-marketing-case-vis"
+      ],
+      "n": 7
+    },
+    "個人の会員や客に向けてMAを使った会社": {
+      "ids": [
+        "www-probance-jp-case-08",
+        "www-probance-jp-case-004",
+        "tobem-jp-contents-case-mc-kyowa-html",
+        "repro-io-casestudy-jrkyushu",
+        "uhuru-co-jp-case-jal",
+        "ma-jin-jp-customers",
+        "ielove-cloud-jp-case-detail103"
+      ],
+      "n": 7
+    },
+    "一度入れたMAを使いこなせなかった会社": {
+      "ids": [
+        "www-creativehope-co-jp-case-hubspot-crm-ma-rebuild",
+        "www-creativehope-co-jp-case-202501-000357-html",
+        "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e",
+        "satori-marketing-case-kanto-seisakusyo",
+        "www-scskserviceware-co-jp-casestudy-case19-html"
+      ],
+      "n": 5
+    },
+    "MAをSFA・CRM・kintoneとつないだ会社": {
+      "ids": [
+        "satori-marketing-case-recomot-buddymarketing",
+        "satori-marketing-case-vis",
+        "usonar-co-jp-case-20260911-1860-html",
+        "www-buddymarketing-co-jp-case-cm-marketing",
+        "www-buddymarketing-co-jp-case-satori-databrain",
+        "www-techvan-co-jp-casestudy-japanpost",
+        "atsumel-jp-case-case1",
+        "www-scskserviceware-co-jp-casestudy-case18-html",
+        "www-creativehope-co-jp-case-hubspot-rebuild-franchise-real-e"
+      ],
+      "n": 9
+    },
+    "従業員が数十名から二百数十名の会社": {
+      "ids": [
+        "satori-marketing-case-mizunosomekojo-marketingunit",
+        "www-probance-jp-case-08",
+        "www-lancers-jp-443-showcase-industry-2158",
+        "www-shanon-co-jp-case-software-logical-studio",
+        "satori-marketing-case-recomot-buddymarketing",
+        "satori-marketing-case-neosystem-202204",
+        "ferret-one-com-cases-excite",
+        "satori-marketing-case-kanto-seisakusyo",
+        "satori-marketing-case-vis",
+        "atsumel-jp-case-case1"
+      ],
+      "n": 10
+    }
+  }
+}

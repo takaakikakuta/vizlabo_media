@@ -1,0 +1,204 @@
+{
+  "term": "遠隔監視・遠隔臨場",
+  "slug": "85991c92-9c0a-4e7a-94d0-2fde47c8cfb4",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた遠隔監視・遠隔臨場の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、人が現地へ行って見ていた工事現場・設備・施設・作業の様子を、カメラやスマートグラスの映像、センサーや稼働データの値で離れた場所から確かめるようにした事例（全事例を「遠隔監視|遠隔臨場|遠隔確認|遠隔支援|リモート監視|遠隔で(確認|監視|管理)|遠隔地から|離れた場所から」とウェアラブルカメラ・スマートグラス・ネットワークカメラ・冠水センサーなどで引いて一件ずつ読んだ）。サーバーやネットワークのIT監視、介護の見守りセンサー、遠隔診療・読影・オンライン相談、端末管理（MDM）、IT点呼、計測器そのものの紹介、入退室・鍵の管理、工場内の稼働率の見える化だけの事例（現地へ行く手間に触れないもの）は入れない。cases は全事例データから一件ずつ確かめて選んだもの（件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。効果を数字で示した会社は、results に効果の数字がある事例（日本住宅ツーバイは360度カメラの度数だけなので外した）。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "andpad-jp-cases-hiramatsu-kenchiku02",
+    "andpad-jp-cases-nakajistu02",
+    "andpad-jp-cases-twoby",
+    "web-liveon-ne-jp-case-iga",
+    "web-liveon-ne-jp-case-ohnishi",
+    "web-liveon-ne-jp-case-tada-con",
+    "web-liveon-ne-jp-case-eikoukensetsukou",
+    "web-liveon-ne-jp-case-iseki-polytech",
+    "web-liveon-ne-jp-case-mhiair",
+    "web-liveon-ne-jp-case-c-nexco-hen",
+    "web-liveon-ne-jp-case-kansei-pipe",
+    "web-liveon-ne-jp-case-odawaragas",
+    "www-soliton-co-jp-case-study-oono-as-html",
+    "ipresence-jp-casestudy-202603",
+    "www-media-gather-jp-case-case07-html",
+    "www-towaeng-co-jp-case-study-case114",
+    "panax-g-co-jp-casestudycustomervoice-3515-html",
+    "panax-g-co-jp-casestudycustomervoice-2926-html",
+    "www-ecomott-co-jp-case-1217",
+    "www-helicam-jp-case-e5-9c-83-e5-a0-b4-e6-95-b4-e5-8-971326c1",
+    "www-iodata-jp-biz-case-2015-05-index-htm",
+    "cloud-gakunin-jp-interview-detail-tokushima",
+    "www-hitachi-ies-co-jp-products-cmp-case-202107-01-html",
+    "www-hitachi-ies-co-jp-products-cmp-case-202201-01-html",
+    "asmart-ai-case-p6075",
+    "www-tinkermode-jp-casestudy-toda",
+    "www-tinkermode-jp-casestudy-nishimatsu",
+    "www-tinkermode-jp-casestudy-nichirei-logieng",
+    "cloudpack-jp-casestudy-25-27-tn-sanso-html",
+    "cloudpack-jp-casestudy-26-13-tokyo-gas-html",
+    "cloudpack-jp-casestudy-25-19-blueco-ciugc-nagasaki-u-html",
+    "www-optex-co-jp-solutions-cases-aioi-iot-html",
+    "www-optex-co-jp-solutions-cases-iot-remote-monitoring-strawb",
+    "www-optex-co-jp-solutions-cases-yao-underpass-html",
+    "www-optex-co-jp-solutions-cases-iot-remote-monitoring-flood-",
+    "www-optex-co-jp-solutions-cases-pa-septic-tank-html",
+    "www-ecomott-co-jp-case-1230",
+    "www-ecomott-co-jp-case-649",
+    "www-ecomott-co-jp-case-1246",
+    "www-fa-omron-co-jp-solution-case-col-026",
+    "www-mmeg-co-jp-case-2020-20200324-67-html",
+    "www-ogis-ri-co-jp-casestudy-iot-use-case-658-html",
+    "www-upr-net-co-jp-articles-case-remote-monitoring-5",
+    "www-upr-net-co-jp-articles-case-page-2",
+    "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-3a4b3764",
+    "afrel-robotics-jp-media-case-post-8111",
+    "www-ogis-ri-co-jp-casestudy-network-use-case-sigfox-board-ht"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "ids": [
+        "andpad-jp-cases-hiramatsu-kenchiku02",
+        "andpad-jp-cases-nakajistu02",
+        "web-liveon-ne-jp-case-iga",
+        "web-liveon-ne-jp-case-ohnishi",
+        "web-liveon-ne-jp-case-tada-con",
+        "web-liveon-ne-jp-case-eikoukensetsukou",
+        "web-liveon-ne-jp-case-iseki-polytech",
+        "web-liveon-ne-jp-case-mhiair",
+        "www-hitachi-ies-co-jp-products-cmp-case-202107-01-html",
+        "www-hitachi-ies-co-jp-products-cmp-case-202201-01-html",
+        "www-tinkermode-jp-casestudy-toda",
+        "www-optex-co-jp-solutions-cases-pa-septic-tank-html",
+        "afrel-robotics-jp-media-case-post-8111"
+      ],
+      "n": 13
+    },
+    "工事の検査や立ち会いを映像で済ませた会社": {
+      "ids": [
+        "web-liveon-ne-jp-case-eikoukensetsukou",
+        "andpad-jp-cases-nakajistu02",
+        "andpad-jp-cases-hiramatsu-kenchiku02",
+        "andpad-jp-cases-twoby",
+        "web-liveon-ne-jp-case-odawaragas"
+      ],
+      "n": 5
+    },
+    "発注者の監督員が立ち会う検査を遠隔にした会社": {
+      "ids": [
+        "web-liveon-ne-jp-case-eikoukensetsukou"
+      ],
+      "n": 1
+    },
+    "設備や施設の巡回・見回りを減らす目的の会社": {
+      "ids": [
+        "www-soliton-co-jp-case-study-oono-as-html",
+        "ipresence-jp-casestudy-202603",
+        "www-iodata-jp-biz-case-2015-05-index-htm",
+        "asmart-ai-case-p6075",
+        "www-tinkermode-jp-casestudy-nishimatsu",
+        "www-tinkermode-jp-casestudy-nichirei-logieng",
+        "cloudpack-jp-casestudy-25-27-tn-sanso-html",
+        "www-optex-co-jp-solutions-cases-aioi-iot-html",
+        "www-optex-co-jp-solutions-cases-iot-remote-monitoring-strawb",
+        "www-optex-co-jp-solutions-cases-yao-underpass-html",
+        "www-optex-co-jp-solutions-cases-iot-remote-monitoring-flood-",
+        "www-optex-co-jp-solutions-cases-pa-septic-tank-html",
+        "www-mmeg-co-jp-case-2020-20200324-67-html",
+        "afrel-robotics-jp-media-case-post-8111",
+        "www-tinkermode-jp-casestudy-toda",
+        "www-ogis-ri-co-jp-casestudy-iot-use-case-658-html",
+        "www-upr-net-co-jp-articles-case-remote-monitoring-5",
+        "cloud-gakunin-jp-interview-detail-tokushima"
+      ],
+      "n": 18
+    },
+    "カメラやスマートグラスの映像を使った会社": {
+      "ids": [
+        "andpad-jp-cases-hiramatsu-kenchiku02",
+        "andpad-jp-cases-nakajistu02",
+        "andpad-jp-cases-twoby",
+        "web-liveon-ne-jp-case-iga",
+        "web-liveon-ne-jp-case-ohnishi",
+        "web-liveon-ne-jp-case-tada-con",
+        "web-liveon-ne-jp-case-eikoukensetsukou",
+        "web-liveon-ne-jp-case-iseki-polytech",
+        "web-liveon-ne-jp-case-mhiair",
+        "web-liveon-ne-jp-case-c-nexco-hen",
+        "web-liveon-ne-jp-case-kansei-pipe",
+        "web-liveon-ne-jp-case-odawaragas",
+        "www-soliton-co-jp-case-study-oono-as-html",
+        "ipresence-jp-casestudy-202603",
+        "www-media-gather-jp-case-case07-html",
+        "www-towaeng-co-jp-case-study-case114",
+        "panax-g-co-jp-casestudycustomervoice-3515-html",
+        "panax-g-co-jp-casestudycustomervoice-2926-html",
+        "www-ecomott-co-jp-case-1217",
+        "www-helicam-jp-case-e5-9c-83-e5-a0-b4-e6-95-b4-e5-8-971326c1",
+        "www-ecomott-co-jp-case-1246",
+        "www-iodata-jp-biz-case-2015-05-index-htm",
+        "afrel-robotics-jp-media-case-post-8111",
+        "cloud-gakunin-jp-interview-detail-tokushima",
+        "cloudpack-jp-casestudy-25-19-blueco-ciugc-nagasaki-u-html",
+        "www-fa-omron-co-jp-solution-case-col-026"
+      ],
+      "n": 26
+    },
+    "センサーや稼働データの数値だけで見る会社": {
+      "ids": [
+        "www-hitachi-ies-co-jp-products-cmp-case-202107-01-html",
+        "www-hitachi-ies-co-jp-products-cmp-case-202201-01-html",
+        "asmart-ai-case-p6075",
+        "www-tinkermode-jp-casestudy-toda",
+        "www-tinkermode-jp-casestudy-nishimatsu",
+        "www-tinkermode-jp-casestudy-nichirei-logieng",
+        "cloudpack-jp-casestudy-25-27-tn-sanso-html",
+        "cloudpack-jp-casestudy-26-13-tokyo-gas-html",
+        "www-optex-co-jp-solutions-cases-aioi-iot-html",
+        "www-optex-co-jp-solutions-cases-iot-remote-monitoring-strawb",
+        "www-optex-co-jp-solutions-cases-yao-underpass-html",
+        "www-optex-co-jp-solutions-cases-iot-remote-monitoring-flood-",
+        "www-optex-co-jp-solutions-cases-pa-septic-tank-html",
+        "www-ecomott-co-jp-case-1230",
+        "www-ecomott-co-jp-case-649",
+        "www-mmeg-co-jp-case-2020-20200324-67-html",
+        "www-ogis-ri-co-jp-casestudy-iot-use-case-658-html",
+        "www-upr-net-co-jp-articles-case-remote-monitoring-5",
+        "www-upr-net-co-jp-articles-case-page-2",
+        "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-3a4b3764",
+        "www-ogis-ri-co-jp-casestudy-network-use-case-sigfox-board-ht"
+      ],
+      "n": 21
+    },
+    "映像を若手や新人の指導・技術の継承にも使った会社": {
+      "ids": [
+        "andpad-jp-cases-hiramatsu-kenchiku02",
+        "web-liveon-ne-jp-case-iga",
+        "web-liveon-ne-jp-case-ohnishi",
+        "web-liveon-ne-jp-case-mhiair",
+        "web-liveon-ne-jp-case-c-nexco-hen",
+        "web-liveon-ne-jp-case-kansei-pipe",
+        "web-liveon-ne-jp-case-odawaragas",
+        "ipresence-jp-casestudy-202603"
+      ],
+      "n": 8
+    },
+    "冠水や土石流などの災害に備えた会社": {
+      "ids": [
+        "www-towaeng-co-jp-case-study-case114",
+        "www-ecomott-co-jp-case-1217",
+        "www-optex-co-jp-solutions-cases-aioi-iot-html",
+        "www-optex-co-jp-solutions-cases-yao-underpass-html",
+        "www-optex-co-jp-solutions-cases-iot-remote-monitoring-flood-"
+      ],
+      "n": 5
+    },
+    "従業員数から中小企業にあたる会社（業種ごとの基準で300名以下・customer.size で確認）": {
+      "ids": [
+        "web-liveon-ne-jp-case-eikoukensetsukou",
+        "www-iodata-jp-biz-case-2015-05-index-htm",
+        "web-liveon-ne-jp-case-odawaragas",
+        "web-liveon-ne-jp-case-ohnishi",
+        "web-liveon-ne-jp-case-tada-con"
+      ],
+      "n": 5
+    }
+  }
+}

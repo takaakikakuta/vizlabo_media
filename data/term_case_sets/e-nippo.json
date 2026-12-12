@@ -1,0 +1,148 @@
+{
+  "term": "電子日報",
+  "slug": "826e024b-3df8-4f88-8258-1ba0f0d571fc",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた電子日報の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、営業日報・作業日報・運行日報・教員や社員の業務日報を、紙・Excel・メール・FAXから、スマートフォンやPC、車載機などで入力や自動作成をして集める仕組みに替えた事例（全事例を「日報」で引いて一件ずつ読んだ）。日報をやめた事例、POSが売上日報を作るだけの事例、紙の日報をAI-OCRで読む事例、工数管理が日報の代わりになっただけの事例、日報がついでに触れられているだけの事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "gembahub-co-jp-case-study-ootech",
+    "assemble-rolanddg-co-jp-voice-e3-83-a2-e3-83-aa-e3-83-9e-e3-",
+    "www-unifinity-co-jp-case-study-hokuyaku",
+    "www-jyot-co-jp-case-case-5",
+    "solution-meitetsucom-co-jp-case-03",
+    "upward-jp-case-toso",
+    "upward-jp-case-nipponliquor",
+    "www-intra-mart-jp-case-study-006448-01-html",
+    "classi-jp-case-study-post-2548",
+    "www-ctc-eimanager-jp-case-ctc-html",
+    "andpad-jp-cases-hikari-kikaku",
+    "andpad-jp-cases-hirakinkousan",
+    "andpad-jp-cases-watasyou",
+    "andpad-jp-cases-besthome-oka",
+    "www-sg-systems-co-jp-casestudy-jp-logistics",
+    "www-sg-systems-co-jp-casestudy-ryobitransport",
+    "www-techs-s-com-case-show-133",
+    "baisoku-co-jp-voice-case09",
+    "baisoku-co-jp-voice-case08",
+    "gicoh-jp-case-appsheet-usage-example-electronicization-of-da",
+    "in-share-jp-case-case-tohden-html",
+    "www-yonek-co-jp-case-ms-machine-monitor",
+    "www-kagoya-jp-case-nihonsm",
+    "www-ccinnovation-co-jp-case-ict-asahiyama",
+    "www-optim-co-jp-optim-biz-case-sysken",
+    "coteam-jp-case-tokiomarine-nichido",
+    "iot-robot-jp-case-ginzasecondlife",
+    "www-crowdlog-jp-case-centerfield",
+    "upward-jp-case-hanamaru",
+    "www-takumi-ose-co-jp-products-cases-e3-82-b9-e3-83-9e-e3-83-",
+    "si-mitani-corp-co-jp-solution-case-nttwest-bf-html",
+    "www-intra-mart-jp-case-study-004424-html",
+    "www-salesforce-assistant-com-jirei-c3-81-html",
+    "www-salesforce-assistant-com-jirei-c3-82-html",
+    "bizmobile-co-jp-case-20170515"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 11
+    },
+    "日報を書く時間や集める時間が減った会社": {
+      "ids": [
+        "gembahub-co-jp-case-study-ootech",
+        "assemble-rolanddg-co-jp-voice-e3-83-a2-e3-83-aa-e3-83-9e-e3-",
+        "www-unifinity-co-jp-case-study-hokuyaku",
+        "upward-jp-case-toso",
+        "www-intra-mart-jp-case-study-006448-01-html"
+      ],
+      "n": 5
+    },
+    "従業員50名以下の会社": {
+      "ids": [
+        "gembahub-co-jp-case-study-ootech",
+        "www-jyot-co-jp-case-case-5",
+        "andpad-jp-cases-hirakinkousan",
+        "www-techs-s-com-case-show-133",
+        "iot-robot-jp-case-ginzasecondlife",
+        "www-crowdlog-jp-case-centerfield",
+        "www-ccinnovation-co-jp-case-ict-asahiyama"
+      ],
+      "n": 7
+    },
+    "営業の日報を電子にした会社": {
+      "ids": [
+        "upward-jp-case-toso",
+        "upward-jp-case-nipponliquor",
+        "upward-jp-case-hanamaru",
+        "www-intra-mart-jp-case-study-006448-01-html",
+        "www-takumi-ose-co-jp-products-cases-e3-82-b9-e3-83-9e-e3-83-",
+        "si-mitani-corp-co-jp-solution-case-nttwest-bf-html",
+        "www-intra-mart-jp-case-study-004424-html",
+        "www-salesforce-assistant-com-jirei-c3-81-html",
+        "www-salesforce-assistant-com-jirei-c3-82-html",
+        "bizmobile-co-jp-case-20170515"
+      ],
+      "n": 10
+    },
+    "営業日報を外出先で書ける形にした会社": {
+      "ids": [
+        "upward-jp-case-toso",
+        "upward-jp-case-nipponliquor",
+        "upward-jp-case-hanamaru",
+        "si-mitani-corp-co-jp-solution-case-nttwest-bf-html",
+        "www-intra-mart-jp-case-study-004424-html",
+        "bizmobile-co-jp-case-20170515"
+      ],
+      "n": 6
+    },
+    "建設業の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "construction"
+        ]
+      },
+      "ids": [],
+      "n": 9
+    },
+    "運転日報・運行日報を電子にした会社": {
+      "ids": [
+        "www-jyot-co-jp-case-case-5",
+        "www-sg-systems-co-jp-casestudy-jp-logistics",
+        "www-sg-systems-co-jp-casestudy-ryobitransport",
+        "solution-meitetsucom-co-jp-case-03",
+        "www-unifinity-co-jp-case-study-hokuyaku",
+        "www-optim-co-jp-optim-biz-case-sysken"
+      ],
+      "n": 6
+    },
+    "工場の作業日報を電子にしたメーカー": {
+      "ids": [
+        "assemble-rolanddg-co-jp-voice-e3-83-a2-e3-83-aa-e3-83-9e-e3-",
+        "www-techs-s-com-case-show-133",
+        "baisoku-co-jp-voice-case09",
+        "baisoku-co-jp-voice-case08",
+        "www-yonek-co-jp-case-ms-machine-monitor"
+      ],
+      "n": 5
+    },
+    "日報を自動で作る会社": {
+      "ids": [
+        "upward-jp-case-hanamaru",
+        "www-sg-systems-co-jp-casestudy-ryobitransport",
+        "www-yonek-co-jp-case-ms-machine-monitor",
+        "www-techs-s-com-case-show-133"
+      ],
+      "n": 4
+    },
+    "日報を書き続けてもらう決まりや仕掛けを作った会社": {
+      "ids": [
+        "gembahub-co-jp-case-study-ootech",
+        "andpad-jp-cases-besthome-oka",
+        "upward-jp-case-nipponliquor",
+        "www-salesforce-assistant-com-jirei-c3-82-html",
+        "classi-jp-case-study-post-2548"
+      ],
+      "n": 5
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "term": "WMS",
+  "slug": "265255bc-3e93-4692-9f28-bfa317bb37d0",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた〇〇の事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。WMSは、倉庫の在庫を置き場所（ロケーション）ごとに記録し、入荷・出荷・棚卸までを一つの仕組みで管理する倉庫管理システムを入れた事例（クラウド型の在庫管理ソフトで倉庫の入出荷・検品・ロケーションまで扱うものを含む）。ネットショップどうしの在庫の数を合わせるだけの在庫連携ツール、販売管理・受発注・ERPの在庫機能だけの事例、ロボットや自動倉庫を動かす制御システム（WCS）だけの事例、物流業務の外部委託だけの事例は入れない。取り出しの作業を速く正確にする仕組みが中心の事例はピッキングシステムの一覧に入れる。",
+  "cases": [
+    "jp-case",
+    "www-kiscl-co-jp-casestudy-case05-shtml",
+    "www-broadline-ne-jp-cases-hamamatsu-soko",
+    "logikura-jp-case-akiyama",
+    "www-rg-saga-co-jp-case-study-case4-html",
+    "www-kiscl-co-jp-casestudy-case06-shtml",
+    "zaikokanri-com-case-jikishin",
+    "logikura-jp-case-earth-reborn",
+    "logikura-jp-case-nitasu",
+    "logikura-jp-case-office48",
+    "logikura-jp-case-abeko",
+    "logikura-jp-case-akenohoshi",
+    "logikura-jp-case-fabric-tokyo",
+    "logikura-jp-case-ogishi",
+    "logikura-jp-case-jack",
+    "logikura-jp-case-pinole"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 13
+    },
+    "出荷の件数や量を増やせた会社": {
+      "ids": [
+        "jp-case",
+        "logikura-jp-case-earth-reborn",
+        "logikura-jp-case-office48"
+      ],
+      "n": 3
+    },
+    "誤出荷が減った会社": {
+      "ids": [
+        "jp-case",
+        "logikura-jp-case-earth-reborn",
+        "logikura-jp-case-nitasu",
+        "logikura-jp-case-ogishi",
+        "zaikokanri-com-case-jikishin"
+      ],
+      "n": 5
+    },
+    "誤出荷がゼロになった会社": {
+      "ids": [
+        "logikura-jp-case-earth-reborn",
+        "logikura-jp-case-nitasu",
+        "logikura-jp-case-ogishi",
+        "zaikokanri-com-case-jikishin"
+      ],
+      "n": 4
+    },
+    "棚卸の時間や手間が減った会社": {
+      "ids": [
+        "logikura-jp-case-akenohoshi",
+        "logikura-jp-case-office48",
+        "zaikokanri-com-case-jikishin"
+      ],
+      "n": 3
+    },
+    "複数の倉庫や拠点、外部の保管先の在庫をまとめた会社": {
+      "ids": [
+        "www-kiscl-co-jp-casestudy-case06-shtml",
+        "www-broadline-ne-jp-cases-hamamatsu-soko",
+        "www-rg-saga-co-jp-case-study-case4-html",
+        "logikura-jp-case-earth-reborn",
+        "logikura-jp-case-office48",
+        "logikura-jp-case-ogishi",
+        "logikura-jp-case-pinole"
+      ],
+      "n": 7
+    },
+    "Excelやスプレッドシート、紙の在庫管理から移した会社": {
+      "ids": [
+        "logikura-jp-case-nitasu",
+        "logikura-jp-case-abeko",
+        "logikura-jp-case-akenohoshi",
+        "logikura-jp-case-fabric-tokyo",
+        "logikura-jp-case-ogishi",
+        "logikura-jp-case-pinole"
+      ],
+      "n": 6
+    },
+    "古い倉庫システムや作り込んだ仕組みから入れ替えた会社": {
+      "ids": [
+        "www-broadline-ne-jp-cases-hamamatsu-soko",
+        "www-kiscl-co-jp-casestudy-case06-shtml",
+        "logikura-jp-case-jack"
+      ],
+      "n": 3
+    },
+    "置き場所（ロケーション）の管理を使った会社": {
+      "ids": [
+        "logikura-jp-case-akiyama",
+        "logikura-jp-case-fabric-tokyo",
+        "www-kiscl-co-jp-casestudy-case05-shtml",
+        "www-kiscl-co-jp-casestudy-case06-shtml"
+      ],
+      "n": 4
+    }
+  }
+}

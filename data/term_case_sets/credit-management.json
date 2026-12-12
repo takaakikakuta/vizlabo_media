@@ -1,0 +1,98 @@
+{
+  "term": "与信管理",
+  "slug": "aa2a5348-64e9-47e0-b4b2-7c1324077f3b",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた与信管理の事例〇社」のように件数を出すときの元になる事例の一覧。「与信」「信用調査」「取引先の審査・リスク」「倒産」「格付」「売掛保証」「反社」などで全事例を拾い、要約を読んで、法人の取引先について支払い能力を調べ、取引の可否や限度額を決め、取引の間も変化を見張る仕組み（与信管理サービス、企業情報のデータベース、取引先のモニタリング、売掛金や運賃の保証）を入れた事例だけを一件ずつ選んだ。反社チェックは、取引先の信用の確認として与信管理の流れの中で入れた事例だけを入れ、証券会社の引受審査のような別の目的のものは入れない。個人の信用情報の照会、消費者向けの後払い決済、入金消込や債権の回収だけの事例は入れない。cases は事例ごと。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "www-ags-co-jp-nw-case-case01-html",
+    "www-ags-co-jp-nw-case-case02-html",
+    "www-ags-co-jp-nw-case-case03-html",
+    "www-ags-co-jp-nw-case-case04-html",
+    "www-ags-co-jp-nw-case-case05-html",
+    "www-ags-co-jp-nw-case-case06-html",
+    "www-ags-co-jp-nw-case-case07-html",
+    "www-ags-co-jp-nw-case-case08-html",
+    "alarmbox-jp-case-case05",
+    "alarmbox-jp-case-case06",
+    "alarmbox-jp-case-case11",
+    "alarmbox-jp-case-case12",
+    "alarmbox-jp-case-case15",
+    "alarmbox-jp-case-case17",
+    "www-conocer-jp-case-2",
+    "www-onesource-co-jp-case-case",
+    "www-onesource-co-jp-case-case3",
+    "www-seino-co-jp-seino-uriplus-voice-2022082402",
+    "www-smfl-co-jp-rmp-case-electronics-index-html",
+    "www-smfl-co-jp-rmp-case-franchise-index-html",
+    "www-smfl-co-jp-rmp-case-fuel-wholesale-index-html",
+    "www-trabox-ne-jp-carrier-interview024-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 3
+    },
+    "取引先の倒産や貸倒れ、未回収がきっかけの会社": {
+      "ids": [
+        "www-ags-co-jp-nw-case-case04-html",
+        "www-ags-co-jp-nw-case-case07-html",
+        "www-ags-co-jp-nw-case-case05-html",
+        "alarmbox-jp-case-case12"
+      ],
+      "n": 4
+    },
+    "取引先が増えた・広がったことがきっかけの会社": {
+      "ids": [
+        "www-ags-co-jp-nw-case-case06-html",
+        "www-seino-co-jp-seino-uriplus-voice-2022082402",
+        "www-smfl-co-jp-rmp-case-fuel-wholesale-index-html",
+        "alarmbox-jp-case-case11",
+        "alarmbox-jp-case-case15",
+        "alarmbox-jp-case-case17"
+      ],
+      "n": 6
+    },
+    "海外の取引先を調べる会社": {
+      "ids": [
+        "www-conocer-jp-case-2",
+        "www-onesource-co-jp-case-case",
+        "www-onesource-co-jp-case-case3"
+      ],
+      "n": 3
+    },
+    "売掛金や運賃の保証を使う会社": {
+      "ids": [
+        "www-seino-co-jp-seino-uriplus-voice-2022082402",
+        "www-smfl-co-jp-rmp-case-electronics-index-html",
+        "www-smfl-co-jp-rmp-case-franchise-index-html",
+        "www-smfl-co-jp-rmp-case-fuel-wholesale-index-html",
+        "alarmbox-jp-case-case12",
+        "www-trabox-ne-jp-carrier-interview024-html"
+      ],
+      "n": 6
+    },
+    "取引中の取引先を定期的・自動で見張る会社": {
+      "ids": [
+        "alarmbox-jp-case-case05",
+        "alarmbox-jp-case-case06",
+        "alarmbox-jp-case-case12",
+        "alarmbox-jp-case-case15",
+        "www-ags-co-jp-nw-case-case01-html",
+        "www-ags-co-jp-nw-case-case03-html",
+        "www-ags-co-jp-nw-case-case08-html"
+      ],
+      "n": 7
+    },
+    "拠点や部門、グループ会社で基準をそろえた会社": {
+      "ids": [
+        "www-ags-co-jp-nw-case-case02-html",
+        "www-ags-co-jp-nw-case-case07-html",
+        "www-ags-co-jp-nw-case-case08-html",
+        "alarmbox-jp-case-case12",
+        "www-conocer-jp-case-2"
+      ],
+      "n": 5
+    }
+  }
+}

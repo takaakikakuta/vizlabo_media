@@ -1,0 +1,128 @@
+{
+  "term": "VDI・DaaS",
+  "slug": "c7bb149a-bf5f-4d61-8a08-1514e4e9a4ec",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたVDI・DaaSの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、社員が使うデスクトップやアプリを手元のPCではなく社内のサーバーやクラウドの上で動かし、画面だけを手元の端末に送る仕組み（VDI、サーバー側で動かすシンクライアント、Amazon WorkSpaces・Azure Virtual Desktop・Windows 365などのDaaS、Citrixなどのアプリケーション仮想化）を入れた・作り直した・接続の認証を強めた事例と、DaaSを提供する側の事例。PCを月額で借りるDevice as a Service、ネットブート型のシンクライアント、セキュアブラウザやセキュアコンテナ、Webの分離（VDIからの切り替えを含む）、シンクライアント環境の遠隔サポートや資産管理だけの事例、画面転送の会議機器は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-serverworks-co-jp-case-yokogawa-ws-html",
+    "www-skydiv-jp-case-case014-html",
+    "www-ryobi-co-jp-security-case-fuji",
+    "ip3-co-jp-case-8122",
+    "ssilab-co-jp-case-ichiken",
+    "www-jbs-co-jp-case-azure-yokogawa",
+    "www-skydiv-jp-case-case002-html",
+    "www-skydiv-jp-case-case004-html",
+    "www-skydiv-jp-case-case005-html",
+    "www-skydiv-jp-case-case007-html",
+    "www-skydiv-jp-case-case015-html",
+    "ic-solution-jp-case-01",
+    "si-mitani-corp-co-jp-solution-case-kwansei-html",
+    "www-cybertrust-co-jp-case-deviceid-fukushimashi-kyoikuiinkai",
+    "www-fielding-co-jp-jirei-169-html",
+    "www-jbs-co-jp-case-avd-aukabucom",
+    "www-jbs-co-jp-case-windows365-sompo-hd",
+    "www-serverworks-co-jp-case-marubeni-itr-html",
+    "www-kobelcosys-co-jp-casestudies-detail-20220201",
+    "dx-si-jirei-jp-cloud-case-microsoft-avd-aruze-gaming-technol",
+    "www-iftc-svc-co-jp-case-bcp-case-01-html",
+    "www-mjs-co-jp-products-case-toyohashi-shiryo",
+    "www-serverworks-co-jp-case-mam-html",
+    "www-serverworks-co-jp-case-keihan-holdings-html",
+    "www-serverworks-co-jp-case-landpia-1-html",
+    "www-kagoya-jp-case-sas",
+    "www-winserver-ne-jp-voice-detail-case40-html",
+    "www-techvan-co-jp-casestudy-post-1",
+    "www-ntt-tx-co-jp-case-tokai2109",
+    "www-rworks-jp-case-c-avd-depl-31550",
+    "www-serverworks-co-jp-case-nttse-2-html",
+    "cloud-ace-jp-case-detail62",
+    "ip3-co-jp-case-248",
+    "product-et-x-jp-casestudy-adminone-a9",
+    "www-iijglobal-co-jp-service-case-case23-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 4
+    },
+    "在宅勤務や社外からの業務のために入れた会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-yokogawa-ws-html",
+        "www-ryobi-co-jp-security-case-fuji",
+        "www-jbs-co-jp-case-avd-aukabucom",
+        "www-kobelcosys-co-jp-casestudies-detail-20220201",
+        "dx-si-jirei-jp-cloud-case-microsoft-avd-aruze-gaming-technol",
+        "www-skydiv-jp-case-case007-html",
+        "www-ntt-tx-co-jp-case-tokai2109",
+        "www-serverworks-co-jp-case-nttse-2-html",
+        "product-et-x-jp-casestudy-adminone-a9",
+        "www-techvan-co-jp-casestudy-post-1",
+        "www-iftc-svc-co-jp-case-bcp-case-01-html"
+      ],
+      "n": 11
+    },
+    "学校・大学・教育委員会": {
+      "ids": [
+        "si-mitani-corp-co-jp-solution-case-kwansei-html",
+        "www-cybertrust-co-jp-case-deviceid-fukushimashi-kyoikuiinkai",
+        "ip3-co-jp-case-8122",
+        "www-skydiv-jp-case-case002-html"
+      ],
+      "n": 4
+    },
+    "クラウドのDaaSを使った会社（提供する側を含む）": {
+      "ids": [
+        "www-serverworks-co-jp-case-yokogawa-ws-html",
+        "www-jbs-co-jp-case-avd-aukabucom",
+        "www-jbs-co-jp-case-windows365-sompo-hd",
+        "www-serverworks-co-jp-case-marubeni-itr-html",
+        "dx-si-jirei-jp-cloud-case-microsoft-avd-aruze-gaming-technol",
+        "www-iftc-svc-co-jp-case-bcp-case-01-html",
+        "www-serverworks-co-jp-case-mam-html",
+        "www-serverworks-co-jp-case-keihan-holdings-html",
+        "www-serverworks-co-jp-case-landpia-1-html",
+        "www-ntt-tx-co-jp-case-tokai2109",
+        "www-rworks-jp-case-c-avd-depl-31550",
+        "www-serverworks-co-jp-case-nttse-2-html",
+        "www-cybertrust-co-jp-case-deviceid-fukushimashi-kyoikuiinkai",
+        "cloud-ace-jp-case-detail62",
+        "ip3-co-jp-case-248",
+        "www-kagoya-jp-case-sas",
+        "www-winserver-ne-jp-voice-detail-case40-html",
+        "ssilab-co-jp-case-ichiken"
+      ],
+      "n": 18
+    },
+    "機密を扱う作業や開発の環境として使った会社": {
+      "ids": [
+        "product-et-x-jp-casestudy-adminone-a9",
+        "www-ntt-tx-co-jp-case-tokai2109",
+        "www-jbs-co-jp-case-windows365-sompo-hd",
+        "dx-si-jirei-jp-cloud-case-microsoft-avd-aruze-gaming-technol"
+      ],
+      "n": 4
+    },
+    "接続時の認証を強めた会社": {
+      "ids": [
+        "ip3-co-jp-case-8122",
+        "ip3-co-jp-case-248",
+        "www-techvan-co-jp-casestudy-post-1",
+        "www-cybertrust-co-jp-case-deviceid-fukushimashi-kyoikuiinkai",
+        "www-ryobi-co-jp-security-case-fuji"
+      ],
+      "n": 5
+    },
+    "県・市・町・村・区": {
+      "ids": [
+        "www-ryobi-co-jp-security-case-fuji",
+        "www-fielding-co-jp-jirei-169-html",
+        "www-techvan-co-jp-casestudy-post-1",
+        "www-skydiv-jp-case-case004-html",
+        "www-skydiv-jp-case-case005-html",
+        "www-skydiv-jp-case-case015-html"
+      ],
+      "n": 6
+    }
+  }
+}

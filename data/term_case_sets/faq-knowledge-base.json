@@ -1,0 +1,115 @@
+{
+  "term": "FAQシステム・ナレッジベース",
+  "slug": "bdbca9f4-fbcb-4cd2-8952-64ce2e4431ba",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたFAQシステム・ナレッジベースの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、よくある質問と答え、手順や社内の知識を記事として書きため、客や社員、オペレーターが検索して探せるようにする仕組み（FAQシステム、FAQサイト・ヘルプセンター、客向けのサポートサイト、オペレーター向けのナレッジシステム、社内のFAQ・ナレッジの置き場）を入れた事例。チャットボットが答える形のもの（記事 #45 の範囲）、マニュアル作成ツールで手順書を作っただけのもの、問い合わせ管理（チケット管理）だけのもの、営業ノウハウの共有だけのものは入れていない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "lp-scala-com-jp-i-ask-interview-noritz",
+    "lp-scala-com-jp-i-ask-interview-gmo-cybersecurity",
+    "www-zendesk-co-jp-customer-zendesk-andsthd",
+    "www-zendesk-co-jp-customer-ntt-at",
+    "fastseries-jp-casestudy-kitac",
+    "www-science-co-jp-case-utgroup-utgroupmanual",
+    "www-icds-co-jp-case-jica-helpportal-html",
+    "www-furecon-jp-case-tokumei1",
+    "www-scskserviceware-co-jp-casestudy-interview11-html",
+    "fastseries-jp-casestudy-keio-ctr",
+    "lp-scala-com-jp-i-ask-interview-morinaga",
+    "fastseries-jp-casestudy-000064",
+    "fastseries-jp-casestudy-sourcenext",
+    "fastseries-jp-casestudy-000368",
+    "fastseries-jp-casestudy-000368-html",
+    "fastseries-jp-casestudy-kirinholdings",
+    "fastseries-jp-casestudy-nec-pc",
+    "fastseries-jp-casestudy-sanyo-shokai",
+    "fastseries-jp-casestudy-000845",
+    "fastseries-jp-casestudy-000845-html",
+    "www-openpage-jp-case-case002-talknote",
+    "www-openpage-jp-case-case010-enpay",
+    "www-openpage-jp-case-case011-aicross",
+    "www-openpage-jp-case-case-findy",
+    "www-openpage-jp-case-case006-betterplace",
+    "www-science-co-jp-case-bandaispirits-manual",
+    "www-zendesk-co-jp-customer-skyscanner",
+    "www-zendesk-co-jp-customer-zendesk-cyber-agent",
+    "www-syncanswer-jp-case-case-aiful-html",
+    "www-syncanswer-jp-case-case-gree-html",
+    "www-syncsearch-jp-customers-financial-html",
+    "www-jbs-co-jp-case-servicedesk-kao",
+    "service-shiftinc-jp-case-au-cl",
+    "ui-userlocal-jp-document-casestudy-fujifilm"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 18
+    },
+    "問い合わせの件数が減った会社": {
+      "ids": [
+        "www-zendesk-co-jp-customer-ntt-at",
+        "www-furecon-jp-case-tokumei1",
+        "www-openpage-jp-case-case010-enpay",
+        "www-openpage-jp-case-case011-aicross",
+        "service-shiftinc-jp-case-au-cl",
+        "www-jbs-co-jp-case-servicedesk-kao"
+      ],
+      "n": 6
+    },
+    "社員が引く社内のFAQ・ナレッジ": {
+      "ids": [
+        "www-zendesk-co-jp-customer-ntt-at",
+        "www-furecon-jp-case-tokumei1",
+        "fastseries-jp-casestudy-kirinholdings",
+        "fastseries-jp-casestudy-000845-html",
+        "lp-scala-com-jp-i-ask-interview-noritz",
+        "www-jbs-co-jp-case-servicedesk-kao",
+        "service-shiftinc-jp-case-au-cl",
+        "www-zendesk-co-jp-customer-zendesk-cyber-agent"
+      ],
+      "n": 8
+    },
+    "オペレーターが応対中に引くナレッジ": {
+      "ids": [
+        "fastseries-jp-casestudy-kitac",
+        "www-science-co-jp-case-utgroup-utgroupmanual",
+        "www-scskserviceware-co-jp-casestudy-interview11-html",
+        "fastseries-jp-casestudy-000064",
+        "fastseries-jp-casestudy-000368",
+        "fastseries-jp-casestudy-sourcenext",
+        "fastseries-jp-casestudy-sanyo-shokai"
+      ],
+      "n": 7
+    },
+    "検索語や利用の数字を分析して直した会社": {
+      "ids": [
+        "lp-scala-com-jp-i-ask-interview-noritz",
+        "lp-scala-com-jp-i-ask-interview-morinaga",
+        "www-syncanswer-jp-case-case-aiful-html",
+        "ui-userlocal-jp-document-casestudy-fujifilm",
+        "www-furecon-jp-case-tokumei1"
+      ],
+      "n": 5
+    },
+    "古い仕組みや自作・Excelから乗り換えた会社": {
+      "ids": [
+        "fastseries-jp-casestudy-keio-ctr",
+        "fastseries-jp-casestudy-nec-pc",
+        "fastseries-jp-casestudy-000845-html",
+        "www-zendesk-co-jp-customer-zendesk-cyber-agent",
+        "fastseries-jp-casestudy-kitac"
+      ],
+      "n": 5
+    },
+    "生成AIやAIの支援と組み合わせた会社": {
+      "ids": [
+        "fastseries-jp-casestudy-sourcenext",
+        "fastseries-jp-casestudy-sanyo-shokai",
+        "www-zendesk-co-jp-customer-zendesk-andsthd",
+        "service-shiftinc-jp-case-au-cl",
+        "fastseries-jp-casestudy-kitac"
+      ],
+      "n": 5
+    }
+  }
+}
