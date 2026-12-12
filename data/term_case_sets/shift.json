@@ -57,5 +57,125 @@
     "zest-jp-case-shinai",
     "www-kingtime-jp-case-saloon"
   ],
-  "counts": {}
+  "counts": {
+    "シフトの作成や調整にかかる時間が縮んだと数字で示した会社（作成の期間や時間の前後、削減の割合が書かれたもの。勤怠集計の数字だけの会社、ユーザー平均の数字だけの会社、作成精度や完成までの期間だけの会社は除く）": {
+      "ids": [
+        "rakushifu-jp-case-food-service-skylark",
+        "www-ciftr-jp-case-0004",
+        "www-otasukeman-jp-case-nihonhotel",
+        "www-ciftr-jp-case-0010",
+        "rakushifu-jp-case-other-smilegroup",
+        "rakushifu-jp-case-food-service-laughgroup",
+        "www-otasukeman-jp-case-enoteca",
+        "www-ciftr-jp-case-0011",
+        "rakushifu-jp-case-other-sn-hotels",
+        "rakushifu-jp-case-care-inovecare",
+        "www-otasukeman-jp-case-maruhan",
+        "www-otasukeman-jp-case-apa",
+        "www-ciftr-jp-case-food",
+        "www-ciftr-jp-case-0015",
+        "www-ciftr-jp-case-0008",
+        "rakushifu-jp-case-retail-super-morinaga",
+        "rakushifu-jp-case-other-fishing-you",
+        "i-team-co-jp-case-detail-information-dx-e7-94-9f-e6-88-90ai-",
+        "www-otasukeman-jp-case-tag",
+        "www-otasukeman-jp-case-sato",
+        "www-otasukeman-jp-case-jaccs",
+        "www-ciftr-jp-case-0001",
+        "www-ciftr-jp-case-0012",
+        "www-ciftr-jp-case-0009",
+        "www-ciftr-jp-case-0006",
+        "www-a-i-d-co-jp-case-case20",
+        "casty-app-jp-cases-one-to-one-tokyo",
+        "zest-jp-case-startry",
+        "www-ciftr-jp-case-0016",
+        "www-otasukeman-jp-case-iizuka"
+      ],
+      "n": 30
+    },
+    "従業員が数十名までの会社（100名未満、customer.size の区分）": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 7
+    },
+    "夜勤や交代制、休息時間、数十項目の勤務条件など、細かい条件を設定して自動作成した会社": {
+      "ids": [
+        "www-otasukeman-jp-case-wakafuji",
+        "www-otasukeman-jp-case-apa",
+        "www-otasukeman-jp-case-tomotetsu",
+        "www-otasukeman-jp-case-iizuka",
+        "www-a-i-d-co-jp-case-case20",
+        "www-otasukeman-jp-case-uniquest",
+        "www-otasukeman-jp-case-nihonhotel",
+        "i-team-co-jp-case-detail-information-dx-e7-94-9f-e6-88-90ai-"
+      ],
+      "n": 8
+    },
+    "希望シフトの提出の遅れや未提出を課題に挙げた会社、またはそれが解消したと書かれた会社": {
+      "ids": [
+        "www-ciftr-jp-case-0010",
+        "www-ciftr-jp-case-food",
+        "www-ciftr-jp-case-0015",
+        "rakushifu-jp-case-retail-super-morinaga",
+        "rakushifu-jp-case-care-inovecare",
+        "www-ciftr-jp-case-0002"
+      ],
+      "n": 6
+    },
+    "病院・介護・福祉の会社（customer.industry が medical）": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "medical"
+        ]
+      },
+      "ids": [],
+      "n": 8
+    },
+    "シフトを人件費や人時生産性、売上の目標、需要予測と照らし合わせて組むようにした会社": {
+      "ids": [
+        "rakushifu-jp-case-food-service-laughgroup",
+        "www-ciftr-jp-case-0008",
+        "rakushifu-jp-case-retail-uedasasaya",
+        "www-itecs-co-jp-casestudy-fukudaya",
+        "www-itecs-co-jp-casestudy-keiostore",
+        "www-tryeting-jp-case-1971",
+        "rakushifu-jp-case-other-fishing-you",
+        "www-kingtime-jp-case-saloon"
+      ],
+      "n": 8
+    },
+    "複数の店舗・施設・事業所のシフトを同じ仕組みで扱う会社": {
+      "ids": [
+        "rakushifu-jp-case-food-service-skylark",
+        "rakushifu-jp-case-retail-uedasasaya",
+        "rakushifu-jp-case-other-smilegroup",
+        "rakushifu-jp-case-other-choco-securesite",
+        "rakushifu-jp-case-food-service-laughgroup",
+        "rakushifu-jp-case-other-sn-hotels",
+        "rakushifu-jp-case-care-inovecare",
+        "rakushifu-jp-case-retail-super-morinaga",
+        "rakushifu-jp-case-other-fishing-you",
+        "www-ciftr-jp-case-0014",
+        "www-ciftr-jp-case-0016",
+        "www-otasukeman-jp-case-nihonhotel",
+        "www-otasukeman-jp-case-enoteca",
+        "www-otasukeman-jp-case-sato",
+        "www-otasukeman-jp-case-maruhan",
+        "www-otasukeman-jp-case-apa",
+        "www-tryeting-jp-case-1971",
+        "www-itecs-co-jp-casestudy-keiostore",
+        "www-freee-co-jp-cases-takeyaryokan",
+        "www-kingtime-jp-case-saloon"
+      ],
+      "n": 20
+    }
+  }
 }
