@@ -1,0 +1,108 @@
+{
+  "format": "sen",
+  "slug": "70f702e3-0c45-4895-bdde-4962e193b8e4",
+  "no": 85,
+  "series": "事例セレクション",
+  "publishedAt": "2027-01-25",
+  "sponsored": false,
+  "draft": true,
+  "title": [
+    "そのマニュアル、最後に開かれたのはいつですか。",
+    "マニュアルを、現場で使われる形にした事例10選"
+  ],
+  "lead": "マニュアルはある。それでも現場では開かれず、結局は人に聞いて覚える。作る人ごとに形式がばらばらで、改訂も追いつかない。客向けのマニュアルなら、読まれなかった分は問い合わせになって戻ってくる。この10件は、マニュアルを使われる形に変えた。作る、見せる、持ち歩いて直す、客が読む、の順に並べた。自社のマニュアルのうち、最後に開かれたのはどれか。",
+  "items": [
+    {
+      "caseId": "itutor-jp-case-oshucity",
+      "label": "操作手順の作成",
+      "headline": "システムの入れ替えで、74個・2,000ページを超えるマニュアルを作ることになった。作成ツールを入れて、作る時間は80%以上減った",
+      "body": "作る段階の事例から始める。困っていたのは量だけでなく、作る人ごとに形式と分量がばらばらだったことだ。15人前後の職員で分担して作っても、仕上がりがそろうようになった。"
+    },
+    {
+      "caseId": "biz-teachme-jp-casestudy-noritz",
+      "label": "調達の手順書",
+      "headline": "表計算ソフトの手順書は、作るのも探すのも手間だった。画面の写しからAIが説明文を書く形にして、作る時間は約3分の1、閲覧は月100件から600〜700件になった",
+      "body": "01と同じく作る手間を減らした事例だが、こちらは作ったあとに読まれたかを閲覧数で示している。業務を知らないメンバーに手順どおり試してもらい、つまずいた箇所を直してから使っている。"
+    },
+    {
+      "caseId": "assemble-rolanddg-co-jp-voice-e4-b8-89-e5-92-8c-e3-83-ad-e3-",
+      "label": "組立の標準作業",
+      "headline": "作業者がそれぞれのやり方で組み立て、工程飛ばしと手戻りが起きていた。標準作業を決めて現場に広げ、年間の作業時間は705時間から368時間になった",
+      "body": "01と02がいまある仕事を書き起こしたのに対し、こちらは書く前に、どのやり方を標準にするかを決めるところから始めた。従業員に試してもらって納得を得てから、半年かけて社内に広げている。"
+    },
+    {
+      "caseId": "biz-teachme-jp-casestudy-foodandlifeinv",
+      "label": "調理と接客の動画",
+      "headline": "紙のレシピでは、盛り付けや手元の動きが伝わらなかった。調理と接客を動画にして、新人への対面の説明は90分から10〜15分になった",
+      "body": "ここからは、見せ方を変えた事例になる。文字では伝わりにくい手元の動きを動画で見せた。閲覧の記録で誰が見たかをつかみ、本部から店舗ごとに働きかけている。配って終わりにしていない。"
+    },
+    {
+      "caseId": "www-spokes-online-jp-case-study-plenus",
+      "label": "店舗ルールの動画",
+      "headline": "活字離れしたクルーに、同じ説明を何度も繰り返していた。マニュアルを撮影なしで作れる動画にして、研修1回あたりの対応時間は3時間から1時間になった",
+      "body": "04と同じく動画に替えたが、こちらは撮影せずに動画を作れる道具を選び、作る側の負担も減らした。動画を作る手間で止まっている会社の参考になる。店舗から本部への問い合わせも大きく減ったという。"
+    },
+    {
+      "caseId": "biz-teachme-jp-casestudy-biga",
+      "label": "店舗作業の手順",
+      "headline": "紙のマニュアルは、店で使われていなかった。動画と写真のマニュアルにして全229店舗に広げ、新人教育は14日から10日になった",
+      "body": "こちらは15店舗で3か月試し、9店舗、22店舗と足してから全店に広げた。店長が覚えるマニュアルは100種から70種に減っている。足すだけでなく減らしてもいる点が、ほかの項目と違う。"
+    },
+    {
+      "caseId": "handbook-jp-case-maintenance",
+      "label": "保守の作業手順書",
+      "headline": "サービスエンジニアは、260冊の紙の作業手順書を現場に持ち運んでいた。約500名にタブレットを配って手順書をまとめ、ほぼすべての作業でタブレットが使われるようになった",
+      "body": "ここからは、手順書を持ち歩き、直し続ける場面になる。成果は数字ではなく、使われ方として記録されている。平均年齢40代の現場で新しい道具を嫌がられる心配があったが、年齢の高い人も抵抗なく使っている。"
+    },
+    {
+      "caseId": "www-science-co-jp-case-dentalsystems-2-manual",
+      "label": "製品説明の改訂",
+      "headline": "Wordのマニュアルは、システムの更新に改訂が追いつかなかった。3人で同時に書ける形に替えて、2か月で300ページ以上のマニュアルを作った",
+      "body": "07が持ち歩く手間を減らしたのに対し、こちらは直す手間を減らした。更新の多い製品に合わせて、改訂のしやすさを先に考えている。1つの原稿からPDFも書き出せ、顧客にすぐ配れるようになった。"
+    },
+    {
+      "caseId": "www-spokes-online-jp-case-study-his",
+      "label": "客向けの操作説明",
+      "headline": "PDFのマニュアルでは、客が知りたい箇所を探せなかった。必要な所だけを選んで見られる動画にして、問い合わせ対応は月100時間から15時間になった",
+      "body": "最後の2本は、社内ではなく客が読むマニュアルだ。客がマニュアルで解決できない分は、問い合わせとして社内に戻ってくる。客が夜間や休日にも自分で操作できるようになったという。"
+    },
+    {
+      "caseId": "lp-scala-com-jp-i-ask-interview-gmo-cybersecurity",
+      "label": "FAQへの転換",
+      "headline": "マニュアルのサイトは1ページの情報が多く、客が問題を解決できていなかった。質問ごとに答えるFAQのサイトに替えて、客が自分で解決する割合は10%から20%になった",
+      "body": "09がマニュアルを動画に替えたのに対し、こちらはマニュアルの形をやめ、質問ごとの答えに切り分けた。読み手がメーカーと小売業者に分かれることに合わせて、分類も分けている。"
+    }
+  ],
+  "outroTitle": "作ったあとに、使われたかを見ていた",
+  "outro": "10件を並べると、手を入れた場所はマニュアルの中身だけではなかった。01と02は作る手間を減らし、03は書く前にやり方そのものを決めた。04〜06は文字を動画と写真に替え、07は持ち歩きを、08は改訂をしやすくした。09と10は、客が読むマニュアルの形を変えている。どの事例も、作ったあとに使われたかを確かめている。02は閲覧数を数え、04は閲覧の記録を見て、06は数店舗で試してから広げた。\n\n次の一歩は、自社のマニュアルを一つ選び、最後に誰が開いたか、最後に直したのはいつかを確かめること。どちらも答えられないマニュアルが、最初に形を変える候補になる。",
+  "breakdown": true,
+  "more": {
+    "caseIds": [
+      "biz-teachme-jp-casestudy-roumuservice",
+      "biz-teachme-jp-casestudy-tabio",
+      "biz-teachme-jp-casestudy-mitsuifudosan",
+      "biz-teachme-jp-casestudy-kawasaki-sk-part2",
+      "www-spokes-online-jp-case-study-shoko-chukin-bank",
+      "www-ai-shorts-jp-cases-setolas",
+      "www-openpage-jp-case-case010-enpay",
+      "www-science-co-jp-case-yamaha-github-asciidoc",
+      "www-science-co-jp-case-edison-manual",
+      "www-science-co-jp-case-utgroup-utgroupmanual",
+      "handbook-jp-case-retail-share",
+      "peakstate-jp-next-wave-labo-cases-legal",
+      "ielove-cloud-jp-case-detail95",
+      "biz-teachme-jp-casestudy-yamakoh",
+      "www-science-co-jp-case-sompo-japan-manual",
+      "www-science-co-jp-case-mirait-one-manual",
+      "www-science-co-jp-case-bridgestone-manual",
+      "handbook-jp-case-movie-share",
+      "officebot-jp-case-bisoh",
+      "ethics-co-jp-case"
+    ],
+    "query": "マニュアル"
+  },
+  "relatedSlugs": [
+    "9f697960-a5ea-46eb-b738-031334b09ce7",
+    "926360da-7f4c-4a04-aff7-36b2a074d2b9"
+  ]
+}
