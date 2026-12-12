@@ -1,0 +1,28 @@
+{
+  "term": "3Dスキャナ・点群",
+  "slug": "67974ac9-2cec-438d-97d6-997d3eeba13d",
+  "asOf": "2026-12",
+  "note": "",
+  "cases": [
+    "www-aisantec-geo-jp-interview-anist-5057",
+    "www-aisantec-geo-jp-interview-anist-5064",
+    "www-aisantec-geo-jp-interview-wingearth-3493",
+    "www-aisantec-geo-jp-interview-wingearth-3740",
+    "www-aisantec-geo-jp-interview-wingearth-3753",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-2564",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-2566",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-3481",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-4439",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-5296",
+    "www-aisantec-geo-jp-interview-mms-1089",
+    "www-kurabo-co-jp-el-infrastructure-case",
+    "apple-tree-co-jp-solution-case-yamamoto-racing",
+    "www-helicam-jp-case-page-3",
+    "www-helicam-jp-case-e3-80-90-e7-9f-b3-e7-8b-a9-e5-b8-82-e3-8",
+    "www-helicam-jp-case-e5-9c-83-e5-a0-b4-e6-95-b4-e5-82-99-e4-b",
+    "www-daiko-xtech-co-jp-case-aikin",
+    "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-24942a7c",
+    "cgworld-jp-interview-202111-chp-scan-html"
+  ],
+  "counts": {}
+}

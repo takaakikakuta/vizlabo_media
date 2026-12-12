@@ -1,0 +1,193 @@
+{
+  "term": "AI-OCR",
+  "slug": "779f79fe-2edf-4896-9bf0-0a1931fde790",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたAI-OCRの事例〇社」のように件数を出すときの元になる事例の一覧。紙・PDF・FAX・写真の書類や手書きの文字をAIで読み取ってデータにするAI-OCRを入れた事例に限る。事例データにAI-OCR・AIによる読み取りと書いてあるもの、またはAI-OCRの製品（SmartRead、スマートOCR、Robota・Remota、Biz-AI×OCR、モジトリ、DX Suite、ACELINKのAI-OCR入力など）を使ったと書いてあるものを入れる。経費精算や会計のシステムに付いたAI-OCR機能で領収書や請求書を読む事例も、AI-OCRと書いてあれば入れる。AIと書いていない従来型のOCR（帳票OCRソフトや本人確認書類のOCRライブラリ、名刺管理、スキャン代行の全文検索用OCR）、工場の生産ラインで刻印やラベルを読む画像検査、契約書管理の自動読み取り、導入前の計画だけの事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "cloud-ace-jp-case-detail95",
+    "ielove-cloud-jp-case-detail135",
+    "service-shippio-io-case-ananas",
+    "service-shippio-io-case-gongcha",
+    "www-fastaccounting-jp-case-20200821-811",
+    "www-fastaccounting-jp-case-20221007-10359",
+    "www-fastaccounting-jp-case-20221124-10627",
+    "www-fastaccounting-jp-case-20230116-10010",
+    "www-fastaccounting-jp-case-20230427-11225",
+    "www-fastaccounting-jp-case-20240125-12376",
+    "www-jt-tsushin-jp-articles-case-casestudy-dx-7",
+    "www-nau-co-jp-case-13",
+    "www-sg-systems-co-jp-casestudy-gulliver",
+    "www-sg-systems-co-jp-casestudy-intec",
+    "www-sg-systems-co-jp-casestudy-murakami-city",
+    "www-smartocr-jp-cases-case003-html",
+    "www-smartocr-jp-cases-case004-html",
+    "www-smartocr-jp-cases-case005-html",
+    "www-smartocr-jp-cases-case016-html",
+    "www-smartocr-jp-cases-case017-html",
+    "www-smartocr-jp-cases-case018-html",
+    "www-smartocr-jp-cases-case019-html",
+    "www-smartread-jp-case-entry",
+    "www-smartread-jp-case-everloy",
+    "www-smartread-jp-case-hankyu-travel",
+    "www-smartread-jp-case-seatas",
+    "www-smartread-jp-case-wellness",
+    "www-totec-sangyo-jp-case-study-asteria-warp-tokaimokei",
+    "kb2-sbi-bs-co-jp-case-alc-security",
+    "kb2-sbi-bs-co-jp-case-anywork",
+    "kb2-sbi-bs-co-jp-case-hatacon",
+    "kb2-sbi-bs-co-jp-case-jhn",
+    "kb2-sbi-bs-co-jp-case-rigakubody",
+    "pandora-climber-jp-cases-ati-html",
+    "www-fcs-co-jp-case-post0317",
+    "www-fcs-co-jp-case-post0691",
+    "www-fcs-co-jp-case-post0742",
+    "www-firstcontact-co-jp-casestudy-case02-html",
+    "www-freee-co-jp-cases-dricos",
+    "www-freee-co-jp-cases-gmo-pepabo",
+    "www-freee-co-jp-cases-onozaki",
+    "www-freee-co-jp-cases-wtbase",
+    "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+    "www-mjs-co-jp-products-case-azure",
+    "www-mjs-co-jp-products-case-kasashima",
+    "www-mjs-co-jp-products-case-sunfoot",
+    "www-quest-co-jp-case-rpa-02-html",
+    "www-smartread-jp-case",
+    "www-wanbishi-co-jp-datasolution-case-nittsu-it-html",
+    "cloudpack-jp-casestudy-25-35-vertex-c-html",
+    "iot-robot-jp-case-yukiseimitsu",
+    "movfax-jp-casestudy-scene-a",
+    "www-atlas-is-co-jp-case-e3-82-af-e3-83-a9-e3-82-a6-e3-83-89-",
+    "www-cresco-es-co-jp-case-news-1089",
+    "www-fastaccounting-jp-case-asahi-kasei",
+    "www-fastaccounting-jp-case-kissei",
+    "www-sg-systems-co-jp-casestudy-case01",
+    "kb2-sbi-bs-co-jp-case-aetcs",
+    "kb2-sbi-bs-co-jp-case-amiya",
+    "kb2-sbi-bs-co-jp-case-case05-html",
+    "kb2-sbi-bs-co-jp-case-indo-sakura",
+    "kb2-sbi-bs-co-jp-case-kagome-company",
+    "kb2-sbi-bs-co-jp-case-tracks",
+    "s-paycial-shinwart-co-jp-case-innomedics",
+    "www-fcs-co-jp-case-post0521",
+    "www-senqlead-co-jp-package-casestudy-index-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 48
+    },
+    "手書きの書類を読み取った会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail95",
+        "www-sg-systems-co-jp-casestudy-intec",
+        "www-sg-systems-co-jp-casestudy-murakami-city",
+        "www-smartocr-jp-cases-case003-html",
+        "www-smartocr-jp-cases-case004-html",
+        "www-smartread-jp-case-hankyu-travel",
+        "www-mjs-co-jp-products-case-sunfoot",
+        "www-wanbishi-co-jp-datasolution-case-nittsu-it-html",
+        "iot-robot-jp-case-yukiseimitsu",
+        "kb2-sbi-bs-co-jp-case-tracks"
+      ],
+      "n": 10
+    },
+    "これまでのOCRでは対応できず入れた会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail95",
+        "www-sg-systems-co-jp-casestudy-gulliver",
+        "www-sg-systems-co-jp-casestudy-intec",
+        "www-sg-systems-co-jp-casestudy-murakami-city",
+        "www-smartread-jp-case-hankyu-travel"
+      ],
+      "n": 5
+    },
+    "受け取った請求書を読み取った会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail95",
+        "www-fastaccounting-jp-case-20221007-10359",
+        "www-fastaccounting-jp-case-20230116-10010",
+        "www-fastaccounting-jp-case-20230427-11225",
+        "www-fastaccounting-jp-case-20240125-12376",
+        "www-smartocr-jp-cases-case018-html",
+        "www-firstcontact-co-jp-casestudy-case02-html",
+        "www-freee-co-jp-cases-dricos",
+        "www-freee-co-jp-cases-wtbase",
+        "www-quest-co-jp-case-rpa-02-html",
+        "www-cresco-es-co-jp-case-news-1089",
+        "www-fastaccounting-jp-case-kissei",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "s-paycial-shinwart-co-jp-case-innomedics"
+      ],
+      "n": 14
+    },
+    "FAXで届く注文書を読み取った会社": {
+      "ids": [
+        "www-smartocr-jp-cases-case003-html",
+        "www-smartread-jp-case-seatas",
+        "www-totec-sangyo-jp-case-study-asteria-warp-tokaimokei",
+        "movfax-jp-casestudy-scene-a"
+      ],
+      "n": 4
+    },
+    "読み取りに人の確認を組み合わせた会社": {
+      "ids": [
+        "www-fastaccounting-jp-case-20200821-811",
+        "www-smartocr-jp-cases-case004-html",
+        "www-freee-co-jp-cases-dricos",
+        "www-wanbishi-co-jp-datasolution-case-nittsu-it-html",
+        "www-atlas-is-co-jp-case-e3-82-af-e3-83-a9-e3-82-a6-e3-83-89-",
+        "www-sg-systems-co-jp-casestudy-murakami-city",
+        "www-sg-systems-co-jp-casestudy-gulliver",
+        "www-sg-systems-co-jp-casestudy-intec",
+        "www-smartread-jp-case-wellness",
+        "www-firstcontact-co-jp-casestudy-case02-html"
+      ],
+      "n": 10
+    },
+    "RPAと組み合わせた会社": {
+      "ids": [
+        "www-fastaccounting-jp-case-20221007-10359",
+        "www-jt-tsushin-jp-articles-case-casestudy-dx-7",
+        "www-smartread-jp-case-entry",
+        "pandora-climber-jp-cases-ati-html",
+        "www-firstcontact-co-jp-casestudy-case02-html",
+        "www-quest-co-jp-case-rpa-02-html",
+        "www-wanbishi-co-jp-datasolution-case-nittsu-it-html",
+        "iot-robot-jp-case-yukiseimitsu",
+        "www-fastaccounting-jp-case-asahi-kasei"
+      ],
+      "n": 9
+    },
+    "従業員100名以下の会社": {
+      "ids": [
+        "www-smartocr-jp-cases-case003-html",
+        "www-smartocr-jp-cases-case004-html",
+        "www-smartocr-jp-cases-case016-html",
+        "www-smartocr-jp-cases-case019-html",
+        "www-totec-sangyo-jp-case-study-asteria-warp-tokaimokei",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "kb2-sbi-bs-co-jp-case-hatacon",
+        "pandora-climber-jp-cases-ati-html",
+        "www-mjs-co-jp-products-case-azure",
+        "www-mjs-co-jp-products-case-kasashima",
+        "www-mjs-co-jp-products-case-sunfoot",
+        "iot-robot-jp-case-yukiseimitsu",
+        "kb2-sbi-bs-co-jp-case-aetcs",
+        "kb2-sbi-bs-co-jp-case-kagome-company",
+        "kb2-sbi-bs-co-jp-case-tracks"
+      ],
+      "n": 15
+    },
+    "自治体の書類を扱う事例": {
+      "ids": [
+        "www-jt-tsushin-jp-articles-case-casestudy-dx-7",
+        "www-sg-systems-co-jp-casestudy-murakami-city",
+        "www-atlas-is-co-jp-case-e3-82-af-e3-83-a9-e3-82-a6-e3-83-89-",
+        "www-sg-systems-co-jp-casestudy-intec",
+        "www-smartread-jp-case-hankyu-travel"
+      ],
+      "n": 5
+    }
+  }
+}

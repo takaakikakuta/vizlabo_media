@@ -1,0 +1,253 @@
+{
+  "term": "労務管理システム",
+  "slug": "e54ba727-0e30-4787-b6db-c50b78724dda",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた労務管理システムの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。範囲は、入退社の手続き・社会保険や雇用保険の手続き・年末調整・雇用契約（労働条件通知書を含む）・従業員情報の台帳を、システムに載せて回すようにした事例。勤怠の集計や給与計算だけの事例（給与計算システム・勤怠管理システムの範囲）、社労士への顧問委託やアウトソースが中心の事例、就業規則の規程管理だけの事例、入退社に伴うアカウント管理（SSO・IT管理）の事例は入れていない。年末調整などが付け足しの一言にとどまる会計中心の事例も入れていない。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "smarthr-jp-case-konoike-unyu",
+    "www-works-hi-co-jp-customer-yamahamotorbiz",
+    "smarthr-jp-case-mashgroup",
+    "www-freee-co-jp-cases-rincrew",
+    "www-seikotrust-jp-case-sc-mufg",
+    "www-freee-co-jp-cases-onozaki",
+    "saireco-jp-case-ohayokids",
+    "www-mjs-co-jp-products-case-aobakaikei",
+    "www-mks-jp-shalom-case-interview39",
+    "www-itecs-co-jp-casestudy-tokyupm",
+    "smarthr-jp-case-ringerhut",
+    "smarthr-jp-case-genkotsu-hb",
+    "smarthr-jp-case-tokyu-corporation",
+    "www-works-hi-co-jp-customer-kyouryoukai",
+    "www-works-hi-co-jp-customer-persol-hd",
+    "www-works-hi-co-jp-customer-yamato",
+    "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0042-html",
+    "www-seikotrust-jp-case",
+    "www-aand-co-jp-case-s-c-cement",
+    "saireco-jp-case-s-c-cement",
+    "hrmos-co-info-customers-bigm2y",
+    "s-paycial-shinwart-co-jp-case-lsj",
+    "www-mjs-co-jp-products-case-mjs",
+    "www-mjs-co-jp-products-case-gluck",
+    "www-mjs-co-jp-products-case-tosagas",
+    "www-itecs-co-jp-casestudy-dts",
+    "www-freee-co-jp-cases-aquaignis",
+    "www-freee-co-jp-cases-asahi-life",
+    "www-freee-co-jp-cases-atrae",
+    "www-freee-co-jp-cases-churapps",
+    "www-freee-co-jp-cases-freee-004",
+    "www-freee-co-jp-cases-freee-hr",
+    "www-freee-co-jp-cases-greenenegy-and-company",
+    "www-freee-co-jp-cases-hamure",
+    "www-freee-co-jp-cases-howtelevision-2",
+    "www-freee-co-jp-cases-humanmade",
+    "www-freee-co-jp-cases-iij-global-solutions",
+    "www-freee-co-jp-cases-kaijin",
+    "www-freee-co-jp-cases-medical-tomo",
+    "www-freee-co-jp-cases-miyaken-hiroshima",
+    "www-freee-co-jp-cases-musashikai",
+    "www-freee-co-jp-cases-n1system",
+    "www-freee-co-jp-cases-nek-eng",
+    "www-freee-co-jp-cases-orange-garden-inc",
+    "www-freee-co-jp-cases-susaki-kuroshio-hp",
+    "www-freee-co-jp-cases-ultras",
+    "www-freee-co-jp-cases-yamamoto",
+    "www-freee-co-jp-cases-279",
+    "www-freee-co-jp-cases-aichi-hino",
+    "www-freee-co-jp-cases-ascinc",
+    "www-freee-co-jp-cases-farmship",
+    "www-freee-co-jp-cases-festinalente",
+    "www-freee-co-jp-cases-foodcode",
+    "www-freee-co-jp-cases-kitashinsystem",
+    "www-freee-co-jp-cases-mcproduct",
+    "www-freee-co-jp-cases-region-design",
+    "www-freee-co-jp-cases-shin-saitama",
+    "www-freee-co-jp-cases-starman-p",
+    "www-freee-co-jp-cases-tokyobighouse",
+    "www-freee-co-jp-cases-yawarakai",
+    "www-freee-co-jp-cases-yuyuhome",
+    "www-freee-co-jp-cases-welead",
+    "www-freee-co-jp-cases-kanemotogumi",
+    "www-freee-co-jp-cases-toyama-nishi"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 38
+    },
+    "年末調整の作業時間や期間が縮んだ会社": {
+      "ids": [
+        "smarthr-jp-case-konoike-unyu",
+        "www-freee-co-jp-cases-aquaignis",
+        "www-freee-co-jp-cases-asahi-life",
+        "www-freee-co-jp-cases-atrae",
+        "www-freee-co-jp-cases-freee-004",
+        "www-freee-co-jp-cases-iij-global-solutions",
+        "www-freee-co-jp-cases-medical-tomo",
+        "www-freee-co-jp-cases-n1system",
+        "www-freee-co-jp-cases-orange-garden-inc",
+        "www-freee-co-jp-cases-susaki-kuroshio-hp",
+        "www-freee-co-jp-cases-ultras",
+        "www-freee-co-jp-cases-yamamoto",
+        "www-mjs-co-jp-products-case-aobakaikei"
+      ],
+      "n": 13
+    },
+    "入社手続きや雇用契約にかかる時間が縮んだ会社": {
+      "ids": [
+        "www-works-hi-co-jp-customer-yamahamotorbiz",
+        "smarthr-jp-case-mashgroup",
+        "smarthr-jp-case-ringerhut",
+        "www-works-hi-co-jp-customer-persol-hd",
+        "www-works-hi-co-jp-customer-yamato",
+        "www-freee-co-jp-cases-rincrew",
+        "www-seikotrust-jp-case-sc-mufg",
+        "www-freee-co-jp-cases-kanemotogumi",
+        "www-freee-co-jp-cases-toyama-nishi",
+        "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+        "www-freee-co-jp-cases-howtelevision-2",
+        "www-freee-co-jp-cases-humanmade"
+      ],
+      "n": 12
+    },
+    "従業員が数十名以下（100名未満）の会社や事務所（customer.size で確認）": {
+      "ids": [
+        "www-mjs-co-jp-products-case-aobakaikei",
+        "www-mjs-co-jp-products-case-gluck",
+        "www-mks-jp-shalom-case-interview39",
+        "www-freee-co-jp-cases-atrae",
+        "www-freee-co-jp-cases-yamamoto",
+        "www-freee-co-jp-cases-ascinc",
+        "www-freee-co-jp-cases-farmship",
+        "www-freee-co-jp-cases-festinalente",
+        "www-freee-co-jp-cases-kanemotogumi"
+      ],
+      "n": 9
+    },
+    "年末調整の申告の回収や計算をシステムに載せた会社": {
+      "ids": [
+        "smarthr-jp-case-konoike-unyu",
+        "smarthr-jp-case-mashgroup",
+        "smarthr-jp-case-ringerhut",
+        "www-works-hi-co-jp-customer-kyouryoukai",
+        "s-paycial-shinwart-co-jp-case-lsj",
+        "www-mjs-co-jp-products-case-mjs",
+        "www-mjs-co-jp-products-case-gluck",
+        "www-mjs-co-jp-products-case-tosagas",
+        "www-itecs-co-jp-casestudy-dts",
+        "www-mjs-co-jp-products-case-aobakaikei",
+        "www-freee-co-jp-cases-onozaki",
+        "www-freee-co-jp-cases-aquaignis",
+        "www-freee-co-jp-cases-asahi-life",
+        "www-freee-co-jp-cases-atrae",
+        "www-freee-co-jp-cases-freee-004",
+        "www-freee-co-jp-cases-hamure",
+        "www-freee-co-jp-cases-iij-global-solutions",
+        "www-freee-co-jp-cases-kaijin",
+        "www-freee-co-jp-cases-medical-tomo",
+        "www-freee-co-jp-cases-miyaken-hiroshima",
+        "www-freee-co-jp-cases-musashikai",
+        "www-freee-co-jp-cases-n1system",
+        "www-freee-co-jp-cases-nek-eng",
+        "www-freee-co-jp-cases-orange-garden-inc",
+        "www-freee-co-jp-cases-susaki-kuroshio-hp",
+        "www-freee-co-jp-cases-ultras",
+        "www-freee-co-jp-cases-yamamoto",
+        "www-freee-co-jp-cases-279",
+        "www-freee-co-jp-cases-ascinc",
+        "www-freee-co-jp-cases-farmship",
+        "www-freee-co-jp-cases-festinalente",
+        "www-freee-co-jp-cases-foodcode",
+        "www-freee-co-jp-cases-kitashinsystem",
+        "www-freee-co-jp-cases-mcproduct",
+        "www-freee-co-jp-cases-shin-saitama",
+        "www-freee-co-jp-cases-tokyobighouse",
+        "www-freee-co-jp-cases-yawarakai",
+        "www-freee-co-jp-cases-yuyuhome"
+      ],
+      "n": 38
+    },
+    "雇用契約書や労働条件通知書の作成と締結をシステムに移した会社": {
+      "ids": [
+        "smarthr-jp-case-ringerhut",
+        "smarthr-jp-case-tokyu-corporation",
+        "www-works-hi-co-jp-customer-persol-hd",
+        "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0042-html",
+        "www-seikotrust-jp-case-sc-mufg",
+        "hrmos-co-info-customers-bigm2y",
+        "www-freee-co-jp-cases-howtelevision-2",
+        "www-freee-co-jp-cases-humanmade",
+        "www-freee-co-jp-cases-kaijin",
+        "www-freee-co-jp-cases-medical-tomo",
+        "www-freee-co-jp-cases-ultras",
+        "www-freee-co-jp-cases-welead",
+        "www-freee-co-jp-cases-rincrew",
+        "www-freee-co-jp-cases-kanemotogumi",
+        "www-freee-co-jp-cases-toyama-nishi"
+      ],
+      "n": 16
+    },
+    "入社書類の配布と回収や入退社の手続きをオンラインに移した会社": {
+      "ids": [
+        "smarthr-jp-case-konoike-unyu",
+        "smarthr-jp-case-mashgroup",
+        "smarthr-jp-case-ringerhut",
+        "smarthr-jp-case-tokyu-corporation",
+        "www-works-hi-co-jp-customer-persol-hd",
+        "www-works-hi-co-jp-customer-yamahamotorbiz",
+        "www-works-hi-co-jp-customer-yamato",
+        "saireco-jp-case-ohayokids",
+        "saireco-jp-case-s-c-cement",
+        "hrmos-co-info-customers-bigm2y",
+        "www-freee-co-jp-cases-freee-hr",
+        "www-freee-co-jp-cases-festinalente",
+        "www-freee-co-jp-cases-ultras",
+        "www-freee-co-jp-cases-howtelevision-2"
+      ],
+      "n": 14
+    },
+    "社会保険の手続きや届出をシステムで扱う会社（社労士事務所を含む）": {
+      "ids": [
+        "www-freee-co-jp-cases-nek-eng",
+        "www-freee-co-jp-cases-279",
+        "www-freee-co-jp-cases-starman-p",
+        "www-freee-co-jp-cases-festinalente",
+        "www-mks-jp-shalom-case-interview39"
+      ],
+      "n": 5
+    },
+    "店舗や営業所、現場で働く従業員の手続きをシステムに載せた会社": {
+      "ids": [
+        "smarthr-jp-case-konoike-unyu",
+        "smarthr-jp-case-ringerhut",
+        "smarthr-jp-case-genkotsu-hb",
+        "www-freee-co-jp-cases-rincrew",
+        "www-works-hi-co-jp-customer-yamato",
+        "smarthr-jp-case-mashgroup",
+        "www-freee-co-jp-cases-hamure"
+      ],
+      "n": 7
+    },
+    "医療・福祉（病院・介護・保育）の会社や法人": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "medical"
+        ]
+      },
+      "ids": [],
+      "n": 12
+    },
+    "顧問先の手続きを預かる税理士法人や社労士事務所": {
+      "ids": [
+        "www-mjs-co-jp-products-case-aobakaikei",
+        "www-mjs-co-jp-products-case-gluck",
+        "www-freee-co-jp-cases-ascinc",
+        "www-mks-jp-shalom-case-interview39"
+      ],
+      "n": 4
+    }
+  }
+}

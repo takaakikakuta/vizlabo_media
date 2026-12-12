@@ -1,0 +1,179 @@
+{
+  "term": "音声認識・AI文字起こし",
+  "slug": "6913e8a3-14df-4221-9402-c33782d21c1c",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた音声認識・AI文字起こしの事例〇社」のように件数を出すときの元になる事例の一覧。通話や会議、面談、訪問、商談、講義、放送などで人が話した言葉を、AIの音声認識で文字にする（文字起こし）使い方の事例に限る。文字にしたあとの要約や分析、議事録・記録づくりまで含めて入れ、話した言葉をそのまま入力に使う音声入力の事例も入れる。かかってきた電話に機械が応じるボイスボット・IVRだけの事例、会議用マイクなどの機器だけを入れて音声認識の導入が書かれていない事例、文字や書類をテキストにするOCRの事例、通話の録音や数値の集計だけで文字にしていない事例、音声認識の製品を売る側の事例は入れない。同じ会社の事例が複数あってよい（件数は会社単位で数える。名前を伏せた「大手電機メーカー」「某電力会社」は、同じ提供元の同じ取り組みと読めるので1社として数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "aismiley-co-jp-case-ex-japan-ai-case07",
+    "fastseries-jp-casestudy-kitac",
+    "gakken-bb-co-jp-case-gakken",
+    "lp-recorder-milmo-jp-case-habataki",
+    "lp-recorder-milmo-jp-case-lim",
+    "peakstate-jp-next-wave-labo-cases-back-office",
+    "sales-marker-jp-case-study-neo-career",
+    "serverless-co-jp-works-cm6e-yrqi63",
+    "sparkplus-co-jp-case-e5-a4-a7-e6-89-8b-e9-9b-bb-e6-a9-9f-e3-",
+    "www-k-intl-co-jp-case-case-mt00",
+    "www-kddi-bizedge-com-case-top-crew",
+    "www-serverworks-co-jp-case-daimaru-matsuzakaya-2-html",
+    "www-serverworks-co-jp-case-serverworks-connect-html",
+    "www-serverworks-co-jp-case-yaoko-amazon-connect-html",
+    "biztel-jp-case-cs-12109",
+    "biztel-jp-case-cs-12268",
+    "biztel-jp-case-cs-13782",
+    "biztel-jp-case-cs-15748",
+    "biztel-jp-case-cs-16795",
+    "biztel-jp-case-cs-17335",
+    "biztel-jp-case-cs-17593",
+    "biztel-jp-case-cs-18953",
+    "biztel-jp-case-cs-19323",
+    "biztel-jp-case-cs-19387",
+    "biztel-jp-case-cs-19657",
+    "biztel-jp-case-cs-3627",
+    "biztel-jp-case-cs-9493",
+    "www-a-i-d-co-jp-case-case17",
+    "www-audio-technica-co-jp-proaudio-case-studies-sawayaka-shin",
+    "www-ntt-tx-co-jp-case-darwinz-2001",
+    "www-ntt-tx-co-jp-case-edogawakujisou-0129",
+    "aismiley-co-jp-case-ex-japan-ai-case06",
+    "cloud-ace-jp-case-detail38",
+    "cloud-ace-jp-case-detail60",
+    "serverless-co-jp-works-r423hqwzcn",
+    "www-lsi-j-co-jp-official-case-example",
+    "www-mki-co-jp-solution-case-mki-wordly-html",
+    "www-serverworks-co-jp-case-eclect-html",
+    "www-serverworks-co-jp-case-halmek-3-html",
+    "biztel-jp-case-cs-12283",
+    "biztel-jp-case-cs-13553",
+    "biztel-jp-case-cs-16206",
+    "biztel-jp-case-cs-17896",
+    "biztel-jp-case-cs-7435",
+    "biztel-jp-case-cs-7936",
+    "biztel-jp-case-cs-8015",
+    "sparkplus-co-jp-case",
+    "www-audio-technica-co-jp-proaudio-case-studies-tsubame",
+    "www-flexcrm-jp-case",
+    "www-flexcrm-jp-case-case-11",
+    "www-icom-co-jp-business-case-studies-tsurumiseisi",
+    "www-ntt-tx-co-jp-case-krimokukagu-2406",
+    "www-ntt-tx-co-jp-case-ntt-east-2001",
+    "www-sppm-jp-case",
+    "www-sppm-jp-case-otowatatemono",
+    "www-towaeng-co-jp-case-study-case154",
+    "www-vtv-co-jp-casestudy-guarantee-c-html",
+    "www-serverworks-co-jp-case-senshukai-2-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 32
+    },
+    "通話後の記録や後処理の時間を短くした会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-yaoko-amazon-connect-html",
+        "www-serverworks-co-jp-case-daimaru-matsuzakaya-2-html",
+        "biztel-jp-case-cs-15748",
+        "biztel-jp-case-cs-17593",
+        "biztel-jp-case-cs-18953",
+        "biztel-jp-case-cs-7936",
+        "www-ntt-tx-co-jp-case-krimokukagu-2406",
+        "sparkplus-co-jp-case-e5-a4-a7-e6-89-8b-e9-9b-bb-e6-a9-9f-e3-",
+        "www-kddi-bizedge-com-case-top-crew",
+        "biztel-jp-case-cs-8015",
+        "www-flexcrm-jp-case-case-11"
+      ],
+      "n": 11
+    },
+    "会議の議事録づくりに使った会社": {
+      "ids": [
+        "aismiley-co-jp-case-ex-japan-ai-case07",
+        "peakstate-jp-next-wave-labo-cases-back-office",
+        "serverless-co-jp-works-cm6e-yrqi63",
+        "www-audio-technica-co-jp-proaudio-case-studies-sawayaka-shin",
+        "aismiley-co-jp-case-ex-japan-ai-case06",
+        "cloud-ace-jp-case-detail60",
+        "www-audio-technica-co-jp-proaudio-case-studies-tsubame",
+        "www-sppm-jp-case-otowatatemono",
+        "www-towaeng-co-jp-case-study-case154",
+        "www-vtv-co-jp-casestudy-guarantee-c-html"
+      ],
+      "n": 10
+    },
+    "文字にしたあとの要約や整理までAIに任せた会社": {
+      "ids": [
+        "aismiley-co-jp-case-ex-japan-ai-case07",
+        "fastseries-jp-casestudy-kitac",
+        "gakken-bb-co-jp-case-gakken",
+        "lp-recorder-milmo-jp-case-habataki",
+        "lp-recorder-milmo-jp-case-lim",
+        "serverless-co-jp-works-cm6e-yrqi63",
+        "sparkplus-co-jp-case-e5-a4-a7-e6-89-8b-e9-9b-bb-e6-a9-9f-e3-",
+        "www-kddi-bizedge-com-case-top-crew",
+        "www-serverworks-co-jp-case-daimaru-matsuzakaya-2-html",
+        "www-serverworks-co-jp-case-yaoko-amazon-connect-html",
+        "biztel-jp-case-cs-15748",
+        "biztel-jp-case-cs-16795",
+        "biztel-jp-case-cs-17593",
+        "biztel-jp-case-cs-18953",
+        "aismiley-co-jp-case-ex-japan-ai-case06",
+        "serverless-co-jp-works-r423hqwzcn",
+        "www-serverworks-co-jp-case-halmek-3-html",
+        "www-flexcrm-jp-case-case-11",
+        "www-sppm-jp-case-otowatatemono",
+        "www-serverworks-co-jp-case-senshukai-2-html"
+      ],
+      "n": 20
+    },
+    "通話の記録を指導や応対品質の確認に使った会社": {
+      "ids": [
+        "www-ntt-tx-co-jp-case-darwinz-2001",
+        "www-ntt-tx-co-jp-case-ntt-east-2001",
+        "biztel-jp-case-cs-7435",
+        "biztel-jp-case-cs-9493",
+        "biztel-jp-case-cs-19387",
+        "biztel-jp-case-cs-17335"
+      ],
+      "n": 6
+    },
+    "通話をお客様の声として分析・共有した会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-halmek-3-html",
+        "www-ntt-tx-co-jp-case-krimokukagu-2406",
+        "biztel-jp-case-cs-12268",
+        "biztel-jp-case-cs-15748",
+        "www-serverworks-co-jp-case-serverworks-connect-html"
+      ],
+      "n": 5
+    },
+    "面談や訪問、商談の会話を記録した会社": {
+      "ids": [
+        "lp-recorder-milmo-jp-case-habataki",
+        "lp-recorder-milmo-jp-case-lim",
+        "cloud-ace-jp-case-detail38",
+        "gakken-bb-co-jp-case-gakken",
+        "sales-marker-jp-case-study-neo-career"
+      ],
+      "n": 5
+    },
+    "字幕や翻訳に使った会社": {
+      "ids": [
+        "www-k-intl-co-jp-case-case-mt00",
+        "cloud-ace-jp-case-detail60",
+        "www-lsi-j-co-jp-official-case-example",
+        "www-mki-co-jp-solution-case-mki-wordly-html"
+      ],
+      "n": 4
+    },
+    "従業員100名以下の会社や事業所": {
+      "ids": [
+        "lp-recorder-milmo-jp-case-habataki",
+        "lp-recorder-milmo-jp-case-lim",
+        "biztel-jp-case-cs-12283",
+        "www-sppm-jp-case-otowatatemono",
+        "www-kddi-bizedge-com-case-top-crew"
+      ],
+      "n": 5
+    }
+  }
+}

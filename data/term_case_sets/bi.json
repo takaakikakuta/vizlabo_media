@@ -1,0 +1,154 @@
+{
+  "term": "BIツール",
+  "slug": "3e640241-8449-4630-8073-34b0c9000064",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたBIツールの事例〇社」のように件数を出すときの元になる事例の一覧。社内や顧客のデータを集めて、グラフや表、ダッシュボードで見られるようにするBIツール（Tableau、Power BI、Looker・Looker Studio、QuickSight、Yellowfin、MotionBoard、PHPQUERY、Data Knowledge、TOUCH POINT BI、Oracle Analytics Cloud など）を入れた事例に限る。データの置き場所（DWH）だけを作った事例、SFA・人事・IoTなど別の製品に付いた画面で数字を見ているだけの事例、予実管理などの経営管理システム、分析の自動化ツールは入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "cloud-ace-jp-case-detail61",
+    "cloud-ace-jp-case-detail74",
+    "cloud-ace-jp-case-detail80",
+    "cloud-ace-jp-case-detail85",
+    "cloud-ace-jp-case-detail57",
+    "cloudpack-jp-casestudy-25-51-city-sumoto-html",
+    "cloudpack-jp-casestudy-25-52-tohan-html",
+    "pranalyzer-jp-info-customers-japan-airlines",
+    "www-keywalker-co-jp-tableau-case-study-case-study-02-html",
+    "www-keywalker-co-jp-tableau-case-study-case-study-08-html",
+    "www-serverworks-co-jp-case-shi-html",
+    "www-serverworks-co-jp-case-sompo-html",
+    "www-totec-sangyo-jp-case-study-shibaura-machine",
+    "www-totec-sangyo-jp-case-study-ube-exsymo",
+    "www-totec-sangyo-jp-case-study-iizuka",
+    "phpquery-jp-cases-iwai-kikai",
+    "phpquery-jp-cases-koyou",
+    "phpquery-jp-cases-matsuzawa-shoten",
+    "phpquery-jp-cases-nikko-bics",
+    "phpquery-jp-cases-usaco",
+    "r25-jp-companies-ebilab-interview-1065198208348585986",
+    "r25-jp-companies-ebilab-interview-907200701359194112",
+    "r25-jp-companies-ebilab-interview-963326389837103106",
+    "r25-jp-companies-ebilab-interview-892211634741706754",
+    "r25-jp-companies-ebilab-interview-919892551069073410",
+    "www-hitachi-solutions-co-jp-cases-case14",
+    "www-kacoms-co-jp-case-persol-wd",
+    "www-mjs-co-jp-products-case-midori",
+    "www-ntt-tx-co-jp-case-denso2021",
+    "www-ntt-tx-co-jp-case-nexty-ele",
+    "www-ntt-tx-co-jp-case-nexway",
+    "www-ntt-tx-co-jp-case-nttdocomo-201502",
+    "www-ntt-tx-co-jp-case-ushio1903",
+    "www-ntt-tx-co-jp-case-jreast1603",
+    "www-ntt-tx-co-jp-case-nex-tone",
+    "www-ntt-tx-co-jp-case-nihonpurple",
+    "www-ntt-tx-co-jp-case-ntp-k",
+    "www-ntt-tx-co-jp-case-qsto",
+    "www-ntt-tx-co-jp-case-subway",
+    "www-quest-co-jp-case-cloud-aws-01-html",
+    "serverless-co-jp-works-my5i5euzo-c",
+    "www-dga-co-jp-case-study-benichu",
+    "cloudmiko-jp-case-1093",
+    "forecastflow-jp-case-tokyo-gas",
+    "www-dataknowledge-jp-case-fukuske",
+    "www-dataknowledge-jp-case-zojirushi",
+    "www-jbs-co-jp-case-azuresynapseanalytics-shueisha",
+    "www-jbs-co-jp-case-workloadanalysis-kao",
+    "www-xcat-co-jp-ja-service-case-godai-html",
+    "g-gen-co-jp-case-studies-006"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 23
+    },
+    "Excelや表計算ソフトの集計から移った会社": {
+      "ids": [
+        "cloudpack-jp-casestudy-25-52-tohan-html",
+        "www-keywalker-co-jp-tableau-case-study-case-study-02-html",
+        "www-serverworks-co-jp-case-sompo-html",
+        "www-totec-sangyo-jp-case-study-shibaura-machine",
+        "www-totec-sangyo-jp-case-study-ube-exsymo",
+        "phpquery-jp-cases-nikko-bics",
+        "phpquery-jp-cases-usaco",
+        "www-ntt-tx-co-jp-case-nexway",
+        "www-ntt-tx-co-jp-case-nttdocomo-201502",
+        "www-ntt-tx-co-jp-case-ushio1903",
+        "www-ntt-tx-co-jp-case-jreast1603",
+        "serverless-co-jp-works-my5i5euzo-c",
+        "www-dga-co-jp-case-study-benichu",
+        "g-gen-co-jp-case-studies-006"
+      ],
+      "n": 14
+    },
+    "研修や勉強会、相談の場で社内に広げた会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail80",
+        "cloud-ace-jp-case-detail85",
+        "www-serverworks-co-jp-case-sompo-html",
+        "www-ntt-tx-co-jp-case-nexway",
+        "www-ntt-tx-co-jp-case-nttdocomo-201502",
+        "www-ntt-tx-co-jp-case-nexty-ele",
+        "www-dga-co-jp-case-study-benichu",
+        "forecastflow-jp-case-tokyo-gas"
+      ],
+      "n": 8
+    },
+    "古いBIツールやホスト、別の分析基盤から乗り換えた会社": {
+      "ids": [
+        "www-ntt-tx-co-jp-case-denso2021",
+        "phpquery-jp-cases-iwai-kikai",
+        "phpquery-jp-cases-koyou",
+        "phpquery-jp-cases-matsuzawa-shoten",
+        "www-dataknowledge-jp-case-zojirushi",
+        "cloud-ace-jp-case-detail61"
+      ],
+      "n": 6
+    },
+    "工場の品質・設備・生産のデータを見ている会社": {
+      "ids": [
+        "www-totec-sangyo-jp-case-study-shibaura-machine",
+        "www-totec-sangyo-jp-case-study-ube-exsymo",
+        "www-totec-sangyo-jp-case-study-iizuka",
+        "www-ntt-tx-co-jp-case-ushio1903",
+        "www-ntt-tx-co-jp-case-ntp-k"
+      ],
+      "n": 5
+    },
+    "飲食店や食品の店": {
+      "ids": [
+        "r25-jp-companies-ebilab-interview-1065198208348585986",
+        "r25-jp-companies-ebilab-interview-907200701359194112",
+        "r25-jp-companies-ebilab-interview-963326389837103106",
+        "r25-jp-companies-ebilab-interview-892211634741706754",
+        "r25-jp-companies-ebilab-interview-919892551069073410",
+        "www-ntt-tx-co-jp-case-subway"
+      ],
+      "n": 6
+    },
+    "顧客や利用者向けの画面やレポートを作った会社": {
+      "ids": [
+        "www-ntt-tx-co-jp-case-nex-tone",
+        "www-keywalker-co-jp-tableau-case-study-case-study-08-html",
+        "www-kacoms-co-jp-case-persol-wd",
+        "www-ntt-tx-co-jp-case-qsto",
+        "www-mjs-co-jp-products-case-midori",
+        "www-ntt-tx-co-jp-case-jreast1603"
+      ],
+      "n": 6
+    },
+    "従業員60名から200名余りの会社（customer.size で確認）": {
+      "ids": [
+        "www-totec-sangyo-jp-case-study-iizuka",
+        "phpquery-jp-cases-matsuzawa-shoten",
+        "phpquery-jp-cases-nikko-bics",
+        "phpquery-jp-cases-usaco",
+        "www-mjs-co-jp-products-case-midori",
+        "www-ntt-tx-co-jp-case-nexway",
+        "www-ntt-tx-co-jp-case-nex-tone",
+        "www-ntt-tx-co-jp-case-qsto",
+        "www-quest-co-jp-case-cloud-aws-01-html"
+      ],
+      "n": 9
+    }
+  }
+}

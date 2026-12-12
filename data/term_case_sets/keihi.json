@@ -1,0 +1,210 @@
+{
+  "term": "経費精算システム",
+  "slug": "3fd2b9fd-7d4c-4183-a65a-c30ed8c3e462",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた経費精算システムの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、社員が立て替えた経費や交通費・旅費の申請、承認、精算をシステムに載せた事例（専用の経費精算システムのほか、会計ソフトやワークフロー基盤の経費精算機能を使い、経費の申請や精算を電子化したと記録されたものを含む）。法人カードやタクシー配車アプリ、出張手配だけで立替をなくした事例、請求書の受け取りや支払だけの事例、AI-OCRで経理側の照合だけを自動にした事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "staple-jp-ja-case-msc",
+    "kb2-sbi-bs-co-jp-case-rigakubody",
+    "kb2-sbi-bs-co-jp-case-tracks",
+    "www-intra-mart-jp-case-study-006102-html",
+    "www-intra-mart-jp-case-study-004272-html",
+    "hrmos-co-info-customers-keihi-ipec",
+    "www-freee-co-jp-cases-studyplus",
+    "www-freee-co-jp-cases-yamamoto",
+    "www-concur-co-jp-resource-center-casestudy-tokyo-tatemono",
+    "rdsoftware-co-jp-jirei-action",
+    "hrmos-co-info-customers-keihi-tecnisco",
+    "staple-jp-ja-case-banq",
+    "staple-jp-ja-case-infcurion",
+    "staple-jp-ja-case-moneytree",
+    "staple-jp-ja-case-ownersagent",
+    "staple-jp-ja-case-tysons-and-company",
+    "kb2-sbi-bs-co-jp-case-alc-security",
+    "kb2-sbi-bs-co-jp-case-case05-html",
+    "kb2-sbi-bs-co-jp-case-anywork",
+    "kb2-sbi-bs-co-jp-case-hatacon",
+    "kb2-sbi-bs-co-jp-case-jhn",
+    "kb2-sbi-bs-co-jp-case-aetcs",
+    "kb2-sbi-bs-co-jp-case-amiya",
+    "kb2-sbi-bs-co-jp-case-audio-technica",
+    "kb2-sbi-bs-co-jp-case-indo-sakura",
+    "kb2-sbi-bs-co-jp-case-kagome-company",
+    "www-concur-co-jp-resource-center-casestudy-gakken-products-s",
+    "www-intra-mart-jp-case-study-005781-html",
+    "www-intra-mart-jp-case-study-006053-html",
+    "www-intra-mart-jp-case-study-006458-01-html",
+    "www-intra-mart-jp-case-study-006461-01-html",
+    "www-intra-mart-jp-case-study-006469-01-html",
+    "www-intra-mart-jp-case-study-work-005039-html",
+    "www-intra-mart-jp-case-study-005039-html",
+    "www-intra-mart-jp-case-study-006455-01-html",
+    "www-spe-soft-co-jp-seisan-casestudy-01",
+    "next-sfa-jp-next-iccard-casestudy-604",
+    "www-ntt-tx-co-jp-case-ntt-exc-2410",
+    "synups-jp-case-studies-san-en-neophoenix",
+    "dx-merrybiz-jp-case-urban-space",
+    "www-freee-co-jp-cases-aj-dreamcreate",
+    "www-freee-co-jp-cases-cchan",
+    "www-freee-co-jp-cases-dlight",
+    "www-freee-co-jp-cases-dot-jp",
+    "www-freee-co-jp-cases-ever-con",
+    "www-freee-co-jp-cases-freee-accounting",
+    "www-freee-co-jp-cases-ga-tech",
+    "www-freee-co-jp-cases-gmopepabo",
+    "www-freee-co-jp-cases-gmo-pepabo",
+    "www-freee-co-jp-cases-hanayamaudon",
+    "www-freee-co-jp-cases-howtelevision-2",
+    "www-freee-co-jp-cases-kaijin",
+    "www-freee-co-jp-cases-kobayashi",
+    "www-freee-co-jp-cases-loco-partners-2",
+    "www-freee-co-jp-cases-mediaopusplus",
+    "www-freee-co-jp-cases-reteck",
+    "www-freee-co-jp-cases-ringrow",
+    "www-freee-co-jp-cases-starland",
+    "www-freee-co-jp-cases-wantedlyinc",
+    "www-freee-co-jp-cases-yoani",
+    "www-freee-co-jp-cases-279",
+    "www-freee-co-jp-cases-bitkey",
+    "www-freee-co-jp-cases-caads",
+    "www-freee-co-jp-cases-efpolymer",
+    "www-freee-co-jp-cases-emimen",
+    "www-freee-co-jp-cases-intrix"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 37
+    },
+    "従業員が数十名以下と分かる会社": {
+      "ids": [
+        "staple-jp-ja-case-msc",
+        "kb2-sbi-bs-co-jp-case-tracks",
+        "hrmos-co-info-customers-keihi-ipec",
+        "www-freee-co-jp-cases-studyplus",
+        "www-freee-co-jp-cases-yamamoto",
+        "rdsoftware-co-jp-jirei-action",
+        "staple-jp-ja-case-banq",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "kb2-sbi-bs-co-jp-case-hatacon",
+        "kb2-sbi-bs-co-jp-case-aetcs",
+        "kb2-sbi-bs-co-jp-case-kagome-company",
+        "dx-merrybiz-jp-case-urban-space",
+        "www-freee-co-jp-cases-ever-con",
+        "www-freee-co-jp-cases-mediaopusplus",
+        "www-freee-co-jp-cases-starland",
+        "www-freee-co-jp-cases-efpolymer"
+      ],
+      "n": 16
+    },
+    "Excelや表計算ソフトで経費精算をしていた会社": {
+      "ids": [
+        "staple-jp-ja-case-msc",
+        "kb2-sbi-bs-co-jp-case-tracks",
+        "hrmos-co-info-customers-keihi-ipec",
+        "www-freee-co-jp-cases-yamamoto",
+        "rdsoftware-co-jp-jirei-action",
+        "staple-jp-ja-case-banq",
+        "staple-jp-ja-case-infcurion",
+        "staple-jp-ja-case-moneytree",
+        "staple-jp-ja-case-ownersagent",
+        "staple-jp-ja-case-tysons-and-company",
+        "kb2-sbi-bs-co-jp-case-alc-security",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "kb2-sbi-bs-co-jp-case-hatacon",
+        "kb2-sbi-bs-co-jp-case-aetcs",
+        "www-intra-mart-jp-case-study-006455-01-html",
+        "www-spe-soft-co-jp-seisan-casestudy-01",
+        "www-freee-co-jp-cases-aj-dreamcreate",
+        "www-freee-co-jp-cases-ga-tech",
+        "www-freee-co-jp-cases-kaijin",
+        "www-freee-co-jp-cases-reteck",
+        "www-freee-co-jp-cases-starland"
+      ],
+      "n": 21
+    },
+    "交通費を手で打ち込まない形にした会社": {
+      "ids": [
+        "www-freee-co-jp-cases-studyplus",
+        "staple-jp-ja-case-banq",
+        "staple-jp-ja-case-infcurion",
+        "staple-jp-ja-case-tysons-and-company",
+        "kb2-sbi-bs-co-jp-case-alc-security",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "www-spe-soft-co-jp-seisan-casestudy-01",
+        "next-sfa-jp-next-iccard-casestudy-604"
+      ],
+      "n": 8
+    },
+    "電子帳簿保存法やインボイス制度への対応を挙げた会社": {
+      "ids": [
+        "kb2-sbi-bs-co-jp-case-rigakubody",
+        "kb2-sbi-bs-co-jp-case-tracks",
+        "kb2-sbi-bs-co-jp-case-alc-security",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "kb2-sbi-bs-co-jp-case-jhn",
+        "kb2-sbi-bs-co-jp-case-aetcs",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "kb2-sbi-bs-co-jp-case-indo-sakura",
+        "www-intra-mart-jp-case-study-006455-01-html",
+        "www-freee-co-jp-cases-emimen"
+      ],
+      "n": 10
+    },
+    "小口現金や現金での精算をやめるか減らした会社": {
+      "ids": [
+        "hrmos-co-info-customers-keihi-ipec",
+        "www-freee-co-jp-cases-studyplus",
+        "kb2-sbi-bs-co-jp-case-hatacon",
+        "dx-merrybiz-jp-case-urban-space",
+        "www-freee-co-jp-cases-dlight",
+        "www-freee-co-jp-cases-ever-con"
+      ],
+      "n": 6
+    },
+    "複数の店舗・拠点・工場から申請が集まる会社": {
+      "ids": [
+        "kb2-sbi-bs-co-jp-case-rigakubody",
+        "hrmos-co-info-customers-keihi-tecnisco",
+        "staple-jp-ja-case-ownersagent",
+        "kb2-sbi-bs-co-jp-case-alc-security",
+        "kb2-sbi-bs-co-jp-case-jhn",
+        "kb2-sbi-bs-co-jp-case-audio-technica",
+        "www-intra-mart-jp-case-study-006455-01-html",
+        "www-freee-co-jp-cases-aj-dreamcreate",
+        "www-freee-co-jp-cases-dot-jp",
+        "www-freee-co-jp-cases-hanayamaudon",
+        "www-freee-co-jp-cases-dlight"
+      ],
+      "n": 11
+    },
+    "申請の誤り・不備・差し戻しを挙げた会社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006102-html",
+        "hrmos-co-info-customers-keihi-ipec",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "kb2-sbi-bs-co-jp-case-hatacon",
+        "kb2-sbi-bs-co-jp-case-jhn",
+        "kb2-sbi-bs-co-jp-case-indo-sakura",
+        "www-intra-mart-jp-case-study-005781-html",
+        "www-ntt-tx-co-jp-case-ntt-exc-2410",
+        "www-freee-co-jp-cases-gmopepabo"
+      ],
+      "n": 9
+    },
+    "別の会計ソフトや基幹システムとつないだ会社": {
+      "ids": [
+        "kb2-sbi-bs-co-jp-case-alc-security",
+        "kb2-sbi-bs-co-jp-case-anywork",
+        "kb2-sbi-bs-co-jp-case-jhn",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "kb2-sbi-bs-co-jp-case-audio-technica",
+        "www-intra-mart-jp-case-study-006469-01-html",
+        "www-intra-mart-jp-case-study-004272-html",
+        "www-spe-soft-co-jp-seisan-casestudy-01"
+      ],
+      "n": 8
+    }
+  }
+}
