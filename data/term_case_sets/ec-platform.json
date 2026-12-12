@@ -1,0 +1,126 @@
+{
+  "term": "ECプラットフォーム",
+  "slug": "99a1c44a-7147-4015-8f93-407cf5b21604",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたECプラットフォームの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、自社のネット通販サイト（BtoB・社員向けを含む）を、ECのパッケージやクラウドのサービス、開発の委託で新しく立ち上げた、作り直した、複数のサイトを統合した、サーバーや基盤を移した、基幹システムとつないで作り替えた事例。モール出店の運用、在庫や受注の一元管理ツールだけの事例、決済代行や不正検知だけの事例、集客・広告・SEO・レビュー・サイズ表示などの販促ツール、コールセンター、物流・梱包、コーディングやテストの受託だけの事例、受発注システムやEDI（取引先との受発注のWeb化）は入れない。cases は全事例データから一件ずつ確かめて選んだもの（件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "resource-sharing-co-jp-case-study-fete-du-cafe",
+    "c-limber-co-jp-voice-7425",
+    "www-sbpayment-jp-case-sanyo-shokai",
+    "www-serverworks-co-jp-case-kubarahonke-html",
+    "www-mars-tohken-co-jp-case-ec-for-employees",
+    "resource-sharing-co-jp-results-wayo",
+    "service-dgcm-jp-siws-case-fairplay",
+    "service-dgcm-jp-siws-case-peachjohn",
+    "www-nskint-co-jp-interview-gdo",
+    "www-nskint-co-jp-interview-hardoff",
+    "c-limber-co-jp-voice-7432",
+    "transcosmos-ecx-jp-case-meijiseikapharma",
+    "www-tds-g-co-jp-case-2080",
+    "hnavi-co-jp-hp-case-2896",
+    "hnavi-co-jp-hp-case-2897",
+    "hnavi-co-jp-hp-case-2882",
+    "hnavi-co-jp-hp-case-2890",
+    "moin-co-jp-case",
+    "mintomo-co-jp-case-detail-1",
+    "www-lifepepper-co-jp-works-hashy",
+    "www-lifepepper-co-jp-works-maruwa",
+    "makertown-jp-case-ec-case-yagi",
+    "makertown-jp-case-ec-case-tominagaboeki",
+    "makertown-jp-case-ec-case-topstarjapan",
+    "makertown-jp-case-ec-case-waco",
+    "makertown-jp-case-ec-case-wakopro",
+    "makertown-jp-case-ec-case-moririn",
+    "www-cmswp-jp-casestudy-casestudy-2",
+    "www-cmswp-jp-casestudy-casestudy-6",
+    "www-bbtower-co-jp-case-dgbt",
+    "xp-cloud-jp-case-ms-sol-html",
+    "www-trans-cosmos-digtec-co-jp-case-p-1446",
+    "prismatix-jp-casestudies-muji",
+    "levii-co-jp-cases-23",
+    "www-a-i-d-co-jp-case-case16",
+    "www-timedia-co-jp-case-3ec",
+    "forbis-jp-voice-v4-html",
+    "www-winserver-ne-jp-voice-detail-case28-html",
+    "fastcoding-jp-voice-allied-thai",
+    "fs2x-future-shop-jp-cases",
+    "www-enatural-co-jp-case-utsu-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 10
+    },
+    "小売や通販の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "retail"
+        ]
+      },
+      "ids": [],
+      "n": 21
+    },
+    "食品の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "food"
+        ]
+      },
+      "ids": [],
+      "n": 7
+    },
+    "外国語や海外向けの通販サイトを作った会社": {
+      "ids": [
+        "resource-sharing-co-jp-results-wayo",
+        "www-lifepepper-co-jp-works-hashy",
+        "www-lifepepper-co-jp-works-maruwa",
+        "fastcoding-jp-voice-allied-thai"
+      ],
+      "n": 4
+    },
+    "客が自分で名入れやデザインを決めて注文できるサイトを作った会社": {
+      "ids": [
+        "makertown-jp-case-ec-case-yagi",
+        "makertown-jp-case-ec-case-tominagaboeki",
+        "makertown-jp-case-ec-case-topstarjapan",
+        "makertown-jp-case-ec-case-waco",
+        "makertown-jp-case-ec-case-wakopro",
+        "makertown-jp-case-ec-case-moririn",
+        "hnavi-co-jp-hp-case-2896",
+        "hnavi-co-jp-hp-case-2890"
+      ],
+      "n": 8
+    },
+    "サイトを動かすサーバーや基盤をクラウドなどに移した会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-kubarahonke-html",
+        "www-trans-cosmos-digtec-co-jp-case-p-1446",
+        "www-winserver-ne-jp-voice-detail-case28-html",
+        "prismatix-jp-casestudies-muji"
+      ],
+      "n": 4
+    },
+    "通販サイトを基幹システムや在庫、受注から発送までの仕組みとつないだ会社": {
+      "ids": [
+        "service-dgcm-jp-siws-case-peachjohn",
+        "www-timedia-co-jp-case-3ec",
+        "www-nskint-co-jp-interview-hardoff",
+        "www-a-i-d-co-jp-case-case16",
+        "prismatix-jp-casestudies-muji",
+        "forbis-jp-voice-v4-html"
+      ],
+      "n": 6
+    },
+    "店とネットの顧客や在庫をつないだ会社": {
+      "ids": [
+        "fs2x-future-shop-jp-cases",
+        "www-nskint-co-jp-interview-hardoff",
+        "prismatix-jp-casestudies-muji"
+      ],
+      "n": 3
+    }
+  }
+}
