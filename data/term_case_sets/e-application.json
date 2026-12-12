@@ -1,0 +1,106 @@
+{
+  "term": "電子申請",
+  "slug": "7054d912-e531-47f5-9a2d-d1301d00efb6",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた電子申請の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、組織の外とのあいだで出し入れする申請・届出・申告をオンラインにした事例に限った。自治体が住民や事業者から受ける申請（給付金、学童保育、口座振替、イベント応募など）、会社が役所へ出す届出・申告（e-Govでの協定届・就業規則の届出、e-TaxやeLTAXでの申告）、学校の出願や取引先・テナントからの申請を受け付ける仕組みを入れたもの。社内の申請と承認（ワークフロー）、従業員が会社へ出す年末調整や入社手続きの申請、電子契約、窓口の順番案内は入れない。「電子申請機能」に触れるだけで何を出したかが分からない事例も入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。同じ自治体の同じ事業を二つの事例に分けて載せている匿名の事例は companyOf で1社にまとめた。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "uhuru-co-jp-case-saitama",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-b-c6db025a",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-b0-8f-e4-b",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e7-8-d9bdb9e4",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e7-89-a9-e4-b",
+    "max-com-co-jp-cases-e5-ae-98-e5-85-ac-e5-ba-81-e5-ad-a6-e7-a",
+    "airpost-toppan-edge-co-jp-service-contents-casestudy-urakawa",
+    "www-nw-system-co-jp-case-e5-b8-82-e5-b7-9d-e5-b8-82",
+    "kitera-cloud-jp-biz-voice-aiki-ph",
+    "kitera-cloud-jp-biz-voice-criax",
+    "kitera-cloud-jp-biz-voice-seavac",
+    "kitera-cloud-jp-biz-voice-fukuoka-es",
+    "kitera-cloud-jp-biz-voice-daisei",
+    "www-freee-co-jp-cases-freee-004",
+    "www-freee-co-jp-cases-gift10",
+    "www-smfl-co-jp-asp-introduction-interview01-html",
+    "www-mjs-co-jp-products-case-hasegawa",
+    "bitstar-jp-works-42948",
+    "kintone-stec-co-jp-case-case04-html",
+    "www-intra-mart-jp-case-study-006276-html"
+  ],
+  "companyOf": {
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-b-c6db025a": "自治体（入学準備金の支給事務）",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-b0-8f-e4-b": "自治体（入学準備金の支給事務）",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e7-8-d9bdb9e4": "自治体（物価高騰給付金の支給事務）",
+    "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e7-89-a9-e4-b": "自治体（物価高騰給付金の支給事務）"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 7
+    },
+    "作業時間が減った会社（数字あり）": {
+      "ids": [
+        "kitera-cloud-jp-biz-voice-aiki-ph",
+        "kitera-cloud-jp-biz-voice-criax",
+        "www-freee-co-jp-cases-freee-004",
+        "www-freee-co-jp-cases-gift10"
+      ],
+      "n": 4
+    },
+    "数字を示した自治体": {
+      "ids": [
+        "uhuru-co-jp-case-saitama",
+        "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e5-b-c6db025a",
+        "max-com-co-jp-cases-e8-87-aa-e6-b2-bb-e4-bd-93-e7-8-d9bdb9e4"
+      ],
+      "n": 3
+    },
+    "従業員が数十名までの会社": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 4
+    },
+    "自治体": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "public"
+        ]
+      },
+      "ids": [],
+      "n": 6
+    },
+    "税の電子申告（e-Tax・eLTAX）": {
+      "ids": [
+        "www-freee-co-jp-cases-freee-004",
+        "www-freee-co-jp-cases-gift10",
+        "www-smfl-co-jp-asp-introduction-interview01-html",
+        "www-mjs-co-jp-products-case-hasegawa"
+      ],
+      "n": 4
+    },
+    "不備や入力ミスが減った": {
+      "ids": [
+        "airpost-toppan-edge-co-jp-service-contents-casestudy-urakawa",
+        "www-intra-mart-jp-case-study-006276-html",
+        "www-mjs-co-jp-products-case-hasegawa",
+        "www-smfl-co-jp-asp-introduction-interview01-html"
+      ],
+      "n": 4
+    },
+    "取引先・テナント・受験生からの申請": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006276-html",
+        "kintone-stec-co-jp-case-case04-html",
+        "bitstar-jp-works-42948"
+      ],
+      "n": 3
+    }
+  }
+}
