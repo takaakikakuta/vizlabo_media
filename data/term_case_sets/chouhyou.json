@@ -2,7 +2,7 @@
   "term": "帳票システム",
   "slug": "b94726d7-8d6e-4bb0-8c4a-331c5d648b29",
   "asOf": "2026-12",
-  "note": "",
+  "note": "FAQの回答で「事例マニアで集めた帳票システムの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、請求書・納品書・伝票・明細・証明書・月報などの決まった様式の書類を、業務システムのデータから作って印刷・PDF・FAX・Webで出す仕組み（帳票の設計ツール、帳票の出力エンジン、電子帳票の保存と配信、輸出帳票の作成、送り状の印刷）を入れた事例。業務ソフトの会社が自社製品に帳票の出力エンジンを組み込んだ事例も入れた。AI-OCRなどで紙の帳票を読み取る事例、現場で書き込む点検表などの入力の事例、給与明細だけを電子で配る専用サービスの事例（給与計算の範囲）、BIツールや会計ソフトで集計表を作るだけの事例、帳票がほかの仕組みの付け足しの事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
   "cases": [
     "www-createform-jp-case-designphil-detail-html",
     "www-createform-jp-case-holon-detail-html",
@@ -54,5 +54,85 @@
     "reflexworks-jp-success-stories-html",
     "www-xcat-co-jp-ja-service-case-iwabuchi-html"
   ],
-  "counts": {}
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 28
+    },
+    "紙の帳票の量や紙のコストを減らした会社": {
+      "ids": [
+        "www-nhs-co-jp-package-paples-cases-housetec-case-html",
+        "www-nhs-co-jp-package-paples-cases-marubeni-case-html",
+        "service-infocom-co-jp-ecm-case-yakult-html",
+        "www-createform-jp-case-j-fla-detail-html"
+      ],
+      "n": 4
+    },
+    "従業員100名未満の会社": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 4
+    },
+    "基幹システムの入れ替えに合わせて帳票を移した会社": {
+      "ids": [
+        "www-nhs-co-jp-package-paples-cases-housetec-case-html",
+        "service-infocom-co-jp-ecm-case-yakult-html",
+        "www-nhs-co-jp-package-paples-cases-daiichipan-case-html",
+        "www-nhs-co-jp-package-paples-cases-kyorin-case-html",
+        "www-createform-jp-case-j-fla-detail-html",
+        "service-infocom-co-jp-ecm-case-jp-html",
+        "www-sunplan-co-jp-case-327"
+      ],
+      "n": 7
+    },
+    "帳票の作成や修正を社内でできるようにした会社": {
+      "ids": [
+        "www-createform-jp-case-netprotections-detail-html",
+        "www-createform-jp-case-j-fla-detail-html",
+        "m2soft-co-jp-case-case-somec",
+        "www-createform-jp-case-tori-info-detail-html",
+        "www-nhs-co-jp-package-paples-cases-daiichipan-case-html",
+        "www-nhs-co-jp-package-paples-cases-naito-case-html"
+      ],
+      "n": 6
+    },
+    "インボイス制度や税率の変更に合わせて帳票を直した会社": {
+      "ids": [
+        "www-createform-jp-case-designphil-detail-html",
+        "www-nhs-co-jp-package-paples-cases-kyorin-case-html",
+        "www-nhs-co-jp-package-paples-cases-morinagamilk-case-html"
+      ],
+      "n": 3
+    },
+    "帳票を取引先や組合員へ電子で届けた会社": {
+      "ids": [
+        "www-createform-jp-case-mitsumori-steel-detail-html",
+        "www-nhs-co-jp-package-paples-cases-nissanchemical-case-html",
+        "www-nhs-co-jp-package-paples-cases-nittetsusumikin-case-html",
+        "www-rakurakumeisai-jp-casestudies-hyperpc-php",
+        "www-rakurakumeisai-jp-casestudies-rinnet-php",
+        "www-nhs-co-jp-package-paples-cases-janagano-case-html"
+      ],
+      "n": 6
+    },
+    "出した帳票を電子で保存して検索できるようにした会社": {
+      "ids": [
+        "www-nhs-co-jp-package-paples-cases-janagano-case-html",
+        "www-nhs-co-jp-package-paples-cases-naito-case-html",
+        "www-nhs-co-jp-package-paples-cases-reciphd-case-html",
+        "www-nhs-co-jp-package-paples-cases-marubeni-case-html",
+        "service-infocom-co-jp-ecm-case-yakult-html",
+        "www-nhs-co-jp-package-paples-cases-kyorin-case-html"
+      ],
+      "n": 6
+    }
+  }
 }
