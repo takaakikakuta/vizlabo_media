@@ -3,17 +3,12 @@
   "slug": "d71483f7-1bea-43ba-ac4b-3cbbc879c8ce",
   "asOf": "2026-12",
   "note": "FAQの回答で「事例マニアで集めたワークフローシステムの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、稟議書や申請書、決裁、回覧など社内の申請と承認の流れを、ワークフローシステムや電子決裁の仕組みに載せた事例。経費・旅費の精算が中心の事例（経費精算システムの記事で扱う）、取引先との契約の締結が中心の事例、ワークフローを積んだ基盤のサーバー移行やID管理だけの事例、チラシ制作や営業管理の道具に承認機能が付いているだけの事例、取引先に出す書類への押印だけの事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
-  "companyOf": {
-    "www-nttdata-tokai-co-jp-casestudy-tokairika-html": "東海理化",
-    "www-intra-mart-jp-case-study-006472-01-html": "東海理化"
-  },
   "cases": [
     "jugaad-co-jp-case-raft",
     "kickflow-com-casestudy-jp-logistics",
     "kickflow-com-casestudy-kobayashi-pharmaceutical",
     "www-r3it-com-case-hoshinoresorts",
     "cloudpack-jp-casestudy-25-18-metro-ad-html",
-    "dstmp-shachihata-co-jp-case-striders",
     "si-mitani-corp-co-jp-solution-case-fukuicoop-html",
     "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
     "www-createwebflow-jp-case",
@@ -44,7 +39,6 @@
     "www-intra-mart-jp-case-study-006471-01-html",
     "www-intra-mart-jp-case-study-006482-01-html",
     "www-itfit-co-jp-kintone-workflow-case-study-202109-001",
-    "www-nttdata-tokai-co-jp-casestudy-tokairika-html",
     "www-softcreate-co-jp-case-aeonpet-workflow",
     "jugaad-co-jp-case-fan-pro",
     "jugaad-co-jp-case-kitanihon-autobacs",
@@ -57,7 +51,6 @@
     "www-createwebflow-jp-case-atc-co-detail-html",
     "www-createwebflow-jp-case-nittsushoji-detail-html",
     "www-createwebflow-jp-case-tjmdesign-detail-html",
-    "www-ctcs-co-jp-casestudy-detail-13",
     "www-intra-mart-jp-case-study-004411-html",
     "www-intra-mart-jp-case-study-005551-html",
     "www-intra-mart-jp-case-study-006429-01-html",
@@ -82,23 +75,13 @@
     "www-createform-jp-case-paf-detail-html",
     "www-intra-mart-jp-case-study-004558-html",
     "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
-    "www-wowtalk-jp-case-matsuhaya",
-    "dstmp-shachihata-co-jp-case-atsugi-midori",
-    "dstmp-shachihata-co-jp-case-dai-nippon-printing",
-    "dstmp-shachihata-co-jp-case-fsastech",
-    "dstmp-shachihata-co-jp-case-handenko",
-    "dstmp-shachihata-co-jp-case-jora",
-    "dstmp-shachihata-co-jp-case-kinsetu",
-    "dstmp-shachihata-co-jp-case-ngas",
-    "dstmp-shachihata-co-jp-case-shin-hibarigaoka",
-    "dstmp-shachihata-co-jp-case-tokai-cci",
-    "dstmp-shachihata-co-jp-case-muroran-it"
+    "www-wowtalk-jp-case-matsuhaya"
   ],
   "counts": {
     "効果を数字で示した会社": {
       "rule": "hasNumbers",
       "ids": [],
-      "n": 49
+      "n": 38
     },
     "承認・決裁までの日数を前後で比べた会社": {
       "ids": [
@@ -114,21 +97,14 @@
         "www-ctc-eimanager-jp-case-paypayginkou-html",
         "www-intra-mart-jp-case-study-006127-html",
         "www-intra-mart-jp-case-study-006471-01-html",
-        "www-nttdata-tokai-co-jp-casestudy-tokairika-html",
         "www-createform-jp-case-paf-detail-html",
         "www-intra-mart-jp-case-study-004558-html",
-        "www-wowtalk-jp-case-matsuhaya",
-        "dstmp-shachihata-co-jp-case-atsugi-midori",
-        "dstmp-shachihata-co-jp-case-fsastech",
-        "dstmp-shachihata-co-jp-case-ngas",
-        "dstmp-shachihata-co-jp-case-shin-hibarigaoka",
-        "dstmp-shachihata-co-jp-case-tokai-cci"
+        "www-wowtalk-jp-case-matsuhaya"
       ],
-      "n": 21
+      "n": 15
     },
-    "従業員が100名以下と分かる会社": {
+    "従業員が数十名と分かる会社": {
       "ids": [
-        "jugaad-co-jp-case-raft",
         "www-createwebflow-jp-case-aosdata-detail-html",
         "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
         "www-createwebflow-jp-case-takasakicci-detail-html",
@@ -136,15 +112,9 @@
         "jugaad-co-jp-case-takko",
         "www-utc-net-co-jp-case-study-case-sanshokaken",
         "kb2-sbi-bs-co-jp-case-aetcs",
-        "www-createwebflow-jp-case-atc-co-detail-html",
-        "dstmp-shachihata-co-jp-case-atsugi-midori",
-        "dstmp-shachihata-co-jp-case-kinsetu",
-        "dstmp-shachihata-co-jp-case-striders",
-        "dstmp-shachihata-co-jp-case-jora",
-        "dstmp-shachihata-co-jp-case-tokai-cci",
-        "jugaad-co-jp-case-fan-pro"
+        "www-createwebflow-jp-case-atc-co-detail-html"
       ],
-      "n": 15
+      "n": 8
     },
     "ワークフローや申請の様式を整理して減らすか一つにまとめた会社": {
       "ids": [
@@ -178,12 +148,9 @@
         "www-createwebflow-jp-case-tsuruta-denki-detail-html",
         "jugaad-co-jp-case-kitanihon-autobacs",
         "www-createwebflow-jp-case-tjmdesign-detail-html",
-        "www-intra-mart-jp-case-study-004558-html",
-        "dstmp-shachihata-co-jp-case-handenko",
-        "dstmp-shachihata-co-jp-case-kinsetu",
-        "dstmp-shachihata-co-jp-case-shin-hibarigaoka"
+        "www-intra-mart-jp-case-study-004558-html"
       ],
-      "n": 15
+      "n": 12
     },
     "ワークフローをビジネスチャットとつないだ会社": {
       "ids": [
@@ -201,7 +168,6 @@
       "ids": [
         "kickflow-com-casestudy-jp-logistics",
         "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
-        "dstmp-shachihata-co-jp-case-tokai-cci",
         "www-createwebflow-jp-case-inochio-detail-html",
         "www-createwebflow-jp-case",
         "www-intra-mart-jp-case-study-006456-01-html",
@@ -210,7 +176,7 @@
         "www-nhs-co-jp-sap-cases",
         "www-techvan-co-jp-casestudy-suntory-bf"
       ],
-      "n": 10
+      "n": 9
     },
     "紙の削減を数字で示した会社": {
       "ids": [
@@ -220,19 +186,12 @@
         "www-intra-mart-jp-case-study-006456-01-html",
         "www-intra-mart-jp-case-study-006277-html",
         "www-intra-mart-jp-case-study-006425-01-html",
-        "dstmp-shachihata-co-jp-case-atsugi-midori",
-        "dstmp-shachihata-co-jp-case-handenko",
-        "dstmp-shachihata-co-jp-case-jora",
-        "dstmp-shachihata-co-jp-case-kinsetu",
-        "dstmp-shachihata-co-jp-case-ngas",
-        "dstmp-shachihata-co-jp-case-shin-hibarigaoka",
         "www-createwebflow-jp-case-kitakikai-detail-html"
       ],
-      "n": 13
+      "n": 7
     },
-    "病院・介護・福祉・調剤薬局の事業者": {
+    "介護・福祉・調剤薬局の事業者": {
       "ids": [
-        "dstmp-shachihata-co-jp-case-shin-hibarigaoka",
         "jugaad-co-jp-case-raft",
         "www-iftc-svc-co-jp-case-total-case-03-html",
         "www-createform-jp-case-paf-detail-html",
@@ -240,23 +199,19 @@
         "www-intra-mart-jp-case-study-006444-01-html",
         "www-intra-mart-jp-case-study-006454-01-html"
       ],
-      "n": 7
+      "n": 6
     },
-    "自治体・大学・商工会議所などの団体": {
+    "自治体・大学・商工会議所": {
       "ids": [
         "si-mitani-corp-co-jp-solution-case-kanazawa-u-html",
         "www-jbs-co-jp-case-microsoftpowerapps-citydatehokkaido",
         "www-intra-mart-jp-case-study-005551-html",
-        "dstmp-shachihata-co-jp-case-muroran-it",
         "kickflow-com-casestudy-kindai-university",
         "www-intra-mart-jp-case-study-004558-html",
-        "dstmp-shachihata-co-jp-case-atsugi-midori",
         "www-createwebflow-jp-case-hamamatsu-cci-detail-html",
-        "www-createwebflow-jp-case-takasakicci-detail-html",
-        "dstmp-shachihata-co-jp-case-tokai-cci",
-        "dstmp-shachihata-co-jp-case-jora"
+        "www-createwebflow-jp-case-takasakicci-detail-html"
       ],
-      "n": 11
+      "n": 7
     }
   }
 }
