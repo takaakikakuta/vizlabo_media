@@ -1,0 +1,127 @@
+{
+  "term": "キャッシュレス決済",
+  "slug": "e9430450-4f70-4e6d-911c-b7f2a219b2ee",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたキャッシュレス決済の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、店頭や窓口、現場、会費や料金の集金で、クレジットカード・電子マネー・QRコード決済・交通系IC・顔認証などの支払い手段を新しく入れ、現金や振込の扱いを減らした事例（決済端末、キャッシュレス対応の精算機、ゲート決済、会費のWEB決済、買取代金のスマートフォン受け取りを含む）。ネット通販のオンライン決済代行・不正検知だけの事例、コンビニ収納だけの事例、口座振替、法人カードや経費精算の事例、モバイルオーダーだけの事例、POSレジやセルフレジが主役で支払い手段の話が中心でない事例（POSレジ・セルフレジの一覧に入れる）は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "paypay-ne-jp-store-selfpayment-casestudy-1001-sega",
+    "timespay-jp-uservoice-bakachin-html",
+    "flexcompay-jcm-hq-co-jp-case-c001044",
+    "www-sbpayment-jp-case-kankyosho",
+    "miitus-jp-cases-obog-meiyu-sc-html",
+    "miitus-jp-cases-2022-08",
+    "timespay-jp-uservoice-hikarigaoka-animalhospital-html",
+    "timespay-jp-uservoice-aoyama-dentalclinic-html",
+    "timespay-jp-uservoice-furoen-html",
+    "timespay-jp-uservoice-kogiya-html",
+    "timespay-jp-uservoice-tengenzitei-html",
+    "timespay-jp-uservoice-urupool-html",
+    "www-sbpayment-jp-case-mitsuhakai",
+    "www-sbpayment-jp-case-scogroup",
+    "www-sbpayment-jp-case-bookoff",
+    "choqi-co-jp-choqipay-works-clinic01-html",
+    "choqi-co-jp-choqipay-works-pharmacy02-html",
+    "starpay-netstars-co-jp-case-2022-27-47",
+    "starpay-netstars-co-jp-case-2022-28-38",
+    "www-linkprocessing-co-jp-case-study-detail-art",
+    "www-linkprocessing-co-jp-case-study-detail-go",
+    "yamadataro-jp-howto-casestudy-ramp-zero",
+    "bigal-co-jp-case",
+    "flexcompay-jcm-hq-co-jp-case-c001070",
+    "flexcompay-jcm-hq-co-jp-case-c001164",
+    "freeid-dxyz-co-jp-works-works-3122",
+    "www-hightech-co-jp-service-customer-html",
+    "www-jams-co-jp-case-membership-online-payment",
+    "www-dsk-ec-jp-case-shibuya-ku",
+    "www-f-crm-jp-case-case11-html",
+    "regi-less-jp-case-ramendanbo",
+    "www-moov-jp-casestudy-golfclinic",
+    "www-mars-tohken-co-jp-case-ec-for-employees",
+    "www-mds-ne-jp-tsunagoo-case-04-heiankaku-html"
+  ],
+  "companyOf": {
+    "miitus-jp-cases-2022-08": "筑波大学蹴球部同窓会茗友サッカークラブ",
+    "miitus-jp-cases-obog-meiyu-sc-html": "筑波大学蹴球部同窓会茗友サッカークラブ"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": []
+    },
+    "飲食店や食品の店": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "food"
+        ]
+      },
+      "ids": []
+    },
+    "クリニックや薬局、動物病院などの医療の事業者": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "medical"
+        ]
+      },
+      "ids": []
+    },
+    "会費や保育料、税金などの集金を現金や振込から切り替えた会社": {
+      "ids": [
+        "www-sbpayment-jp-case-mitsuhakai",
+        "miitus-jp-cases-obog-meiyu-sc-html",
+        "www-jams-co-jp-case-membership-online-payment",
+        "www-dsk-ec-jp-case-shibuya-ku",
+        "www-mars-tohken-co-jp-case-ec-for-employees"
+      ],
+      "n": 5
+    },
+    "QRコード決済を入れた会社": {
+      "ids": [
+        "paypay-ne-jp-store-selfpayment-casestudy-1001-sega",
+        "starpay-netstars-co-jp-case-2022-27-47",
+        "starpay-netstars-co-jp-case-2022-28-38",
+        "www-moov-jp-casestudy-golfclinic"
+      ],
+      "n": 4
+    },
+    "多くの店や拠点にまとめて広げた会社": {
+      "ids": [
+        "paypay-ne-jp-store-selfpayment-casestudy-1001-sega",
+        "starpay-netstars-co-jp-case-2022-27-47",
+        "starpay-netstars-co-jp-case-2022-28-38",
+        "www-linkprocessing-co-jp-case-study-detail-art",
+        "choqi-co-jp-choqipay-works-pharmacy02-html",
+        "www-sbpayment-jp-case-scogroup"
+      ],
+      "n": 6
+    },
+    "持ち運べる端末で席や現場で払えるようにした会社": {
+      "ids": [
+        "timespay-jp-uservoice-bakachin-html",
+        "timespay-jp-uservoice-kogiya-html",
+        "timespay-jp-uservoice-tengenzitei-html",
+        "www-linkprocessing-co-jp-case-study-detail-art",
+        "www-linkprocessing-co-jp-case-study-detail-go"
+      ],
+      "n": 5
+    },
+    "窓口に人を置かずに払えるようにした会社": {
+      "ids": [
+        "yamadataro-jp-howto-casestudy-ramp-zero",
+        "bigal-co-jp-case",
+        "www-sbpayment-jp-case-kankyosho",
+        "www-linkprocessing-co-jp-case-study-detail-go"
+      ],
+      "n": 4
+    },
+    "POSレジやセルフレジとあわせて入れた会社": {
+      "ids": [
+        "www-f-crm-jp-case-case11-html",
+        "regi-less-jp-case-ramendanbo",
+        "www-moov-jp-casestudy-golfclinic"
+      ],
+      "n": 3
+    }
+  }
+}
