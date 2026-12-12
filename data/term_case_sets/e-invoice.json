@@ -58,5 +58,180 @@
     "www-intra-mart-jp-case-study-006452-01-html",
     "www-mjs-co-jp-products-case-sibuya",
     "www-nhs-co-jp-package-paples-cases-nissanchemical-case-html"
-  ]
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 35
+    },
+    "請求書を発行・送付する側の会社": {
+      "ids": [
+        "www-rakurakumeisai-jp-casestudies-hyperpc-php",
+        "www-rakurakumeisai-jp-casestudies-rinnet-php",
+        "www-freee-co-jp-cases-shimizukangyo",
+        "www-freee-co-jp-cases-chiyoda-gomu-2",
+        "www-freee-co-jp-cases-kinkidanboru",
+        "www-freee-co-jp-cases-matrix",
+        "www-freee-co-jp-cases-president",
+        "www-freee-co-jp-cases-tokyu-sports-system",
+        "www-freee-co-jp-cases-decofarm",
+        "www-freee-co-jp-cases-kinoene",
+        "www-freee-co-jp-cases-ty",
+        "www-freee-co-jp-cases-ja-osaka",
+        "www-createform-jp-case-designphil-detail-html",
+        "www-createform-jp-case-mitsumori-steel-detail-html",
+        "www-createform-jp-case-amanofoods-detail-html",
+        "www-nhs-co-jp-package-paples-cases-morinagamilk-case-html",
+        "www-nhs-co-jp-package-paples-cases-nissanchemical-case-html",
+        "www-r-ac-co-jp-case-3655",
+        "www-mjs-co-jp-products-case-sibuya",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-kobuy-co-jp-sup-unv-case-kyoritsu-denshi-sangyo"
+      ],
+      "n": 21
+    },
+    "請求書を受け取る側の会社": {
+      "ids": [
+        "andpad-jp-cases-11321",
+        "cloud-ace-jp-case-detail95",
+        "media-invoice-ne-jp-case-education-kumon-html",
+        "media-invoice-ne-jp-case-life-to-sho-html",
+        "media-invoice-ne-jp-case-lodging-zetton-html",
+        "media-invoice-ne-jp-case-manufacturing-kobayashi-html",
+        "media-invoice-ne-jp-case-manufacturing-towa-html",
+        "media-invoice-ne-jp-case-transportation-nankai-html",
+        "www-fastaccounting-jp-case-20221007-10359",
+        "www-fastaccounting-jp-case-20230116-10010",
+        "www-fastaccounting-jp-case-20230427-11225",
+        "www-fastaccounting-jp-case-20240125-12376",
+        "www-fastaccounting-jp-case-adkholdings",
+        "www-fastaccounting-jp-case-kissei",
+        "www-cresco-es-co-jp-case-news-1089",
+        "www-oneplat-co-jp-case-oneplat-e3-81-ae-e5-b0-8e-e5-85-a5-e3",
+        "www-smartocr-jp-cases-case018-html",
+        "cloudpack-jp-casestudy-25-30-iret-html",
+        "knime-infocom-jp-works-automatic-invoice-checking",
+        "www-concur-co-jp-resource-center-casestudy-gakken-products-s",
+        "www-firstcontact-co-jp-casestudy-case02-html",
+        "www-freee-co-jp-cases-dricos",
+        "www-freee-co-jp-cases-kanetaya",
+        "www-quest-co-jp-case-rpa-02-html",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "www-freee-co-jp-cases-ds-transport",
+        "www-intra-mart-jp-case-study-006452-01-html"
+      ],
+      "n": 27
+    },
+    "取引先の電子受け取りへの切り替えを示した会社": {
+      "ids": [
+        "andpad-jp-cases-11321",
+        "www-rakurakumeisai-jp-casestudies-hyperpc-php",
+        "www-rakurakumeisai-jp-casestudies-rinnet-php",
+        "www-freee-co-jp-cases-shimizukangyo",
+        "www-freee-co-jp-cases-kinkidanboru"
+      ],
+      "n": 5
+    },
+    "インボイス制度・電帳法への対応を挙げた会社": {
+      "ids": [
+        "media-invoice-ne-jp-case-education-kumon-html",
+        "www-fastaccounting-jp-case-20240125-12376",
+        "www-createform-jp-case-designphil-detail-html",
+        "www-mjs-co-jp-products-case-izurashi",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "www-ccinnovation-co-jp-case-gyomukoritsu-komatsudenshi",
+        "www-ccinnovation-co-jp-case-gyoumukouritu-nadadenki",
+        "www-freee-co-jp-cases-ja-osaka",
+        "www-freee-co-jp-cases-jinwakai",
+        "www-freee-co-jp-cases-kinoene",
+        "www-intra-mart-jp-case-study-006452-01-html",
+        "www-fastaccounting-jp-case-20221007-10359",
+        "www-firstcontact-co-jp-casestudy-case02-html",
+        "www-freee-co-jp-cases-ds-transport"
+      ],
+      "n": 14
+    },
+    "うちインボイス制度に触れた会社": {
+      "ids": [
+        "media-invoice-ne-jp-case-education-kumon-html",
+        "www-fastaccounting-jp-case-20240125-12376",
+        "www-createform-jp-case-designphil-detail-html",
+        "www-mjs-co-jp-products-case-izurashi",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "www-ccinnovation-co-jp-case-gyomukoritsu-komatsudenshi",
+        "www-ccinnovation-co-jp-case-gyoumukouritu-nadadenki",
+        "www-freee-co-jp-cases-ja-osaka",
+        "www-freee-co-jp-cases-jinwakai",
+        "www-freee-co-jp-cases-kinoene",
+        "www-intra-mart-jp-case-study-006452-01-html"
+      ],
+      "n": 11
+    },
+    "AI-OCRで請求書を読み取った会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail95",
+        "www-fastaccounting-jp-case-20221007-10359",
+        "www-fastaccounting-jp-case-20230116-10010",
+        "www-fastaccounting-jp-case-20230427-11225",
+        "www-fastaccounting-jp-case-20240125-12376",
+        "www-smartocr-jp-cases-case018-html",
+        "www-firstcontact-co-jp-casestudy-case02-html",
+        "www-freee-co-jp-cases-dricos",
+        "www-freee-co-jp-cases-kanetaya",
+        "www-quest-co-jp-case-rpa-02-html",
+        "www-cresco-es-co-jp-case-news-1089",
+        "www-fastaccounting-jp-case-kissei",
+        "kb2-sbi-bs-co-jp-case-amiya",
+        "www-freee-co-jp-cases-ds-transport"
+      ],
+      "n": 14
+    },
+    "従業員が数十名以下の会社と個人事業主": {
+      "ids": [
+        "andpad-jp-cases-11321",
+        "www-createform-jp-case-mitsumori-steel-detail-html",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-kobuy-co-jp-sup-unv-case-kyoritsu-denshi-sangyo",
+        "www-mjs-co-jp-products-case-sibuya",
+        "www-freee-co-jp-cases-decofarm",
+        "www-freee-co-jp-cases-kinoene",
+        "www-ccinnovation-co-jp-case-gyoumukouritu-nadadenki"
+      ],
+      "n": 8
+    },
+    "基幹・販売管理システムを大きく直さずに電子化した会社": {
+      "ids": [
+        "www-createform-jp-case-designphil-detail-html",
+        "www-createform-jp-case-mitsumori-steel-detail-html",
+        "www-freee-co-jp-cases-kinkidanboru",
+        "www-freee-co-jp-cases-shimizukangyo",
+        "www-nhs-co-jp-package-paples-cases-nissanchemical-case-html"
+      ],
+      "n": 5
+    },
+    "入力の誤りや支払の漏れが減った会社": {
+      "ids": [
+        "media-invoice-ne-jp-case-lodging-zetton-html",
+        "media-invoice-ne-jp-case-education-kumon-html",
+        "www-oneplat-co-jp-case-oneplat-e3-81-ae-e5-b0-8e-e5-85-a5-e3",
+        "www-smartocr-jp-cases-case018-html",
+        "knime-infocom-jp-works-automatic-invoice-checking",
+        "www-firstcontact-co-jp-casestudy-case02-html",
+        "www-freee-co-jp-cases-dricos",
+        "www-freee-co-jp-cases-kinkidanboru",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-quest-co-jp-case-rpa-02-html",
+        "www-rakurakumeisai-jp-casestudies-hyperpc-php",
+        "www-cresco-es-co-jp-case-news-1089",
+        "www-fastaccounting-jp-case-kissei",
+        "www-freee-co-jp-cases-jinwakai",
+        "www-freee-co-jp-cases-ty",
+        "www-mjs-co-jp-products-case-sibuya",
+        "www-nhs-co-jp-package-paples-cases-nissanchemical-case-html",
+        "andpad-jp-cases-11321"
+      ],
+      "n": 18
+    }
+  }
 }
