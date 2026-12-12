@@ -65,5 +65,96 @@
     "www-remo-tel-jp-casestudy02",
     "sparkplus-co-jp-case-e6-9d-b1-e5-a4-a7-e6-9d-be-e5-b0-be-e7-"
   ],
-  "counts": {}
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 37
+    },
+    "人を介さずに終わった電話の割合を示した会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-familymart-1-html",
+        "www-ebica-jp-casestudy-mania-produce",
+        "ai-market-jp-purpose-ai-agents-customer-support",
+        "biztel-jp-case-cs-19657",
+        "altam-ease-jp-case-studies",
+        "mobilus-co-jp-lab-tag-case-stady",
+        "www-ebica-jp-casestudy-ap-holdings",
+        "www-serverworks-co-jp-case-pal-system-2-html",
+        "www-serverworks-co-jp-case-nttse-3-html",
+        "biztel-jp-case-cs-15018",
+        "biztel-jp-case-cs-16024"
+      ],
+      "n": 11
+    },
+    "飲食店": {
+      "ids": [
+        "www-ebica-jp-casestudy-mania-produce",
+        "www-ebica-jp-casestudy-ap-holdings",
+        "www-ebica-jp-casestudy-issei",
+        "www-ebica-jp-casestudy-kr-food-service",
+        "www-ebica-jp-casestudy-pleasure-company",
+        "www-ebica-jp-casestudy-yamato",
+        "www-ebica-jp-casestudy-sake-nerd",
+        "www-ebica-jp-casestudy-takechan",
+        "www-ebica-jp-casestudy-eastone",
+        "www-ebica-jp-casestudy-monogatari-corporation",
+        "www-ebica-jp-casestudy-horiifoodservice",
+        "www-ebica-jp-casestudy-oreno",
+        "biztel-jp-case-cs-3800"
+      ],
+      "n": 13
+    },
+    "規模の小さな会社や個人の店・個人事業主": {
+      "ids": [
+        "biztel-jp-case-cs-15018",
+        "www-subline-jp-voice-3699",
+        "www-subline-jp-voice-3697",
+        "callcall-jp-case-relxle"
+      ],
+      "n": 4
+    },
+    "営業電話をふるい分けた会社": {
+      "ids": [
+        "www-bluebean365-jp-case-case-techmatrix-ai",
+        "www-subline-jp-voice-3699",
+        "www-subline-jp-voice-3701"
+      ],
+      "n": 3
+    },
+    "自動の音声で電話をかけた会社": {
+      "ids": [
+        "callcall-jp-case-medicalex-cityhall",
+        "lucidsoft-jp-case-mediotec",
+        "lucidsoft-jp-case-senkyodotcom",
+        "lucidsoft-jp-case-hoyasv",
+        "sparkplus-co-jp-case-e6-9d-b1-e5-a4-a7-e6-9d-be-e5-b0-be-e7-"
+      ],
+      "n": 5
+    },
+    "電話の客をWebやSMSに案内した会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-nttse-3-html",
+        "smilesurvey-jp-case-aicam",
+        "mobilus-co-jp-case-gogin",
+        "biztel-jp-case-cs-19323",
+        "biztel-jp-case-cs-9193",
+        "biztel-jp-case-cs-14565",
+        "www-subline-jp-voice-3701"
+      ],
+      "n": 7
+    },
+    "顧客管理・予約・基幹のシステムとつないだ会社": {
+      "ids": [
+        "callcall-jp-case-case-openhouse",
+        "biztel-jp-case-cs-8384",
+        "biztel-jp-case-cs-14565",
+        "www-serverworks-co-jp-case-serverworks-connect-html",
+        "callcall-jp-case-relxle",
+        "www-ntt-tx-co-jp-case-tohoku-epco-2111",
+        "sparkplus-co-jp-case-e6-9d-b1-e5-a4-a7-e6-9d-be-e5-b0-be-e7-"
+      ],
+      "n": 7
+    }
+  }
 }
