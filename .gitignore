@@ -65,3 +65,6 @@ data/*.tagbak
 
 # Amplify ビルドでバックエンドの前回デプロイ指紋を置く場所（scripts/amplify-backend-deploy.sh）
 /.backend-deploy/
+
+# public/ の画像一覧（scripts/public-manifest.mjs が build / dev の前に生成する）
+/lib/generated/

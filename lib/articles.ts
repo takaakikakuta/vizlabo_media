@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { isIntroSource } from "./introSources";
+import { hasPublicFile } from "./publicFiles";
 
 /* オリジナル記事の読み込み。
    記事＝「型テンプレート（components/articles/*）」×「編集データ（content/articles/*.json）」。
@@ -384,7 +385,7 @@ export function articleThumb(a: Article): string | undefined {
   for (const ext of ["jpg", "png"]) {
     // 用語記事は連番が事例セレクションと別なので、ファイル名に接頭辞を付けて衝突を避ける
     const file = `${a.format === "yougo" ? "yougo-" : ""}${String(a.no).padStart(3, "0")}.${ext}`;
-    if (fs.existsSync(path.join(process.cwd(), "public", "thumbnail", file))) return `/thumbnail/${file}`;
+    if (hasPublicFile(`thumbnail/${file}`)) return `/thumbnail/${file}`;
   }
   if (a.format === "wakaremichi") return getCase(a.caseA.id)?.image ?? getCase(a.caseB.id)?.image;
   if (a.format === "genba") return getCase(a.axisId)?.image;

@@ -1,13 +1,12 @@
-import fs from "node:fs";
-import path from "node:path";
 import CoverImg from "./CoverImg";
+import { hasPublicFile } from "../lib/publicFiles";
 
 /* note（この事例がスゴイ／事例コラム）へのバナー。
    public/banner/note.png（4:1・1600×400）を置けば自動で画像になる。無ければプレースホルダー枠。 */
 export const NOTE_URL = "https://note.com/vizlabo";
 
 export default function NoteBanner() {
-  const exists = fs.existsSync(path.join(process.cwd(), "public", "banner", "note.png"));
+  const exists = hasPublicFile("banner/note.png");
   return (
     <a href={NOTE_URL} target="_blank" rel="noopener noreferrer" aria-label="noteで連載中：この事例がスゴイ／事例コラム"
       className="block no-underline transition hover:opacity-90">
