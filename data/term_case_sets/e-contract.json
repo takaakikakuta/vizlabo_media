@@ -1,0 +1,264 @@
+{
+  "term": "電子契約・電子署名",
+  "slug": "897a6b8d-66ad-4965-8401-c79d44e98d74",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた電子契約・電子署名の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、契約書や雇用契約、融資の契約などを電子契約サービスで締結した事例と、証明書や医療文書などに電子署名やタイムスタンプを付けて紙の原本をやめた事例。契約書の管理台帳だけを作った事例（AIの読み取りや期限管理）、Web申込みだけで契約の締結に触れていない事例、電子署名の機能を自社製品に組み込んだ提供側の事例、タブレットの手書きサインだけの事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "companyOf": {
+    "www-smbc-cloudsign-co-jp-case-detail-0036-html": "済生会",
+    "www-smbc-cloudsign-co-jp-case-detail-0035-html": "済生会"
+  },
+  "cases": [
+    "www-smbc-cloudsign-co-jp-case-detail-0019-html",
+    "www-cloudsign-jp-case-2026-10-20-nittetsu-engineering",
+    "www-seikotrust-jp-case-sihd-bk",
+    "www-freee-co-jp-cases-rincrew",
+    "www-freee-co-jp-cases-sasuke-gakuto",
+    "ielove-cloud-jp-case-detail108",
+    "www-cloudsign-jp-case-2026-02-20-fastfitnessjapan",
+    "www-seikotrust-jp-case-antm",
+    "www-smbc-cloudsign-co-jp-case-detail-0045-html",
+    "www-daiko-xtech-co-jp-case-igr-iwate-ginga-tetsudo",
+    "ielove-cloud-jp-case-pickup-detail05",
+    "ielove-cloud-jp-case-detail119",
+    "ielove-cloud-jp-case-detail144",
+    "ielove-cloud-jp-case-detail95",
+    "ielove-cloud-jp-case-detail93",
+    "www-cloudsign-jp-case-governance",
+    "www-cloudsign-jp-case-2026-05-15-jfps",
+    "www-cloudsign-jp-case-e6-b3-a8-e6-96-87-e6-9b-b8-e3-83-bb-e6",
+    "www-cloudsign-jp-case-2017-08-08-a0",
+    "cloudsign-for-salesforce-jp-casestudy-industry-type-it-relat",
+    "cloudsign-for-salesforce-jp-casestudy-posts-freee",
+    "cloudsign-for-salesforce-jp-casestudy-posts-horizon-cp",
+    "cloudsign-for-salesforce-jp-casestudy-posts-spb",
+    "cloudsign-for-salesforce-jp-casestudy-posts-f-p-i",
+    "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0025-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0022-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0023-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0024-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0028-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0029-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0030-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0033-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0036-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0037-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0040-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0041-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0018-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0020-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0034-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0021-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0031-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0032-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0035-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0039-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0042-html",
+    "www-smbc-cloudsign-co-jp-case-detail-0043-html",
+    "www-works-hi-co-jp-customer-persol-hd",
+    "www-daiko-xtech-co-jp-case-taihei-dengyo",
+    "www-freee-co-jp-cases-ishiya-seika",
+    "www-freee-co-jp-cases-kanemotogumi",
+    "www-freee-co-jp-cases-ligo",
+    "www-freee-co-jp-cases-shinagawa-sakurakai",
+    "www-freee-co-jp-cases-toyama-nishi",
+    "www-freee-co-jp-cases-satudora",
+    "www-freee-co-jp-cases-welead",
+    "www-seikotrust-jp-case-chibakogyo-bank",
+    "www-seikotrust-jp-case-chushin",
+    "www-seikotrust-jp-case-kawashin",
+    "www-seikotrust-jp-case-sc-mufg",
+    "www-seikotrust-jp-case",
+    "www-seikotrust-jp-case-shimagin",
+    "www-seikotrust-jp-case-shinonome-shinkin",
+    "www-seikotrust-jp-case-tottoribank-2",
+    "www-seikotrust-jp-case-keio",
+    "www-seikotrust-jp-case-m-int",
+    "www-cybertrust-co-jp-case-remote-signing-e-seal-html",
+    "musub-jp-case-a002",
+    "musub-jp-case-a013",
+    "musub-jp-case-a022",
+    "musub-jp-case-a021",
+    "www-intra-mart-jp-case-study-006460-01-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 44
+    },
+    "締結までの日数を前後で比べた会社": {
+      "ids": [
+        "www-cloudsign-jp-case-2026-10-20-nittetsu-engineering",
+        "www-freee-co-jp-cases-rincrew",
+        "ielove-cloud-jp-case-detail108",
+        "www-cloudsign-jp-case-2026-02-20-fastfitnessjapan",
+        "www-smbc-cloudsign-co-jp-case-detail-0045-html",
+        "ielove-cloud-jp-case-detail119",
+        "ielove-cloud-jp-case-detail144",
+        "www-cloudsign-jp-case-2026-05-15-jfps",
+        "cloudsign-for-salesforce-jp-casestudy-industry-type-it-relat",
+        "cloudsign-for-salesforce-jp-casestudy-posts-freee",
+        "cloudsign-for-salesforce-jp-casestudy-posts-spb",
+        "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0019-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0023-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0024-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0028-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0030-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0036-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0037-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0040-html",
+        "www-freee-co-jp-cases-kanemotogumi",
+        "www-freee-co-jp-cases-toyama-nishi"
+      ],
+      "n": 22
+    },
+    "印紙代・印紙税がかからなくなったことを成果に挙げた会社": {
+      "ids": [
+        "www-smbc-cloudsign-co-jp-case-detail-0019-html",
+        "www-seikotrust-jp-case-sihd-bk",
+        "www-cloudsign-jp-case-2026-02-20-fastfitnessjapan",
+        "www-smbc-cloudsign-co-jp-case-detail-0045-html",
+        "www-cloudsign-jp-case-2026-05-15-jfps",
+        "www-cloudsign-jp-case-2026-10-20-nittetsu-engineering",
+        "www-cloudsign-jp-case-2017-08-08-a0",
+        "www-smbc-cloudsign-co-jp-case-detail-0022-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0030-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0035-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0037-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0040-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0034-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0031-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0039-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0043-html",
+        "www-seikotrust-jp-case-kawashin",
+        "www-seikotrust-jp-case-shimagin",
+        "www-seikotrust-jp-case-shinonome-shinkin"
+      ],
+      "n": 19
+    },
+    "従業員が数十名までと分かる会社": {
+      "ids": [
+        "cloudsign-for-salesforce-jp-casestudy-posts-horizon-cp",
+        "www-freee-co-jp-cases-kanemotogumi",
+        "www-freee-co-jp-cases-ligo",
+        "www-cloudsign-jp-case-2017-08-08-a0"
+      ],
+      "n": 4
+    },
+    "雇う人との書類を電子にした会社": {
+      "ids": [
+        "www-freee-co-jp-cases-rincrew",
+        "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0029-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0033-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0021-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0042-html",
+        "www-works-hi-co-jp-customer-persol-hd",
+        "www-freee-co-jp-cases-kanemotogumi",
+        "www-freee-co-jp-cases-welead",
+        "www-seikotrust-jp-case-sc-mufg",
+        "www-freee-co-jp-cases-toyama-nishi"
+      ],
+      "n": 11
+    },
+    "融資の契約を電子にした銀行・信用金庫": {
+      "ids": [
+        "www-seikotrust-jp-case-chibakogyo-bank",
+        "www-seikotrust-jp-case-chushin",
+        "www-seikotrust-jp-case-kawashin",
+        "www-seikotrust-jp-case-shimagin",
+        "www-seikotrust-jp-case-shinonome-shinkin",
+        "www-seikotrust-jp-case-sihd-bk",
+        "www-seikotrust-jp-case-tottoribank-2",
+        "www-smbc-cloudsign-co-jp-case-detail-0022-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0020-html"
+      ],
+      "n": 9
+    },
+    "電子で結べた割合を示した会社": {
+      "ids": [
+        "www-cloudsign-jp-case-2026-10-20-nittetsu-engineering",
+        "ielove-cloud-jp-case-detail108",
+        "cloudsign-for-salesforce-jp-casestudy-posts-spb",
+        "www-smbc-cloudsign-co-jp-case-detail-0029-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0040-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0041-html",
+        "www-seikotrust-jp-case-chibakogyo-bank",
+        "www-seikotrust-jp-case-chushin",
+        "www-seikotrust-jp-case-kawashin",
+        "www-seikotrust-jp-case-shimagin",
+        "www-seikotrust-jp-case-shinonome-shinkin",
+        "www-seikotrust-jp-case-sihd-bk",
+        "www-seikotrust-jp-case-tottoribank-2",
+        "www-smbc-cloudsign-co-jp-case-detail-0031-html"
+      ],
+      "n": 14
+    },
+    "電子で結べた割合が8割以上の会社": {
+      "ids": [
+        "www-cloudsign-jp-case-2026-10-20-nittetsu-engineering",
+        "cloudsign-for-salesforce-jp-casestudy-posts-spb",
+        "www-smbc-cloudsign-co-jp-case-detail-0040-html",
+        "www-smbc-cloudsign-co-jp-case-detail-0041-html",
+        "www-seikotrust-jp-case-chibakogyo-bank",
+        "www-seikotrust-jp-case-chushin",
+        "www-seikotrust-jp-case-shimagin",
+        "www-seikotrust-jp-case-sihd-bk"
+      ],
+      "n": 8
+    },
+    "ほかの仕組みとつないだ会社": {
+      "ids": [
+        "www-cloudsign-jp-case-2026-10-20-nittetsu-engineering",
+        "ielove-cloud-jp-case-detail108",
+        "www-cloudsign-jp-case-2026-02-20-fastfitnessjapan",
+        "www-daiko-xtech-co-jp-case-igr-iwate-ginga-tetsudo",
+        "www-cloudsign-jp-case-2026-05-15-jfps",
+        "cloudsign-for-salesforce-jp-casestudy-industry-type-it-relat",
+        "cloudsign-for-salesforce-jp-casestudy-posts-freee",
+        "cloudsign-for-salesforce-jp-casestudy-posts-horizon-cp",
+        "cloudsign-for-salesforce-jp-casestudy-posts-spb",
+        "cloudsign-for-salesforce-jp-casestudy-posts-f-p-i",
+        "www-smbc-cloudsign-co-jp-case-detail-0008-html",
+        "www-works-hi-co-jp-customer-persol-hd",
+        "www-seikotrust-jp-case-shinonome-shinkin",
+        "www-seikotrust-jp-case-tottoribank-2",
+        "www-intra-mart-jp-case-study-006460-01-html"
+      ],
+      "n": 15
+    },
+    "病院や介護施設を運営する法人": {
+      "ids": [
+        "www-freee-co-jp-cases-sasuke-gakuto",
+        "www-freee-co-jp-cases-shinagawa-sakurakai",
+        "www-freee-co-jp-cases-toyama-nishi",
+        "www-smbc-cloudsign-co-jp-case-detail-0035-html",
+        "www-freee-co-jp-cases-welead",
+        "www-seikotrust-jp-case-keio"
+      ],
+      "n": 6
+    },
+    "賃貸住宅の管理や仲介を手がける不動産会社": {
+      "ids": [
+        "ielove-cloud-jp-case-detail108",
+        "ielove-cloud-jp-case-detail119",
+        "ielove-cloud-jp-case-detail144",
+        "ielove-cloud-jp-case-detail95",
+        "ielove-cloud-jp-case-detail93"
+      ],
+      "n": 5
+    },
+    "契約書以外の書類に電子署名を付けた会社": {
+      "ids": [
+        "www-seikotrust-jp-case-antm",
+        "www-cybertrust-co-jp-case-remote-signing-e-seal-html",
+        "www-seikotrust-jp-case-keio",
+        "www-seikotrust-jp-case-m-int",
+        "www-smbc-cloudsign-co-jp-case-detail-0024-html"
+      ],
+      "n": 5
+    }
+  }
+}

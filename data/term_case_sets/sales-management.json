@@ -1,0 +1,280 @@
+{
+  "term": "販売管理システム",
+  "slug": "b93be2e8-9d74-4781-a139-f844fa047771",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた販売管理システムの事例〇社」のように件数を出すときの元になる事例の一覧。「販売管理」「受注から出荷・請求」「販売・在庫」「売掛管理」「販売大将・商蔵奉行・楽楽販売・freee販売」などで全事例を拾い、要約を読んで、受注・出荷・売上・請求・売掛のいずれかを管理する仕組み（販売管理のパッケージ、基幹システムの販売の機能、kintoneやFileMakerで作った販売管理）を入れた事例だけを一件ずつ選んだ。入金消込だけ・請求書の発行だけ・会計だけ・帳票・FAXやOCRの入口だけ・取引先向けのWeb受注サイトだけの事例と、販売の機能に触れていない基幹システムの全面刷新は入れない。cases は会社ごとではなく事例ごと（同じ会社の事例は companyOf で1社にまとめる）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "kintone-sol-cybozu-co-jp-cases-kyoya-html",
+    "www-intra-mart-jp-case-study-006470-01-html",
+    "www-quanz-co-jp-case-implementation-662",
+    "www-r-info-co-jp-article-php-customer-testimonials020",
+    "fmsolution-supportas-co-jp-case-13",
+    "www-freee-co-jp-cases-ame-kaze-taiyo",
+    "www-freee-co-jp-cases-kobori-kakoujo",
+    "www-freee-co-jp-cases-rights",
+    "www-freee-co-jp-cases-starland",
+    "www-freee-co-jp-cases-totsumedia",
+    "www-freee-co-jp-cases-woonerf",
+    "www-freee-co-jp-cases-ms-eight",
+    "www-freee-co-jp-cases-kashoo",
+    "www-freee-co-jp-cases-mic",
+    "www-intra-mart-jp-case-study-001742-html",
+    "www-intra-mart-jp-case-study-004728-html",
+    "www-intra-mart-jp-case-study-006451-01-html",
+    "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+    "www-mjs-co-jp-products-case-goto-roumu",
+    "www-mjs-co-jp-products-case-nakao",
+    "www-mjs-co-jp-products-case-haccoh",
+    "www-mjs-co-jp-products-case-honda-shoten",
+    "www-mjs-co-jp-products-case-sibuya",
+    "www-mjs-co-jp-products-case-izurashi",
+    "www-sunplan-co-jp-case-4621",
+    "www-sunplan-co-jp-case-2409",
+    "www-sunplan-co-jp-case-2470",
+    "corp-ba-net-co-jp-case-study-001",
+    "corp-ba-net-co-jp-case-study-007",
+    "corp-ba-net-co-jp-case-study-013",
+    "corp-ba-net-co-jp-case-study-015",
+    "si-mitani-corp-co-jp-solution-case-hiranojyunyaku-html",
+    "si-mitani-corp-co-jp-solution-case-web-unicon-html",
+    "si-mitani-corp-co-jp-solution-case-jakuets-html",
+    "www-gandg-co-jp-case-3388",
+    "www-gandg-co-jp-case-6181",
+    "www-gandg-co-jp-case-6600",
+    "www-gandg-co-jp-case-3793",
+    "www-gandg-co-jp-case-9026",
+    "www-gandg-co-jp-case-3380",
+    "www-takumi-ose-co-jp-products-cases-e6-a9-9f-e6-a2-b0-e7-9a-",
+    "www-takumi-ose-co-jp-products-cases-e7-87-95-e5-b8-82-e3-81-",
+    "www-takumi-ose-co-jp-products-cases-e3-82-b7-e3-82-b9-e3-83-",
+    "www-totec-sangyo-jp-case-study-tokai-model",
+    "www-totec-sangyo-jp-case-study-solution-totec-erp",
+    "www-cammacs-jp-case-1",
+    "www-cammacs-jp-case-hattendo",
+    "www-cammacs-jp-case-2",
+    "www-cammacs-jp-case-galileo",
+    "www-jbs-co-jp-case-dynamics365-panasonicsolutiontechnologies",
+    "www-megacosmo-co-jp-case-post-3",
+    "www-nci-co-jp-works-work02",
+    "www-rakurakuhanbai-jp-case-costumer-karbit-php",
+    "www-techvan-co-jp-casestudy-hansson",
+    "www-transact-ne-jp-works-ono-machine",
+    "www-up-x-co-jp-case-quaras",
+    "www-littlesoft-jp-case-case07-html",
+    "www-ids-soft-co-jp-solution-grandit-cases",
+    "www-miraimil-jp-case-study-miyagiyanmar-php",
+    "assist-series-jp-case-case-1031",
+    "lucidsoft-jp-case-jwater",
+    "www-mutumi-co-jp-cases-hanbai",
+    "baisoku-co-jp-voice-case08",
+    "spe-s-jp-cases-casestudy02"
+  ],
+  "companyOf": {
+    "www-takumi-ose-co-jp-products-cases-e6-a9-9f-e6-a2-b0-e7-9a-": "ノイス",
+    "www-takumi-ose-co-jp-products-cases-e7-87-95-e5-b8-82-e3-81-": "ノイス",
+    "www-takumi-ose-co-jp-products-cases-e3-82-b7-e3-82-b9-e3-83-": "ノイス",
+    "www-totec-sangyo-jp-case-study-tokai-model": "東海模型",
+    "www-totec-sangyo-jp-case-study-solution-totec-erp": "東海模型",
+    "www-cammacs-jp-case-1": "八天堂",
+    "www-cammacs-jp-case-hattendo": "八天堂",
+    "www-cammacs-jp-case-2": "ガリレオ",
+    "www-cammacs-jp-case-galileo": "ガリレオ"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 18
+    },
+    "手間や時間が減った会社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006470-01-html",
+        "www-r-info-co-jp-article-php-customer-testimonials020",
+        "fmsolution-supportas-co-jp-case-13",
+        "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+        "www-mjs-co-jp-products-case-goto-roumu",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-sunplan-co-jp-case-4621",
+        "www-intra-mart-jp-case-study-001742-html",
+        "www-quanz-co-jp-case-implementation-662",
+        "www-freee-co-jp-cases-rights",
+        "www-freee-co-jp-cases-starland"
+      ],
+      "n": 11
+    },
+    "システムの費用が下がった会社": {
+      "ids": [
+        "www-freee-co-jp-cases-kobori-kakoujo",
+        "www-freee-co-jp-cases-totsumedia",
+        "www-intra-mart-jp-case-study-004728-html"
+      ],
+      "n": 3
+    },
+    "売上や利益が伸びた会社": {
+      "ids": [
+        "kintone-sol-cybozu-co-jp-cases-kyoya-html",
+        "www-mjs-co-jp-products-case-izurashi",
+        "www-freee-co-jp-cases-ame-kaze-taiyo"
+      ],
+      "n": 3
+    },
+    "従業員100名未満と分かる会社（customer.size で確認）": {
+      "ids": [
+        "kintone-sol-cybozu-co-jp-cases-kyoya-html",
+        "fmsolution-supportas-co-jp-case-13",
+        "www-freee-co-jp-cases-kobori-kakoujo",
+        "www-freee-co-jp-cases-rights",
+        "www-freee-co-jp-cases-starland",
+        "www-freee-co-jp-cases-totsumedia",
+        "www-freee-co-jp-cases-woonerf",
+        "www-freee-co-jp-cases-ms-eight",
+        "www-freee-co-jp-cases-kashoo",
+        "www-mjs-co-jp-products-case-goto-roumu",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-mjs-co-jp-products-case-haccoh",
+        "www-mjs-co-jp-products-case-sibuya",
+        "corp-ba-net-co-jp-case-study-007",
+        "www-totec-sangyo-jp-case-study-tokai-model",
+        "www-techvan-co-jp-casestudy-hansson",
+        "www-ids-soft-co-jp-solution-grandit-cases",
+        "assist-series-jp-case-case-1031",
+        "spe-s-jp-cases-casestudy02"
+      ],
+      "n": 19
+    },
+    "従業員10名以下の会社": {
+      "ids": [
+        "www-freee-co-jp-cases-kobori-kakoujo",
+        "www-freee-co-jp-cases-kashoo",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-mjs-co-jp-products-case-haccoh"
+      ],
+      "n": 4
+    },
+    "Excelや表計算から移った会社": {
+      "ids": [
+        "fmsolution-supportas-co-jp-case-13",
+        "www-freee-co-jp-cases-rights",
+        "www-freee-co-jp-cases-kashoo",
+        "www-intra-mart-jp-case-study-001742-html",
+        "www-mjs-co-jp-products-case-nakao",
+        "www-mjs-co-jp-products-case-honda-shoten",
+        "www-mjs-co-jp-products-case-izurashi",
+        "www-sunplan-co-jp-case-4621",
+        "www-sunplan-co-jp-case-2409",
+        "www-sunplan-co-jp-case-2470",
+        "www-gandg-co-jp-case-3388",
+        "www-gandg-co-jp-case-6600",
+        "www-cammacs-jp-case-2",
+        "www-rakurakuhanbai-jp-case-costumer-karbit-php",
+        "www-techvan-co-jp-casestudy-hansson",
+        "spe-s-jp-cases-casestudy02"
+      ],
+      "n": 16
+    },
+    "会計と連携・統合した会社": {
+      "ids": [
+        "www-freee-co-jp-cases-totsumedia",
+        "www-mjs-co-jp-products-case-goto-roumu",
+        "www-mjs-co-jp-products-case-haccoh",
+        "www-mjs-co-jp-products-case-honda-shoten",
+        "www-freee-co-jp-cases-ame-kaze-taiyo",
+        "www-freee-co-jp-cases-kashoo",
+        "fmsolution-supportas-co-jp-case-13",
+        "corp-ba-net-co-jp-case-study-001",
+        "corp-ba-net-co-jp-case-study-015",
+        "www-megacosmo-co-jp-case-post-3"
+      ],
+      "n": 10
+    },
+    "老朽化・保守の限界で入れ替えた会社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006470-01-html",
+        "www-intra-mart-jp-case-study-004728-html",
+        "www-intra-mart-jp-case-study-006451-01-html",
+        "www-mjs-co-jp-products-case-haccoh",
+        "www-megacosmo-co-jp-case-post-3",
+        "www-littlesoft-jp-case-case07-html",
+        "assist-series-jp-case-case-1031",
+        "www-quanz-co-jp-case-implementation-662",
+        "www-miraimil-jp-case-study-miyagiyanmar-php",
+        "www-transact-ne-jp-works-ono-machine",
+        "www-sunplan-co-jp-case-2409"
+      ],
+      "n": 11
+    },
+    "制度への対応がきっかけの会社": {
+      "ids": [
+        "si-mitani-corp-co-jp-solution-case-hiranojyunyaku-html",
+        "si-mitani-corp-co-jp-solution-case-web-unicon-html",
+        "www-gandg-co-jp-case-3793",
+        "www-mjs-co-jp-products-case-izurashi"
+      ],
+      "n": 4
+    },
+    "請求書の作成・請求処理を任せた会社": {
+      "ids": [
+        "www-mjs-co-jp-products-case-nakao",
+        "www-mjs-co-jp-products-case-sibuya",
+        "www-mutumi-co-jp-cases-hanbai",
+        "www-gandg-co-jp-case-3388",
+        "www-gandg-co-jp-case-3380",
+        "www-freee-co-jp-cases-kashoo",
+        "www-mjs-co-jp-products-case-honda-shoten"
+      ],
+      "n": 7
+    },
+    "在庫・棚卸も扱う会社": {
+      "ids": [
+        "www-r-info-co-jp-article-php-customer-testimonials020",
+        "si-mitani-corp-co-jp-solution-case-hiranojyunyaku-html",
+        "si-mitani-corp-co-jp-solution-case-jakuets-html",
+        "www-totec-sangyo-jp-case-study-tokai-model",
+        "www-takumi-ose-co-jp-products-cases-e7-87-95-e5-b8-82-e3-81-",
+        "www-cammacs-jp-case-2",
+        "www-intra-mart-jp-case-study-001742-html",
+        "corp-ba-net-co-jp-case-study-001",
+        "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+        "www-sunplan-co-jp-case-2409",
+        "spe-s-jp-cases-casestudy02",
+        "corp-ba-net-co-jp-case-study-007",
+        "www-sunplan-co-jp-case-2470",
+        "corp-ba-net-co-jp-case-study-015",
+        "www-gandg-co-jp-case-3793"
+      ],
+      "n": 15
+    },
+    "卸売業・商社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006470-01-html",
+        "www-r-info-co-jp-article-php-customer-testimonials020",
+        "www-intra-mart-jp-case-study-004728-html",
+        "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+        "www-sunplan-co-jp-case-4621",
+        "www-sunplan-co-jp-case-2409",
+        "www-sunplan-co-jp-case-2470",
+        "corp-ba-net-co-jp-case-study-001",
+        "si-mitani-corp-co-jp-solution-case-hiranojyunyaku-html",
+        "www-totec-sangyo-jp-case-study-tokai-model",
+        "www-transact-ne-jp-works-ono-machine",
+        "www-gandg-co-jp-case-3793",
+        "www-gandg-co-jp-case-9026",
+        "www-nci-co-jp-works-work02"
+      ],
+      "n": 14
+    },
+    "案件ごとに仕事を請け負う会社": {
+      "ids": [
+        "www-freee-co-jp-cases-ame-kaze-taiyo",
+        "www-freee-co-jp-cases-rights",
+        "www-freee-co-jp-cases-starland",
+        "www-freee-co-jp-cases-woonerf",
+        "www-freee-co-jp-cases-kashoo",
+        "www-freee-co-jp-cases-mic",
+        "www-jbs-co-jp-case-dynamics365-panasonicsolutiontechnologies",
+        "www-up-x-co-jp-case-quaras"
+      ],
+      "n": 8
+    }
+  }
+}

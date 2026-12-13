@@ -1,0 +1,144 @@
+{
+  "term": "VPN・SD-WAN",
+  "slug": "17e01232-2557-4fa0-a978-bc2aa83313fb",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたVPN・SD-WANの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、拠点どうし、社外の端末と社内、社内とクラウドをつなぐ通信路を、VPN（インターネットVPN・IP-VPN・SSL-VPN・リモートアクセスVPN・クラウドのVPN機能）、閉域網、SD-WAN、SASEのネットワーク機能のどれかで組んだ・作り直した・接続時の認証を強めた事例。VPNが障害の原因や移行前の環境として出てくるだけの事例、VPNを使わずに済むセキュアブラウザ・クラウドサービス・遠隔操作ツールへの移行、LGWANの分離、社内LANや無線LANだけの刷新、IDaaSやZTNAによるゼロトラストの仕組みが主の事例、仮想デスクトップへの接続だけの事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-cato-cloud-jp-case-case04",
+    "www-barracuda-co-jp-works-cs-ionbond-jp",
+    "www-serverworks-co-jp-case-z-bs-html",
+    "www-gleas-jp-case-daiwahouse",
+    "scsksecurity-co-jp-casestudy-creditengine",
+    "scsksecurity-co-jp-casestudy-iwasecosfa",
+    "www-crosshead-co-jp-case-aws-suggestum",
+    "www-tohknet-co-jp-casestudy-casestudy43",
+    "informationguard-jp-case-e3-80-90-e5-85-90-e7-ab-a5-e7-a6-8f",
+    "www-cato-cloud-jp-case-case03",
+    "www-serverworks-co-jp-case-kokuyo-html",
+    "www-iijglobal-co-jp-service-case-case35-html",
+    "www-serverworks-co-jp-case-szl-iris-html",
+    "www-serverworks-co-jp-case-zennou-business-support-html",
+    "www-gleas-jp-case-d-cruise",
+    "www-idcf-jp-case-fonfun",
+    "www-kobelcosys-co-jp-casestudies-detail-20220401",
+    "www-ntt-tx-co-jp-case-kintetsu-2205",
+    "cloudpack-jp-casestudy-26-14-ts-pharma-html",
+    "cloudpack-jp-casestudy-26-07-kddi-html",
+    "ip3-co-jp-case-248",
+    "kosnetwork-co-jp-jirei-20180820",
+    "office-oaland-jp-case-71199",
+    "panax-g-co-jp-casestudycustomervoice-3515-html",
+    "si-mitani-corp-co-jp-solution-case-no-dig-html",
+    "www-iijglobal-co-jp-service-case-case23-html",
+    "www-kagoya-jp-case-mirai-switch",
+    "www-kagoya-jp-case-sijam",
+    "www-kagoya-jp-case-toyoboshi",
+    "c-s-one-dx-co-jp-case-study-e5-90-8c-e5-96-84-e4-bc-9a-e3-80",
+    "i-team-co-jp-case-detail-information-planning-vpn-e5-bb-83-e",
+    "i-team-co-jp-case-detail-information-planning-vpn-e8-aa-8d-e",
+    "informationguard-jp-case-weness",
+    "kosnetwork-co-jp-jirei-20180918",
+    "mediadrive-jp-case-sol-case33",
+    "scsksecurity-co-jp-casestudy-bourbon",
+    "scsksecurity-co-jp-casestudy-lion",
+    "scsksecurity-co-jp-casestudy-maruho",
+    "www-cato-cloud-jp-case-case01",
+    "www-cato-cloud-jp-case-case02",
+    "www-imura-js-jp-case-infrastructure03-html",
+    "www-imura-js-jp-case-infrastructure04-html",
+    "www-morson-jp-cases-medical-soft-02",
+    "www-recipe-co-jp-case-study03",
+    "www-rworks-jp-case-c-op-29278",
+    "www-serverworks-co-jp-case-nttse-2-html",
+    "xp-cloud-jp-case-nextkey-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 13
+    },
+    "SD-WANやSASEに切り替えた会社": {
+      "ids": [
+        "www-cato-cloud-jp-case-case04",
+        "www-barracuda-co-jp-works-cs-ionbond-jp",
+        "scsksecurity-co-jp-casestudy-creditengine",
+        "scsksecurity-co-jp-casestudy-iwasecosfa",
+        "www-cato-cloud-jp-case-case03",
+        "www-iijglobal-co-jp-service-case-case35-html",
+        "www-kobelcosys-co-jp-casestudies-detail-20220401",
+        "cloudpack-jp-casestudy-26-14-ts-pharma-html",
+        "scsksecurity-co-jp-casestudy-bourbon",
+        "scsksecurity-co-jp-casestudy-lion",
+        "scsksecurity-co-jp-casestudy-maruho",
+        "www-cato-cloud-jp-case-case01",
+        "www-cato-cloud-jp-case-case02"
+      ],
+      "n": 13
+    },
+    "在宅勤務やテレワークのために社外からの接続を用意・増強した会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-kokuyo-html",
+        "www-kobelcosys-co-jp-casestudies-detail-20220401",
+        "scsksecurity-co-jp-casestudy-lion",
+        "scsksecurity-co-jp-casestudy-maruho",
+        "www-cato-cloud-jp-case-case03",
+        "scsksecurity-co-jp-casestudy-creditengine",
+        "scsksecurity-co-jp-casestudy-iwasecosfa",
+        "www-iijglobal-co-jp-service-case-case35-html",
+        "www-cato-cloud-jp-case-case02",
+        "www-serverworks-co-jp-case-nttse-2-html",
+        "www-rworks-jp-case-c-op-29278",
+        "si-mitani-corp-co-jp-solution-case-no-dig-html",
+        "www-kagoya-jp-case-mirai-switch"
+      ],
+      "n": 13
+    },
+    "VPN接続時の認証を強めた会社": {
+      "ids": [
+        "www-gleas-jp-case-daiwahouse",
+        "www-gleas-jp-case-d-cruise",
+        "ip3-co-jp-case-248",
+        "i-team-co-jp-case-detail-information-planning-vpn-e8-aa-8d-e"
+      ],
+      "n": 4
+    },
+    "社内とクラウド上のサーバーやサービスをVPNや閉域網でつないだ会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-z-bs-html",
+        "www-crosshead-co-jp-case-aws-suggestum",
+        "www-serverworks-co-jp-case-szl-iris-html",
+        "www-idcf-jp-case-fonfun",
+        "www-ntt-tx-co-jp-case-kintetsu-2205",
+        "cloudpack-jp-casestudy-26-07-kddi-html",
+        "www-morson-jp-cases-medical-soft-02",
+        "www-kagoya-jp-case-mirai-switch",
+        "www-kagoya-jp-case-sijam",
+        "www-kagoya-jp-case-toyoboshi",
+        "xp-cloud-jp-case-nextkey-html"
+      ],
+      "n": 11
+    },
+    "海外の拠点や利用者を含めてネットワークを組んだ会社": {
+      "ids": [
+        "www-barracuda-co-jp-works-cs-ionbond-jp",
+        "www-cato-cloud-jp-case-case01",
+        "scsksecurity-co-jp-casestudy-bourbon",
+        "www-iijglobal-co-jp-service-case-case23-html",
+        "www-cato-cloud-jp-case-case04",
+        "scsksecurity-co-jp-casestudy-lion",
+        "www-gleas-jp-case-d-cruise"
+      ],
+      "n": 7
+    },
+    "情報システムの担当がいない・少ない中で外部の支援を受けて切り替え・運用した会社": {
+      "ids": [
+        "i-team-co-jp-case-detail-information-planning-vpn-e5-bb-83-e",
+        "i-team-co-jp-case-detail-information-planning-vpn-e8-aa-8d-e",
+        "www-tohknet-co-jp-casestudy-casestudy43",
+        "www-rworks-jp-case-c-op-29278"
+      ],
+      "n": 4
+    }
+  }
+}

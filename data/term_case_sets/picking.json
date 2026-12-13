@@ -1,0 +1,111 @@
+{
+  "term": "ピッキングシステム",
+  "slug": "9aba90e9-ab86-4ea4-95cf-8be8382539c1",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた〇〇の事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。ピッキングシステムは、倉庫や物流センターで注文の商品を棚や箱から取り出す作業そのものを速く、正確にする仕組みを入れた事例（ハンディや音声で指示と照合をする仕組み、バーコードやICタグでの取り出しの照合、棚を作業者の前まで運ぶロボット、商品をつまむロボット、DPSなどのデジタル支援）。在庫やロケーション、入出庫の記録を中心にした倉庫管理システムの事例（WMSの一覧に入れる）、荷下ろし・積み付けだけのロボット、工場の加工ラインへの部品供給（バラ積みピッキング）、物流業務の外部委託、棚や台車などの設備だけの事例は入れない。日立物流は社名を変えてロジスティードになったので、2件を1社として数える。",
+  "companyOf": {
+    "www-geekplus-jp-case-hitachi": "ロジスティード（旧日立物流）",
+    "www-mujin-co-jp-example-hitachi-transport-3piecepickers": "ロジスティード（旧日立物流）"
+  },
+  "cases": [
+    "www-fs-farm-co-jp-products-jirei-makino-php",
+    "www-ainix-co-jp-solution-type-logistics-voice-picking-case-a",
+    "www-geekplus-jp-case-walmart",
+    "www-mujin-co-jp-example-elecom",
+    "sales-dmsjp-co-jp-case-rakuteneagles",
+    "rfid-tss21-co-jp-ex-casestudy-logistics-fuji-html",
+    "www-geekplus-jp-case-neclogistics",
+    "www-geekplus-jp-case-as1-poppick",
+    "www-geekplus-jp-case-hitachi",
+    "www-geekplus-jp-case-oocl",
+    "www-geekplus-jp-case-empower",
+    "www-geekplus-jp-case-acca",
+    "www-geekplus-jp-case-sinopharm-logistics",
+    "www-geekplus-jp-case-jointown-pharmaceutical-group",
+    "www-geekplus-jp-case-ally-logistic-property",
+    "www-geekplus-jp-case-3091",
+    "www-geekplus-jp-case-202605-puma",
+    "www-mujin-co-jp-example-askul",
+    "www-mujin-co-jp-example-fancl-piecepicking",
+    "www-mujin-co-jp-example-jd-com",
+    "www-mujin-co-jp-example-hitachi-transport-3piecepickers",
+    "www-mujin-co-jp-example-tepco-logistics",
+    "www-mujin-co-jp-example-nippon-unyu"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 11
+    },
+    "ピッキングの効率を倍数で示した会社": {
+      "ids": [
+        "www-geekplus-jp-case-walmart",
+        "www-geekplus-jp-case-as1-poppick",
+        "www-geekplus-jp-case-sinopharm-logistics"
+      ],
+      "n": 3
+    },
+    "ピッキングにあたる人の数を減らせた会社": {
+      "ids": [
+        "www-geekplus-jp-case-neclogistics",
+        "www-geekplus-jp-case-ally-logistic-property",
+        "www-geekplus-jp-case-3091",
+        "www-mujin-co-jp-example-tepco-logistics"
+      ],
+      "n": 4
+    },
+    "取り出しの間違いや誤出荷が減った会社": {
+      "ids": [
+        "www-fs-farm-co-jp-products-jirei-makino-php",
+        "www-ainix-co-jp-solution-type-logistics-voice-picking-case-a",
+        "rfid-tss21-co-jp-ex-casestudy-logistics-fuji-html",
+        "www-geekplus-jp-case-3091"
+      ],
+      "n": 4
+    },
+    "ロボットでピッキングを自動化した会社": {
+      "ids": [
+        "www-geekplus-jp-case-walmart",
+        "www-geekplus-jp-case-neclogistics",
+        "www-geekplus-jp-case-as1-poppick",
+        "www-geekplus-jp-case-hitachi",
+        "www-geekplus-jp-case-oocl",
+        "www-geekplus-jp-case-empower",
+        "www-geekplus-jp-case-acca",
+        "www-geekplus-jp-case-sinopharm-logistics",
+        "www-geekplus-jp-case-jointown-pharmaceutical-group",
+        "www-geekplus-jp-case-ally-logistic-property",
+        "www-geekplus-jp-case-3091",
+        "www-geekplus-jp-case-202605-puma",
+        "www-mujin-co-jp-example-elecom",
+        "www-mujin-co-jp-example-askul",
+        "www-mujin-co-jp-example-fancl-piecepicking",
+        "www-mujin-co-jp-example-jd-com",
+        "www-mujin-co-jp-example-tepco-logistics",
+        "www-mujin-co-jp-example-nippon-unyu"
+      ],
+      "n": 18
+    },
+    "通販の出荷を担う倉庫や物流センターで使う会社": {
+      "ids": [
+        "www-geekplus-jp-case-neclogistics",
+        "www-geekplus-jp-case-hitachi",
+        "www-geekplus-jp-case-empower",
+        "www-geekplus-jp-case-202605-puma",
+        "www-mujin-co-jp-example-askul"
+      ],
+      "n": 5
+    },
+    "WMSなどほかの仕組みや今ある設備と組み合わせた会社": {
+      "ids": [
+        "www-geekplus-jp-case-jointown-pharmaceutical-group",
+        "www-geekplus-jp-case-3091",
+        "www-geekplus-jp-case-202605-puma",
+        "www-mujin-co-jp-example-tepco-logistics",
+        "www-mujin-co-jp-example-nippon-unyu"
+      ],
+      "n": 5
+    }
+  }
+}

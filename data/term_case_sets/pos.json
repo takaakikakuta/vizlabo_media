@@ -1,0 +1,196 @@
+{
+  "term": "POSレジ・セルフレジ",
+  "slug": "69b1f277-6f27-41fa-af5d-8cd2f616d9fd",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたPOSレジ・セルフレジの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、POSレジ（タブレットPOS・クラウドPOSを含む）、セルフレジ・セミセルフレジ・自動精算機・セルフ券売機、無人決済の売店を新しく入れたか入れ替えた事例。POSのデータを分析するだけの事例（ID-POS分析・DWH）、会計ソフトや予約台帳とPOSをつないだだけの事例、モバイルオーダーだけの事例、決済端末やQRコード決済だけを入れた事例（キャッシュレス決済の一覧に入れる）は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "regi-less-jp-case-ramendanbo",
+    "www-f-crm-jp-case-case11-html",
+    "www-glory-co-jp-product-case-detail-id-2976",
+    "regi-less-jp-case-fujikawaguchi",
+    "www-glory-co-jp-product-case-detail-id-3515",
+    "www-f-crm-jp-case-case09-html",
+    "www-funfo-jp-index-php-testimonials-foodexkaburaya",
+    "smaregi-jp-casestudy-service-thefarm-php",
+    "www-power-pos-jp-case-dreamgate",
+    "smaregi-jp-casestudy-retail-yutori-php",
+    "regi-less-jp-case-aeoncinema",
+    "regi-less-jp-case-utahiroba",
+    "sys-casio-jp-v-regi-restaurant-case-01-html",
+    "sys-casio-jp-v-regi-restaurant-case-02-html",
+    "sys-casio-jp-v-regi-restaurant-case-03-html",
+    "sys-casio-jp-v-regi-restaurant-case-04-html",
+    "www-f-crm-jp-case-case01-html",
+    "www-f-crm-jp-case-case02-html",
+    "www-f-crm-jp-case-case03-html",
+    "www-f-crm-jp-case-case07-html",
+    "www-f-crm-jp-case-case10-html",
+    "smaregi-jp-casestudy-service-humanadjust-php",
+    "smaregi-jp-casestudy-food-retail-aes-japon-php",
+    "www-glory-co-jp-product-case-detail-id-2756",
+    "www-glory-co-jp-product-case-detail-id-3609",
+    "www-glory-co-jp-product-case-detail-id-2470",
+    "www-glory-co-jp-product-case-detail-id-2556",
+    "www-power-pos-jp-case-rakuzanso",
+    "www-funfo-jp-index-php-testimonials-batten",
+    "www-funfo-jp-index-php-testimonials-example3",
+    "www-funfo-jp-index-php-testimonials-example6",
+    "www-funfo-jp-index-php-testimonials-jyujyuan",
+    "r25-jp-companies-ebilab-interview-1065198208348585986",
+    "r25-jp-companies-ebilab-interview-907200701359194112",
+    "www-moov-jp-casestudy-cbnipponbashi",
+    "www-moov-jp-casestudy-girafull-namba",
+    "www-moov-jp-casestudy-golfclinic",
+    "www-moov-jp-casestudy-machichara-matsudo",
+    "www-moov-jp-casestudy-seibado-tonarie-creo-tsukuba",
+    "www-moov-jp-casestudy-seimado-yako",
+    "www-moov-jp-casestudy-tcg-193-meieki-tsubaki",
+    "www-moov-jp-casestudy-trading-card-pit-joetsu",
+    "www-moov-jp-casestudy-trading-card-pit-sendai-east",
+    "www-moov-jp-casestudy-kaitoriokokuminato",
+    "think-ahead-jp-case-e6-9c-89-e9-99-90-e4-bc-9a-e7-a4-be-e3-8",
+    "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a-30579ecd",
+    "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a-48bde0b0",
+    "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a4-be-e3-8",
+    "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a4-beavanc",
+    "think-ahead-jp-case-e6-a0-aa-e5-bc-8f-e4-bc-9a-e7-a4-bebatte",
+    "think-ahead-jp-case-hair-stadium-bob-e2-80-8b-e6-a7-98",
+    "flexcompay-jcm-hq-co-jp-case-c000810",
+    "flexcompay-jcm-hq-co-jp-case-c001043-001",
+    "flexcompay-jcm-hq-co-jp-case-c001044",
+    "flexcompay-jcm-hq-co-jp-case-c001070",
+    "flexcompay-jcm-hq-co-jp-case-c001164"
+  ],
+  "companyOf": {
+    "www-moov-jp-casestudy-trading-card-pit-joetsu": "共和コーポレーション",
+    "www-moov-jp-casestudy-trading-card-pit-sendai-east": "共和コーポレーション"
+  },
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 17
+    },
+    "手間や時間が減った会社": {
+      "ids": [
+        "www-glory-co-jp-product-case-detail-id-2976",
+        "smaregi-jp-casestudy-service-thefarm-php",
+        "smaregi-jp-casestudy-retail-yutori-php",
+        "www-glory-co-jp-product-case-detail-id-3609",
+        "r25-jp-companies-ebilab-interview-907200701359194112",
+        "smaregi-jp-casestudy-food-retail-aes-japon-php",
+        "www-f-crm-jp-case-case01-html"
+      ],
+      "n": 7
+    },
+    "売上や客単価、扱う商品の数が伸びた会社": {
+      "ids": [
+        "regi-less-jp-case-ramendanbo",
+        "regi-less-jp-case-fujikawaguchi",
+        "www-power-pos-jp-case-dreamgate",
+        "smaregi-jp-casestudy-food-retail-aes-japon-php"
+      ],
+      "n": 4
+    },
+    "飲食店や食品の店": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "food"
+        ]
+      },
+      "ids": [],
+      "n": 15
+    },
+    "クリニックや接骨院などの医療の事業者": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "medical"
+        ]
+      },
+      "ids": [],
+      "n": 8
+    },
+    "店員を置かずに会計まで済む売店や売り場": {
+      "ids": [
+        "regi-less-jp-case-fujikawaguchi",
+        "www-glory-co-jp-product-case-detail-id-2470",
+        "www-glory-co-jp-product-case-detail-id-2556",
+        "regi-less-jp-case-aeoncinema"
+      ],
+      "n": 4
+    },
+    "1店舗だけの店や一人で営む店": {
+      "ids": [
+        "www-f-crm-jp-case-case01-html",
+        "www-f-crm-jp-case-case02-html",
+        "www-f-crm-jp-case-case03-html",
+        "www-f-crm-jp-case-case07-html",
+        "www-f-crm-jp-case-case11-html",
+        "sys-casio-jp-v-regi-restaurant-case-02-html",
+        "www-power-pos-jp-case-rakuzanso"
+      ],
+      "n": 7
+    },
+    "古いレジや従来のPOSレジから入れ替えた会社": {
+      "ids": [
+        "www-f-crm-jp-case-case07-html",
+        "www-f-crm-jp-case-case02-html",
+        "www-f-crm-jp-case-case03-html",
+        "www-f-crm-jp-case-case09-html",
+        "www-f-crm-jp-case-case10-html",
+        "sys-casio-jp-v-regi-restaurant-case-01-html",
+        "www-funfo-jp-index-php-testimonials-batten",
+        "www-funfo-jp-index-php-testimonials-foodexkaburaya",
+        "www-funfo-jp-index-php-testimonials-example3",
+        "www-funfo-jp-index-php-testimonials-example6",
+        "smaregi-jp-casestudy-retail-yutori-php",
+        "smaregi-jp-casestudy-service-humanadjust-php"
+      ],
+      "n": 12
+    },
+    "店ごとの売上を本部が一つの画面で見る会社": {
+      "ids": [
+        "sys-casio-jp-v-regi-restaurant-case-01-html",
+        "sys-casio-jp-v-regi-restaurant-case-03-html",
+        "sys-casio-jp-v-regi-restaurant-case-04-html",
+        "www-funfo-jp-index-php-testimonials-batten",
+        "smaregi-jp-casestudy-retail-yutori-php",
+        "www-moov-jp-casestudy-seimado-yako"
+      ],
+      "n": 6
+    },
+    "POSの在庫をネットショップやモールとつないだ会社": {
+      "ids": [
+        "www-power-pos-jp-case-dreamgate",
+        "www-power-pos-jp-case-rakuzanso",
+        "smaregi-jp-casestudy-retail-yutori-php",
+        "www-moov-jp-casestudy-seibado-tonarie-creo-tsukuba",
+        "www-moov-jp-casestudy-cbnipponbashi",
+        "www-moov-jp-casestudy-kaitoriokokuminato"
+      ],
+      "n": 6
+    },
+    "セルフレジ・セミセルフレジ・自動精算機を入れた会社": {
+      "ids": [
+        "regi-less-jp-case-ramendanbo",
+        "www-f-crm-jp-case-case11-html",
+        "www-glory-co-jp-product-case-detail-id-2976",
+        "www-glory-co-jp-product-case-detail-id-2756",
+        "regi-less-jp-case-fujikawaguchi",
+        "www-glory-co-jp-product-case-detail-id-3515",
+        "regi-less-jp-case-aeoncinema",
+        "regi-less-jp-case-utahiroba",
+        "www-f-crm-jp-case-case01-html",
+        "www-f-crm-jp-case-case10-html",
+        "flexcompay-jcm-hq-co-jp-case-c000810",
+        "flexcompay-jcm-hq-co-jp-case-c001043-001",
+        "flexcompay-jcm-hq-co-jp-case-c001044",
+        "flexcompay-jcm-hq-co-jp-case-c001070",
+        "flexcompay-jcm-hq-co-jp-case-c001164"
+      ],
+      "n": 15
+    }
+  }
+}

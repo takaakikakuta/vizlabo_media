@@ -1,0 +1,120 @@
+{
+  "term": "CAD・CAM",
+  "slug": "bb1d3514-2841-4285-8744-57a11bd21628",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたCAD・CAMの事例〇社」のように件数を出すときの元になる事例の一覧。「CAD」「CAM」「3DCAD」「NCプログラム」「加工プログラム」「図面作成」「作図」などで全事例を拾い、要約を読んで、設計の図面や3次元のモデルをつくる仕組み（2次元・3次元のCAD、金型や梱包・服の型紙など業種向けのCAD、住宅の間取り図・立面図・配置図をつくる設計ソフト）と、設計データから工作機械の加工プログラムをつくる仕組み（CAM）を入れた事例だけを一件ずつ選んだ。点群の処理が中心の測量（3Dスキャナ・点群の記事に回す）、構造計算やCAEの解析ソフト、3Dデータを見るだけのビューア、CADデータの配信サービス、BIMの運用支援、図面の電子化や図面管理、工作機械やロボットだけの導入、図面を描かずにパースや提案資料だけをつくる住宅の提案ソフトの使い方は入れない。cases は事例ごと（同じ会社の事例は companyOf で1社にまとめる）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "www-saeilo-co-jp-media-case-tkmold-engineering",
+    "www-saeilo-co-jp-media-case-otsuka-hi-tech",
+    "www-sheetmetal-amada-co-jp-column-case-case05",
+    "www-bj-soft-jp-casestudy-2019001jamco-html",
+    "www-layers-co-jp-voice-yokowo01",
+    "www-nsksystem-co-jp-introductory-jirei-turumi-html",
+    "www-toray-acs-co-jp-products-creacompo2-patternmagic2-3d-jir",
+    "www-cstnet-co-jp-archi-casestudy-casestudy39-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+    "www-megasoft-co-jp-3d-interview-3616",
+    "www-saeilo-co-jp-media-case-allegiance",
+    "www-saeilo-co-jp-media-case-ibukikikai",
+    "www-saeilo-co-jp-media-case-onishiseisakusyo-go2cam",
+    "www-saeilo-co-jp-media-case-simafinepress-cimatron",
+    "www-saeilo-co-jp-media-case-alpla",
+    "www-saeilo-co-jp-media-case-classic-tool-die",
+    "www-saeilo-co-jp-media-case-everstampi",
+    "www-saeilo-co-jp-media-case-taikotechnics",
+    "www-dcrea-co-jp-product-jirei",
+    "dynacad-jp-cases-20190205",
+    "www-sheetmetal-amada-co-jp-column-case-case12",
+    "www-cstnet-co-jp-archi-casestudy-casestudy03-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy15-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy06-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy26-html",
+    "www-cstnet-co-jp-archi-casestudy-casestudy31-html",
+    "www-megasoft-co-jp-3d-interview-8166"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 15
+    },
+    "金型の製作納期や設計から試作までの工数が半分以下になった会社": {
+      "ids": [
+        "www-saeilo-co-jp-media-case-tkmold-engineering",
+        "www-saeilo-co-jp-media-case-allegiance",
+        "www-saeilo-co-jp-media-case-ibukikikai"
+      ],
+      "n": 3
+    },
+    "2次元の図面や手入力から3次元のCADに移った会社": {
+      "ids": [
+        "www-saeilo-co-jp-media-case-ibukikikai",
+        "www-saeilo-co-jp-media-case-simafinepress-cimatron",
+        "www-saeilo-co-jp-media-case-otsuka-hi-tech",
+        "www-layers-co-jp-voice-yokowo01"
+      ],
+      "n": 4
+    },
+    "熟練者に頼っていた加工プログラムづくりや段取りを移した会社": {
+      "ids": [
+        "www-saeilo-co-jp-media-case-otsuka-hi-tech",
+        "www-saeilo-co-jp-media-case-taikotechnics",
+        "www-saeilo-co-jp-media-case-simafinepress-cimatron",
+        "www-sheetmetal-amada-co-jp-column-case-case05"
+      ],
+      "n": 4
+    },
+    "古いCAD・CAMや使いこなせなかったCADから乗り換えた会社": {
+      "ids": [
+        "www-bj-soft-jp-casestudy-2019001jamco-html",
+        "www-saeilo-co-jp-media-case-onishiseisakusyo-go2cam",
+        "www-cstnet-co-jp-archi-casestudy-casestudy39-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy31-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy26-html"
+      ],
+      "n": 5
+    },
+    "建設・住宅の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "construction"
+        ]
+      },
+      "ids": [],
+      "n": 10
+    },
+    "中小企業（従業員数から確かめた）": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 7
+    },
+    "中小企業のうち工務店や設計事務所": {
+      "ids": [
+        "www-cstnet-co-jp-archi-casestudy-casestudy39-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+        "www-megasoft-co-jp-3d-interview-3616",
+        "www-cstnet-co-jp-archi-casestudy-casestudy03-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy06-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy31-html"
+      ],
+      "n": 6
+    },
+    "図面やモデルを見積や積算にも使った会社": {
+      "ids": [
+        "www-cstnet-co-jp-archi-casestudy-casestudy39-html",
+        "www-cstnet-co-jp-archi-casestudy-casestudy20-html",
+        "www-saeilo-co-jp-media-case-simafinepress-cimatron",
+        "www-megasoft-co-jp-3d-interview-8166"
+      ],
+      "n": 4
+    }
+  }
+}

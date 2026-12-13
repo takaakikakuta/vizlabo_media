@@ -1,0 +1,81 @@
+{
+  "term": "ゼロトラスト",
+  "slug": "28f867a5-0862-4c9b-92b1-bcefd9883c38",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたゼロトラストの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、社内か社外かという場所で信用を決めず、アクセスのたびに利用者と端末を確かめる考え方に沿って、ZTNA・SASE、Identity-Aware Proxy、IDaaSやEntra IDの条件付きアクセス、端末証明書、端末管理などを組み合わせた事例のうち、ゼロトラストへの移行であること、または境界型の守りやVPNの限界からの切り替えであることが事例データに書かれているもの。ゼロトラストの研修、SaaSのリスク評価、特権IDの管理、メールサービスの一機能としてのゼロトラスト、ゼロトラストへの対応が課題として書かれているだけでサーバー移行が主の事例、EDRやウイルス対策だけの事例は外した。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-techvan-co-jp-casestudy-techvan",
+    "www-jbs-co-jp-case-microsoft365-k-ktec",
+    "cloud-ace-jp-case-detail94",
+    "www-softcreate-co-jp-case-fhk",
+    "www-cloudgate-jp-casestudy-yoho-brewing",
+    "www-fielding-co-jp-jirei-169-html",
+    "www-fielding-co-jp-jirei-180-html",
+    "www-jbs-co-jp-case-m365e5-ugitec",
+    "www-jmc-edu-co-jp-case-ooiso2403",
+    "www-lanscope-jp-case-20221019-10041",
+    "www-lanscope-jp-case-20230605-12011",
+    "www-rworks-jp-case-c-avd-depl-31550",
+    "www-softcreate-co-jp-case-sfit",
+    "www-softcreate-co-jp-case-yoshimoto-administration",
+    "www-sol-one-co-jp-cases-case-detail-zscaler-e3-82-b0-e3-83-a",
+    "www-techvan-co-jp-casestudy-bushugas",
+    "scsksecurity-co-jp-casestudy-iwasecosfa",
+    "scsksecurity-co-jp-casestudy-creditengine",
+    "www-iijglobal-co-jp-service-case-case35-html",
+    "scsksecurity-co-jp-casestudy-maruho",
+    "www-cato-cloud-jp-case-case03"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 7
+    },
+    "VPNや境界型の守りの限界がきっかけで切り替えた会社": {
+      "ids": [
+        "cloud-ace-jp-case-detail94",
+        "www-cloudgate-jp-casestudy-yoho-brewing",
+        "www-softcreate-co-jp-case-yoshimoto-administration",
+        "www-iijglobal-co-jp-service-case-case35-html",
+        "scsksecurity-co-jp-casestudy-creditengine",
+        "scsksecurity-co-jp-casestudy-maruho",
+        "www-cato-cloud-jp-case-case03"
+      ],
+      "n": 7
+    },
+    "県・市・教育委員会・学校": {
+      "ids": [
+        "cloud-ace-jp-case-detail94",
+        "www-fielding-co-jp-jirei-169-html",
+        "www-fielding-co-jp-jirei-180-html",
+        "www-jmc-edu-co-jp-case-ooiso2403",
+        "www-lanscope-jp-case-20221019-10041",
+        "www-cato-cloud-jp-case-case03"
+      ],
+      "n": 6
+    },
+    "会社が管理する端末かどうかを確かめる仕組みを組み込んだ会社": {
+      "ids": [
+        "www-cloudgate-jp-casestudy-yoho-brewing",
+        "www-techvan-co-jp-casestudy-bushugas",
+        "www-lanscope-jp-case-20221019-10041",
+        "www-softcreate-co-jp-case-yoshimoto-administration",
+        "www-jbs-co-jp-case-microsoft365-k-ktec",
+        "www-softcreate-co-jp-case-fhk",
+        "www-softcreate-co-jp-case-sfit"
+      ],
+      "n": 7
+    },
+    "IDaaSやID基盤の刷新を組み合わせた会社": {
+      "ids": [
+        "www-fielding-co-jp-jirei-169-html",
+        "www-fielding-co-jp-jirei-180-html",
+        "www-techvan-co-jp-casestudy-bushugas",
+        "www-softcreate-co-jp-case-yoshimoto-administration",
+        "www-softcreate-co-jp-case-sfit"
+      ],
+      "n": 5
+    }
+  }
+}

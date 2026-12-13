@@ -1,0 +1,100 @@
+{
+  "term": "3Dスキャナ・点群",
+  "slug": "67974ac9-2cec-438d-97d6-997d3eeba13d",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた3Dスキャナ・点群の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、地形・道路・構造物・設備・部品・人の形を、3Dレーザースキャナ、車載やドローンのレーザー・カメラ、ハンディの3Dスキャナで点群や3Dモデルとして取り込み、測量・図面づくり・設計・点検・3DCG制作に使った事例（全事例を「3Dスキャ|点群|3Dレーザー|三次元スキャ|3次元スキャ|レーザースキャ|3D計測|三次元計測|LiDAR|3D測量」と、3次元データ・リバースエンジニアリング・ドローン測量・出来形・形状計測・3Dモデルなどで引いて一件ずつ読んだ）。Matterportなどで店舗や会場を3Dの仮想見学として公開するだけの事例、マシンビジョンの3Dカメラによるライン上の検査や位置合わせ、モーションキャプチャ、レーザーの傷検査、防犯用のレーザースキャンセンサー、バーコードのレーザースキャナ、紙図面のスキャン、ドローン写真のAI解析だけで形を取り込まない事例は入れない。同じ圃場整備の現場を扱うドローンポートの匿名事例が2件あるため、測量に触れている1件だけを入れた。南原とDEPOは1件の事例にまとまっているため1社として数える。cases は全事例データから一件ずつ確かめて選んだもの（件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。効果を数字で示した会社は results に効果の数字がある事例（ケイ・エム調査設計は「1業務あたり」の数字だけなので外した）。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-aisantec-geo-jp-interview-anist-5057",
+    "www-aisantec-geo-jp-interview-anist-5064",
+    "www-aisantec-geo-jp-interview-wingearth-3493",
+    "www-aisantec-geo-jp-interview-wingearth-3740",
+    "www-aisantec-geo-jp-interview-wingearth-3753",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-2564",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-2566",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-3481",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-4439",
+    "www-aisantec-geo-jp-interview-wingneoinfinity-5296",
+    "www-aisantec-geo-jp-interview-mms-1089",
+    "www-kurabo-co-jp-el-infrastructure-case",
+    "apple-tree-co-jp-solution-case-yamamoto-racing",
+    "www-helicam-jp-case-page-3",
+    "www-helicam-jp-case-e3-80-90-e7-9f-b3-e7-8b-a9-e5-b8-82-e3-8",
+    "www-helicam-jp-case-e5-9c-83-e5-a0-b4-e6-95-b4-e5-82-99-e4-b",
+    "www-daiko-xtech-co-jp-case-aikin",
+    "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-24942a7c",
+    "cgworld-jp-interview-202111-chp-scan-html"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "ids": [
+        "www-aisantec-geo-jp-interview-anist-5057",
+        "www-aisantec-geo-jp-interview-anist-5064",
+        "www-aisantec-geo-jp-interview-wingearth-3493",
+        "www-aisantec-geo-jp-interview-wingearth-3753",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-2564",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-2566",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-3481",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-4439",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-5296",
+        "www-kurabo-co-jp-el-infrastructure-case",
+        "www-helicam-jp-case-e3-80-90-e7-9f-b3-e7-8b-a9-e5-b8-82-e3-8",
+        "cgworld-jp-interview-202111-chp-scan-html"
+      ],
+      "n": 12
+    },
+    "現場での測量や調査の時間が短くなった会社": {
+      "ids": [
+        "www-aisantec-geo-jp-interview-anist-5057",
+        "www-aisantec-geo-jp-interview-anist-5064",
+        "www-aisantec-geo-jp-interview-wingearth-3493",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-3481",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-5296",
+        "www-kurabo-co-jp-el-infrastructure-case",
+        "www-aisantec-geo-jp-interview-mms-1089"
+      ],
+      "n": 7
+    },
+    "ドローンで点群や3次元データを取った会社": {
+      "ids": [
+        "www-aisantec-geo-jp-interview-wingearth-3493",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-5296",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-2566",
+        "www-helicam-jp-case-page-3",
+        "www-helicam-jp-case-e3-80-90-e7-9f-b3-e7-8b-a9-e5-b8-82-e3-8",
+        "www-helicam-jp-case-e5-9c-83-e5-a0-b4-e6-95-b4-e5-82-99-e4-b"
+      ],
+      "n": 6
+    },
+    "道路や設備の点検に使った会社": {
+      "ids": [
+        "www-kurabo-co-jp-el-infrastructure-case",
+        "www-aisantec-geo-jp-interview-mms-1089",
+        "www-helicam-jp-case-e3-80-90-e7-9f-b3-e7-8b-a9-e5-b8-82-e3-8"
+      ],
+      "n": 3
+    },
+    "従業員数や資本金から中小企業にあたる会社（customer.size で確認）": {
+      "ids": [
+        "www-aisantec-geo-jp-interview-anist-5057",
+        "www-aisantec-geo-jp-interview-anist-5064",
+        "www-aisantec-geo-jp-interview-wingearth-3740",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-2566",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-3481",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-5296",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-4439",
+        "www-aisantec-geo-jp-interview-wingneoinfinity-2564",
+        "www-aisantec-geo-jp-interview-mms-1089",
+        "apple-tree-co-jp-solution-case-yamamoto-racing"
+      ],
+      "n": 10
+    },
+    "製造業の会社": {
+      "ids": [
+        "apple-tree-co-jp-solution-case-yamamoto-racing",
+        "www-daiko-xtech-co-jp-case-aikin",
+        "www-jams-co-jp-case-e9-81-a0-e9-9a-94-e5-9c-b0-e3-8-24942a7c"
+      ],
+      "n": 3
+    }
+  }
+}

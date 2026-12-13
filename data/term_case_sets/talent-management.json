@@ -1,0 +1,175 @@
+{
+  "term": "タレントマネジメント",
+  "slug": "7beddfbc-25db-4fce-862f-982944acafa8",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたタレントマネジメントの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。範囲は、社員の経歴・スキル・資格・評価・適性・キャリアの希望といった情報をシステムに集め、配置や異動、育成、後継者の選定、社内公募、定着の手当てに使った事例。人事評価の運用だけが主な使い道の事例は人事評価システムの一覧に回し、ここには入れていない。人事・給与・勤怠の台帳をまとめただけの事例、eラーニングの配信だけの事例、研修やキャリア研修のサービスだけの事例、ジョブディスクリプションの作成だけの事例、適性検査だけの事例、健診データの管理だけの事例も入れていない。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-pa-consul-co-jp-talentpalette-case-details-bridge-g-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-did-daido-htm",
+    "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-maruhan-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-matsuyafoods-",
+    "www-pa-consul-co-jp-talentpalette-case-details-mitsubishi-he",
+    "www-pa-consul-co-jp-talentpalette-case-details-mynavi-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-nohmi-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-plenus-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-zenitaka-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-adk-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-calbee-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-case01-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-case02-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-daido-life-ht",
+    "www-pa-consul-co-jp-talentpalette-case-details-jp-bank-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-kraft-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-murc-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-ngkntk-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-onisi-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-osakagas-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+    "www-pa-consul-co-jp-talentpalette-case-details-segasammy-htm",
+    "www-pa-consul-co-jp-talentpalette-case-details-sekikagu-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-skyperfectjsa",
+    "www-pa-consul-co-jp-talentpalette-case-details-takamatsu-cg-",
+    "www-pa-consul-co-jp-talentpalette-case-details-tohoku-epco-h",
+    "www-pa-consul-co-jp-talentpalette-case-details-toyotsu-chemi",
+    "www-pa-consul-co-jp-talentpalette-case-details-tsuchiya-kaba",
+    "www-pa-consul-co-jp-talentpalette-case-details-yokohama-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-tsukubabank-h",
+    "www-hrbrain-jp-case-33bank",
+    "www-hrbrain-jp-case-akkodis",
+    "www-hrbrain-jp-case-sadosogo-hp",
+    "www-hrbrain-jp-case-human-adjust",
+    "www-hrbrain-jp-case-freedom",
+    "www-odyssey-net-jp-customer-nic-html",
+    "www-odyssey-net-jp-customer-toda-html",
+    "www-odyssey-net-jp-customer-kintetsu-html",
+    "www-odyssey-net-jp-customer-fujipharma-html",
+    "www-works-hi-co-jp-customer-kagin",
+    "www-works-hi-co-jp-customer-topy",
+    "www-101s-co-jp-casestudy-detail-kddi",
+    "www-101s-co-jp-casestudy-sumitomo-mitsui-trust-bank",
+    "www-101s-co-jp-casestudy-detail-xcat",
+    "www-101s-co-jp-casestudy-softem",
+    "www-101s-co-jp-casestudy-adkfuji",
+    "onehr-jp-case-daiko",
+    "www-casio-human-sys-co-jp-hr-case-jatahq",
+    "jobsuite-jp-media-case-case-202512-ajinomoto",
+    "www-ntt-tx-co-jp-case-nttexc-1129"
+  ],
+  "counts": {
+    "配置や育成、定着にかかわる変化を数字で示した会社（人事の作業時間や、給与・年末調整など別の業務の数字だけの会社は除く）": {
+      "ids": [
+        "www-pa-consul-co-jp-talentpalette-case-details-mitsubishi-he",
+        "www-pa-consul-co-jp-talentpalette-case-details-matsuyafoods-",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-mynavi-html",
+        "www-odyssey-net-jp-customer-nic-html",
+        "www-hrbrain-jp-case-human-adjust",
+        "jobsuite-jp-media-case-case-202512-ajinomoto"
+      ],
+      "n": 7
+    },
+    "社員のスキルを項目に分けて見えるようにした会社": {
+      "ids": [
+        "www-pa-consul-co-jp-talentpalette-case-details-did-daido-htm",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-zenitaka-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-nohmi-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-case02-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-daido-life-ht",
+        "www-pa-consul-co-jp-talentpalette-case-details-ngkntk-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-osakagas-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-skyperfectjsa",
+        "www-pa-consul-co-jp-talentpalette-case-details-tohoku-epco-h",
+        "www-pa-consul-co-jp-talentpalette-case-details-tsukubabank-h",
+        "www-pa-consul-co-jp-talentpalette-case-details-kraft-html",
+        "www-works-hi-co-jp-customer-kagin",
+        "www-101s-co-jp-casestudy-detail-kddi",
+        "www-101s-co-jp-casestudy-sumitomo-mitsui-trust-bank",
+        "www-101s-co-jp-casestudy-detail-xcat",
+        "www-101s-co-jp-casestudy-softem",
+        "www-101s-co-jp-casestudy-adkfuji",
+        "www-odyssey-net-jp-customer-fujipharma-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-bridge-g-html"
+      ],
+      "n": 20
+    },
+    "後継者の管理や育成に使った会社": {
+      "ids": [
+        "www-odyssey-net-jp-customer-nic-html",
+        "www-odyssey-net-jp-customer-toda-html",
+        "www-works-hi-co-jp-customer-topy",
+        "www-odyssey-net-jp-customer-fujipharma-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-yokohama-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-case02-html"
+      ],
+      "n": 6
+    },
+    "社内公募や、本人のキャリアの希望の申告をシステムで集めた会社": {
+      "ids": [
+        "www-pa-consul-co-jp-talentpalette-case-details-mitsubishi-he",
+        "jobsuite-jp-media-case-case-202512-ajinomoto",
+        "www-pa-consul-co-jp-talentpalette-case-details-onisi-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-mynavi-html",
+        "www-hrbrain-jp-case-33bank",
+        "www-pa-consul-co-jp-talentpalette-case-details-daido-life-ht",
+        "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-odyssey-net-jp-customer-fujipharma-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-tsukubabank-h"
+      ],
+      "n": 10
+    },
+    "従業員が数百名までの会社（1,000名未満、customer.size の区分）": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small",
+          "s3",
+          "s4"
+        ]
+      },
+      "ids": [],
+      "n": 15
+    },
+    "合併やグループ会社をまたいで人材の情報をまとめた会社": {
+      "ids": [
+        "www-hrbrain-jp-case-33bank",
+        "www-pa-consul-co-jp-talentpalette-case-details-segasammy-htm",
+        "www-pa-consul-co-jp-talentpalette-case-details-takamatsu-cg-",
+        "www-odyssey-net-jp-customer-nic-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-mitsubishi-he",
+        "www-hrbrain-jp-case-akkodis"
+      ],
+      "n": 6
+    },
+    "社員に自分で入力・更新してもらう工夫をした会社": {
+      "ids": [
+        "www-pa-consul-co-jp-talentpalette-case-details-did-daido-htm",
+        "www-pa-consul-co-jp-talentpalette-case-details-ngkntk-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-skyperfectjsa",
+        "www-ntt-tx-co-jp-case-nttexc-1129",
+        "www-pa-consul-co-jp-talentpalette-case-details-mynavi-html",
+        "www-odyssey-net-jp-customer-kintetsu-html",
+        "www-101s-co-jp-casestudy-sumitomo-mitsui-trust-bank"
+      ],
+      "n": 7
+    },
+    "店舗や営業店、拠点を多く抱える会社": {
+      "ids": [
+        "www-pa-consul-co-jp-talentpalette-case-details-matsuyafoods-",
+        "www-pa-consul-co-jp-talentpalette-case-details-kraft-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-maruhan-html",
+        "www-hrbrain-jp-case-human-adjust",
+        "www-works-hi-co-jp-customer-kagin",
+        "www-pa-consul-co-jp-talentpalette-case-details-bridge-g-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+        "www-pa-consul-co-jp-talentpalette-case-details-gifushin-html",
+        "www-odyssey-net-jp-customer-kintetsu-html"
+      ],
+      "n": 9
+    }
+  }
+}

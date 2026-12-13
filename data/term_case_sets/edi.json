@@ -1,0 +1,125 @@
+{
+  "term": "EDI",
+  "slug": "850f6d5e-1a46-4f28-b756-a3faace7ae83",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたEDIの事例〇社」のように件数を出すときの元になる事例の一覧。「EDI」「Web-EDI」「VAN」「受発注システム」「Web受発注」「受注データ」「注文サイト」などで全事例を拾い、要約を読んで、取引先（顧客や仕入先）と受発注のデータを電子的にやり取りする仕組み（EDI・業界VAN・Web-EDI、EDIの運用の外部委託、取引先が注文を入力する企業間の受発注システム）を入れた、または作り直した事例だけを一件ずつ選んだ。社内の部署や店舗が販促物を取り寄せるだけの注文サイト、紙やFAXの注文書をOCRで読むだけの事例、消費者向けのEC、LINEやFAXの受付だけの事例、工事の協力会社への発注書の電子化、EDIの仕組みを載せるサーバーだけの事例は入れない。cases は事例ごと。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。",
+  "cases": [
+    "www-bungu-navi-or-jp-case-study-interview-2",
+    "www-bungu-navi-or-jp-case-study-special",
+    "www-dal-co-jp-casestudies-42nestle",
+    "www-ogis-ri-co-jp-casestudy-1234807-7541-html",
+    "www-ogis-ri-co-jp-casestudy-1265467-7541-html",
+    "www-ogis-ri-co-jp-casestudy-1235660-7541-html",
+    "www-ogis-ri-co-jp-casestudy-e-01-19-html",
+    "www-ogis-ri-co-jp-casestudy-e-01-32-html",
+    "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+    "www-nhs-co-jp-package-paples-cases-nittetsusumikin-case-html",
+    "www-intra-mart-jp-case-study-006325-html",
+    "www-intra-mart-jp-case-study-004612-html",
+    "www-gandg-co-jp-case-6600",
+    "si-mitani-corp-co-jp-solution-case-toho-denki-html",
+    "www-ids-soft-co-jp-solution-grandit-cases",
+    "www-timedia-co-jp-case-3ec",
+    "biz-conct-jp-voice-supplier-torijibussan",
+    "www-techs-s-com-case-show-134",
+    "iot-robot-jp-case-canawholesale",
+    "www-totec-sangyo-jp-case-study-nikken-lease-kogyo",
+    "www-soliton-co-jp-case-study-toyoda-gosei-html",
+    "ts-base-jp-case-05",
+    "ts-base-jp-case-07",
+    "ts-base-jp-case-10",
+    "ts-base-jp-case-11",
+    "ts-base-jp-case-13",
+    "ts-base-jp-case-18",
+    "ts-base-jp-case-19"
+  ],
+  "companyOf": {},
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 16
+    },
+    "FAX・電話・メール・郵送の注文書を減らすことがきっかけの会社": {
+      "ids": [
+        "www-bungu-navi-or-jp-case-study-interview-2",
+        "www-bungu-navi-or-jp-case-study-special",
+        "biz-conct-jp-voice-supplier-torijibussan",
+        "www-techs-s-com-case-show-134",
+        "www-totec-sangyo-jp-case-study-nikken-lease-kogyo",
+        "ts-base-jp-case-05",
+        "ts-base-jp-case-11",
+        "ts-base-jp-case-13",
+        "ts-base-jp-case-19",
+        "www-intra-mart-jp-case-study-006325-html",
+        "www-nhs-co-jp-package-paples-cases-nittetsusumikin-case-html"
+      ],
+      "n": 11
+    },
+    "古い仕組みや設備の入れ替え・作り直しがきっかけの会社": {
+      "ids": [
+        "www-dal-co-jp-casestudies-42nestle",
+        "www-ogis-ri-co-jp-casestudy-1234807-7541-html",
+        "www-ogis-ri-co-jp-casestudy-1265467-7541-html",
+        "www-ogis-ri-co-jp-casestudy-1235660-7541-html",
+        "www-ogis-ri-co-jp-casestudy-e-01-19-html",
+        "www-ogis-ri-co-jp-casestudy-e-01-32-html",
+        "www-soliton-co-jp-case-study-toyoda-gosei-html",
+        "ts-base-jp-case-07"
+      ],
+      "n": 8
+    },
+    "取引先がどこまで切り替えたかを記録した会社": {
+      "ids": [
+        "www-bungu-navi-or-jp-case-study-interview-2",
+        "www-bungu-navi-or-jp-case-study-special",
+        "biz-conct-jp-voice-supplier-torijibussan",
+        "www-totec-sangyo-jp-case-study-nikken-lease-kogyo",
+        "ts-base-jp-case-10",
+        "ts-base-jp-case-13"
+      ],
+      "n": 6
+    },
+    "受けた注文データを自社の販売管理や基幹の仕組みに自動で取り込んだ会社": {
+      "ids": [
+        "www-kyushu-hitachi-systems-co-jp-case-manufacturing-case002-",
+        "www-gandg-co-jp-case-6600",
+        "ts-base-jp-case-13",
+        "iot-robot-jp-case-canawholesale",
+        "www-intra-mart-jp-case-study-006325-html",
+        "www-ids-soft-co-jp-solution-grandit-cases",
+        "www-ogis-ri-co-jp-casestudy-e-01-19-html"
+      ],
+      "n": 7
+    },
+    "従業員が数十名までの会社": {
+      "ids": [
+        "ts-base-jp-case-05",
+        "iot-robot-jp-case-canawholesale",
+        "www-ids-soft-co-jp-solution-grandit-cases",
+        "ts-base-jp-case-13"
+      ],
+      "n": 4
+    },
+    "発注する側として仕入先とのやり取りに使った会社": {
+      "ids": [
+        "www-techs-s-com-case-show-134",
+        "www-intra-mart-jp-case-study-004612-html",
+        "www-soliton-co-jp-case-study-toyoda-gosei-html",
+        "ts-base-jp-case-11",
+        "www-timedia-co-jp-case-3ec"
+      ],
+      "n": 5
+    },
+    "EDIとFAXを併せて使っている会社": {
+      "ids": [
+        "www-intra-mart-jp-case-study-006325-html",
+        "www-ogis-ri-co-jp-casestudy-1265467-7541-html",
+        "www-ogis-ri-co-jp-casestudy-1235660-7541-html",
+        "www-ogis-ri-co-jp-casestudy-e-01-19-html",
+        "www-ogis-ri-co-jp-casestudy-e-01-32-html"
+      ],
+      "n": 5
+    }
+  }
+}

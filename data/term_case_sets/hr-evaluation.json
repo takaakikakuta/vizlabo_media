@@ -1,0 +1,177 @@
+{
+  "term": "人事評価システム",
+  "slug": "f74efb6d-5bac-40b9-b9bc-37a77a6349c8",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた人事評価システムの事例〇社」のように件数を出すときの元になる事例の一覧。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。範囲は、評価シートの配布・回収・集計、目標の設定と管理（MBO・OKR）、360度評価、評価結果の通知や処遇への反映を、システムに載せて回すようにした事例。タレントマネジメントのシステムを使った事例は、評価の運用が主な使い道として書かれているものだけを入れた。評価制度を作るコンサルティングや評価者研修だけの事例、1on1やエンゲージメントサーベイだけの事例、店舗や取引先を評価する事例は入れていない。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "onehr-jp-case-nkns",
+    "www-hrbrain-jp-case-ja-tenpaku",
+    "www-odyssey-net-jp-customer-nic-html",
+    "www-hrbrain-jp-case-pola",
+    "www-pa-consul-co-jp-talentpalette-case-details-kuronekoyamat",
+    "www-101s-co-jp-casestudy-nexco",
+    "www-seagreen-co-jp-works-convenience-store",
+    "www-aand-co-jp-case-kyushupet",
+    "www-kagoya-jp-case-takedahp",
+    "onehr-jp-case-ageo",
+    "onehr-jp-case-agatha",
+    "onehr-jp-case-hightec",
+    "onehr-jp-case-ibaraki-toyopet",
+    "onehr-jp-case-ags",
+    "onehr-jp-case-daiko",
+    "onehr-jp-case-r-ac",
+    "onehr-jp-case-teikyo-university",
+    "www-101s-co-jp-casestudy-detail-xcat",
+    "www-101s-co-jp-casestudy-softem",
+    "www-101s-co-jp-casestudy-adkfuji",
+    "saireco-jp-case-kyushupet",
+    "saireco-jp-case-ordersuitsada",
+    "saireco-jp-case-kadokawamediahouse",
+    "www-aand-co-jp-case-rio-group-holdings",
+    "saireco-jp-case-rio-group-holdings",
+    "www-seagreen-co-jp-works-delight",
+    "www-seagreen-co-jp-works",
+    "www-seagreen-co-jp-works-senstyle",
+    "www-seagreen-co-jp-works-botejyu-group",
+    "www-seagreen-co-jp-works-daisei",
+    "www-seagreen-co-jp-works-ilnido-dental",
+    "www-seagreen-co-jp-works-technopalnet",
+    "www-hrbrain-jp-case-akkodis",
+    "www-hrbrain-jp-case-delta-i",
+    "www-hrbrain-jp-case-freedom",
+    "www-hrbrain-jp-case-human-adjust",
+    "www-hrbrain-jp-case-cyberagent",
+    "www-hrbrain-jp-case-gamewith",
+    "www-hrbrain-jp-case-ja-chuetsu",
+    "www-hrbrain-jp-case-netss",
+    "www-hrbrain-jp-case-sadosogo-hp",
+    "www-hrbrain-jp-case-nagoya-grampus",
+    "www-pa-consul-co-jp-talentpalette-case-details-optage-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-zenitaka-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-bridge-g-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-nohmi-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+    "www-pa-consul-co-jp-talentpalette-case-details-toyotsu-chemi",
+    "www-pa-consul-co-jp-talentpalette-case-details-kraft-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-jp-bank-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-onisi-html",
+    "www-pa-consul-co-jp-talentpalette-case-details-sekikagu-html",
+    "www-works-hi-co-jp-customer-sanyo-chemical",
+    "www-casio-human-sys-co-jp-hr-case-meikokaiun",
+    "www-casio-human-sys-co-jp-hr-case-jatahq",
+    "s-paycial-shinwart-co-jp-case-neos",
+    "www-odyssey-net-jp-customer-toda-html",
+    "coteam-jp-case-integriculture",
+    "www-icds-co-jp-case-travel-sys-html",
+    "hrmos-co-info-customers-toyoshiki-fudousan",
+    "www-freee-co-jp-cases-vivid-garden",
+    "www-freee-co-jp-cases-dynamoamusement"
+  ],
+  "counts": {
+    "評価にかかる時間や期間が縮んだと数字で示した会社（見込みだけの会社と、評価以外の業務の数字だけの会社は除く）": {
+      "ids": [
+        "onehr-jp-case-nkns",
+        "www-hrbrain-jp-case-ja-tenpaku",
+        "www-hrbrain-jp-case-pola",
+        "www-pa-consul-co-jp-talentpalette-case-details-kuronekoyamat",
+        "www-aand-co-jp-case-kyushupet",
+        "onehr-jp-case-hightec",
+        "www-seagreen-co-jp-works-delight",
+        "www-hrbrain-jp-case-freedom",
+        "www-pa-consul-co-jp-talentpalette-case-details-bridge-g-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-nohmi-html",
+        "www-freee-co-jp-cases-dynamoamusement"
+      ],
+      "n": 11
+    },
+    "従業員が数十名の会社（100名未満、customer.size の区分）": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 13
+    },
+    "360度評価をシステムで回すようにした会社": {
+      "ids": [
+        "www-hrbrain-jp-case-ja-tenpaku",
+        "www-seagreen-co-jp-works-delight",
+        "www-hrbrain-jp-case-freedom",
+        "www-pa-consul-co-jp-talentpalette-case-details-zenitaka-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-princehotels-",
+        "www-pa-consul-co-jp-talentpalette-case-details-jp-bank-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-onisi-html",
+        "www-casio-human-sys-co-jp-hr-case-jatahq"
+      ],
+      "n": 8
+    },
+    "目標の設定や管理（MBO・OKRを含む）もシステムに載せた会社": {
+      "ids": [
+        "www-odyssey-net-jp-customer-nic-html",
+        "onehr-jp-case-hightec",
+        "saireco-jp-case-kadokawamediahouse",
+        "www-aand-co-jp-case-rio-group-holdings",
+        "www-hrbrain-jp-case-cyberagent",
+        "www-hrbrain-jp-case-gamewith",
+        "www-hrbrain-jp-case-sadosogo-hp",
+        "www-hrbrain-jp-case-nagoya-grampus",
+        "www-pa-consul-co-jp-talentpalette-case-details-zenitaka-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-bridge-g-html",
+        "www-pa-consul-co-jp-talentpalette-case-details-toyotsu-chemi",
+        "www-works-hi-co-jp-customer-sanyo-chemical",
+        "www-odyssey-net-jp-customer-toda-html",
+        "coteam-jp-case-integriculture",
+        "www-pa-consul-co-jp-talentpalette-case-details-optage-html"
+      ],
+      "n": 15
+    },
+    "評価者ごとのばらつきや甘辛、組織ごとの基準の違いに手を打った会社": {
+      "ids": [
+        "www-pa-consul-co-jp-talentpalette-case-details-kuronekoyamat",
+        "www-pa-consul-co-jp-talentpalette-case-details-optage-html",
+        "onehr-jp-case-ags",
+        "www-hrbrain-jp-case-ja-chuetsu",
+        "www-icds-co-jp-case-travel-sys-html",
+        "saireco-jp-case-ordersuitsada"
+      ],
+      "n": 6
+    },
+    "それまでの評価シートや計算式を崩さずにシステムへ移した会社": {
+      "ids": [
+        "onehr-jp-case-ageo",
+        "onehr-jp-case-ags",
+        "onehr-jp-case-r-ac",
+        "www-hrbrain-jp-case-ja-chuetsu",
+        "www-freee-co-jp-cases-dynamoamusement"
+      ],
+      "n": 5
+    },
+    "評価の結果を昇給・賞与・給与計算につなげた会社": {
+      "ids": [
+        "www-hrbrain-jp-case-pola",
+        "www-seagreen-co-jp-works-senstyle",
+        "www-seagreen-co-jp-works-daisei",
+        "www-101s-co-jp-casestudy-adkfuji",
+        "www-hrbrain-jp-case-ja-chuetsu",
+        "hrmos-co-info-customers-toyoshiki-fudousan",
+        "saireco-jp-case-ordersuitsada",
+        "s-paycial-shinwart-co-jp-case-neos"
+      ],
+      "n": 8
+    },
+    "病院・歯科医院・調剤薬局・接骨院など医療・福祉の会社": {
+      "rule": {
+        "facet": "industry",
+        "in": [
+          "medical"
+        ]
+      },
+      "ids": [],
+      "n": 7
+    }
+  }
+}

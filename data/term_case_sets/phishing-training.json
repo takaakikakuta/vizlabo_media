@@ -1,0 +1,71 @@
+{
+  "term": "標的型メール訓練",
+  "slug": "17fb795a-0e8b-43d4-bb70-ea586fda5aff",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めた標的型メール訓練の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、社員や職員に本物の攻撃に似せたメールを送り、開封やクリック、報告の様子を確かめる訓練を実施した事例（訓練サービスのほか、セキュリティ教育ツールの機能として訓練メールを送った事例、攻撃を受けたあとの対策の一つとして訓練を始めた事例を含む）。集合研修やeラーニングだけの事例、体験型のワークショップ、監査やアドバイザリーだけの事例、受信メールを検知する製品の事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-gsx-co-jp-casestudy-hennge-001-html",
+    "www-source-pod-co-jp-cases-20260331-html",
+    "www-ntt-rm-co-jp-topics-case-a24",
+    "www-jsfit-co-jp-infra-case-121",
+    "www-gsx-co-jp-casestudy-kanematsu-seculio-html",
+    "www-gsx-co-jp-casestudy-kitasato-001-html",
+    "www-gsx-co-jp-casestudy-marubun-001-html",
+    "www-gsx-co-jp-casestudy-pocketcard-001-html",
+    "www-gsx-co-jp-casestudy-sotetsu-001-html",
+    "www-gsx-co-jp-casestudy-nishide-html",
+    "www-source-pod-co-jp-cases-20251114-html",
+    "www-source-pod-co-jp-cases-20251209-html"
+  ],
+  "counts": {
+    "訓練で社員の開封やクリックの様子をつかんだ会社": {
+      "ids": [
+        "www-gsx-co-jp-casestudy-hennge-001-html",
+        "www-gsx-co-jp-casestudy-marubun-001-html",
+        "www-gsx-co-jp-casestudy-pocketcard-001-html",
+        "www-source-pod-co-jp-cases-20251114-html",
+        "www-source-pod-co-jp-cases-20251209-html",
+        "www-ntt-rm-co-jp-topics-case-a24"
+      ],
+      "n": 6
+    },
+    "訓練とeラーニングや教材を組み合わせた会社": {
+      "ids": [
+        "www-gsx-co-jp-casestudy-pocketcard-001-html",
+        "www-gsx-co-jp-casestudy-sotetsu-001-html",
+        "www-source-pod-co-jp-cases-20251114-html",
+        "www-source-pod-co-jp-cases-20251209-html",
+        "www-gsx-co-jp-casestudy-kanematsu-seculio-html",
+        "www-gsx-co-jp-casestudy-marubun-001-html"
+      ],
+      "n": 6
+    },
+    "グループ会社や海外拠点まで訓練の対象を広げた会社": {
+      "ids": [
+        "www-gsx-co-jp-casestudy-marubun-001-html",
+        "www-gsx-co-jp-casestudy-sotetsu-001-html",
+        "www-gsx-co-jp-casestudy-kanematsu-seculio-html",
+        "www-source-pod-co-jp-cases-20251114-html"
+      ],
+      "n": 4
+    },
+    "社外の出来事や求めをきっかけに訓練を始めた会社": {
+      "ids": [
+        "www-gsx-co-jp-casestudy-marubun-001-html",
+        "www-gsx-co-jp-casestudy-kitasato-001-html",
+        "www-ntt-rm-co-jp-topics-case-a24",
+        "www-source-pod-co-jp-cases-20251209-html",
+        "www-gsx-co-jp-casestudy-nishide-html"
+      ],
+      "n": 5
+    },
+    "訓練とあわせて端末やネットワークの守りも固めた会社": {
+      "ids": [
+        "www-gsx-co-jp-casestudy-nishide-html",
+        "www-gsx-co-jp-casestudy-sotetsu-001-html",
+        "www-jsfit-co-jp-infra-case-121"
+      ],
+      "n": 3
+    }
+  }
+}

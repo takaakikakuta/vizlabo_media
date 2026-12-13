@@ -1,0 +1,144 @@
+{
+  "term": "オンラインストレージ",
+  "slug": "08171744-5a5f-4062-8cf1-c23ed3fd1255",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたオンラインストレージの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、インターネット経由で使うファイルの置き場を入れた事例に限った。Box・Dropbox・Google ドライブのような共有サービス、クラウド上に置いたファイルサーバー（拠点のサーバーと同期させる形を含む）、メール添付の代わりにファイルを社外と送受信するサービス、自社でクラウドストレージを顧客に提供する基盤を入れたもの。社内に置くNASや映像編集用の共有ストレージ、ネットワーク分離のあいだのファイル受け渡し装置、バックアップだけの仕組み、添付ファイルを暗号化するだけのメールの仕組み、文書の版や保存期限を管理する文書管理システム、グループウェア一式の導入で置き場に触れないものは入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "ls-ctc-g-co-jp-casestudy-fujipharma-box",
+    "www-cloudgate-jp-casestudy-sophia-promotion-html",
+    "www-daiko-xtech-co-jp-case-igr-iwate-ginga-tetsudo",
+    "navi-dropbox-jp-biz-casestudy-abc",
+    "www-cloudgate-jp-casestudy-mlj-html",
+    "clo-flight-co-jp-case-introduction004",
+    "clo-flight-co-jp-case-development015",
+    "www-softcreate-co-jp-case-detail-case07",
+    "biz-nuro-jp-case-tokyodiamond-2026",
+    "njc-co-jp-case-enterprises-formulation-html",
+    "xp-cloud-jp-case-booklive-html",
+    "www-serverworks-co-jp-case-landpia-1-html",
+    "www-serverworks-co-jp-case-nagatanien-html",
+    "www-jbs-co-jp-case-azure-nikkiso",
+    "www-crosshead-co-jp-case-aws-suggestum",
+    "www-iftc-svc-co-jp-case-bcp-case-01-html",
+    "www-jbs-co-jp-case-aws-rokitechno",
+    "www-softcreate-co-jp-case-idera-capital",
+    "www-kagoya-jp-case-sech",
+    "www-jbs-co-jp-case-metisfiebie-mitsubishicorp",
+    "www-nw-system-co-jp-case-soken",
+    "www-markone-products-jp-case-case01-case01-11-761",
+    "www-progress-com-customers-kcl-law",
+    "www-techvan-co-jp-casestudy-jutem",
+    "daj-jp-443-bs-case-case107",
+    "www-sppm-jp-case",
+    "www-sppm-jp-case-otowatatemono"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 8
+    },
+    "費用の削減を数字で示した会社": {
+      "ids": [
+        "www-daiko-xtech-co-jp-case-igr-iwate-ginga-tetsudo",
+        "www-serverworks-co-jp-case-nagatanien-html",
+        "www-softcreate-co-jp-case-idera-capital",
+        "www-kagoya-jp-case-sech"
+      ],
+      "n": 4
+    },
+    "従業員100名未満の会社": {
+      "rule": {
+        "facet": "size",
+        "in": [
+          "s1",
+          "s2",
+          "small"
+        ]
+      },
+      "ids": [],
+      "n": 4
+    },
+    "ファイルサーバーから移した会社": {
+      "ids": [
+        "www-cloudgate-jp-casestudy-sophia-promotion-html",
+        "www-cloudgate-jp-casestudy-mlj-html",
+        "www-softcreate-co-jp-case-idera-capital",
+        "www-softcreate-co-jp-case-detail-case07",
+        "biz-nuro-jp-case-tokyodiamond-2026",
+        "njc-co-jp-case-enterprises-formulation-html",
+        "xp-cloud-jp-case-booklive-html",
+        "www-serverworks-co-jp-case-landpia-1-html",
+        "www-serverworks-co-jp-case-nagatanien-html",
+        "www-jbs-co-jp-case-azure-nikkiso",
+        "www-crosshead-co-jp-case-aws-suggestum",
+        "www-iftc-svc-co-jp-case-bcp-case-01-html",
+        "www-jbs-co-jp-case-aws-rokitechno"
+      ],
+      "n": 13
+    },
+    "移し先がクラウド上のファイルサーバーの会社": {
+      "ids": [
+        "www-softcreate-co-jp-case-detail-case07",
+        "biz-nuro-jp-case-tokyodiamond-2026",
+        "njc-co-jp-case-enterprises-formulation-html",
+        "xp-cloud-jp-case-booklive-html",
+        "www-serverworks-co-jp-case-landpia-1-html",
+        "www-serverworks-co-jp-case-nagatanien-html",
+        "www-jbs-co-jp-case-azure-nikkiso",
+        "www-crosshead-co-jp-case-aws-suggestum",
+        "www-iftc-svc-co-jp-case-bcp-case-01-html",
+        "www-jbs-co-jp-case-aws-rokitechno"
+      ],
+      "n": 10
+    },
+    "移し先が共有サービスの会社": {
+      "ids": [
+        "www-cloudgate-jp-casestudy-sophia-promotion-html",
+        "www-cloudgate-jp-casestudy-mlj-html",
+        "www-softcreate-co-jp-case-idera-capital"
+      ],
+      "n": 3
+    },
+    "社外とのファイルのやりとりを主な目的にした会社": {
+      "ids": [
+        "navi-dropbox-jp-biz-casestudy-abc",
+        "www-jbs-co-jp-case-metisfiebie-mitsubishicorp",
+        "www-markone-products-jp-case-case01-case01-11-761",
+        "www-progress-com-customers-kcl-law",
+        "www-techvan-co-jp-casestudy-jutem",
+        "daj-jp-443-bs-case-case107",
+        "www-sppm-jp-case"
+      ],
+      "n": 7
+    },
+    "大容量のファイルを扱うために入れた会社": {
+      "ids": [
+        "www-cloudgate-jp-casestudy-mlj-html",
+        "navi-dropbox-jp-biz-casestudy-abc",
+        "www-nw-system-co-jp-case-soken",
+        "www-progress-com-customers-kcl-law",
+        "www-techvan-co-jp-casestudy-jutem",
+        "www-sppm-jp-case"
+      ],
+      "n": 6
+    },
+    "クラウドにあったファイルを別のサービスへ移した会社": {
+      "ids": [
+        "clo-flight-co-jp-case-introduction004",
+        "clo-flight-co-jp-case-development015",
+        "www-softcreate-co-jp-case-idera-capital"
+      ],
+      "n": 3
+    },
+    "社屋の移転や災害への備えがきっかけの会社": {
+      "ids": [
+        "www-serverworks-co-jp-case-landpia-1-html",
+        "www-crosshead-co-jp-case-aws-suggestum",
+        "njc-co-jp-case-enterprises-formulation-html",
+        "www-iftc-svc-co-jp-case-bcp-case-01-html"
+      ],
+      "n": 4
+    }
+  }
+}

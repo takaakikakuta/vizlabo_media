@@ -1,0 +1,100 @@
+{
+  "term": "GPS・動態管理",
+  "slug": "f61f4fcd-9808-445c-8b23-3dfb39bf62a1",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたGPS・動態管理の事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、車両・船・人の位置や走行の状況を、GPSや車載端末、スマートフォンで取って離れた画面で見る仕組みを入れた事例（全事例を「GPS|動態管理|位置情報|車両動態」と、テレマティクス・運行管理・ドライブレコーダー・車両の位置などで引いて一件ずつ読んだ）。オフィスの座席・在席管理、人流データの分析、端末の紛失対策としての位置確認、部材や機器など物の置き場所の管理、配送ルートの自動作成だけの事例、位置に触れない安全運転の事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-techvan-co-jp-casestudy-kyowabussan",
+    "www-optim-co-jp-optim-biz-case-gengetsu-shoun",
+    "www-kouei-co-jp-casestudy-casestudy-02-html",
+    "upward-jp-case-industry-consumer-goods",
+    "www-xeye-jp-case-tadano-s-tec",
+    "www-xeye-jp-case-csauto",
+    "www-tinkermode-jp-casestudy-jrestartup",
+    "www-kouei-co-jp-casestudy-casestudy-05-html",
+    "www-trackers-jp-case-case-06-html",
+    "rentec-stjg-jp-casestudy-casestudy-ip",
+    "www-kouei-co-jp-casestudy",
+    "www-kouei-co-jp-casestudy-index-html",
+    "www-kouei-co-jp-casestudy-casestudy-08-html",
+    "www-sg-systems-co-jp-casestudy-ryobitransport",
+    "www-sg-systems-co-jp-casestudy-jp-logistics",
+    "www-sg-systems-co-jp-casestudy-case03",
+    "bssp-co-jp-case-3088",
+    "www-ecomott-co-jp-case-1225",
+    "www-jrc-co-jp-casestudy-case-ssv-fkk",
+    "www-jrc-co-jp-casestudy-case-gis001",
+    "www-xeye-jp-case-ms",
+    "www-xeye-jp-case-ocean-trans",
+    "www-xeye-jp-case-honda",
+    "upward-jp-case-hanamaru",
+    "bizmobile-co-jp-case-20170515"
+  ],
+  "counts": {
+    "効果を数字で示した会社": {
+      "rule": "hasNumbers",
+      "ids": [],
+      "n": 10
+    },
+    "配送の車両に動態管理を入れた会社": {
+      "ids": [
+        "www-techvan-co-jp-casestudy-kyowabussan",
+        "www-optim-co-jp-optim-biz-case-gengetsu-shoun",
+        "www-kouei-co-jp-casestudy-casestudy-02-html",
+        "www-kouei-co-jp-casestudy-casestudy-08-html",
+        "www-sg-systems-co-jp-casestudy-ryobitransport",
+        "www-sg-systems-co-jp-casestudy-jp-logistics",
+        "www-sg-systems-co-jp-casestudy-case03",
+        "www-kouei-co-jp-casestudy-casestudy-05-html"
+      ],
+      "n": 8
+    },
+    "電話や問い合わせで状況を確かめる手間を減らした会社": {
+      "ids": [
+        "www-sg-systems-co-jp-casestudy-case03",
+        "www-optim-co-jp-optim-biz-case-gengetsu-shoun",
+        "www-trackers-jp-case-case-06-html",
+        "bssp-co-jp-case-3088"
+      ],
+      "n": 4
+    },
+    "人の位置を見る会社": {
+      "ids": [
+        "upward-jp-case-industry-consumer-goods",
+        "upward-jp-case-hanamaru",
+        "bizmobile-co-jp-case-20170515",
+        "www-tinkermode-jp-casestudy-jrestartup"
+      ],
+      "n": 4
+    },
+    "運転や運航の安全に使った会社": {
+      "ids": [
+        "www-techvan-co-jp-casestudy-kyowabussan",
+        "www-ecomott-co-jp-case-1225",
+        "www-jrc-co-jp-casestudy-case-gis001",
+        "www-tinkermode-jp-casestudy-jrestartup",
+        "www-kouei-co-jp-casestudy-casestudy-05-html"
+      ],
+      "n": 5
+    },
+    "運行データを勤怠・給与・会計・基幹システムにつないだ会社": {
+      "ids": [
+        "www-sg-systems-co-jp-casestudy-ryobitransport",
+        "www-sg-systems-co-jp-casestudy-case03",
+        "www-kouei-co-jp-casestudy-casestudy-02-html",
+        "www-sg-systems-co-jp-casestudy-jp-logistics",
+        "www-kouei-co-jp-casestudy-casestudy-08-html"
+      ],
+      "n": 5
+    },
+    "スマートフォンで位置を取る会社": {
+      "ids": [
+        "www-xeye-jp-case-csauto",
+        "www-xeye-jp-case-ms",
+        "upward-jp-case-hanamaru",
+        "bizmobile-co-jp-case-20170515"
+      ],
+      "n": 4
+    }
+  }
+}

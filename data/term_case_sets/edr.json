@@ -1,0 +1,83 @@
+{
+  "term": "EDR",
+  "slug": "f5e6612c-185a-4037-9b17-061019078bdc",
+  "asOf": "2026-12",
+  "note": "FAQの回答で「事例マニアで集めたEDRの事例〇社」のように件数を出すときの元になる事例の一覧。範囲は、PCやサーバーに常駐して不審な動きを検知し、通知や隔離、原因の追跡まで行うEDR（運用を任せるMDRやSOC監視を含む）を導入した事例と、導入済みのEDRの運用を見直した事例。パターンファイル型やAI型のウイルス対策ソフト（EPP）だけの事例、許可した動きだけを通すOSの保護製品だけの事例、ネットワークの通信を見るNDRの事例、ランサムウェアの暗号化からの復旧に特化した製品の事例、クラウドのサーバー向けの脅威検知だけの事例は入れない。cases は全事例データから一件ずつ確かめて選んだもの（同じ会社の事例が複数あってよい。件数は会社単位で数える）。counts は回答に出した件数の内訳で、ids は会社ごとに1件。掲載禁止・リンクのみ・非表示の事例は入れない。scripts/verify/yougo-check.mjs が件数を数え直して照合する。",
+  "cases": [
+    "www-gsx-co-jp-casestudy-nishide-html",
+    "www-lanscope-jp-case-20231215-1792",
+    "njc-co-jp-case-enterprises-tanita-html",
+    "www-ap-com-co-jp-case-his",
+    "www-softcreate-co-jp-case-sfit",
+    "www-lanscope-jp-case-20221001-11911",
+    "www-lanscope-jp-case-20230711-12111",
+    "www-lanscope-jp-case-20240213-1833",
+    "www-lanscope-jp-case-20251007-3558",
+    "psc-smartwork-com-casestudy-index-4-html",
+    "www-gsx-co-jp-casestudy-aiseikan-001-html",
+    "www-gsx-co-jp-casestudy-maxell-001-html",
+    "www-lanscope-jp-case-20221001-11971",
+    "www-lanscope-jp-case-20230526-8656",
+    "www-lanscope-jp-case-20231207-1802",
+    "www-lanscope-jp-case-20251003-3532",
+    "www-lanscope-jp-case-20251023-3589"
+  ],
+  "counts": {
+    "導入後に管理や対応の手間が減ったと書いている会社": {
+      "ids": [
+        "www-lanscope-jp-case-20230711-12111",
+        "www-lanscope-jp-case-20231215-1792",
+        "www-lanscope-jp-case-20240213-1833",
+        "www-lanscope-jp-case-20251007-3558",
+        "njc-co-jp-case-enterprises-tanita-html",
+        "www-lanscope-jp-case-20251003-3532",
+        "www-softcreate-co-jp-case-sfit",
+        "www-lanscope-jp-case-20221001-11911"
+      ],
+      "n": 8
+    },
+    "従来のウイルス対策ソフトだけでは足りないとして、EDRに切り替えたり組み合わせたりした会社": {
+      "ids": [
+        "www-lanscope-jp-case-20221001-11911",
+        "www-lanscope-jp-case-20230711-12111",
+        "www-lanscope-jp-case-20231215-1792",
+        "www-lanscope-jp-case-20240213-1833",
+        "www-lanscope-jp-case-20251007-3558",
+        "www-lanscope-jp-case-20231207-1802",
+        "www-gsx-co-jp-casestudy-maxell-001-html",
+        "www-ap-com-co-jp-case-his"
+      ],
+      "n": 8
+    },
+    "EDRの監視や運用を外部の専門家に任せた会社": {
+      "ids": [
+        "njc-co-jp-case-enterprises-tanita-html",
+        "psc-smartwork-com-casestudy-index-4-html",
+        "www-lanscope-jp-case-20251003-3532",
+        "www-softcreate-co-jp-case-sfit",
+        "www-gsx-co-jp-casestudy-nishide-html",
+        "www-gsx-co-jp-casestudy-aiseikan-001-html",
+        "www-lanscope-jp-case-20221001-11971"
+      ],
+      "n": 7
+    },
+    "病院や診療所を運営する医療法人など": {
+      "ids": [
+        "www-lanscope-jp-case-20231215-1792",
+        "www-lanscope-jp-case-20240213-1833",
+        "www-gsx-co-jp-casestudy-aiseikan-001-html"
+      ],
+      "n": 3
+    },
+    "自社や委託先、ほかの組織が受けた攻撃をきっかけに導入した会社": {
+      "ids": [
+        "www-gsx-co-jp-casestudy-nishide-html",
+        "www-lanscope-jp-case-20230711-12111",
+        "www-gsx-co-jp-casestudy-aiseikan-001-html",
+        "www-gsx-co-jp-casestudy-maxell-001-html",
+        "www-lanscope-jp-case-20251003-3532"
+      ],
+      "n": 5
+    }
+  }
+}
