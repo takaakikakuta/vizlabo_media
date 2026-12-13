@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { getCase, getLinkOnlyCase } from "./cases";
 import type { CaseStudy } from "./types";
+import { hasPublicFile } from "./publicFiles";
 
 /* 記念日ページ（/days/YYYY-MM-DD）。SNSの記念日ポストを、1日1ページの読みものとして残す。
    データは content/days/YYYY-MM-DD.json（1日1ファイル）。イラストは public/days/YYYY-MM-DD.jpg|png を置くだけで反映。
@@ -54,7 +55,7 @@ export function neighborDays(date: string): { prev?: DayPost; next?: DayPost } {
 export function dayImage(d: DayPost): string | undefined {
   if (d.image) return d.image;
   for (const ext of ["jpg", "png", "webp"]) {
-    if (fs.existsSync(path.join(process.cwd(), "public", "days", `${d.date}.${ext}`))) return `/days/${d.date}.${ext}`;
+    if (hasPublicFile(`days/${d.date}.${ext}`)) return `/days/${d.date}.${ext}`;
   }
   return undefined;
 }
