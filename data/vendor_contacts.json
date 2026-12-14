@@ -1493,7 +1493,8 @@
           "products": [
             "動的解析による耐震補強設計コンサルティング"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -13391,7 +13392,8 @@
           "products": [
             "個別注文復元リニューアル、高速ワイヤ、サポート契約"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -17683,8 +17685,8 @@
     {
       "domain": "sankou-setsubi.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "高架水槽更新工事"
@@ -17701,7 +17703,8 @@
           "products": [
             "高架水槽更新工事"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
