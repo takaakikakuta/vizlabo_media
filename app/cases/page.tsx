@@ -1,5 +1,6 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { allCases, challengeCounts, industryCounts, tagCounts } from "../../lib/cases";
+import { allCases, challengeCounts, getCase, industryCounts, tagCounts } from "../../lib/cases";
 import { CHALLENGES, INDUSTRIES } from "../../lib/taxonomy";
 import { challengeStyle } from "../../lib/visuals";
 import CaseGrid, { ListHead, searchKey } from "../../components/CaseGrid";
@@ -9,15 +10,49 @@ import CaseFilter, { type CaseQuery } from "../../components/CaseFilter";
    Amplifyのビルド容量制限（220MB）にも達したため、サーバー側での絞り込み＋
    100件ページングに変更した（searchParams参照により動的レンダリング）。 */
 
-export const metadata = { title: "すべての解決事例" };
-
 const PER_PAGE = 100;
+const MAX_IDS = 20;
 
-export default async function CasesPage({ searchParams }: {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
-}) {
+type SearchParams = Promise<Record<string, string | string[] | undefined>>;
+const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) || undefined;
+
+/* ?ids=a,b,c … SNSのポストから「この数件だけ」を1本のリンクで見せるための指定。
+   指定順に並べ、公開対象でない事例（非公開・リンクのみ・掲載禁止ベンダー）は getCase が落とす。 */
+function parseIds(v: string | undefined): string[] {
+  if (!v) return [];
+  return [...new Set(v.split(",").map((s) => s.trim()).filter(Boolean))].slice(0, MAX_IDS);
+}
+
+export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
   const sp = await searchParams;
-  const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) || undefined;
+  // 事例を指定した一覧はリンクごとに中身が変わる寄せ集めなので、検索エンジンには載せない
+  if (parseIds(one(sp.ids)).length) return { title: "選んだ事例", robots: { index: false, follow: true } };
+  return { title: "すべての解決事例" };
+}
+
+export default async function CasesPage({ searchParams }: { searchParams: SearchParams }) {
+  const sp = await searchParams;
+
+  const ids = parseIds(one(sp.ids));
+  if (ids.length) {
+    const picked = ids.map((id) => getCase(id)).filter((c) => c != null);
+    return (
+      <div className="mx-auto max-w-6xl px-5 py-12">
+        <ListHead eyebrow="事例一覧" title="選んだ事例"
+          sub="リンクで指定された事例だけを並べています。" />
+        <CaseGrid cases={picked} />
+        {picked.length === 0 && (
+          <div className="border-y border-line py-14 text-center">
+            <p className="text-[14px] text-body">指定された事例は、現在は掲載していません。</p>
+          </div>
+        )}
+        <p className="mt-8 border-t border-line pt-6 text-[13px]">
+          <Link href="/cases" className="font-bold text-ink">すべての解決事例を見る →</Link>
+        </p>
+      </div>
+    );
+  }
+
   const query: CaseQuery = { q: one(sp.q), ch: one(sp.ch), ind: one(sp.ind), tag: one(sp.tag) };
   const page = Math.max(1, parseInt(one(sp.p) ?? "1", 10) || 1);
 
