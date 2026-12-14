@@ -1260,8 +1260,8 @@
     {
       "domain": "atsumel.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "Salesforce"
@@ -1278,7 +1278,8 @@
           "products": [
             "Salesforce"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         },
         {
           "slug": "ef11bf8c-e413-43f6-aff1-00fbce141981",
@@ -4013,8 +4014,8 @@
     {
       "domain": "creativehope.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "HubSpot"
@@ -4031,7 +4032,8 @@
           "products": [
             "HubSpot"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         },
         {
           "slug": "7e3aef2c-a93c-475e-9808-54b289ed52c5",
@@ -9085,7 +9087,8 @@
           "products": [
             "DPS for Sales"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "b978d54b-fe59-491a-9a08-4ed412650bc7",
@@ -12028,8 +12031,8 @@
     {
       "domain": "magicmoment.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "Magic Moment Playbook",
@@ -12047,7 +12050,8 @@
           "products": [
             "Magic Moment Playbook"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -15242,7 +15246,8 @@
           "products": [
             "openpage"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "53b4ac46-6c7c-4f46-b827-3ed51aec84cb",
@@ -16424,8 +16429,8 @@
     {
       "domain": "quanz.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "Salesforce Sales Cloud / Pardot / SVFCloud"
@@ -16442,7 +16447,8 @@
           "products": [
             "Salesforce Sales Cloud / Pardot / SVFCloud"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -17490,8 +17496,8 @@
     {
       "domain": "salesforce-assistant.com",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "Sales Force Assistant"
@@ -17508,7 +17514,8 @@
           "products": [
             "Sales Force Assistant"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -22324,7 +22331,8 @@
           "products": [
             "UPWARD"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         },
         {
           "slug": "826e024b-3df8-4f88-8258-1ba0f0d571fc",
@@ -22354,7 +22362,7 @@
           "notified": false
         }
       ],
-      "memo": ""
+      "memo": "2026-12-14 用語#022: 2026-12-14 用語#022: 元記事（事例ページ）が無く、事例を差し替え中のため未送付"
     },
     {
       "domain": "usen.com",
@@ -22487,7 +22495,8 @@
           "products": [
             "kintone × ユーソナー"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         },
         {
           "slug": "7e3aef2c-a93c-475e-9808-54b289ed52c5",
