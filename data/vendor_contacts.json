@@ -4350,6 +4350,32 @@
       "removedReason": "記念日ポスト（12/10 M&Aの日）の事前連絡に対し、社内で確認した結果として今回の掲載を見送りたい、今後も同社事例の掲載は控えてほしいとの回答を受けた（2026-12-07）。リンクのみも含めて掲載せず、全5事例を hidden にし、12/10 のポストは神鋼エンジニアリング&メンテナンス（コベルコシステム）の事例に差し替えた"
     },
     {
+      "domain": "cuecall.jp",
+      "company": "",
+      "status": "pending",
+      "notifiedAt": "",
+      "notifiedAtEstimated": false,
+      "products": [
+        "急コール"
+      ],
+      "articles": [
+        {
+          "slug": "day-2026-12-20",
+          "label": "記念日12/20",
+          "title": "霧笛記念日（記念日ポスト 12/20）",
+          "publishedAt": "2026-12-20",
+          "customers": [
+            "株式会社ニュージェック 地圏グループ（東京）"
+          ],
+          "products": [
+            "急コール"
+          ],
+          "notified": false
+        }
+      ],
+      "memo": ""
+    },
+    {
       "domain": "cybersolutions.co.jp",
       "company": "",
       "status": "no-objection",
@@ -12111,7 +12137,8 @@
           "products": [
             "ころやわ®フロア"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -20134,7 +20161,8 @@
         "UNIBLOC サニタリーロータリーローブポンプ",
         "Dynasonics超音波流量計DXN-5P",
         "STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ",
-        "UNIBLOC QuickStrip FoodFirst ポンプ"
+        "UNIBLOC QuickStrip FoodFirst ポンプ",
+        "MSA FL500-H2 火炎検知器"
       ],
       "articles": [
         {
@@ -20220,6 +20248,19 @@
           ],
           "notified": true,
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
+        },
+        {
+          "slug": "day-2026-12-20",
+          "label": "記念日12/20",
+          "title": "霧笛記念日（記念日ポスト 12/20）",
+          "publishedAt": "2026-12-20",
+          "customers": [
+            "（非公開）"
+          ],
+          "products": [
+            "MSA FL500-H2 火炎検知器"
+          ],
+          "notified": false
         }
       ],
       "memo": ""
@@ -21106,6 +21147,19 @@
           "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
+          "slug": "day-2026-12-20",
+          "label": "記念日12/20",
+          "title": "霧笛記念日（記念日ポスト 12/20）",
+          "publishedAt": "2026-12-20",
+          "customers": [
+            "戸田建設株式会社"
+          ],
+          "products": [
+            "BizStack"
+          ],
+          "notified": false
+        },
+        {
           "slug": "f61f4fcd-9808-445c-8b23-3dfb39bf62a1",
           "label": "用語#038",
           "title": "GPS・動態管理とは｜10の事例でわかる",
@@ -21477,7 +21531,8 @@
           "products": [
             "見守りライフ"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -22777,8 +22832,8 @@
     {
       "domain": "wiseman.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "MeLL+"
@@ -22795,7 +22850,8 @@
           "products": [
             "MeLL+"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
