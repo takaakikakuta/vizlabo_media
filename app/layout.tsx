@@ -20,6 +20,8 @@ export const metadata: Metadata = {
   title: { default: `${SITE_NAME}｜課題から探すBtoB導入事例`, template: `%s｜${SITE_NAME}` },
   description:
     "各社サイトの導入事例を「課題」から横断検索。人手不足・コスト削減・品質改善など、あなたと同じ課題を何でどう解決したかを、成果の数字つきで比較できます。",
+  // Google Search Console の所有権確認（<meta name="google-site-verification"> を出す）
+  verification: { google: "9vjOhyTeKb-zhz3Uv0dsE8LQCuS9cCzkzKCXh0JNRuE" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
