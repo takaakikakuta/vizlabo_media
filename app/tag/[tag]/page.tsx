@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { casesByTag, navigableTags, tagCounts } from "../../../lib/cases";
+import { casesByTag, INDEX_MIN_TAG, navigableTags, tagCounts } from "../../../lib/cases";
 import { challengeLabel } from "../../../lib/taxonomy";
 import { challengeStyle, primaryChallenge } from "../../../lib/visuals";
-import CaseGrid, { ListHead } from "../../../components/CaseGrid";
+import { CappedCaseGrid, ListHead } from "../../../components/CaseGrid";
 
 /* ビルド出力の肥大化対策（Amplifyの220MB制限）:
    事前生成をやめ、初回アクセス時に生成してキャッシュするオンデマンドISRにする。
@@ -23,6 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ tag: stri
   return {
     title: `#${tag} の解決事例`,
     description: `「${tag}」に困っていた企業が、何でどう解決したか。${n}件の導入事例を成果の数字つきで比較できます。`,
+    alternates: { canonical: `/tag/${encodeURIComponent(tag)}` },
+    ...(n < INDEX_MIN_TAG ? { robots: { index: false, follow: true } } : {}),
   };
 }
 
@@ -86,7 +88,7 @@ export default async function TagPage({ params }: { params: Promise<{ tag: strin
         )}
       </div>
 
-      <CaseGrid cases={cases} />
+      <CappedCaseGrid cases={cases} moreHref={`/cases?tag=${encodeURIComponent(tag)}&p=2`} />
 
       <div className="mt-12 border-t border-line pt-6">
         <Link href="/tags" className="border-b border-ink pb-0.5 text-[13px] font-bold text-ink no-underline hover:border-brand hover:text-brand">

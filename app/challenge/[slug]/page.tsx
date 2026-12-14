@@ -6,7 +6,7 @@ import { casesByChallenge } from "../../../lib/cases";
 import { relatedChallenges } from "../../../lib/affinity";
 import { bridgeText } from "../../../lib/bridges";
 import { challengeStyle } from "../../../lib/visuals";
-import CaseGrid, { ListHead } from "../../../components/CaseGrid";
+import { CappedCaseGrid, ListHead } from "../../../components/CaseGrid";
 
 /* ビルド出力の肥大化対策（Amplifyの220MB制限）:
    事前生成をやめ、初回アクセス時に生成してキャッシュするオンデマンドISRにする。
@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${t.label}の解決事例`,
     description: `「${t.label}」を他社が何でどう解決したか。関連する課題や解き方の引き出しも横断で見られます。`,
+    alternates: { canonical: `/challenge/${slug}` },
   };
 }
 
@@ -101,7 +102,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ slug
           「{t.label}」の事例
           <span className="num ml-2.5 text-[14px] text-muted">{cases.length}件</span>
         </h2>
-        <CaseGrid cases={cases} />
+        <CappedCaseGrid cases={cases} moreHref={`/cases?ch=${slug}&p=2`} />
       </section>
     </div>
   );

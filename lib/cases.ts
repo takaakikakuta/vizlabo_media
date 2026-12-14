@@ -129,6 +129,14 @@ export function navigableTags(): string[] {
   return tagCounts().filter(([, n]) => n >= 2).map(([t]) => t);
 }
 
+/** 検索エンジンに載せるタグページの最低件数。2〜4件のタグは中身が薄いので noindex にしてサイトマップから外す
+    （ページ自体は残し、事例からのリンクも残す）。2026-12-14 に外部の点検で「事例2件だけのページが半分」と指摘された。 */
+export const INDEX_MIN_TAG = 5;
+
+export function indexableTags(): string[] {
+  return tagCounts().filter(([, n]) => n >= INDEX_MIN_TAG).map(([t]) => t);
+}
+
 const NAV = new Set(navigableTags());
 
 /** その事例のタグのうち、他の事例にも繋がるもの（リンクにできるタグ）。 */

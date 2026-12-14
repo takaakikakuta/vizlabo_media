@@ -8,8 +8,9 @@
 // 画像を足したら dev サーバーを再起動すると反映される。
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const pub = path.join(root, "public");
 const DIRS = ["thumbnail", "days", "banner"];   // サーバー側で有無を調べるフォルダ
 const TOP = ["ai_suggest.jpg"];                  // 直下で有無を調べるファイル
