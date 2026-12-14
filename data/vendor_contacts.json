@@ -3326,8 +3326,8 @@
     {
       "domain": "cloudpark.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "自治体向けRPA配信サービス"
@@ -3344,7 +3344,8 @@
           "products": [
             "自治体向けRPA配信サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -8486,7 +8487,8 @@
           "products": [
             "いえらぶCLOUD"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "897a6b8d-66ad-4965-8401-c79d44e98d74",
@@ -9124,10 +9126,12 @@
           "title": "電子日報とは｜10の事例でわかる",
           "publishedAt": "2027-01-06",
           "customers": [
-            "株式会社ライフドリンク カンパニー"
+            "株式会社ライフドリンク カンパニー",
+            "株式会社NTTデータMSE"
           ],
           "products": [
-            "DPS for Sales"
+            "DPS for Sales",
+            "intra-mart、Biz∫"
           ],
           "notified": false
         },
@@ -9291,7 +9295,8 @@
           "products": [
             "RPA"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "779f79fe-2edf-4896-9bf0-0a1931fde790",
@@ -11128,7 +11133,8 @@
           "products": [
             "UiPath"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -15932,7 +15938,8 @@
           "products": [
             "robostein"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -17256,7 +17263,8 @@
             "BizRobo! DX Cloud",
             "BizRobo! mini"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -18288,7 +18296,8 @@
           "products": [
             "RPA教育サービス"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "bdbca9f4-fbcb-4cd2-8952-64ce2e4431ba",
@@ -19026,8 +19035,8 @@
     {
       "domain": "shiftinc.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "RPAワンストップサービス"
@@ -19044,7 +19053,8 @@
           "products": [
             "RPAワンストップサービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -20332,7 +20342,8 @@
           "products": [
             "UiPath"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -22326,7 +22337,8 @@
           "title": "SFAとは｜10の事例でわかる",
           "publishedAt": "2026-12-22",
           "customers": [
-            "日本リカー株式会社"
+            "日本リカー株式会社",
+            "セントケア・ホールディング株式会社"
           ],
           "products": [
             "UPWARD"

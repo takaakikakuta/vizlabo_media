@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 361 社（うち連絡日が推定のもの 164 社）
-- 未連絡: 168 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 363 社（うち連絡日が推定のもの 164 社）
+- 未連絡: 166 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 18 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 2 社
 - 会社名: あり 476 社 ／ 未登録 73 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
@@ -61,7 +61,6 @@
 | cloud-ace.jp | クラウドエース株式会社 | RAG Accelerator Kit・BigQuery、Looker Studio・Google Cloud、Looker Studio、BigQuery・Chrome Enterprise Premium、Identity-Aware Proxy、Google Workspace、Google Cloud・Vertex AI・Google Cloud | 用語#024（東邦ガス株式会社）<br>用語#033（株式会社有隣堂、株式会社MC）<br>用語#053（徳島県庁）<br>用語#057（大東建託パートナーズ株式会社）<br>用語#058（NTTデータ カスタマサービス株式会社） |
 | cloudgate.jp | International Systems Research Co., Ltd. | Box / CloudGate UNO・CloudGate UNO | 用語#025（株式会社ソフィアプロモーション）<br>用語#053（株式会社ヤッホーブルーイング） |
 | cloudpack.jp | KDDIアイレット株式会社 | Amazon Bedrock、GenU・Google Cloud Agent Development Kit・AWS | 用語#024（株式会社サニックスエンジニアリング）<br>用語#026（KDDIアイレット株式会社）<br>用語#033（洲本市） |
-| cloudpark.jp | 京都電子計算株式会社 | 自治体向けRPA配信サービス | 用語#023（愛知県岡崎市） |
 | cloudsign.jp | 株式会社Bengo4.com | クラウドサイン カンリ・クラウドサイン・クラウドサイン、クラウドサインMAKE for kintone | 用語#025（株式会社find）<br>用語#035（日鉄エンジニアリング株式会社）<br>用語#040（日鉄エンジニアリング株式会社、株式会社Fast Fitness Japan） |
 | cocoo.co.jp | コクー株式会社 | Cuenote FC | #066（株式会社サイエンス） |
 | cognex.com | **未登録** | コグネックス マシンビジョンシステム | #007（BorgWarner） |
@@ -132,7 +131,7 @@
 | humanage.co.jp | 株式会社ヒューマネージ | TG-WEB | #041（株式会社DTS） |
 | i-team.co.jp | アイチーム株式会社 | 生成AI | 用語#027（（非公開））<br>用語#048（（非公開）） |
 | icds.co.jp | 株式会社国際協力データサービス | JICAウェブサイトヘルプポータル | 用語#061（独立行政法人国際協力機構（JICA）） |
-| ielove-cloud.jp | 株式会社いえらぶGROUP | いえらぶCLOUD・いえらぶサイン | 用語#023（株式会社FT-ハウス）<br>用語#040（株式会社日本財託管理サービス）<br>用語#043（都市住建株式会社） |
+| ielove-cloud.jp | 株式会社いえらぶGROUP | いえらぶサイン・いえらぶCLOUD | 用語#040（株式会社日本財託管理サービス）<br>用語#043（都市住建株式会社） |
 | iftc-svc.co.jp | インフォテック・サービス株式会社 | SKYSEA | 用語#041（介護サービス系会社） |
 | imagers.co.jp | 株式会社イメージャー | Dolphin CT30XP | #024（コーナン商事株式会社） |
 | improve.co.jp | 株式会社インプルーブ | Zoho CRM、Zoho Social | 用語#010（有限会社前田鉄工所） |
@@ -140,10 +139,10 @@
 | infocom-smart.jp | インフォコム株式会社 | CLOMO MDM | 用語#029（（非公開）） |
 | infocom.co.jp | インフォコム株式会社 | SVF、OpenBOST、NEOSS | 用語#066（株式会社ヤクルト本社） |
 | informationguard.jp | ムラテックフロンティア株式会社 | InformationGuard EX | 用語#047（社会福祉法人小金原福祉会ときわ平保育園） |
-| intra-mart.jp | 株式会社イントラマート | intra-mart・imforce/経費精算ソリューション・intra-mart＋皆伝！・DPS for Sales・intra-mart Accel Platform・BeAd販売管理システム | 用語#025（伊藤超短波株式会社）<br>用語#028（ぺんてる株式会社、赤城乳業株式会社）<br>用語#032（株式会社ライフドリンク カンパニー）<br>用語#034（アットホーム株式会社、日精機工株式会社）<br>用語#035（目黒区）<br>用語#046（Thai AirAsia Co., Ltd）<br>用語#062（中部国際空港株式会社） |
+| intra-mart.jp | 株式会社イントラマート | intra-mart・imforce/経費精算ソリューション・intra-mart＋皆伝！・DPS for Sales・intra-mart、Biz∫・intra-mart Accel Platform・BeAd販売管理システム | 用語#025（伊藤超短波株式会社）<br>用語#028（ぺんてる株式会社、赤城乳業株式会社）<br>用語#032（株式会社ライフドリンク カンパニー、株式会社NTTデータMSE）<br>用語#034（アットホーム株式会社、日精機工株式会社）<br>用語#035（目黒区）<br>用語#046（Thai AirAsia Co., Ltd）<br>用語#062（中部国際空港株式会社） |
 | invoice.ne.jp | 株式会社インボイス | 請求ABC | 用語#057（株式会社ゼットン） |
 | iodata.jp | 株式会社アイオーデータ | ネットワークカメラ Qwatch | 用語#055（曽田園芸） |
-| iot-robot.jp | 東京都中小企業振興公社（DX推進トータルサポート事業 事務局） | RPA・リコー クラウドOCR・クラウド型受発注サービス、基幹システムカスタマイズ、バーコード読み取り機、クラウド型企業間請求代行サービス | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#023（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#039（株式会社由紀精密）<br>用語#072（株式会社香那ホールセール） |
+| iot-robot.jp | 東京都中小企業振興公社（DX推進トータルサポート事業 事務局） | RPA・リコー クラウドOCR・クラウド型受発注サービス、基幹システムカスタマイズ、バーコード読み取り機、クラウド型企業間請求代行サービス | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#039（株式会社由紀精密）<br>用語#072（株式会社香那ホールセール） |
 | ipresence.jp | アイプレゼンス | iPresence AR・デジタルツイン技術 | 用語#019（比叡山延暦寺） |
 | itecs.co.jp | アイテックス株式会社 | 就労管理システム・PRO_STAFF-α就業 | 用語#030（東急プロパティマネジメント株式会社（取材当時：東急ファシリティサービス株式会社））<br>用語#048（株式会社福田屋百貨店） |
 | itfit.co.jp | 株式会社アイティーフィット | 統合型ワークフロー kintoneプラグイン&アプリ | 用語#046（株式会社DDホールディングス） |
@@ -169,7 +168,6 @@
 | kitera-cloud.jp | 株式会社KiteRa | KiteRa Pro・KiteRa Biz | #034（社会保険労務士　荻生労務研究所）<br>#070（株式会社クリアックス）<br>用語#062（株式会社会喜（会喜地域薬局グループ）、株式会社クリアックス） |
 | kobelcosys.co.jp | コベルコシステム株式会社 | 現場特化型MESソリューション　実績班長・mcframe原価管理 | #032（田中精密工業株式会社）<br>用語#052（白鶴酒造株式会社、サンコール株式会社）<br>用語#060（田中精密工業株式会社） |
 | kouei.co.jp | 光英システム株式会社 | 運行管理クラウドサービス・統合輸配送管理システム、車載端末 | #031（ENEOS株式会社）<br>#057（結城運輸倉庫株式会社）<br>用語#038（結城運輸倉庫株式会社、ENEOS株式会社） |
-| kpmg.com | KPMG International Limited | UiPath | 用語#023（学校法人 早稲田大学） |
 | kurabo.co.jp | クラボウ株式会社 | PG-4 | 用語#071（株式会社南原/株式会社DEPO） |
 | kyoceradocumentsolutions.co.jp | 京セラドキュメントソリューションズ株式会社 | Scala | 用語#049（新宿ワシントンホテル（藤田観光株式会社）） |
 | kyodonewsprwire.jp | 株式会社共同通信社 | 共同通信PRワイヤー | #069（ライソン株式会社） |
@@ -230,7 +228,6 @@
 | p4next.co.jp | 株式会社P4NEXT | P4CLOUD | 用語#052（有限会社渋谷塗装店） |
 | pa-consul.co.jp | 株式会社プラスアルファ・コンサルティング | タレントパレット | #041（株式会社松屋フーズホールディングス）<br>用語#036（ヤマト運輸株式会社）<br>用語#042（株式会社マイナビ、岐阜信用金庫） |
 | palettecms.jp | 株式会社リーフワークス | Palette CMS | 用語#060（株式会社リスペクト） |
-| patrolclarice.jp | 株式会社コムスクエア | robostein | 用語#023（株式会社つうけんアドバンスシステムズ） |
 | paypay.ne.jp | PayPay株式会社 | PayPay | #067（株式会社GENDA SEGA Entertainment）<br>用語#059（株式会社GENDA SEGA Entertainment） |
 | peakstate.jp | **未登録** | NEXT WAVE LABO | 用語#027（（非公開）） |
 | pigeonhearts.co.jp | ピジョン株式会社 | 企業内保育所運営サービス | #068（第一三共株式会社） |
@@ -248,7 +245,6 @@
 | resource-sharing.co.jp | 株式会社リソース・シェアリング | CS-Cart 国際版 | 用語#064（Fête du Café） |
 | rg-saga.co.jp | **未登録** | S-WMS | 用語#068（メーカーB社） |
 | rolanddg.co.jp | ローランド ディー.ジー. 株式会社 | Roland DG Assemble | #032（合資会社菅沼製作所）<br>用語#032（モリマーコンポジット株式会社）<br>用語#060（株式会社河合光機） |
-| rpa-technologies.com | オープン株式会社 | BizRobo! DX Cloud・BizRobo! mini | 用語#023（株式会社フェリシモ、浅川学園台在宅クリニック） |
 | ryobi.co.jp | 株式会社両備システムズ | ARCACLAVIS Ways | 用語#058（富士市） |
 | ryogeisya.co.jp | 株式会社凌芸舎 | LINE WORKS | 用語#026（株式会社フィール・アド） |
 | saeilo.co.jp | 株式会社セイロジャパン | Cimatron・GO2cam、NCSIMUL | 用語#044（TKモールド&エンジニアリング社、株式会社オオツカハイテック） |
@@ -262,7 +258,7 @@
 | scala-com.jp | 株式会社スカラコミュニケーションズ | i-ask | 用語#061（株式会社ノーリツ、GMOサイバーセキュリティ byイエラエ株式会社） |
 | science.co.jp | 株式会社ヒューマンサイエンス | sAI Search | 用語#061（UTグループ株式会社） |
 | scsksecurity.co.jp | SCSKセキュリティ株式会社 | Catoクラウド | 用語#047（クレジットエンジン株式会社、岩瀬コスファ株式会社） |
-| scskserviceware.co.jp | SCSKサービスウェア株式会社 | RPA教育サービス・ナレッジシステム | 用語#023（株式会社ドコモCS）<br>用語#061（パナソニック産機システムズ株式会社） |
+| scskserviceware.co.jp | SCSKサービスウェア株式会社 | ナレッジシステム | 用語#061（パナソニック産機システムズ株式会社） |
 | seagreen.co.jp | 株式会社シーグリーン | 評価ポイント・スマイル評価＋モチベーション package | 用語#036（（非公開）、株式会社SENSTYLE） |
 | seikotrust.jp | セイコーソリューションズ株式会社 | かんたん雇用契約forクラウド・融資クラウドプラットフォーム・eviDaemon | 用語#030（三菱UFJモルガン・スタンレー証券株式会社）<br>用語#040（池田泉州銀行、公益財団法人医用原子力技術研究振興財団） |
 | senoh.jp | セノー株式会社 | BIG ASS FANS | #031（グラン・スポール 八幡） |
@@ -272,7 +268,6 @@
 | shanon.co.jp | **未登録** | SHANON MA | 用語#043（株式会社レイメイ藤井） |
 | sheetmetal.amada.co.jp | 株式会社アマダ | HG-1003ATC | 用語#044（株式会社フジサキ、田中産業株式会社、株式会社佐藤電機製作所、株式会社内田製作所） |
 | shi.co.jp | 住友重機械工業株式会社 | KeiganALI | #033（株式会社ホリゾン） |
-| shiftinc.jp | 株式会社SHIFT | RPAワンストップサービス | 用語#023（株式会社日立ハイテクフィールディング） |
 | shinwart.co.jp | 鈴与シンワート株式会社 | S-PAYCIAL with 電子給与明細 | 用語#007（ヤマトサカナ株式会社） |
 | sinclo.jp | **未登録** | sinclo | 用語#045（株式会社サガシキ） |
 | sizsan.co.jp | 株式会社静岡産業社 | BellaBot | #033（株式会社五味八珍） |
@@ -293,7 +288,6 @@
 | staple.jp | Staple LLC | Staple | 用語#028（エムエスシージャパン株式会社） |
 | stjg.jp | **未登録** | IP500H、IP500G | 用語#038（佐渡国際トライアスロン大会） |
 | sunplan.co.jp | 株式会社サンプランソフト | TRADING-SD・TRADING-EL | 用語#034（株式会社エス・ティ・ジャパン）<br>用語#066（株式会社ドギーマンハヤシ） |
-| sunplanning.co.jp | 株式会社サン・プラニング・システムズ | UiPath | 用語#023（カルビー株式会社） |
 | supportas.co.jp | サポータス（fmsolution.supportas.co.jp） | FileMaker、ChatGPT API連携、SuperSaas連携・Claris FileMaker | 用語#027（医療法人植谷医院）<br>用語#034（株式会社EFAラボラトリーズ） |
 | takachiho-kk.co.jp | 高千穂交易株式会社 | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
 | tam-tokyo.co.jp | 株式会社東京自働機械製作所 | カートナー、段ボールケーサー | 記念日11/22（松尾製菓株式会社/チロルチョコ株式会社） |
@@ -319,7 +313,7 @@
 | unifinity.co.jp | 株式会社ユニフィニティー | Unifinity | 用語#032（株式会社ほくやく） |
 | updata.co.jp | アップデータ株式会社 | Secure Back | 用語#041（和歌山県教育委員会） |
 | upr-net.co.jp | ユーピーアール株式会社 | 遠隔監視ソリューション | #031（（非公開）） |
-| upward.jp | UPWARD株式会社 | UPWARD | 用語#022（日本リカー株式会社）<br>用語#032（トーソー株式会社、日本リカー株式会社）<br>用語#038（トーソー株式会社） |
+| upward.jp | UPWARD株式会社 | UPWARD | 用語#022（日本リカー株式会社、セントケア・ホールディング株式会社）<br>用語#032（トーソー株式会社、日本リカー株式会社）<br>用語#038（トーソー株式会社） |
 | usen.com | 株式会社USEN | USENサイネージ | 用語#049（株式会社パリミキ） |
 | usonar.co.jp | ユーソナー株式会社 | ユーソナー | 用語#043（AGC株式会社） |
 | valueagent.co.jp | 株式会社バリューエージェント | SEOに強い集団ホームページ制作、WEBコンサルティング | 用語#031（秀英会） |
@@ -392,6 +386,7 @@
 | cloud-ace.jp | クラウドエース株式会社 | 2026-11-30 | BigQuery、Looker Studio・Google Cloud・Vertex AI | 用語#011（株式会社有隣堂、関西エアポート株式会社）<br>#058（大東建託パートナーズ株式会社）<br>#062（株式会社mediba） |
 | cloudgate.jp | International Systems Research Co., Ltd. | 2026-11-26 | CloudGate UNO | 用語#008（株式会社AOB慧央グループ（現：株式会社アルソア慧央グループ）） |
 | cloudpack.jp | KDDIアイレット株式会社 | 2026-11-18 | AWS・Gemini Enterprise Agent Platform・Google Cloud Agent Development Kit / Vertex AI / Cloud Run・Google Cloud | #047（洲本市）<br>#048（KDDIアイレット株式会社）<br>用語#013（トヨタ自動車株式会社）<br>#054（KDDIアイレット株式会社）<br>#058（株式会社ラクト・ジャパン、KDDIアイレット株式会社、株式会社メトロアドエージェンシー） |
+| cloudpark.jp | 京都電子計算株式会社 | 2026-12-14 | 自治体向けRPA配信サービス | 用語#023（愛知県岡崎市） |
 | cloudsign.jp | 株式会社Bengo4.com | 2026-09-30（推定） | CloudSign by CloudSign・CloudSign・クラウドサイン カンリ・クラウドサイン・クラウドサイン、MAKE for kintone・クラウドサイン、クラウドサインMAKE for kintone | #003（株式会社find、フィードバイエックス株式会社、ディーブイエックス株式会社）<br>#004（株式会社J.フロントプライムスペース）<br>#006（Fast Fitness Japan、株式会社Fast Fitness Japan）<br>用語#003（Fast Fitness Japan、株式会社Fast Fitness Japan） |
 | cognex.com | **未登録** | 2026-11-17 | In-Sight 5000シリーズ ビジョンシステム・In-Sight 8000・VisionPro・In-Sight マシンビジョンシステム | 記念日11/21（JST）<br>#046（Drache Umwelttechnik GmbH）<br>記念日11/30（Laser Cheval）<br>記念日12/4（Eli Lilly and Company） |
 | conct.jp | CO-NECT株式会社 | 2026-10-13（推定） | CO-NECT | #012（多生堂、（リンクのみ）） |
@@ -460,7 +455,7 @@
 | i-abs.co.jp | アマノビジネスソリューションズ株式会社 | 2026-11-18 | CYBER XEED | #045（オーシャル オーシャン シーピング (Japan) 株式会社、（リンクのみ）） |
 | i-team.co.jp | アイチーム株式会社 | 2026-12-02 | 生成AI | #058（（非公開）） |
 | ichou-system.jp | **未登録** | 2026-12-02 | IchouSystemの製品 | 記念日12/8（航空宇宙部品加工業を手掛ける企業） |
-| ielove-cloud.jp | 株式会社いえらぶGROUP | 2026-11-18 | いえらぶCLOUD | #048（HKホーム株式会社）<br>用語#010（株式会社アークス、都市住建株式会社）<br>#056（都市住建株式会社） |
+| ielove-cloud.jp | 株式会社いえらぶGROUP | 2026-11-18 | いえらぶCLOUD | #048（HKホーム株式会社）<br>用語#010（株式会社アークス、都市住建株式会社）<br>#056（都市住建株式会社）<br>用語#023（株式会社FT-ハウス） |
 | ikekin.co.jp | 池田金属工業株式会社 | 2026-11-30 | ノルトロックワッシャー | 記念日12/2（キユーピー株式会社） |
 | imagemagic.co.jp | 株式会社イメージ・マジック | 2026-11-26 | ODPS | 記念日11/29（株式会社和光プロセス） |
 | imagers.co.jp | 株式会社イメージャー | 2026-12-07 | Dolphin CT30XP | 用語#017（コーナン商事株式会社） |
@@ -470,7 +465,7 @@
 | infocom.co.jp | インフォコム株式会社 | 2026-10-23（推定） | SVF、OpenBOST、NEOSS | #020（株式会社ヤクルト本社） |
 | intercom.co.jp | 株式会社インターコム | 2026-10-05（推定） | MaLion | #006（関東商事株式会社） |
 | intra-mart.jp | 株式会社イントラマート | 2026-10-01（推定） | intra-mart Accel Platform、intra-mart Accel Applications、AWS・Accel-Mart・intra-mart Accel Platform / IM-BPM・BeAd販売管理システム・ECOASクレームマネジメント・intra-mart Accel Platform・imforce/経費精算ソリューション・intra-mart、Biz∫・intra-mart®・intra-mart・DPS for Sales | #004（地盤ネット株式会社）<br>#008（日本特殊陶業株式会社、大鵬薬品工業株式会社）<br>#009（日精機工株式会社、IDEC株式会社）<br>#021（学校法人 千葉工業大学）<br>#029（ぺんてる株式会社）<br>用語#004（株式会社NTTデータMSE）<br>用語#006（トヨタファイナンス株式会社）<br>用語#002（株式会社NTTデータMSE）<br>用語#007（エクシオグループ株式会社）<br>用語#003（三洋化成工業株式会社、SOMPOホールディングス株式会社（損害保険ジャパン株式会社））<br>記念日12/4（大鵬薬品工業株式会社）<br>用語#016（東レ・メディカル株式会社）<br>用語#022（株式会社ライフドリンク カンパニー、Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社）） |
-| iot-robot.jp | 東京都中小企業振興公社（DX推進トータルサポート事業 事務局） | 2026-12-02 | リコー クラウドOCR | 記念日12/7（株式会社由紀精密） |
+| iot-robot.jp | 東京都中小企業振興公社（DX推進トータルサポート事業 事務局） | 2026-12-02 | リコー クラウドOCR・RPA | 記念日12/7（株式会社由紀精密）<br>用語#023（社会保険労務士法人 アジア経営革新等支援機関） |
 | ip3.co.jp | 株式会社アイピーキューブ | 2026-11-04（推定） | EntryMaster・CloudLink | #028（近畿労働金庫）<br>用語#008（近畿労働金庫、株式会社サイゼリヤ） |
 | islonline.jp | **未登録** | 2026-12-14 | ISL Online | #065（日本生命保険相互会社） |
 | isz.co.jp | 五十鈴株式会社 | 2026-12-01 | AIR | #057（ワーレックス株式会社） |
@@ -496,7 +491,7 @@
 | knime-infocom.jp | インフォコム株式会社 | 2026-12-08 | KNIME・KNIME Analytics Platform | #061（BGIS、Z5 Inventory、岐阜薬科大学 病院薬学研究室） |
 | kobelcosys.co.jp | コベルコシステム株式会社 | 2026-11-11 | SAP S/4HANA、SAP on Azure・SAP ERP 産業用機械製造業向けテンプレート: HI-KORT for IM&C・SAP ERP プラントエンジニアリング業向けテンプレート: HI-KORT for Eng. | 用語#003（株式会社オーディオテクニカ）<br>記念日11/23（本多通信工業株式会社）<br>用語#002（株式会社オーディオテクニカ）<br>記念日12/10（株式会社神鋼エンジニアリング&メンテナンス） |
 | koden-kk.co.jp | 株式会社恒電社 | 2026-10-23（推定） | 自家消費型太陽光発電システム | #020（サン電子工業株式会社）<br>#044（株式会社右川ゴム製造所） |
-| kpmg.com | KPMG International Limited | 2026-10-26（推定） | UiPath | #021（学校法人 早稲田大学） |
+| kpmg.com | KPMG International Limited | 2026-10-26（推定） | UiPath | #021（学校法人 早稲田大学）<br>用語#023（学校法人 早稲田大学） |
 | kumahira.co.jp | 株式会社クマヒラ | 2026-12-07 | チケット発券システム、QRリーダー、セキュリティシステムGG-2 | 用語#017（行橋市室内型子ども遊び場「あそぼっちゃ」） |
 | kurabo.co.jp | クラボウ株式会社 | 2026-10-01（推定） | PG-4 | #004（株式会社南原/株式会社DEPO）<br>記念日11/18（株式会社南原/株式会社DEPO） |
 | lafool.jp | **未登録** | 2026-11-02（推定） | ラフールサーベイ | #026（株式会社プログレス）<br>用語#018（株式会社共同テレビジョン、日本プラスト株式会社） |
@@ -581,7 +576,7 @@
 | pa-consul.co.jp | 株式会社プラスアルファ・コンサルティング | 2026-12-03 | タレントパレット | 用語#014（株式会社三越伊勢丹ホールディングス）<br>用語#020（株式会社マルハン）<br>#063（株式会社錢高組） |
 | pandora-climber.jp | 株式会社NTTデータビジネスブレインズ | 2026-09-30（推定） | ClimberCloud、kintone、DX-Suite、WinActor・ClimberCloud | #003（味の素トレーディング株式会社） |
 | patme.co.jp | 株式会社patme | 2026-12-07 | 営業資料制作サービス | 用語#015（一般社団法人日本礼法道協会） |
-| patrolclarice.jp | 株式会社コムスクエア | 2026-11-06（推定） | robostein | #030（ALSOK株式会社） |
+| patrolclarice.jp | 株式会社コムスクエア | 2026-11-06（推定） | robostein | #030（ALSOK株式会社）<br>用語#023（株式会社つうけんアドバンスシステムズ） |
 | pcbrain.co.jp | **未登録** | 2026-10-22（推定） | ホームページ制作 | #019（株式会社根上産業） |
 | photronmandesolutions.co.jp | フォトロン メディカル イメージング株式会社 | 2026-12-02 | kadaシリーズ | #059（大牟田市立病院） |
 | pigeonhearts.co.jp | ピジョン株式会社 | 2026-11-02（推定） | 企業内保育所運営サービス | #026（第一三共株式会社） |
@@ -609,7 +604,7 @@
 | riveting-mcn.co.jp | 吉川鐵工株式会社 | 2026-10-29（推定） | 空圧式リベッティング・マシン US-66M | #024（川村義肢株式会社） |
 | rocketsoftware.co.jp | **未登録** | 2026-10-19（推定） | Micro Focus Visual COBOL・Rocket® Visual COBOL、Rocket® COBOL Server・Micro Focus Visual COBOL / Micro Focus COBOL Server | #016（株式会社北陸電機商会）<br>用語#006（ＳＯＭＰＯひまわり生命保険株式会社）<br>用語#002（日建レンタコム株式会社） |
 | rolanddg.co.jp | ローランド ディー.ジー. 株式会社 | 2026-12-01 | Roland DG Assemble | 記念日12/6（三和ロボティクス株式会社）<br>用語#013（株式会社浜松パルス） |
-| rpa-technologies.com | オープン株式会社 | 2026-10-09（推定） | BizRobo! mini | #010（浅川学園台在宅クリニック） |
+| rpa-technologies.com | オープン株式会社 | 2026-10-09（推定） | BizRobo! mini・BizRobo! DX Cloud | #010（浅川学園台在宅クリニック）<br>用語#023（株式会社フェリシモ、浅川学園台在宅クリニック） |
 | ryobi.co.jp | 株式会社両備システムズ | 2026-11-26 | ARCACLAVIS Ways | 用語#008（共立蒲原総合病院） |
 | saeilo.co.jp | 株式会社セイロジャパン | 2026-11-09 | Cimatron、Pform・GO2cam、NCSIMUL・Cimatron、GO2cam、Moldex3D | #040（株式会社伊吹機械）<br>記念日11/24（株式会社オオツカハイテック）<br>記念日12/9（株式会社シマファインプレス）<br>記念日12/10（タイコーテクニクス株式会社） |
 | sagawa-exp.co.jp | 佐川急便株式会社 | 2026-12-07 | GOAL® | 記念日12/12（野見漁協協同組合） |
@@ -622,7 +617,7 @@
 | sbpayment.jp | SBペイメントサービス株式会社 | 2026-10-13（推定） | AI不正検知 | #012（株式会社ゴルフ・ドゥ） |
 | science.co.jp | 株式会社ヒューマンサイエンス | 2026-09-29（推定） | sAI Search・マニュアル作成セミナー・マニュアル作成支援・Author-it・MTrans Team・機械翻訳サービス・マニュアル作成・翻訳サービス・eラーニング導入・運用支援サービス | #002（UTグループ株式会社）<br>#022（ドコモ・テクノロジ株式会社、株式会社エジソン）<br>#025（ニデック株式会社、（非公開））<br>#065（一般財団法人ＪＣＣＰ国際石油・ガス協力機関） |
 | scsk-superstream.jp | SCSK Minoriソリューションズ株式会社 | 2026-11-11 | SuperStream-NX、システム連携ツール Connect、CELF | 用語#003（キヤノン電子株式会社、（リンクのみ）） |
-| scskserviceware.co.jp | SCSKサービスウェア株式会社 | 2026-11-19 | SCSKサービスウェア・BPO | 用語#004（DGファイナンシャルテクノロジー、株式会社DGフィナンシャルテクノロジー） |
+| scskserviceware.co.jp | SCSKサービスウェア株式会社 | 2026-11-19 | SCSKサービスウェア・BPO・RPA教育サービス | 用語#004（DGファイナンシャルテクノロジー、株式会社DGフィナンシャルテクノロジー）<br>用語#023（株式会社ドコモCS） |
 | seagreen.co.jp | 株式会社シーグリーン | 2026-11-11 | 評価ポイント | #041（（非公開）） |
 | secom.co.jp | セコム株式会社 | 2026-10-14（推定） | 遠隔放射線診断支援サービス | #013（（非公開）） |
 | seikotrust.jp | セイコーソリューションズ株式会社 | 2026-11-18 | esTIME | #047（岩手県大槌町役場）<br>用語#009（岩手県大槌町役場） |
@@ -631,6 +626,7 @@
 | sg-systems.co.jp | SGシステム株式会社 | 2026-09-28（推定） | Biz-AI×OCR・バックオフィスサポートサービス・RockyOne | #001（株式会社インテック、ガリバー・インターナショナル株式会社、新潟県村上市）<br>#003（株式会社Beso）<br>#038（サンワサプライ株式会社） |
 | sheetmetal.amada.co.jp | 株式会社アマダ | 2026-11-19 | LC-VALSTER-6225AJ・EGB-6020ATCe・HG-1003ATC・SAIWシートメタル洗浄機、SAIW再生機 | 記念日11/23（花村産業株式会社）<br>記念日11/25（株式会社誠工社）<br>記念日12/9（株式会社フジサキ、田中産業株式会社、株式会社佐藤電機製作所、株式会社内田製作所）<br>記念日12/13（（非公開））<br>用語#019（株式会社誠工社）<br>#063（花村産業株式会社） |
 | shi.co.jp | 住友重機械工業株式会社 | 2026-11-11（推定） | — | — |
+| shiftinc.jp | 株式会社SHIFT | 2026-12-14 | RPAワンストップサービス | 用語#023（株式会社日立ハイテクフィールディング） |
 | shippio.io | 株式会社Shippio | 2026-09-28（推定） | Shippio Cargo | #001（株式会社ゴンチャ ジャパン）<br>#009（株式会社TTS）<br>記念日11/28（株式会社 前田製作所）<br>#063（株式会社共和） |
 | sigma-ls.jp | **未登録** | 2026-12-02 | ANALYZER3 Φ6 | #059（（非公開）） |
 | sinclo.jp | **未登録** | 2026-09-29（推定） | sinclo・チャットボットsinclo | #002（DNA先端医療株式会社）<br>#014（株式会社モード・プランニング・ジャパン） |
@@ -648,7 +644,7 @@
 | subline.jp | 株式会社インターパーク | 2026-11-18 | SUBLINE | #047（常滑市役所 国勢調査事務局（企画部企画課内）） |
 | sunnyltd.co.jp | サニー・トレーディング株式会社 | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・UNIBLOC QuickStrip FoodFirst ポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>記念日12/14（Peco Foods社）<br>#060（大手化学メーカー） |
 | sunplan.co.jp | 株式会社サンプランソフト | 2026-11-26 | 輸出管理システム「TRADING-EX」 | 記念日11/28（河田トレーディング株式会社） |
-| sunplanning.co.jp | 株式会社サン・プラニング・システムズ | 2026-10-19（推定） | SAP Business Suite powered by SAP HANA・UiPath | #016（カルビー株式会社）<br>記念日11/23（カルビー株式会社）<br>用語#002（カルビー株式会社） |
+| sunplanning.co.jp | 株式会社サン・プラニング・システムズ | 2026-10-19（推定） | SAP Business Suite powered by SAP HANA・UiPath | #016（カルビー株式会社）<br>記念日11/23（カルビー株式会社）<br>用語#002（カルビー株式会社）<br>用語#023（カルビー株式会社） |
 | supportas.co.jp | サポータス（fmsolution.supportas.co.jp） | 2026-11-26 | FileMaker | #049（農事組合法人ECOマッシュ） |
 | swj.co.jp | システムワークスジャパン株式会社 | 2026-11-26 | LDAP Manager、Microsoft Entra ID | 用語#008（SOMPOひまわり生命保険株式会社） |
 | taashie.co.jp | タアシエ株式会社 | 2026-10-06（推定） | WinActor | #007（五の橋レディスクリニック） |
