@@ -162,8 +162,8 @@
     {
       "domain": "aand.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "新入社員研修",
@@ -181,7 +181,8 @@
           "products": [
             "新入社員研修"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         },
         {
           "slug": "f74efb6d-5bac-40b9-b9bc-37a77a6349c8",
@@ -2154,8 +2155,8 @@
     {
       "domain": "businesscoach.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "クラウドコーチング・マイコ",
@@ -2220,7 +2221,8 @@
           "products": [
             "イネーブラー"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": "2026-11-11 #041: 問い合わせフォーム停止中のため未送付（#035・#036 と同じ）。復旧したら3本まとめて送る ／ 2026-11-09 問い合わせフォーム停止中のため #035・#036 の掲載連絡を送れず。復旧したら送る"
@@ -3838,7 +3840,8 @@
           "products": [
             "コチーム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -3907,7 +3910,8 @@
             "魅力発掘プロジェクト・インナーブランディング支援",
             "魅力発掘プロジェクト"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "589300ff-5c55-4573-8782-2959562bd074",
@@ -4625,8 +4629,8 @@
     {
       "domain": "dexi.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "オフィスデザイン・空間設計サービス"
@@ -4643,7 +4647,8 @@
           "products": [
             "オフィスデザイン・空間設計サービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -18438,8 +18443,8 @@
     {
       "domain": "selects.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "SELECTS"
@@ -18456,7 +18461,8 @@
           "products": [
             "SELECTS"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -20579,8 +20585,8 @@
     {
       "domain": "tds-g.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "Hyper Island Japan 企業向け人材開発プログラム"
@@ -20597,7 +20603,8 @@
           "products": [
             "Hyper Island Japan 企業向け人材開発プログラム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
@@ -21246,8 +21253,8 @@
     {
       "domain": "toma.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "勤怠管理システム",
@@ -21279,7 +21286,8 @@
           "products": [
             "MVV策定コンサルティングサービス"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": "2026-11-26 用語#009: サイト停止中"
@@ -22219,8 +22227,8 @@
     {
       "domain": "uniform-net.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-14",
       "notifiedAtEstimated": false,
       "products": [
         "オリジナルユニフォーム"
@@ -22237,7 +22245,8 @@
           "products": [
             "オリジナルユニフォーム"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-14"
         }
       ],
       "memo": ""
