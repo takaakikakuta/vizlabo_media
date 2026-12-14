@@ -13552,7 +13552,7 @@
     },
     {
       "domain": "mujin.co.jp",
-      "company": "",
+      "company": "株式会社Mujin",
       "status": "no-objection",
       "notifiedAt": "2026-12-04",
       "notifiedAtEstimated": false,
@@ -13635,7 +13635,7 @@
           "notified": false
         }
       ],
-      "memo": ""
+      "memo": "2026-12-14 広報 吉田様より返信。#060 のカインズ・PALTAC・東電物流の3件は、当方への掲載について了承している範囲外として、記載の削除を依頼された。3件の事例をリンクのみ（cases.json の linkOnly）にし、#060 の3項目にリンクのみ用の見出しと紹介文を設定、まとめから東電物流の成果を外した。東電物流は用語#050（未公開）のFAQ・事例一覧にも使っていたので外して件数を数え直した。依頼は3件に限られ、ほかの事例は了承の範囲とみられるためベンダー単位にはしていない。リンクも不可と言われたら hidden にする"
     },
     {
       "domain": "musashi-engineering.co.jp",

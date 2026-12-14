@@ -75334,7 +75334,8 @@
       "繁忙期の人員不足",
       "重労働の作業",
       "作業効率の低下"
-    ]
+    ],
+    "linkOnly": true
   },
   {
     "id": "www-mujin-co-jp-example-sango",
@@ -75447,7 +75448,8 @@
       "業務の属人化",
       "検査の目視頼み",
       "繁忙期の人員不足"
-    ]
+    ],
+    "linkOnly": true
   },
   {
     "id": "www-mujin-co-jp-example-trusco-nakayama",
@@ -317265,7 +317267,8 @@
       "繁忙期の人員不足",
       "検査の目視頼み",
       "品質のばらつき"
-    ]
+    ],
+    "linkOnly": true
   },
   {
     "id": "www-mujin-co-jp-example-depalletizing-supermarket",
