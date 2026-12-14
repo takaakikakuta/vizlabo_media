@@ -134,6 +134,29 @@ function NoStat({ c }: { c: CaseStudy }) {
   );
 }
 
+/* タグ・課題・業種・製品カテゴリのページに並べる上限。全件を並べると数千件で HTML が数MBになり、
+   Amplify が 413（Request Entity Too Large）を返して表示できなくなった（2026-12-14 に発覚）。
+   上限を超えた分は、100件ずつページ送りできる /cases の絞り込みに渡す。 */
+export const LIST_LIMIT = 100;
+
+export function CappedCaseGrid({ cases, moreHref, limit = LIST_LIMIT }:
+  { cases: CaseStudy[]; moreHref: string; limit?: number }) {
+  const rest = cases.length - limit;
+  return (
+    <>
+      <CaseGrid cases={cases.slice(0, limit)} />
+      {rest > 0 && (
+        <p className="mt-8 border-t border-line pt-6 text-[13px]">
+          <span className="text-muted">全 {cases.length} 件のうち、成果の数字がある事例を先に {limit} 件表示しています。</span>
+          <Link href={moreHref} className="ml-2 border-b border-ink pb-0.5 font-bold text-ink no-underline hover:border-brand hover:text-brand">
+            残り {rest} 件も一覧で見る →
+          </Link>
+        </p>
+      )}
+    </>
+  );
+}
+
 /* ページ見出し（一覧ページ共通）。誌面のマストヘッド。 */
 export function ListHead({ eyebrow, title, sub, count }:
   { eyebrow?: string; title: string; sub?: string; count?: number }) {

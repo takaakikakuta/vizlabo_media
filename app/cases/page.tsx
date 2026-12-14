@@ -27,7 +27,13 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
   const sp = await searchParams;
   // 事例を指定した一覧はリンクごとに中身が変わる寄せ集めなので、検索エンジンには載せない
   if (parseIds(one(sp.ids)).length) return { title: "選んだ事例", robots: { index: false, follow: true } };
-  return { title: "すべての解決事例" };
+  // 絞り込み・ページ送りの組み合わせは無数にできるので、検索エンジンには素の /cases だけを載せる
+  const filtered = ["q", "ch", "ind", "tag", "pc", "p"].some((k) => one(sp[k]));
+  return {
+    title: "すべての解決事例",
+    alternates: { canonical: "/cases" },
+    ...(filtered ? { robots: { index: false, follow: true } } : {}),
+  };
 }
 
 export default async function CasesPage({ searchParams }: { searchParams: SearchParams }) {
@@ -53,7 +59,7 @@ export default async function CasesPage({ searchParams }: { searchParams: Search
     );
   }
 
-  const query: CaseQuery = { q: one(sp.q), ch: one(sp.ch), ind: one(sp.ind), tag: one(sp.tag) };
+  const query: CaseQuery = { q: one(sp.q), ch: one(sp.ch), ind: one(sp.ind), tag: one(sp.tag), pc: one(sp.pc) };
   const page = Math.max(1, parseInt(one(sp.p) ?? "1", 10) || 1);
 
   const cases = allCases();
@@ -78,6 +84,7 @@ export default async function CasesPage({ searchParams }: { searchParams: Search
     if (query.ch && !(c.challenges as string[]).includes(query.ch)) return false;
     if (query.ind && c.customer.industry !== query.ind) return false;
     if (query.tag && !(c.tags ?? []).includes(query.tag)) return false;
+    if (query.pc && c.productCategory !== query.pc) return false;
     return true;
   });
 
@@ -120,6 +127,7 @@ function Pager({ query, cur, totalPages, total }: {
     if (query.ch) sp.set("ch", query.ch);
     if (query.ind) sp.set("ind", query.ind);
     if (query.tag) sp.set("tag", query.tag);
+    if (query.pc) sp.set("pc", query.pc);
     if (p > 1) sp.set("p", String(p));
     const s = sp.toString();
     return s ? `/cases?${s}` : "/cases";

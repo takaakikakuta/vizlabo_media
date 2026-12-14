@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { INDUSTRIES, INDUSTRY_MAP } from "../../../lib/taxonomy";
 import { casesByIndustry } from "../../../lib/cases";
-import CaseGrid, { ListHead } from "../../../components/CaseGrid";
+import { CappedCaseGrid, ListHead } from "../../../components/CaseGrid";
 
 /* ビルド出力の肥大化対策（Amplifyの220MB制限）:
    事前生成をやめ、初回アクセス時に生成してキャッシュするオンデマンドISRにする。
@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${t.label}の導入事例`,
     description: `${t.label}の課題解決・導入事例をまとめています。成果の数字つきで、近い業種の実例を探せます。`,
+    alternates: { canonical: `/industry/${slug}` },
   };
 }
 
@@ -34,7 +35,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
       <ListHead eyebrow="業種から探す" title={`${t.label}の導入事例`}
         sub={`${t.label}での課題解決の実例。自社と近い業種の事例から、何でどう解決したかを探せます。`}
         count={cases.length} />
-      <CaseGrid cases={cases} />
+      <CappedCaseGrid cases={cases} moreHref={`/cases?ind=${slug}&p=2`} />
     </div>
   );
 }

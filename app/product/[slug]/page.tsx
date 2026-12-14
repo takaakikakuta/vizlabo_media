@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { PRODUCT_CATEGORIES, PRODUCT_MAP } from "../../../lib/taxonomy";
 import { casesByProduct } from "../../../lib/cases";
-import CaseGrid, { ListHead } from "../../../components/CaseGrid";
+import { CappedCaseGrid, ListHead } from "../../../components/CaseGrid";
 
 /* ビルド出力の肥大化対策（Amplifyの220MB制限）:
    事前生成をやめ、初回アクセス時に生成してキャッシュするオンデマンドISRにする。
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const t = PRODUCT_MAP[slug];
   if (!t) return {};
-  return { title: `${t.label}の導入事例`, description: `${t.label}を使った課題解決事例をまとめています。` };
+  return { title: `${t.label}の導入事例`, description: `${t.label}を使った課題解決事例をまとめています。`, alternates: { canonical: `/product/${slug}` } };
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -29,7 +29,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   return (
     <div className="mx-auto max-w-6xl px-5 py-10">
       <ListHead eyebrow="製品カテゴリから探す" title={`${t.label}の導入事例`} count={cases.length} />
-      <CaseGrid cases={cases} />
+      <CappedCaseGrid cases={cases} moreHref={`/cases?pc=${slug}&p=2`} />
     </div>
   );
 }

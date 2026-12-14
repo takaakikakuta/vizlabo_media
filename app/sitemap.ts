@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { navigableTags } from "../lib/cases";
+import { indexableTags } from "../lib/cases";
 import { allArticles, allTermArticles } from "../lib/articles";
 import { allDays } from "../lib/days";
 import { CHALLENGES, INDUSTRIES, PRODUCT_CATEGORIES } from "../lib/taxonomy";
@@ -57,7 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...PRODUCT_CATEGORIES.map((t) => `${SITE}/product/${t.slug}`),
   ].map((url) => ({ url, lastModified: now, changeFrequency: "weekly" as const, priority: 0.6 }));
 
-  const tags: MetadataRoute.Sitemap = navigableTags().map((t) => ({
+  const tags: MetadataRoute.Sitemap = indexableTags().map((t) => ({
     url: `${SITE}/tag/${encodeURIComponent(t)}`,
     lastModified: now,
     changeFrequency: "weekly",
