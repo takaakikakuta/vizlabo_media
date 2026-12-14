@@ -82899,55 +82899,6 @@
     "hidden": true
   },
   {
-    "id": "www-satotekko-cfs-jp-voice-voice02",
-    "title": "冷蔵庫破砕の安全性向上：窒素置換CFS導入で火災ゼロを11年継続",
-    "summary": "冷蔵庫の断熱材に使用されるシクロペンタンガスによる爆発・引火リスクが課題だった。準密閉構造で窒素置換対応のCFS（クロスフローシュレッダ）を導入し、安全性を確保しながら月10,000台の処理を実現。導入後11年間、火災が一度も発生していない。",
-    "vendor": "satotekko-cfs.jp",
-    "product": "CFS（クロスフローシュレッダ）",
-    "productCategory": "robot",
-    "sourceUrl": "https://www.satotekko-cfs.jp/voice/voice02/",
-    "collectedAt": "2026-09-24T00:00:00.000Z",
-    "customer": {
-      "name": "株式会社富士エコサイクル",
-      "industry": "manufacturing",
-      "size": "",
-      "dept": ""
-    },
-    "challenges": [
-      "cost"
-    ],
-    "challengeDetail": "冷蔵庫の断熱材に使用されるシクロペンタンガスは引火性が高く、破砕処理中の爆発・引火を防ぐ必要があった。また、他の破砕機で窒素置換する場合、莫大な窒素ガスが必要でランニングコストが大きくなる課題があった。",
-    "actions": "準密閉構造で窒素置換対応のCFS（クロスフローシュレッダ）を導入。冷蔵庫の投入から排出まで一貫して窒素置換し、酸素濃度を低下させることで発火爆発を防止。プロセスガスを循環させて窒素使用量を最小化。",
-    "results": [
-      {
-        "metric": "火災発生件数",
-        "value": "ゼロ（11年間）"
-      }
-    ],
-    "scale": [
-      {
-        "metric": "年間処理台数",
-        "value": "約120,000台"
-      },
-      {
-        "metric": "導入後の運用期間",
-        "value": "11年"
-      },
-      {
-        "metric": "月間処理台数（20日稼働）",
-        "value": "約10,000台"
-      }
-    ],
-    "resultsQualitative": "トラブルがなくなり、安全性が格段に高まった。ドイツ製CFSの9年での劣化課題を改善した日本製CFSは耐久性が向上し、現在でも問題なく処理できている。ランニングコストが低減され、自社工場内のCO2発生を抑制できている。",
-    "hasNumbers": true,
-    "sample": false,
-    "tags": [
-      "検査の目視頼み",
-      "不良の見逃し",
-      "安全リスク管理"
-    ]
-  },
-  {
     "id": "www-science-co-jp-case-dentalsystems-2-manual",
     "title": "Confluence導入でマニュアル作成工数を軽減し、2ヶ月で300ページ以上の新規マニュアルを完成",
     "summary": "歯科用システム開発企業が、Wordで作成していたマニュアルの改定遅れと複数ファイル管理の課題を抱えていました。Confluenceを導入し、複数ライターによる並行編集と一元管理を実現。システム更新に対応したマニュアルを短期間で完成させ、情報共有とバージョン管理が容易になりました。",
@@ -183961,61 +183912,6 @@
     ]
   },
   {
-    "id": "www-lanscope-jp-case-20221001-11791",
-    "title": "LANSCOPE エンドポイントマネージャーでセキュリティ強化と運用コストを削減",
-    "summary": "ダスキン北陸は、複数拠点のPC管理と標的型攻撃・ランサムウェア対策の課題を抱えていた。LANSCOPE エンドポイントマネージャー オンプレミス版とAurora Protectを導入し、既存アンチウイルスで検知できなかったマルウェアを検知・隔離。管理の集約によりリソース・コストの削減と運用効率化を実現した。",
-    "vendor": "lanscope.jp",
-    "product": "LANSCOPE エンドポイントマネージャー オンプレミス版 / Aurora Protect",
-    "productCategory": "security",
-    "sourceUrl": "https://www.lanscope.jp/case/20221001_11791/",
-    "collectedAt": "2026-09-11T00:00:00.000Z",
-    "customer": {
-      "name": "株式会社ダスキン北陸",
-      "industry": "other-industry",
-      "size": "従業員300～499名",
-      "dept": "情報管理部門"
-    },
-    "challenges": [
-      "security",
-      "efficiency",
-      "cost"
-    ],
-    "challengeDetail": "複数拠点のPC管理が煩雑で、既存のアンチウイルスソフトでは未知のウイルスやランサムウェアに対応できていなかった。標的型攻撃などの外部脅威への対応が必要であった。",
-    "actions": "LANSCOPE エンドポイントマネージャー オンプレミス版を2013年に導入して複数拠点のPC管理を集約。さらに2018年にAurora Protectを追加導入し、既存アンチウイルスとの併用ではなく単一製品で未知の脅威に対応。Aurora Protectの配布はLANSCOPEの配布機能を活用。",
-    "results": [
-      {
-        "metric": "ログ取得時間",
-        "value": "数十分→数分"
-      },
-      {
-        "metric": "初期スキャンで検知されたAdware",
-        "value": "10個検知（既存製品では検知されていなかったマルウェアを検知）"
-      }
-    ],
-    "scale": [
-      {
-        "metric": "拠点数",
-        "value": "28拠点"
-      },
-      {
-        "metric": "管理対象PC数",
-        "value": "170台"
-      },
-      {
-        "metric": "情報管理部門の人数",
-        "value": "3名"
-      }
-    ],
-    "resultsQualitative": "管理ツールの一元化により二重管理が解消され、運用がスリム化。本社にいながら遠隔でPCを正確に管理でき、業務効率化を実現。自動隔離モード設定により運用面での問題は少なく、ホワイトリスト管理で業務継続と安全性のバランスを確保。",
-    "hasNumbers": true,
-    "sample": false,
-    "tags": [
-      "多拠点の管理",
-      "アカウント管理の煩雑さ",
-      "情報漏洩リスク"
-    ]
-  },
-  {
     "id": "www-lanscope-jp-case-20221001-11851",
     "title": "パターンファイル脱却と操作ログ統合で、マルウェア調査時間を30分から数クリックに短縮",
     "summary": "ネットワーク分離に伴い、パターンファイル更新が困難になり、複数ベンダーのセキュリティソリューション管理による運用負荷が増加していた山梨県庁。数理モデルベースの脅威検知と操作ログ取得を統合したAurora Protectを導入し、マルウェア原因特定の時間を大幅に削減するとともに、運用管理の効率化を実現した。",
@@ -205435,6 +205331,55 @@
     ]
   },
   {
+    "id": "www-satotekko-cfs-jp-voice-voice02",
+    "title": "冷蔵庫破砕の安全性向上：窒素置換CFS導入で火災ゼロを11年継続",
+    "summary": "冷蔵庫の断熱材に使用されるシクロペンタンガスによる爆発・引火リスクが課題だった。準密閉構造で窒素置換対応のCFS（クロスフローシュレッダ）を導入し、安全性を確保しながら月10,000台の処理を実現。導入後11年間、火災が一度も発生していない。",
+    "vendor": "satotekko-cfs.jp",
+    "product": "CFS（クロスフローシュレッダ）",
+    "productCategory": "robot",
+    "sourceUrl": "https://www.satotekko-cfs.jp/voice/voice02/",
+    "collectedAt": "2026-09-24T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社富士エコサイクル",
+      "industry": "manufacturing",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "cost"
+    ],
+    "challengeDetail": "冷蔵庫の断熱材に使用されるシクロペンタンガスは引火性が高く、破砕処理中の爆発・引火を防ぐ必要があった。また、他の破砕機で窒素置換する場合、莫大な窒素ガスが必要でランニングコストが大きくなる課題があった。",
+    "actions": "準密閉構造で窒素置換対応のCFS（クロスフローシュレッダ）を導入。冷蔵庫の投入から排出まで一貫して窒素置換し、酸素濃度を低下させることで発火爆発を防止。プロセスガスを循環させて窒素使用量を最小化。",
+    "results": [
+      {
+        "metric": "火災発生件数",
+        "value": "ゼロ（11年間）"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "年間処理台数",
+        "value": "約120,000台"
+      },
+      {
+        "metric": "導入後の運用期間",
+        "value": "11年"
+      },
+      {
+        "metric": "月間処理台数（20日稼働）",
+        "value": "約10,000台"
+      }
+    ],
+    "resultsQualitative": "トラブルがなくなり、安全性が格段に高まった。ドイツ製CFSの9年での劣化課題を改善した日本製CFSは耐久性が向上し、現在でも問題なく処理できている。ランニングコストが低減され、自社工場内のCO2発生を抑制できている。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "検査の目視頼み",
+      "不良の見逃し",
+      "安全リスク管理"
+    ]
+  },
+  {
     "id": "www-sbismile-co-jp-leaseback-case",
     "title": "事業用ローン完済と老後資金確保",
     "summary": "70代の個人事業主が事業用ローン500万円の返済負担を抱えていた。リースバックにより不動産を売却して現金化し、ローンを完済。月々の支払いは2万円増加したが、手許資金1,250万円を確保できた。",
@@ -208690,52 +208635,6 @@
     "tags": [
       "工程管理の難しさ",
       "重労働の作業"
-    ]
-  },
-  {
-    "id": "www-shonan-helpers-jp-website-web-plan-customer",
-    "title": "ホームページ制作による顧客獲得の拡大（複数事例）",
-    "summary": "ペット葬儀、歯科医院、魚屋など複数の中小企業が、ホームページ制作サービスを導入することで、オンラインでの認知向上と顧客獲得を実現した事例集。タウンページなどの従来型広告からWebへの転換により、営業範囲拡大と問い合わせ増加を達成。",
-    "vendor": "shonan-helpers.jp",
-    "product": "ホームページ制作・運営サービス",
-    "productCategory": "dev",
-    "sourceUrl": "https://www.shonan-helpers.jp/website/web-plan/customer/",
-    "collectedAt": "2026-09-10T00:00:00.000Z",
-    "customer": {
-      "name": "",
-      "industry": "other-industry",
-      "size": "",
-      "dept": ""
-    },
-    "challenges": [
-      "sales",
-      "data"
-    ],
-    "challengeDetail": "従来型の広告（タウンページ、チラシ）に依存しており、オンラインでの認知が不足。インターネットを活用した自社アピールが必要だったが、自社制作能力がなかった。",
-    "actions": "ホームページ制作サービスを導入し、企業向けホームページを構築・運営。メールマガジンや掲示板などのコンテンツ機能も付加し、顧客との接点を拡大。",
-    "results": [
-      {
-        "metric": "依頼件数",
-        "value": "倍増"
-      },
-      {
-        "metric": "アクセス数",
-        "value": "170万以上"
-      }
-    ],
-    "scale": [
-      {
-        "metric": "ホームページ運用期間（西湘ペットメモリアルサービスの例）",
-        "value": "2年"
-      }
-    ],
-    "resultsQualitative": "従来は県内のみの対応だったが、他県からの依頼も増加。患者参加型の掲示板により見えない患者との相談室が機能し始め、顧客との信頼関係構築が進展。",
-    "hasNumbers": true,
-    "sample": false,
-    "tags": [
-      "リード獲得の停滞",
-      "サイト更新ができない",
-      "名刺情報の死蔵"
     ]
   },
   {
@@ -220855,6 +220754,44 @@
     ]
   },
   {
+    "id": "ad-abematv-co-jp-works-151",
+    "title": "ABEMA広告で若年層にリーチ、茨城県の魅力度向上と観光客誘致を実現",
+    "summary": "都道府県魅力度ランキングで低迷していた茨城県が、ABEMA X Adsを通じてTeen層向けにオリジナル長尺CMを配信。人気番組のキャストを起用し、観光名所と特産物の認知を高め、イメージ具体化と訪問者増加に繋げた。",
+    "vendor": "ad.abematv.co.jp",
+    "product": "ABEMA X Ads（旧 ABEMA Ads）",
+    "productCategory": "martech",
+    "sourceUrl": "https://ad.abematv.co.jp/works/151/",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "茨城県",
+      "industry": "public",
+      "size": "",
+      "dept": "営業戦略部プロモーション戦略チーム"
+    },
+    "challenges": [
+      "sales",
+      "data"
+    ],
+    "challengeDetail": "都道府県魅力度ランキングの順位が低迷しており、全国に茨城県の魅力が十分に伝わっていなかった。特に若年層へのリーチが課題だった。",
+    "actions": "ABEMA X Adsで60秒の長尺CMを制作・配信。Teen層に人気の恋愛リアリティーショー「オオカミ君には騙されない」の出演者を起用し、2人のデートスポット巡りという演出で観光名所と特産物をPRした。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "掲載期間",
+        "value": "2018年6月8日～6月30日"
+      }
+    ],
+    "resultsQualitative": "茨城県のイメージが具体化し、魅力度がアップ。訪問者が増加した。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://ad.abematv.co.jp/wp-content/uploads/2019/03/ibaraki_logo-1200x630.png",
+    "tags": [
+      "リード獲得の停滞",
+      "若年層への認知不足",
+      "認知度の低さ"
+    ]
+  },
+  {
     "id": "ad-abematv-co-jp-works-222",
     "title": "Teen層向けオリジナルCM配信で利用意向向上・コスト効率改善",
     "summary": "Indeed Japanはテレビ非視聴が多いTeen層への認知課題を抱えていた。AbemaTVで人気番組の出演者を起用したオリジナルCMを制作し、Teen層向けに番組内配信することで、テレビCMと比べて利用意向が向上し、配信のコスト効率が改善した。",
@@ -220958,6 +220895,43 @@
       "リード獲得の停滞",
       "商談化しない",
       "認知度の低さ"
+    ]
+  },
+  {
+    "id": "ad-abematv-co-jp-works-520",
+    "title": "AbemaTVのドラマタイアップでティーン層へのブランド浸透度を向上",
+    "summary": "テレビCMではリーチしにくい若年層に対して、AbemaTVのオリジナル恋愛ドラマへの協賛とドラマ連動クリエイティブを配信。ターゲット層の商品イメージ向上と興味関心度・検索意向度のリフトアップを実現した。",
+    "vendor": "ad.abematv.co.jp",
+    "product": "ABEMA X Ads（旧 ABEMA Ads）",
+    "productCategory": "martech",
+    "sourceUrl": "https://ad.abematv.co.jp/works/520/",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "アンファー株式会社",
+      "industry": "other-industry",
+      "size": "",
+      "dept": "ブランド戦略本部 ウィメンズブランド戦略部"
+    },
+    "challenges": [
+      "sales"
+    ],
+    "challengeDetail": "テレビCMではリーチしにくい若年層（ティーン層）への効果的なプロモーションが課題であった。",
+    "actions": "AbemaTVのオリジナル恋愛ドラマ『1ページの恋』への提供クレジット協賛を実施し、ドラマ出演者を起用した番宣動画を制作。ドラマ本編終了直後の配信に加え、ALL配信と恋愛関連CM枠への配信を展開した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "プロモーション期間",
+        "value": "2019年2月27日～3月24日（約4週間）"
+      }
+    ],
+    "resultsQualitative": "親和性の高いドラマへの協賛により、ターゲットであるティーン層において商品イメージが向上。興味関心度と検索意向度のリフトアップにつながった。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://ad.abematv.co.jp/wp-content/uploads/2019/06/angfa_logo-1200x630.png",
+    "tags": [
+      "リード獲得の停滞",
+      "商談化しない",
+      "ターゲット層への認知不足"
     ]
   },
   {
@@ -389799,7 +389773,6 @@
     "resultsQualitative": "24時間365日の継続的なセキュリティ監視・運用が実現された。",
     "hasNumbers": false,
     "sample": false,
-    "image": "https://psc-smartwork.com/assets/img/ogp_image.jpg",
     "tags": [
       "サーバ運用の負担",
       "情報漏洩リスク",
@@ -402791,7 +402764,6 @@
     "resultsQualitative": "ホームページにふりがなと音声読み上げが実装され、外国籍住民や子どもたちなど幅広い市民が市の情報にアクセスしやすくなった。",
     "hasNumbers": false,
     "sample": false,
-    "image": "https://tsutaeru.cloud/assets/tw_logo_1200_630.png",
     "tags": [
       "サイト更新ができない",
       "情報共有の遅れ",
@@ -466458,6 +466430,61 @@
     ]
   },
   {
+    "id": "www-lanscope-jp-case-20221001-11791",
+    "title": "LANSCOPE エンドポイントマネージャーでセキュリティ強化と運用コストを削減",
+    "summary": "ダスキン北陸は、複数拠点のPC管理と標的型攻撃・ランサムウェア対策の課題を抱えていた。LANSCOPE エンドポイントマネージャー オンプレミス版とAurora Protectを導入し、既存アンチウイルスで検知できなかったマルウェアを検知・隔離。管理の集約によりリソース・コストの削減と運用効率化を実現した。",
+    "vendor": "lanscope.jp",
+    "product": "LANSCOPE エンドポイントマネージャー オンプレミス版 / Aurora Protect",
+    "productCategory": "security",
+    "sourceUrl": "https://www.lanscope.jp/case/20221001_11791/",
+    "collectedAt": "2026-09-11T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社ダスキン北陸",
+      "industry": "other-industry",
+      "size": "従業員300～499名",
+      "dept": "情報管理部門"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "cost"
+    ],
+    "challengeDetail": "複数拠点のPC管理が煩雑で、既存のアンチウイルスソフトでは未知のウイルスやランサムウェアに対応できていなかった。標的型攻撃などの外部脅威への対応が必要であった。",
+    "actions": "LANSCOPE エンドポイントマネージャー オンプレミス版を2013年に導入して複数拠点のPC管理を集約。さらに2018年にAurora Protectを追加導入し、既存アンチウイルスとの併用ではなく単一製品で未知の脅威に対応。Aurora Protectの配布はLANSCOPEの配布機能を活用。",
+    "results": [
+      {
+        "metric": "ログ取得時間",
+        "value": "数十分→数分"
+      },
+      {
+        "metric": "初期スキャンで検知されたAdware",
+        "value": "10個検知（既存製品では検知されていなかったマルウェアを検知）"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "拠点数",
+        "value": "28拠点"
+      },
+      {
+        "metric": "管理対象PC数",
+        "value": "170台"
+      },
+      {
+        "metric": "情報管理部門の人数",
+        "value": "3名"
+      }
+    ],
+    "resultsQualitative": "管理ツールの一元化により二重管理が解消され、運用がスリム化。本社にいながら遠隔でPCを正確に管理でき、業務効率化を実現。自動隔離モード設定により運用面での問題は少なく、ホワイトリスト管理で業務継続と安全性のバランスを確保。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "多拠点の管理",
+      "アカウント管理の煩雑さ",
+      "情報漏洩リスク"
+    ]
+  },
+  {
     "id": "www-lanscope-jp-case-20221001-11831",
     "title": "未知のウイルス対策にAurora Protectを導入、インシデント対応の時間・リソースを大幅削減",
     "summary": "教育機関である稲置学園は、従来のシグネチャ型アンチウイルスソフトでは対応できない未知のマルウェア・ランサムウェアの脅威に直面していた。Aurora Protectを導入することで、新種のウイルスをもれなく検知でき、インシデント対応に拘束されていた職員のリソースを大幅に削減することに成功した。",
@@ -508059,6 +508086,52 @@
       "データが分散",
       "担当者不在で止まる",
       "リアルタイムに把握できない"
+    ]
+  },
+  {
+    "id": "www-shonan-helpers-jp-website-web-plan-customer",
+    "title": "ホームページ制作による顧客獲得の拡大（複数事例）",
+    "summary": "ペット葬儀、歯科医院、魚屋など複数の中小企業が、ホームページ制作サービスを導入することで、オンラインでの認知向上と顧客獲得を実現した事例集。タウンページなどの従来型広告からWebへの転換により、営業範囲拡大と問い合わせ増加を達成。",
+    "vendor": "shonan-helpers.jp",
+    "product": "ホームページ制作・運営サービス",
+    "productCategory": "dev",
+    "sourceUrl": "https://www.shonan-helpers.jp/website/web-plan/customer/",
+    "collectedAt": "2026-09-10T00:00:00.000Z",
+    "customer": {
+      "name": "",
+      "industry": "other-industry",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "sales",
+      "data"
+    ],
+    "challengeDetail": "従来型の広告（タウンページ、チラシ）に依存しており、オンラインでの認知が不足。インターネットを活用した自社アピールが必要だったが、自社制作能力がなかった。",
+    "actions": "ホームページ制作サービスを導入し、企業向けホームページを構築・運営。メールマガジンや掲示板などのコンテンツ機能も付加し、顧客との接点を拡大。",
+    "results": [
+      {
+        "metric": "依頼件数",
+        "value": "倍増"
+      },
+      {
+        "metric": "アクセス数",
+        "value": "170万以上"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "ホームページ運用期間（西湘ペットメモリアルサービスの例）",
+        "value": "2年"
+      }
+    ],
+    "resultsQualitative": "従来は県内のみの対応だったが、他県からの依頼も増加。患者参加型の掲示板により見えない患者との相談室が機能し始め、顧客との信頼関係構築が進展。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "リード獲得の停滞",
+      "サイト更新ができない",
+      "名刺情報の死蔵"
     ]
   },
   {
