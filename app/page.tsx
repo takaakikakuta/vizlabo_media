@@ -7,7 +7,7 @@ import BrowseTabs from "../components/BrowseTabs";
 import { allArticles, allTermArticles, articleThumb } from "../lib/articles";
 import { dayImage, dayLabel, todayDay } from "../lib/days";
 import CoverImg from "../components/CoverImg";
-import { SUGGEST_ENABLED } from "../lib/flags";
+import { NOTE_SERIES_ENABLED, SUGGEST_ENABLED } from "../lib/flags";
 import NoteLatest from "../components/NoteLatest";
 import { latestNotePosts } from "../lib/note";
 import { hasPublicFile } from "../lib/publicFiles";
@@ -71,7 +71,7 @@ function HeroEntry({ href, eyebrow, title, desc, cta, external, image }: {
 export const revalidate = 3600;
 
 export default async function Home() {
-  const notePosts = await latestNotePosts();   // note 連載の最新回（メルマガ最新号の JSON から）
+  const notePosts = NOTE_SERIES_ENABLED ? await latestNotePosts() : [];   // note 連載の最新回（メルマガ最新号の JSON から）
   const chCounts = challengeCounts();
   const indCounts = industryCounts();
   const s = siteStats();
@@ -157,13 +157,15 @@ export default async function Home() {
 
       {/* ── note連載の最新回（ヒーロー直下）：この事例がスゴイ／事例コラムを、メルマガ最新号の JSON から2枚。
            最新号に URL が無いときは従来の固定バナー（public/banner/note.png）に戻る ── */}
-      <section className="mx-auto max-w-6xl px-5 pt-10">
-        <div className="mx-auto max-w-3xl">
-          {notePosts.length > 0
-            ? <NoteLatest posts={notePosts} />
-            : BANNERS.map((b) => <Banner key={b.file} {...b} />)}
-        </div>
-      </section>
+      {NOTE_SERIES_ENABLED && (
+        <section className="mx-auto max-w-6xl px-5 pt-10">
+          <div className="mx-auto max-w-3xl">
+            {notePosts.length > 0
+              ? <NoteLatest posts={notePosts} />
+              : BANNERS.map((b) => <Banner key={b.file} {...b} />)}
+          </div>
+        </section>
+      )}
 
       {/* ── 読みもの：事例の集積からしか書けない記事 ── */}
       {articles.length > 0 && (

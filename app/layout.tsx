@@ -8,6 +8,7 @@ import { Mail, PenLine, FilePlus2 } from "lucide-react";
 import { GoogleTagManager } from "@next/third-parties/google";
 import SourceClickTracker from "../components/SourceClickTracker";
 import SourceBeacon from "../components/SourceBeacon";
+import { NOTE_SERIES_ENABLED } from "../lib/flags";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
@@ -141,8 +142,10 @@ function SiteFooter() {
               <Link href="/articles" className="no-underline hover:text-ink">事例セレクション</Link>
               {hasTerms && <Link href="/terms" className="no-underline hover:text-ink">事例でわかる技術用語</Link>}
               <Link href="/days" className="no-underline hover:text-ink">事例で読む記念日</Link>
-              <Link href="/sugoi" className="no-underline hover:text-ink">この事例がスゴイ（note）</Link>
-              <Link href="/column" className="no-underline hover:text-ink">事例コラム（note）</Link>
+              {NOTE_SERIES_ENABLED && <>
+                <Link href="/sugoi" className="no-underline hover:text-ink">この事例がスゴイ（note）</Link>
+                <Link href="/column" className="no-underline hover:text-ink">事例コラム（note）</Link>
+              </>}
             </div>
             <div className="flex flex-col gap-2">
               <span className="label">サービス</span>
