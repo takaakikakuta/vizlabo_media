@@ -117,6 +117,7 @@
   "ai-market-jp-purpose-ai-agents-customer-support": {"dept": ["cs"], "effects": ["time", "quality"], "size": "unknown", "sizeBasis": "none"},
   "ai-shinc-co-jp-servicesite-case-01": {"dept": ["marketing"], "effects": ["sales", "visibility"], "size": "unknown", "sizeBasis": "none"},
   "ai-shinc-co-jp-servicesite-case-02": {"dept": ["marketing"], "effects": ["sales", "visibility"], "size": "unknown", "sizeBasis": "none", "industry": "hospitality"},
+  "ai-shinc-co-jp-servicesite-case-03": {"dept": ["marketing"], "effects": ["sales", "visibility"], "size": "unknown", "sizeBasis": "none"},
   "aiesg-co-jp-topics-report-240926-casestudy-hap": {"dept": ["marketing", "management"], "effects": ["visibility", "sales"], "size": "unknown", "sizeBasis": "none"},
   "aiesg-co-jp-topics-report-241010-casestudy-interview-hap": {"dept": ["management", "marketing"], "effects": ["visibility", "sales"], "size": "unknown", "sizeBasis": "none", "industry": "retail"},
   "aikenet-co-jp-casestudy-introduction0569": {"dept": ["ga"], "effects": ["risk"], "size": "unknown", "sizeBasis": "none"},
