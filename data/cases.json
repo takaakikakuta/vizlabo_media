@@ -72797,6 +72797,278 @@
     ]
   },
   {
+    "id": "www-mki-co-jp-solution-case-csp-salesforce-box-html",
+    "title": "紙・FAX中心の警備業務をSalesforce・Boxでデジタル化、月150時間削減・年54万枚の紙削減を実現",
+    "summary": "警備会社のセントラル警備保障は、紙とFAX中心のアナログ業務を、SalesforceとBoxを組み合わせたシステムでデジタル化。指令システムとの連携により、現場報告から文書管理までを統一プラットフォーム上で完結させることで、業務時間と紙使用量を大幅に削減した。",
+    "vendor": "mki.co.jp",
+    "product": "Salesforce、Box",
+    "productCategory": "crm",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/csp_salesforce_box.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "セントラル警備保障株式会社",
+      "industry": "other-industry",
+      "size": "大企業",
+      "dept": "営業部門・警備部門・技術部門"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize",
+      "data"
+    ],
+    "challengeDetail": "紙とFAXを中心とした情報管理により、現場と本部の連携が不十分で、手書き報告書の転記や複数のチェックプロセスなど非効率な業務が常態化していた。指令システムの機能追加は困難で、全社一体感の喪失が懸念されていた。",
+    "actions": "SalesforceでプロセスとCRM機能を構築し、Boxで文書管理を行うシステムを導入。指令システムとの連携を実現し、警備スタッフが現場からタブレット・スマートフォンで報告を入力すると、データがSalesforceに登録され、Boxに保存される仕組みを構築した。",
+    "results": [
+      {
+        "metric": "月間業務時間削減（1事業所あたり）",
+        "value": "150時間"
+      },
+      {
+        "metric": "年間紙削減（A4換算）",
+        "value": "54万枚"
+      }
+    ],
+    "resultsQualitative": "手書き情報の転記漏れが解消され、ペーパーレス化による時間短縮、データの一元管理による資料作成スピードの向上、経営の迅速な意思決定が実現。在宅勤務への対応もスムーズに対応可能となった。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/csp_case_thumbnail.JPG",
+    "tags": [
+      "紙の書類処理",
+      "手作業の転記",
+      "電話・FAX中心",
+      "現場と本社の往復"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-inoueseikouen-html",
+    "title": "コールセンター呼量の可視化で管理者負荷を軽減、応対品質管理に専任者配置",
+    "summary": "井上誠耕園は増加する電話問い合わせに対し、コールセンター運用状況を定量的に把握できていませんでした。Avaya CMSを導入してリアルタイム呼量把握と全通話録音による品質管理を実現し、管理者負荷を削減しました。",
+    "vendor": "mki.co.jp",
+    "product": "Avaya Call Management System (CMS)",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/inoueseikouen.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "井上誠耕園",
+      "industry": "retail",
+      "size": "",
+      "dept": "コールセンター"
+    },
+    "challenges": [
+      "labor",
+      "efficiency"
+    ],
+    "challengeDetail": "オリーブオイルの知名度向上に伴い複数の電話回線に多くの問い合わせが寄せられていたが、コールセンターの状況を定量的に把握できず、管理者7名がフロア巡回対応していました。",
+    "actions": "Avaya CMSを導入し、統計情報をユーザー目線で可視化できるようにMKIのコンサルタントが支援しました。リアルタイム呼量把握と全通話録音機能により、運用管理と応対品質管理の体制を構築しました。",
+    "results": [
+      {
+        "metric": "管理者数削減",
+        "value": "7名→3名"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "センター規模",
+        "value": "37席（小豆島25席、高松12席）"
+      },
+      {
+        "metric": "回線数",
+        "value": "4回線"
+      },
+      {
+        "metric": "導入時期",
+        "value": "2013年10月"
+      },
+      {
+        "metric": "評価シート作成時間",
+        "value": "1人1分"
+      }
+    ],
+    "resultsQualitative": "リアルタイムで呼量を把握し、オーバーフロー時に迅速にアウトソーシング契約センターを手配可能に。管理者の余裕時間で応対品質管理の専任者を配置。全通話録音と定量・定性評価で本人への褒賞やアドバイスに時間を充てることが可能になった。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_SBdc4JML.jpg",
+    "tags": [
+      "問い合わせ対応の負荷",
+      "進捗が見えない",
+      "一次対応の属人化"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-kobeuniv-html",
+    "title": "研究データベースの公開環境をAWSで構築、利用料金を9割以上削減",
+    "summary": "神戸大学の研究プロジェクトが開発したデータ解析エンジンを外部研究者に公開する際、研究環境の逼迫を避けるため、オンプレミスのフロントエンドとAWSのバックエンドを組み合わせた構成を採用。必要時のみEC2を自動起動・停止させることで、コストを大幅に削減した。",
+    "vendor": "mki.co.jp",
+    "product": "MKI クラウドサービス（Type CLOUD for AWS）",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/kobeuniv.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "国立大学法人神戸大学",
+      "industry": "education",
+      "size": "",
+      "dept": "統合研究拠点・マルチスケール計算生物学研究プロジェクト"
+    },
+    "challenges": [
+      "efficiency",
+      "cost"
+    ],
+    "challengeDetail": "研究用システムのリソース逼迫を避けながら、研究成果のデータ解析エンジンを外部研究者に公開する必要があった。同時に、大学のセキュリティポリシーの制約下で環境を構築する必要があった。",
+    "actions": "オンプレミス環境にフロントエンドのWebページを配置し、バックエンドの解析処理をAWSのEC2で実行。API Gatewayとタイムリガーにより、リクエスト受信時にのみEC2を自動起動し、解析完了時に自動停止する仕組みを構築した。",
+    "results": [
+      {
+        "metric": "利用料金削減",
+        "value": "9割以上削減"
+      }
+    ],
+    "resultsQualitative": "最小限のコストで外部研究者への「M-path」のデータ解析エンジンの公開を実現した。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/old/upload_img/case/20180418_RFhDfgqr.jpg",
+    "tags": [
+      "サーバ運用の負担",
+      "老朽化したシステム",
+      "リソース管理の効率化"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-lion-cloudflare-html",
+    "title": "複数のWebサイトのセキュリティとトラフィック負荷をCloudflareで一元化、90%のトラフィック削減を実現",
+    "summary": "ライオン株式会社は100を超える多数のWebサイトのセキュリティ確保と突発的なアクセス増への対応に課題を抱えていた。CDN機能とクラウド型WAFを備えたCloudflareを導入し、全社規模でのセキュリティガバナンスを実現。データセンタ内のWebサーバへのトラフィックを90%以上削減し、回線コスト削減につながった。",
+    "vendor": "mki.co.jp",
+    "product": "Cloudflare",
+    "productCategory": "security",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/lion_cloudflare.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "ライオン株式会社",
+      "industry": "manufacturing",
+      "size": "",
+      "dept": "統合システム部"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "standardize"
+    ],
+    "challengeDetail": "グループ会社Webサイト、ブランドサイト、キャンペーンサイトなど100を超える多数のWebサイトがあり、外部サーバを含めたセキュリティの一元管理が困難であった。またSNS連携によるスパイク的なアクセス増加への対応が課題であった。",
+    "actions": "CDN機能とクラウド型WAFを統合したCloudflareを導入し、全社規模でのセキュリティガバナンスを確保。各Webサイトのオーナーに受益者負担でコスト負担させる一方、CDNによるレスポンス改善というメリットを提供。2019年12月の契約から2020年12月にかけて移行を完了。",
+    "results": [
+      {
+        "metric": "データセンタ内のWebサーバへのトラフィック削減",
+        "value": "90%以上削減"
+      },
+      {
+        "metric": "回線コスト",
+        "value": "削減"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "管理対象Webサイト数",
+        "value": "100以上"
+      },
+      {
+        "metric": "導入期間",
+        "value": "2019年12月契約、2020年1月～12月に移行完了"
+      }
+    ],
+    "resultsQualitative": "CDNキャッシュ率の向上により特にデータ量の大きい画像はほぼCDNから送信されるようになり、全社規模でのセキュリティ担保が実現された。グループ全体でコスト削減と安心感向上を達成。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/old/upload_img/case/lion_thumbnail.png",
+    "tags": [
+      "多拠点の管理",
+      "システムの乱立",
+      "情報漏洩リスク"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mori-gem2-html",
+    "title": "既存設備との連携で6～8%の空調エネルギー削減を実現",
+    "summary": "大規模改修が難しい既存ビルの省エネ化が課題だった愛宕グリーンヒルズ MORIタワーに、クラウド型省エネルギーマネジメントサービスGeM2を導入。既存中央監視装置と連携させ、手動から自動制御に切り替えることで、空調エネルギーを6～8%削減し東京都の環境確保条例対応を実現した。",
+    "vendor": "mki.co.jp",
+    "product": "GeM2（クラウド型省エネルギーマネジメントサービス）",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mori_gem2.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "森ビル株式会社（愛宕グリーンヒルズ MORIタワー）",
+      "industry": "other-industry",
+      "size": "",
+      "dept": "施設管理"
+    },
+    "challenges": [
+      "efficiency",
+      "sustainability"
+    ],
+    "challengeDetail": "エネルギー使用の効率化が急務であり、東京都環境確保条例によるCO2削減義務への対応が必要。一方で既存ビルの省エネ化には大規模な改修が必要になることが多く、設備投資を抑えた省エネ化の実現が課題だった。",
+    "actions": "クラウド型省エネルギーマネジメントサービスGeM2を導入し、既存中央監視装置と連携させて館内の空調管理を手動から自動制御に切り替えた。試験運用で効果を確認した上で本格導入した。",
+    "results": [
+      {
+        "metric": "空調エネルギー削減率",
+        "value": "6～8%削減"
+      }
+    ],
+    "resultsQualitative": "東京都環境確保条例における準トップレベル事業所の認定を目指す。既存設備投資が不要で、既存オフィスでの活用が可能。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_PCY4JcAz.png",
+    "tags": [
+      "手作業の転記",
+      "法改正への対応",
+      "既存システムとの連携課題"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-nihonjishin-html",
+    "title": "地震保険再保険機能のBCP強化：DRサイト完全二重化で2～3日での業務再開を実現",
+    "summary": "地震保険の再保険支払い機能を担う日本地震再保険は、東日本大震災後の事業継続リスク対策として、メインサイトを完全二重化するDRサイトを構築。MKIがネットワーク環境構築とプロジェクト管理を、ファーストライディングテクノロジーがデータセンター提供を担当し、被災後2～3日での業務再開が可能な体制を整備した。",
+    "vendor": "mki.co.jp",
+    "product": "アライアンスセンター（DRサイト構築・ネットワーク環境構築・プロジェクト管理）",
+    "productCategory": "consulting",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/nihonjishin.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "日本地震再保険株式会社",
+      "industry": "finance",
+      "size": "小企業（IT要員2名）",
+      "dept": "管理・企画部 IT・総務グループ"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "sustainability"
+    ],
+    "challengeDetail": "東日本大震災以降、地震発生時の保険金支払い機能の停止による業務中断リスクが顕在化。メインサイト機能喪失時の業務継続体制の欠落が課題であり、DRサイト構築にはメインシステム比で約2倍のコストが必要だった。",
+    "actions": "メインサイトを完全二重化するDRサイトを構築。仮想化技術を活用してサーバ集約とバックアップシステムをまとめて構築し、コスト抑制を実現。システム基盤全体を刷新し、シンクライアント導入により震災時の自宅作業対応を整備。ネットワークは自動・手動切り替えのハイブリッド方式、外部ASPサービス接続にも対応。",
+    "results": [
+      {
+        "metric": "目標復旧時間（RTO）",
+        "value": "2～3日"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "データセンター立地",
+        "value": "沖縄（東京から離隔）"
+      },
+      {
+        "metric": "電力受電源",
+        "value": "2箇所の発電所"
+      }
+    ],
+    "resultsQualitative": "被災後数日で関係者と連携して再保険金支払い準備を開始できる環境を整備。IT要員2名の体制下でも、メインサイトと同一環境でDRサイトから業務再開可能。地震発生後の迅速な保険金支払いによる契約者への責務を果たす体制を構築。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_Ybku2SRM.png",
+    "tags": [
+      "サーバ運用の負担",
+      "老朽化したシステム",
+      "担当者不在で止まる"
+    ]
+  },
+  {
     "id": "www-mki-co-jp-solution-case-sbisec-html",
     "title": "クラウドコンタクトセンターで平均後処理時間を2分短縮、採用換算35人分の効率化を実現",
     "summary": "SBI証券は、オンプレミスのコンタクトセンター基盤をGenesys Cloud CXに移行し、音声認識AIで通話履歴を自動化。設定変更の迅速性と平均後処理時間の短縮により、採用換算で35人分の生産性向上を達成した。",
@@ -72850,6 +73122,379 @@
       "対応履歴が残らない",
       "繁忙期の人員不足",
       "老朽化したシステム"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-seiwa-kaiun-forkers-html",
+    "title": "フォークリフト危険運転アラーム1,000回/月→100回/月以下へ削減。クラウド型ドライブレコーダーで安全管理を効率化",
+    "summary": "清和海運はSDカード型ドライブレコーダーの手作業確認の手間と継続的な安全管理の課題を抱えていた。IoT技術で危険運転を自動検知し映像をクラウド保存するFORKERSを導入。危険運転アラームが大幅に減少し、事故原因分析と運転品質向上が実現した。",
+    "vendor": "mki.co.jp",
+    "product": "FORKERS",
+    "productCategory": "iot",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/seiwa-kaiun/forkers.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "清和海運株式会社",
+      "industry": "logistics",
+      "size": "従業員529名",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "quality"
+    ],
+    "challengeDetail": "SDカード型ドライブレコーダーの運用では、映像確認のため車載器からSDカードを取り外して事務所に持ち帰る手間と時間がかかり、継続的な安全管理と映像データの有効活用が困難だった。",
+    "actions": "危険運転（急発進・急停止・急旋回・衝撃）を自動検知してクラウドに映像保存し、管理者へアラート通知するFORKERSを導入。15ヶ所以上の倉庫の複数メーカーフォークリフト200台以上に搭載し、遠隔一元管理を実現。",
+    "results": [
+      {
+        "metric": "月間危険運転アラーム数",
+        "value": "1,000回/月→100回以下へ削減"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入フォークリフト台数",
+        "value": "200台以上"
+      },
+      {
+        "metric": "対象拠点数",
+        "value": "15ヶ所以上"
+      },
+      {
+        "metric": "導入年",
+        "value": "2021年"
+      }
+    ],
+    "resultsQualitative": "事故原因を推測ではなく映像をもとに事実分析できるようになり、再発防止策と作業環境改善が進展。危険運転の多いオペレーターへの個別指導が可能となり運転品質が向上。倉庫内の作業状況把握を通じて安全な作業環境の維持に役立つようになった。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/b3e4694572ed48e8ede8d9f54f86a6a663ff0066.jpg",
+    "tags": [
+      "紙の書類処理",
+      "手作業の転記",
+      "多拠点の管理",
+      "リアルタイムに把握できない"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-snk-html",
+    "title": "建設現場のDX推進：Box導入で施工データ管理を効率化、社外ユーザー1.4倍増加",
+    "summary": "建設業の新日本空調は、施工現場で増え続けるデータ管理の課題を抱えていた。クラウドストレージBoxを導入し、現場の「旗振り役」がユースケースを創出して全社展開することで、業務効率化とセキュアな外部企業との協業を実現した。",
+    "vendor": "mki.co.jp",
+    "product": "Box",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/snk.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "新日本空調株式会社",
+      "industry": "construction",
+      "size": "",
+      "dept": "事業推進本部 安全品質センター"
+    },
+    "challenges": [
+      "efficiency",
+      "data",
+      "security"
+    ],
+    "challengeDetail": "施工現場で日々蓄積される大量データ（1プロジェクトで数万ファイル）をオンプレミスサーバーで管理していたため、容量の継続的な増設が必要であり、また多数の協力企業が関与する中でのアクセス権管理が複雑化していた。",
+    "actions": "2014年にクラウドストレージBoxを全社導入。さらに白永氏が「旗振り役」となり、三井情報の支援を受けながら業務プロセスに基づいたBoxの活用ユースケースを作成し、全国拠点に展開した。図面校正プロセスでのコメント・タスク機能の活用など、現場の課題解決に紐づいた機能活用を推進。",
+    "results": [
+      {
+        "metric": "社外ユーザー数の増加",
+        "value": "年間1.4倍"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入から経過",
+        "value": "10年以上"
+      },
+      {
+        "metric": "1プロジェクトあたりのファイル数",
+        "value": "数万ファイル"
+      }
+    ],
+    "resultsQualitative": "ほとんどのプロジェクトでBoxが活用されるようになり、業務の各シーンが効率化。協力会社とのコラボレーションが年々増加。現場ユーザーから高い評価を得ており、外部ツール連携により利便性も向上。Boxは現場になくてはならないツールとして位置付けられている。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/a1a44a5e56402aff06b31870f6dc368cf2fb7505.jpg",
+    "tags": [
+      "紙図面の保管",
+      "協力会社との連携",
+      "アカウント管理の煩雑さ"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-tis-html",
+    "title": "10,000名超の大規模導入でゼロトラスト環境を実現、運用工数85%削減を達成",
+    "summary": "TIS株式会社はオンプレミスのファイルサーバー老朽化とゼロトラスト導入の課題に対し、Boxを全社導入。ゼロトラスト設定やシングルサインオン実装を三井情報の支援で実現し、運用支援ツール「楽オペ」により組織改正時の工数を85%削減した。",
+    "vendor": "mki.co.jp",
+    "product": "Box",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/tis.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "TIS株式会社",
+      "industry": "it",
+      "size": "グループ全体22,000名、Box導入時約6,000名→約13,000名",
+      "dept": "セキュリティソリューション部、コーポレートデジタル推進部"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "data"
+    ],
+    "challengeDetail": "オンプレミスのファイルサーバーの老朽化に伴うリプレースコストの課題、およびゼロトラスト環境実現の推進が必要だった。分散した非構造化データの集約と横断検索も課題。",
+    "actions": "Boxを全社導入してゼロトラスト環境を実現。三井情報の支援を受けてアクセス権設定、ネットワーク設計、Microsoft Entra IDとのシングルサインオン統合を実施。運用支援ツール「楽オペ」でユーザー・グループ管理、ログ収集、アクセス権管理を自動化。",
+    "results": [
+      {
+        "metric": "運用工数削減（組織改正時）",
+        "value": "85%削減（5営業日→数時間）"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入ユーザー数",
+        "value": "全社導入後約13,000名"
+      },
+      {
+        "metric": "グループ全体従業員数",
+        "value": "22,000名"
+      }
+    ],
+    "resultsQualitative": "社員からBox は日々の業務に欠かせない「メインツール」として評価。ファイル容量制限なしでの安心感、オフィス以外での業務実施、スマートフォンからの利用が働き方改革に貢献。管理コンソールでの利用状況見える化により、より革新的なサービス展開の検討が可能になった。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/f1b6e8b935e10cf5e3b0947cf0b7c551d0c41f06.JPG",
+    "tags": [
+      "老朽化したシステム",
+      "アカウント管理の煩雑さ",
+      "データが分散"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-toei-anim-html",
+    "title": "アニメ制作企業のデータセンター移設でサーバ集約化と信頼性を実現",
+    "summary": "東映アニメーションは仮想化システムの老朽化に伴い、MKIのデータセンターへ移設し、Cisco UCSブレードサーバを導入。ラックマウントサーバから集約化することで、サーバラックを約4分の1に削減し、稼動10ヶ月でハードウェアトラブルゼロを達成した。",
+    "vendor": "mki.co.jp",
+    "product": "Cisco Unified Computing System（UCS）Bシリーズ、NetApp FASシリーズ、データセンターサービス",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/toei-anim.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "東映アニメーション株式会社",
+      "industry": "other-industry",
+      "size": "",
+      "dept": "経営管理本部 情報システム部"
+    },
+    "challenges": [
+      "efficiency",
+      "security"
+    ],
+    "challengeDetail": "仮想化システム基盤の物理サーバのリース切れにより、ラックマウントサーバの老朽化と運用負荷が課題であった。自社サーバルームの運用面の負荷やファシリティ環境の改善が必要であった。",
+    "actions": "MKIの東京西データセンターへサーバを移設し、ラックマウントサーバからCisco UCS Bシリーズブレードサーバ及びNetApp FASシリーズストレージを導入。VMwareとの連携性を活かした仮想化基盤を構築した。",
+    "results": [
+      {
+        "metric": "サーバラック集約化",
+        "value": "約4分の1に削減"
+      },
+      {
+        "metric": "ハードウェアトラブル",
+        "value": "稼動10ヶ月でゼロ件"
+      },
+      {
+        "metric": "ネットワークケーブル削減",
+        "value": "56本から16本に削減（サーバ7台の場合）"
+      },
+      {
+        "metric": "メンテナンス工数削減",
+        "value": "月1回程度の対応から不要に"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "稼動期間",
+        "value": "10ヶ月"
+      },
+      {
+        "metric": "設計想定期間",
+        "value": "5年"
+      }
+    ],
+    "resultsQualitative": "アプリケーション担当者はデータセンター移設による変化をほとんど感じず、下のレイヤーの監視が不要になり、インフラ運用の自動化が実現した。電源やスペースなどのファシリティ環境も改善され、ビジネスをより安心して支えられる環境が整備された。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180301_yRHnpELP.png",
+    "tags": [
+      "老朽化したシステム",
+      "サーバ運用の負担"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-tokyu-html",
+    "title": "現場からの迅速な情報共有でトラブル対応を効率化",
+    "summary": "鉄道事業で電話による情報伝達の遅れと錯綜が課題だった東急電鉄が、BoxとモバイルデバイスをiOS1,300台導入。現場写真の即座共有でトラブル対応が迅速化し、ペーパーレス化やアカウント利用率85%の活用成果を実現。",
+    "vendor": "mki.co.jp",
+    "product": "Box",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/tokyu.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "東京急行電鉄株式会社",
+      "industry": "logistics",
+      "size": "約3,000名",
+      "dept": "鉄道事業本部"
+    },
+    "challenges": [
+      "efficiency",
+      "leadtime",
+      "data"
+    ],
+    "challengeDetail": "現場トラブルの報告が電話による口頭説明のみで、情報が的確に伝わらず錯綜しやすかった。情報伝達の遅れが対処判断を遅らせ、利用者への情報提供も遅延・不正確になっていた。",
+    "actions": "スマートフォン・タブレット（iOS統一）とBoxモバイルアプリ（Box Capture等）を全社導入し、現場写真・テキストの即座共有を実現。会議資料共有にも活用。",
+    "results": [
+      {
+        "metric": "ライセンスアクティブ率",
+        "value": "85%"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入アカウント数",
+        "value": "約1,450アカウント"
+      },
+      {
+        "metric": "導入端末数",
+        "value": "1,300台（iPhone・iPad）"
+      },
+      {
+        "metric": "対象従業員数",
+        "value": "約3,000名"
+      }
+    ],
+    "resultsQualitative": "現場からの迅速な情報共有が実現し、トラブル対応が効率化。会議のペーパーレス化が進み、会議直前の資料変更も可能に。社内アンケートで半数以上がBoxを評価。Box Captureは撮るだけで共有される利便性から自主的な利用促進策が不要なほどの活用。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180418_e7HMUzys.png",
+    "tags": [
+      "電話・FAX中心",
+      "情報共有の遅れ",
+      "現場と本社の往復"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-transcosmos-html",
+    "title": "大規模社内イベントのAI多言語同時通訳導入で通訳コスト30%削減",
+    "summary": "トランスコスモスは1,500人規模の社内イベントで4言語の同時通訳が必要だが、通訳者確保が困難だった。AI音声翻訳サービス「Wordly」を導入し、スマートフォン表示とスクリーン同時表示で対応。通訳コストを約30%削減した。",
+    "vendor": "mki.co.jp",
+    "product": "Wordly（ワードリー）",
+    "productCategory": "ai",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/transcosmos.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "トランスコスモス株式会社",
+      "industry": "other-industry",
+      "size": "世界36国・182拠点",
+      "dept": "広報宣伝部"
+    },
+    "challenges": [
+      "cost",
+      "labor",
+      "efficiency"
+    ],
+    "challengeDetail": "年1回開催の約1,500人規模イベントで4言語（日本語・英語・中国語・韓国語）の同時通訳が必要だが、通訳者確保が困難で、特に中国語・韓国語の手配が難航していた。人を介した通訳では円滑な対応が困難だった。",
+    "actions": "AI音声翻訳サービス「Wordly」を導入。各パネリストの発言をリアルタイム翻訳し、会場スクリーンに4言語同時表示するとともに、参加者がスマートフォンから好みの言語を選んで表示できる仕組みを構築。",
+    "results": [
+      {
+        "metric": "通訳コスト削減",
+        "value": "約30%削減"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "イベント参加者規模",
+        "value": "約1,500人"
+      },
+      {
+        "metric": "対応言語数",
+        "value": "4言語"
+      },
+      {
+        "metric": "パネルディスカッション同時開催",
+        "value": "4部屋"
+      },
+      {
+        "metric": "導入時期",
+        "value": "2024年4月"
+      }
+    ],
+    "resultsQualitative": "翻訳精度が高く、東南アジア言語など主要4言語以外にも対応可能。テキストデータのダウンロード機能により、アーカイブ配信時の字幕作成作業が削減された。レシーバー管理の手間も軽減。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/IMG_4263.JPG",
+    "tags": [
+      "多言語対応の負担",
+      "人を介した対応の限界"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-yonden-html",
+    "title": "VDI刷新でレスポンス遅延を完全解消、13,000ユーザーの業務生産性向上を実現",
+    "summary": "電力会社がオンプレVDIのレスポンス遅延とトラブル対応に悩んでいた。クラウドベースのMenlo Securityを導入し、グループ11社13,000ユーザーへ展開。ブラウザのレスポンス改善と運用負荷軽減を実現した。",
+    "vendor": "mki.co.jp",
+    "product": "Menlo Security",
+    "productCategory": "security",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/yonden.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "四国電力株式会社",
+      "industry": "energy",
+      "size": "グループ11社、従業員13,000名規模",
+      "dept": "情報システム部"
+    },
+    "challenges": [
+      "efficiency",
+      "security",
+      "labor"
+    ],
+    "challengeDetail": "オンプレVDIのレスポンス遅延が深刻化し、朝9時以降のログイン不可やフリーズが頻発。メンテナンス負荷も大きく、ユーザーへの問い合わせが殺到していた。",
+    "actions": "VDIに代わるクラウドベースのセキュリティソリューション「Menlo Security」を採用。2023年10月から検証を開始し、2024年5月に本社展開、9月にグループ会社を含む11社への展開を完了。",
+    "results": [
+      {
+        "metric": "システム部門への問い合わせ件数削減",
+        "value": "フリーズトラブル時の100件超の問い合わせが解消"
+      },
+      {
+        "metric": "ブラウザ立ち上げ時間短縮",
+        "value": "30秒→ほぼ即座に改善"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入対象ユーザー数",
+        "value": "13,000名"
+      },
+      {
+        "metric": "導入対象グループ企業数",
+        "value": "11社"
+      },
+      {
+        "metric": "既存VDIサーバー台数",
+        "value": "50台以上"
+      },
+      {
+        "metric": "導入期間",
+        "value": "2023年10月開始、2024年9月完了"
+      }
+    ],
+    "resultsQualitative": "レスポンス遅延が完全に解消され、台風接近時の気象情報アクセス集中でも接続不可が発生しなくなった。ファイルの直接ダウンロードが可能になり利便性向上。ユーザー教育が不要で導入がスムーズだった。運用負荷が大幅に軽減。",
+    "hasNumbers": true,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/a9cbfc880d88c0bd6843047c73c558f07e0339e8.png",
+    "tags": [
+      "老朽化したシステム",
+      "サーバ運用の負担",
+      "問い合わせ対応の負荷"
     ]
   },
   {
@@ -189462,6 +190107,242 @@
       "法改正への対応",
       "請求処理に時間",
       "経費精算の手間"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-avex-docusign-html",
+    "title": "エイベックス、DocSignで契約業務をペーパレス化・締結期間を数週間から数日に短縮",
+    "summary": "エイベックスは年間数千件を超える契約書の締結をペーパレス化したい課題を抱えていた。DocSignを導入することで、契約の締結プロセスをエンドツーエンドでデジタル化。従来は数週間かかる契約締結が数日、早ければ当日中に完了するようになった。",
+    "vendor": "mki.co.jp",
+    "product": "DocuSign",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/avex_docusign.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "エイベックス株式会社",
+      "industry": "other-industry",
+      "size": "",
+      "dept": "音楽管理グループ・契約部門"
+    },
+    "challenges": [
+      "efficiency",
+      "leadtime",
+      "standardize"
+    ],
+    "challengeDetail": "権利ビジネスの根幹となる契約書が紙ベースで、アーティスト・広告代理店・放送局との間で年間数千件を超える契約があり、複数の署名者がいることが多いため、従来は数週間から1ヶ月以上かかる煩雑なプロセスだった。",
+    "actions": "DocSignを導入し、契約書の発送・押印・郵送といった紙ベースのプロセスをクラウド上でのデジタル署名に変更。複数の署名者への回覧や海外アーティストとの契約対応もスマートフォンやクラウドで対応可能にした。",
+    "results": [
+      {
+        "metric": "契約締結期間",
+        "value": "数週間～1ヶ月→数日、早ければ当日中"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "年間契約件数",
+        "value": "数千件以上"
+      },
+      {
+        "metric": "複数署名者の場合の署名者数",
+        "value": "10人を超えることもある"
+      }
+    ],
+    "resultsQualitative": "アーティストへの対応が迅速化。海外アーティストのビザ申請手続きなど至急案件での対応が可能になった。契約書の紛失防止と印紙代削減が実現。過去の契約書の検索・管理が容易になった。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "紙の書類処理",
+      "押印・承認の遅れ",
+      "ペーパーレス化",
+      "社外との情報共有"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-ctc-docusign-html",
+    "title": "フリーアドレス化に対応し、DocuSign×Salesforceで年間2,500件の書類電子化と承認業務を加速",
+    "summary": "フリーアドレス導入により紙の承認業務が課題だった中部テレコミュニケーション。DocuSignとSalesforceを連携させ、年間2,500件を超える書類を電子化。承認期間を2～3営業日から当日完了へ短縮し、コスト削減を実現。",
+    "vendor": "mki.co.jp",
+    "product": "DocuSign",
+    "productCategory": "saas",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/ctc_docusign.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "中部テレコミュニケーション株式会社",
+      "industry": "it",
+      "size": "",
+      "dept": "ソリューション営業本部、ICT推進部"
+    },
+    "challenges": [
+      "efficiency",
+      "cost",
+      "labor"
+    ],
+    "challengeDetail": "フリーアドレス導入により紙の書類を回して承認をもらうのに時間がかかり、発注書の押印や書類の保存・転送に手間がかかっていた。",
+    "actions": "DocuSignの電子署名をSalesforceと連携させ、社内申請・承認業務、受発注業務を電子化。ドラッグ&ドロップ操作で直感的に利用できる仕様を導入現場と共に選定。",
+    "results": [
+      {
+        "metric": "承認期間の短縮",
+        "value": "2～3営業日→当日完了"
+      },
+      {
+        "metric": "コスト削減",
+        "value": "4～500万円相当"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "年間電子化書類数",
+        "value": "2,500件超"
+      },
+      {
+        "metric": "導入期間",
+        "value": "計画から利用開始まで3か月"
+      }
+    ],
+    "resultsQualitative": "承認状況の追跡が容易になり、承認者への依頼もしやすくなった。リモートワーク環境下での業務継続が可能になった。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "紙の書類処理",
+      "押印・承認の遅れ",
+      "書類の振り分け",
+      "フリーアドレス対応"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mbk-docusign-html",
+    "title": "グループアドレス化を完結させる電子署名導入で、契約処理を数週間から数時間に短縮",
+    "summary": "総合商社の三井物産は、新社屋移転に伴うグループアドレス化で、契約書や稟議書の「紙とハンコ」が最後のボトルネックとなっていた。DocuSign eSignatureと既存システムの連携により、電子署名を全社導入し、契約処理時間を数週間から1日～数時間に短縮した。",
+    "vendor": "mki.co.jp",
+    "product": "DocuSign eSignature（DocuSign Agreement Cloud）",
+    "productCategory": "saas",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mbk_docusign.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井物産株式会社",
+      "industry": "other-industry",
+      "size": "大企業",
+      "dept": "デジタル総合戦略部、法務部、CFO部門"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize",
+      "labor"
+    ],
+    "challengeDetail": "グループアドレス化によるペーパーレス環境への対応を進める中で、契約書や稟議書の「紙とハンコ」が無駄な時間とコストを発生させ、デジタル化の最後のボトルネックとなっていた。",
+    "actions": "社内の内規を変更して電子署名の利用を可能とし、DocuSign eSignatureを導入。Microsoft Office 365やSharePoint Online、Power Automateとの連携により、文書作成から署名、保存までのプロセスを完全にデジタル化した。",
+    "results": [
+      {
+        "metric": "契約処理時間",
+        "value": "数週間→1日～数時間"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "ユーザー規模",
+        "value": "全社展開、関係会社・海外現地法人への拡大開始"
+      }
+    ],
+    "resultsQualitative": "圧倒的なスピード感がユーザーの生産性向上に寄与。テレワーク進行に対応し、真の働き方改革につながった。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "紙の書類処理",
+      "押印・承認の遅れ",
+      "ペーパーレス化"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mirait-gem2-html",
+    "title": "オフィスビルの空調自動制御で年間電力量5%削減",
+    "summary": "オフィスビルの温度・CO2をリアルタイム監視し、空調機の設定温度変更と発停を自動制御することで、2010年度比で年間全電力量の5%相当を削減した。",
+    "vendor": "mki.co.jp",
+    "product": "GeM2（クラウド型省エネルギーマネジメントサービス）",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mirait_gem2.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社ミライト",
+      "industry": "other-industry",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "sustainability",
+      "cost"
+    ],
+    "challengeDetail": "オフィスビルの運用において、エネルギー消費を削減しながら室内環境を適切に管理する必要があった。",
+    "actions": "クラウド型省エネルギーマネジメントサービス GeM2 を導入し、室内の温度とCO2をリアルタイム監視して空調機・外調機の設定温度変更と発停を自動制御した。",
+    "results": [
+      {
+        "metric": "年間全電力量削減率",
+        "value": "5%削減（2010年度比）"
+      }
+    ],
+    "resultsQualitative": "",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "電気代の増加",
+      "リアルタイムに把握できない",
+      "手作業の転記"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-tec-genesys-cloud-cx-html",
+    "title": "Genesys Cloud CX導入でコンタクトセンターの在宅対応を実現し応答率5～10%向上",
+    "summary": "MKIテクノロジーズは月間10,000件の障害連絡に対応するコンタクトセンターがキャパシティ限界に直面していた。Genesys Cloud CXを導入し在宅勤務を実現するとともに、ダッシュボード機能による可視化で応答率が向上し、障害解決時間も短縮された。",
+    "vendor": "mki.co.jp",
+    "product": "Genesys Cloud CX",
+    "productCategory": "saas",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/tec_genesys_cloud_cx.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "MKIテクノロジーズ株式会社",
+      "industry": "it",
+      "size": "従業員規模不明",
+      "dept": "テクニカルアシスタンスセンター"
+    },
+    "challenges": [
+      "efficiency",
+      "labor",
+      "standardize"
+    ],
+    "challengeDetail": "契約件数の増加に伴いコンタクトセンターがフルキャパシティ状態で、オペレーターの増員が困難。既存オンプレミスシステムのサポート期間終了に加え、手間のかかるシステムメンテナンスが負担となっていた。",
+    "actions": "Genesys Cloud CXを導入し、コンタクトセンター基盤をクラウド化。オペレーターの在宅勤務を実現し、ダッシュボード機能によるリモート可視化で管理効率を向上。三井情報が開発したAgentMapでコール受付状況を可視化した。",
+    "results": [
+      {
+        "metric": "応答率",
+        "value": "5～10%向上"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "月間障害連絡件数",
+        "value": "10,000件"
+      },
+      {
+        "metric": "オペレーター数（本社）",
+        "value": "30名"
+      },
+      {
+        "metric": "オペレーター数（宮崎サイト）",
+        "value": "50名"
+      },
+      {
+        "metric": "拠点数",
+        "value": "2拠点"
+      }
+    ],
+    "resultsQualitative": "サービスレベルが向上。障害解決までの時間が短縮。オペレーターのストレス軽減とモチベーション向上。システムメンテナンス業務が不要に。レポーティング機能により資料作成が効率化。スケーラビリティが確保された。",
+    "hasNumbers": true,
+    "sample": false,
+    "tags": [
+      "問い合わせ対応の負荷",
+      "サーバ運用の負担",
+      "繁忙期の人員不足",
+      "進捗が見えない"
     ]
   },
   {
@@ -313558,6 +314439,128 @@
     ]
   },
   {
+    "id": "www-mki-co-jp-solution-case-ageo-html",
+    "title": "校舎内無線LAN環境構築でタブレット活用を普通教室に拡大",
+    "summary": "上尾市立中央小学校は、タブレット端末がコンピュータ教室でしかネットワーク接続できない課題を抱えていた。三井情報のWi-Fiソリューションとマネージドサービスを導入し、普通教室でも授業支援システムの利用が可能になり、授業の幅が広がった。",
+    "vendor": "mki.co.jp",
+    "product": "Wi-Fiソリューション / MKIマネージドWi-Fi",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/ageo.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "上尾市教育委員会／上尾市立中央小学校",
+      "industry": "education",
+      "size": "",
+      "dept": "教育総務課"
+    },
+    "challenges": [
+      "efficiency"
+    ],
+    "challengeDetail": "タブレット端末を導入したものの、コンピュータ教室以外の場所では校内ネットワークへ接続ができず、サーバ上の各種システムが利用できなかった。",
+    "actions": "校舎内2階と4階の廊下天井にCiscoアクセスポイント4台を設置し、24時間365日の監視・運用を行うマネージドWi-Fiサービスを導入した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "アクセスポイント設置台数",
+        "value": "4台"
+      },
+      {
+        "metric": "タブレット端末同時利用数",
+        "value": "40台"
+      }
+    ],
+    "resultsQualitative": "普通教室でタブレットをネットワーク接続でき、児童が入力した回答を大型ディスプレイに映し出したり、教員が各児童の端末に資料を配付したりすることが可能になった。体育の授業で児童のマット運動を撮影してスポーツ選手の動画と比較するなど、新しい指導方法が実現した。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180301_RGbFc3bu.jpg",
+    "tags": [
+      "テレワーク対応",
+      "システムの乱立",
+      "老朽化したシステム"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-coop-html",
+    "title": "生協グループのホームページ基盤をクラウド化し、安定稼働とBCP環境を実現",
+    "summary": "生協グループは複数のホームページ運営において安定性が課題だった。Type CLOUD for AWSへ移行し、リソース調整の柔軟性、S3バックアップ、Webサーバ二重化によるBCP環境を構築した。",
+    "vendor": "mki.co.jp",
+    "product": "Type CLOUD for AWS",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/coop.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "生活協同組合連合会コープネット事業連合",
+      "industry": "retail",
+      "size": "組合員421万人、事業高4,992億円（2013年度）",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "security"
+    ],
+    "challengeDetail": "コープネットグループは複数のホームページ運営で安定稼働が必須だったが、既存基盤ではリソース調整が困難で、Webサーバ二重化やBCP環境が実現できていなかった。",
+    "actions": "Type CLOUD for AWSへ移行し、リソース（CPU・メモリ）の柔軟な増減、S3によるデータバックアップ、海外リージョンを利用したWebサーバ二重化構成を導入。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "ホームページ数",
+        "value": "30サイト以上"
+      },
+      {
+        "metric": "対象生協数",
+        "value": "会員6生協"
+      }
+    ],
+    "resultsQualitative": "安定したホームページ運営、リソース調達の簡素化、BCP環境の構築により災害時においても組合員の暮らしに役立つ安定稼働が可能になった。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_aUKY2BRf.jpg",
+    "tags": [
+      "老朽化したシステム",
+      "サーバ運用の負担",
+      "サイト更新ができない"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-cybozu-html",
+    "title": "複数コミュニケーションツールを統合、運用負荷を軽減しワークスタイル変革を実現",
+    "summary": "サイボウズ株式会社は、複数メーカーの電話・チャット・ビデオ会議システムの連携不足と運用負荷が課題だった。Cisco UC/Video/CCの統合基盤をMKIと構築し、全社コミュニケーション基盤を一元化。従業員はいつでもどこでも統一ツールで連絡でき、カスタマーセンターの運用負荷も軽減された。",
+    "vendor": "mki.co.jp",
+    "product": "Cisco UC/Video/CC（ユニファイドコミュニケーション・ビデオ会議・コンタクトセンター）",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/cybozu.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "サイボウズ株式会社",
+      "industry": "it",
+      "size": "1997年創業、従業員規模は本文に記載なし",
+      "dept": "運用本部 情報システム部"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize",
+      "labor"
+    ],
+    "challengeDetail": "複数メーカーのコミュニケーションツール（電話・チャット・ビデオ会議）を使用していたが、ツール間の連携がなく利用率が低迷。カスタマーセンター運用では設定変更や録音システム作業の負荷が大きかった。",
+    "actions": "Cisco UC/Video/CCの統合基盤を構築。サーバ機能をデータセンターに集約し、オフィスには端末のみを配置。従業員は「Cisco Jabber」で複数デバイスから統一的に電話・チャット・Web会議・ビデオ会議を利用可能にした。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "構築期間",
+        "value": "約4カ月（2015年4月〜7月）"
+      }
+    ],
+    "resultsQualitative": "情報システム部の運用負荷が軽減され、配置換えやオフィス移転への対応が容易に。複数拠点での顧客対応が可能となり問合せ増加に対応可能に。ユーザーはコールフロー設定を自由に変更でき、新レポート機能で指標取得・分析が可能に。全通話自動録音により顧客の声（VoC）を活用した応対品質向上が実現。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/old/upload_img/case/20180301_kAMSu4ZD.png",
+    "tags": [
+      "連絡手段の乱立",
+      "情報共有の遅れ",
+      "サーバ運用の負担"
+    ]
+  },
+  {
     "id": "www-mki-co-jp-solution-case-fsb-html",
     "title": "複数のコンタクトセンター基盤を案件ごとに最適選定し、短期立ち上げと運用品質を向上",
     "summary": "富士ソフトサービスビューロは、複雑化するコンタクトセンター業務に対応するため、オンプレミス型のAvaya、クラウド型のNiCE CXone、Zoom Contact Centerの3製品を案件ごとに使い分ける体制を構築。制度要件や業務特性に応じた基盤選定により、短期間での立ち上げと安定運用、コスト最適化を実現した。",
@@ -313609,6 +314612,593 @@
     ]
   },
   {
+    "id": "www-mki-co-jp-solution-case-fukuoka-u-a10-html",
+    "title": "福岡大学、A10 AXシリーズでキャンパスネットワークを全面刷新・ネットワーク遅延と運用複雑性を解決",
+    "summary": "約23,000ユーザ向けの大規模キャンパスネットワークで、ネットワーク遅延と運用の複雑化が課題だった。A10 Networks AXシリーズを導入し、ギガビットネットワークと冗長機能で高速・安定した通信を実現。設定の単純化による運用効率化も達成。",
+    "vendor": "mki.co.jp",
+    "product": "A10 Networks AXシリーズ（ロードバランサー）",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/fukuoka-u_a10.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "学校法人福岡大学",
+      "industry": "education",
+      "size": "学生・教職員約23,000名",
+      "dept": "情報技術基盤部門"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize",
+      "quality"
+    ],
+    "challengeDetail": "大規模キャンパスネットワークで一部ネットワークの遅延と通信不安定性が発生。複雑なシャーシ型製品の設定により運用が煩雑となっていた。",
+    "actions": "A10 AXシリーズを導入し、キャンパス末端までギガビットネットワークで統一構成。冗長化されたAXシリーズでDNS・LDAP・ユーザ認証などのサービスを集約提供。IPv6対応設計を活用した次世代ネットワークに対応。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "キャンパスネットワークユーザ数",
+        "value": "約23,000名"
+      }
+    ],
+    "resultsQualitative": "キャンパス内の末端までギガビットネットワークで構成することにより、高速でより安定したネットワークを実現。運用の複雑性を軽減。追加コストなしでIPv6ネイティブサービスを提供可能に。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_BQSbY4hf.png",
+    "tags": [
+      "情報通信の遅延",
+      "システム運用の複雑化",
+      "老朽化したシステム"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-hiroshima-kenchou-html",
+    "title": "広島県庁、VDI導入で職員250名のワークスタイル変革を実現",
+    "summary": "広島県庁は硬直化した職員の働き方を変革するため、商工労働局の250名を対象にVDI（仮想デスクトップ）を導入。フリーアドレス制度と組み合わせることで、いつでもどこからでもセキュアに庁内情報にアクセス可能な環境を実現し、業務スピード向上と配線工事費の削減を達成しました。",
+    "vendor": "mki.co.jp",
+    "product": "Citrix Xen Desktop（VDI仮想デスクトップ）",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/hiroshima_kenchou.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "広島県庁",
+      "industry": "public",
+      "size": "",
+      "dept": "商工労働局"
+    },
+    "challenges": [
+      "efficiency",
+      "security",
+      "standardize"
+    ],
+    "challengeDetail": "職員の働き方が硬直化しており、ICT活用による自由度の向上が課題でした。セキュアでかつどこからでもアクセス可能な環境の構築が求められていました。",
+    "actions": "Citrix Xen Desktopによる端末のVDI化とフリーアドレス制度を導入。ノートPC型のVDI端末を職員に配布し、無線LAN導入を含めた環境整備を実施しました。",
+    "results": [
+      {
+        "metric": "配線工事費削減",
+        "value": "年数十万円単位の削減"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入対象職員数",
+        "value": "250名"
+      },
+      {
+        "metric": "導入VDI端末台数",
+        "value": "約250台"
+      },
+      {
+        "metric": "導入期間",
+        "value": "3ヶ月"
+      }
+    ],
+    "resultsQualitative": "出先からでも庁内情報にアクセスして即座に対応できるようになり、業務スピードが向上。フリーアドレスにより組織横断プロジェクトが容易になり、コミュニケーション活性化が実現。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_mfTJH5qW.jpg",
+    "tags": [
+      "テレワーク対応",
+      "アカウント管理の煩雑さ",
+      "情報漏洩リスク"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-iizuka-hospital-html",
+    "title": "病院のITインフラ統合によるセキュリティ強化とシステムダウンタイム削減",
+    "summary": "飯塚病院では院内に分散していた約50の部門システムをNutanixの仮想化基盤に統合。部門ごとにばらばらだったセキュリティ管理を一元化し、ハードウェアリプレース時にシステムを停止させずに実施することで、患者の命に関わる医療システムの信頼性を向上させた。",
+    "vendor": "mki.co.jp",
+    "product": "Nutanix",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/iizuka_hospital.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社麻生 飯塚病院",
+      "industry": "medical",
+      "size": "急性期病院",
+      "dept": "情報システム室"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "standardize"
+    ],
+    "challengeDetail": "院内に分散していた約50の部門システムがそれぞれ異なるセキュリティレベルで運用されており、ハードウェアリプレース時の作業量が多く、システム停止時間が長くなることが課題であった。患者の命に関わるシステムのため、ダウンタイム最小化が必須要件であった。",
+    "actions": "院内の分散していたサーバをNutanixの仮想化基盤に統合。影響が小さいシステムから段階的に移行を進め、5年かけて検証。部門システムもベンダーと連携しながら、リプレースのタイミングで順次Nutanix上に移行。",
+    "results": [
+      {
+        "metric": "ハードウェアリプレース時のシステム停止",
+        "value": "ゼロ（無停止で実施可能に）"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "部門システム数",
+        "value": "約50システム"
+      },
+      {
+        "metric": "導入から最初のリプレースまでの期間",
+        "value": "5年"
+      },
+      {
+        "metric": "最初のリプレース対象ノード数",
+        "value": "3ノード"
+      }
+    ],
+    "resultsQualitative": "部門システムのセキュリティが一元管理・統一化され、均一のセキュリティレベルが確保された。バックアップが統一化され、ランサムウェア対策として3-2-1ルールに基づいたテープバックアップが実現。リストアがしやすくなり、運用の安心性が向上した。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/4211d3537c377cacfbd2928259c5c16e6f5f5da6.jpg",
+    "tags": [
+      "システムの乱立",
+      "老朽化したシステム",
+      "アカウント管理の煩雑さ",
+      "情報漏洩リスク"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-imakiire-byoin-html",
+    "title": "3-Tier仮想化基盤をNutanix HCIに再構築、電子カルテのレスポンス低下を解決",
+    "summary": "総合病院の仮想化基盤で数ヶ月に1回電子カルテのレスポンス低下（5秒→15～20秒）が発生していた。Nutanixのハイパーコンバージドインフラに移行し、既存の3-Tier構成を再構築。トラブルが消滅し、パフォーマンスが向上、ランサムウェア対策も実現した。",
+    "vendor": "mki.co.jp",
+    "product": "Nutanix",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/imakiire_byoin.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "公益社団法人昭和会 いまきいれ総合病院",
+      "industry": "medical",
+      "size": "診療科30、病床数349",
+      "dept": "情報管理課"
+    },
+    "challenges": [
+      "efficiency",
+      "security",
+      "quality"
+    ],
+    "challengeDetail": "10年以上運用した3-Tier構成の仮想化基盤で、数ヶ月に1回電子カルテが通常5秒で開くところ15～20秒、時には1分近くかかるレスポンス低下が発生。原因特定が困難で、外来診療に影響が出ていた。また、2023年当時のランサムウェア攻撃事例の増加に対応する必要があった。",
+    "actions": "3-Tier構成の仮想化基盤をNutanixのハイパーコンバージドインフラストラクチャー（HCI）を活用して再構築。メインサイトとDRサイトに分散配置し各6ノードで構成。ゲストOS～ホスト間の回線を従来の4G（1x4）から100GB（25x4）に増強。Nutanixの Files/File Analytics機能によるランサムウェア対策を導入。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "導入期間",
+        "value": "2023年9月～2024年3月"
+      },
+      {
+        "metric": "構成ノード数",
+        "value": "メインサイト・DRサイト各6ノード"
+      },
+      {
+        "metric": "診療科数",
+        "value": "30"
+      },
+      {
+        "metric": "病床数",
+        "value": "349"
+      }
+    ],
+    "resultsQualitative": "電子カルテのレスポンス低下事象が消滅。システムが安定的に稼働し、トラブル対応のためのシステム再起動が不要になり情報管理課の負担が軽減。メインサイトとDRサイトを異なる拠点に配置することで事業継続性が向上。拠点間通信が切れても直近6時間程度のスナップショットで医療行為を再開可能。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/imakiire_logo.jpg",
+    "tags": [
+      "老朽化したシステム",
+      "リアルタイムに把握できない",
+      "サーバ運用の負担",
+      "情報漏洩リスク"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-inte-uc-html",
+    "title": "Microsoft Lync 2010導入によるユニファイドコミュニケーション基盤の構築で生産性向上と運用コスト削減を実現",
+    "summary": "総合人材サービス企業のインテリジェンスは、メール中心のコミュニケーション文化を変革するため、Microsoft Lync 2010によるユニファイドコミュニケーション基盤を構築。ソフトフォンやActive Directory連携により、社内外や在宅勤務でも時間場所制約なくコミュニケーションを実現し、生産性向上と運用コスト削減を達成。",
+    "vendor": "mki.co.jp",
+    "product": "Microsoft Lync 2010",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/inte_uc.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社インテリジェンス",
+      "industry": "hr-service",
+      "size": "",
+      "dept": "IT部門"
+    },
+    "challenges": [
+      "efficiency",
+      "cost",
+      "labor"
+    ],
+    "challengeDetail": "メール中心のコミュニケーションにより、メール作成に時間がかかり返信に遅れが発生。既存ツールの定着度が低く、全社導入に至らず、業務生産性向上とコスト削減が課題。",
+    "actions": "Microsoft Lync 2010を導入し、ソフトフォンとActive Directory連携により既存電話システムとの共存を実現。Exchange 2010連携とリモート接続環境整備により、音声とメッセージングの統合コミュニケーション環境を構築。",
+    "results": [],
+    "resultsQualitative": "社内外や在宅勤務でも時間場所制約なく、電子メール、IM、電話、ウェブ会議から最適なツールでコミュニケーション可能。迅速な意思決定が実現。生産性向上と運用コスト削減を達成。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_r7FX5ZdD.png",
+    "tags": [
+      "メール中心の連絡",
+      "情報共有の遅れ",
+      "テレワーク対応"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-jalinfotec-cisco-dna-html",
+    "title": "JALインフォテック、Cisco DNA Centerで本社ネットワークを刷新・運用効率化を実現",
+    "summary": "本社移転とインフラ老朽化を機に、JALインフォテックはCisco DNA Centerを導入し、最新ネットワークアーキテクチャを構築。直感的なUIにより問題切り分けが迅速化し、運用効率が向上した。今後は顧客企業への提案にノウハウを活かす。",
+    "vendor": "mki.co.jp",
+    "product": "Cisco DNA Center",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/jalinfotec-cisco-dna.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社JALインフォテック",
+      "industry": "it",
+      "size": "従業員規模1500名程度（移転前本社）",
+      "dept": "ネットワークソリューション部"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize"
+    ],
+    "challengeDetail": "本社移転とインフラ老朽化に伴い、ネットワーク環境の刷新が必要だった。既存システムのUIは使いこなしが難しく、運用負荷軽減と最新アーキテクチャへの対応が課題。",
+    "actions": "MKIをパートナーとして選定し、Cisco DNA Centerと対応機器（Cisco Catalyst 9000シリーズ、Wi-Fi 6対応アクセスポイント）を導入。2020年秋から冬にかけて新本社ビルでネットワーク構築を実施し、2021年1月から運用開始。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "接続サーバ・クライアント数",
+        "value": "2000台超"
+      },
+      {
+        "metric": "導入前本社従業員数（パートナー企業含む）",
+        "value": "1500名程度"
+      },
+      {
+        "metric": "構築期間",
+        "value": "2020年秋から冬"
+      }
+    ],
+    "resultsQualitative": "Cisco DNA Centerの直感的でUI操作により、ネットワーク問題の切り分けが迅速化。無線LANの接続問題など発生時の対応が容易になった。自社内での構築・運用ノウハウが蓄積され、顧客企業への提案強化につながる見込み。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/edc2a2143058d6160f4ba6d3ad9ff1caa5f3e788.png",
+    "tags": [
+      "老朽化したシステム",
+      "サーバ運用の負担",
+      "システムの乱立"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-kg-html",
+    "title": "教育機関向けクラウド基盤で、セキュリティと利便性を両立したDX推進",
+    "summary": "私立学園がオンプレミス中心の後進的なICT環境から脱却するため、Okta・Box・Slack・Zoomを統合したクラウド基盤を導入。教育機関特有の課題（教員や学生の自由な端末利用、成績データ等機密情報の流出リスク）を、細かなガバナンス制御と利便性の両立で解決。",
+    "vendor": "mki.co.jp",
+    "product": "Okta、Box、Zoom、Slack",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/kg.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "学校法人関西学院",
+      "industry": "education",
+      "size": "大企業（幼稚園～大学院、インターナショナルスクール運営）",
+      "dept": "情報化推進機構"
+    },
+    "challenges": [
+      "security",
+      "standardize",
+      "efficiency"
+    ],
+    "challengeDetail": "オンプレミス中心で有線接続、境界型防御のセキュリティが主だったため、リモート対応が限定的。また学生・教員の自由な端末利用時に情報流出リスクが発生し、細かなポリシー制御も困難な課題があった。",
+    "actions": "Oktaを認証基盤の中心に据え、コンテンツ管理にBox、コミュニケーションにSlack、オンライン会議にZoomを分散型で活用。教育機関に最適な細かなセキュリティ設定により、機密データの流出防止と利便性を両立させた。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "導入製品数",
+        "value": "4サービス（Okta、Box、Zoom、Slack）"
+      },
+      {
+        "metric": "稼働時期",
+        "value": "2024年春本格稼働"
+      }
+    ],
+    "resultsQualitative": "教育機関に最適な細かなセキュリティ設定が実現。漏らしてはならないデータの厳格な保護と、安全なBYOD環境の構築が可能になった。ICTとユーザーの橋渡しが改善され、ユーザーアンケートに基づく改善サイクルが稼働後に開始された。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/kwansei_case_thumbnail.jpg",
+    "tags": [
+      "老朽化したシステム",
+      "情報漏洩リスク",
+      "アカウント管理の煩雑さ",
+      "テレワーク対応"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-loyal-html",
+    "title": "新規サイト立上げ時の基盤調達をAWSクラウドで迅速化し、リードタイム・コスト・運用負荷を軽減",
+    "summary": "新規事業立上げ時の基盤調達が遅く、物理サーバ調達では対応できない課題があった。AWSクラウドサービス「Type CLOUD for AWS」を導入し、月額従量課金型で柔軟に対応。基盤調達のリードタイム・コスト・運用負荷を軽減し、アプリケーション開発に集中できる環境を実現した。",
+    "vendor": "mki.co.jp",
+    "product": "Type CLOUD for AWS",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/loyal.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社ローヤル企画",
+      "industry": "other-industry",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "leadtime",
+      "cost",
+      "labor"
+    ],
+    "challengeDetail": "新規サイト立上げにあたり迅速に基盤を準備する必要があったが、新規事業のためサイジング確定が困難で、従来型の物理サーバ調達では新規事業の立上げ速度に対応できなかった。",
+    "actions": "AWSのクラウドサービス「Type CLOUD for AWS」を導入。柔軟性に優れ短納期で構築でき、月額従量課金型により基盤費用の圧縮が可能になった。",
+    "results": [],
+    "resultsQualitative": "基盤調達にかかるリードタイム・コスト・運用負荷が軽減され、コアビジネスである新規事業のアプリケーション開発に集中できる環境を実現",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180418_qdU6Gmd2.gif",
+    "tags": [
+      "サーバ運用の負担",
+      "老朽化したシステム",
+      "基盤調達のリードタイム長期化"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mhi-html",
+    "title": "グローバルユーザー会でAI翻訳により言語の壁を解消し、全参加者への情報伝達を実現",
+    "summary": "三菱重工業のグローバルユーザー会（21か国約200～250人参加）では、英語が共通言語でも参加者の言語背景が多様で理解が不十分な課題があった。AIリアルタイム翻訳「Wordly」を導入し、参加者が手元の端末で母語または理解しやすい言語で内容を確認できる環境を整備。これまで途中で聞くことを諦めていたお客さまも最後まで内容を追えるようになった。",
+    "vendor": "mki.co.jp",
+    "product": "Wordly",
+    "productCategory": "ai",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mhi.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三菱重工業株式会社",
+      "industry": "manufacturing",
+      "size": "大企業",
+      "dept": "GTCC事業部"
+    },
+    "challenges": [
+      "cs",
+      "data"
+    ],
+    "challengeDetail": "世界各地から参加するグローバルユーザー会で、英語が共通言語でも参加者の言語背景が多様であり、発音や訛りの違いによって英語の発表内容を十分に理解できない参加者がいた。言語の壁で内容を追いきれず、途中で聞くことを諦めてしまうお客さまもいた。",
+    "actions": "AIリアルタイム翻訳ツール「Wordly」を導入。参加者が自身のスマートフォンやパソコンでQRコードからアクセスし、理解しやすい言語を選択することで、英語の発表内容を翻訳された文字で確認できる運用を開始した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "参加国数",
+        "value": "21か国以上"
+      },
+      {
+        "metric": "参加者数",
+        "value": "約200～250人"
+      },
+      {
+        "metric": "導入時期",
+        "value": "2024年11月"
+      }
+    ],
+    "resultsQualitative": "言語の壁で内容を追いきれなかった参加者も最後まで発表内容を理解できるようになった。英語ができる参加者も母語で確認する選択肢を得た。お客さまと会の司会者から高い評価を得た。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/95e393385e364f550052ae84062a961d57d11bac.JPG",
+    "tags": [
+      "情報共有の遅れ",
+      "多拠点の管理",
+      "社外との情報共有"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mitsuifudosan-html",
+    "title": "IT部門の運用負荷を軽減し、攻めのIT推進体制へシフト",
+    "summary": "30名の少人数IT部門で運用負荷が増大し、戦略的なIT活用に集中できない課題があった。MKIのITセンターマネジメントサービスで本社内にITセンターを立ち上げ、運用業務とマネジメント業務の一部をアウトソース。限られた人員をイノベーション領域に注力させる体制へ転換した。",
+    "vendor": "mki.co.jp",
+    "product": "ITセンターマネジメントサービス",
+    "productCategory": "consulting",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mitsuifudosan.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井不動産株式会社",
+      "industry": "other-industry",
+      "size": "",
+      "dept": "情報システム部（後にITイノベーション部）"
+    },
+    "challenges": [
+      "efficiency",
+      "labor"
+    ],
+    "challengeDetail": "30名の少人数IT部門で、クラウド活用やセキュリティ対策など必要スキルの高度化と業務量の増大に対応しながら、同時に攻めのIT推進に取り組む必要があった。運用業務負荷を軽減し、重要業務や上流工程に人員・リソースを集中させることが課題だった。",
+    "actions": "MKIのITセンターマネジメントサービスを導入し、三井不動産本社内にITセンターを立ち上げてMKIスタッフを常駐させた。既存システムの運用だけでなく更新まで含めた業務とマネジメント機能の一部をアウトソースし、業務の一元化・集約・標準化を推進した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "IT部門人数",
+        "value": "30名"
+      },
+      {
+        "metric": "派遣スタッフ数（初期）",
+        "value": "3名"
+      },
+      {
+        "metric": "派遣スタッフ数（追加）",
+        "value": "2名"
+      },
+      {
+        "metric": "業務移管開始時期",
+        "value": "2015年11月"
+      }
+    ],
+    "resultsQualitative": "業務移管を通じてMKIとの共同プロジェクトから経験を蓄積。文書化と標準化の重要性を認識し、業務改革へつながる知見を獲得。今後エスカレーション件数削減などの効果を期待している。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180228_ULAQYUuf.jpg",
+    "tags": [
+      "サーバ運用の負担",
+      "業務の属人化",
+      "引き継ぎ困難"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mitsuiplant-mb-f-html",
+    "title": "複数メガソーラー発電所の遠隔監視・制御システムで運用効率化を実現",
+    "summary": "全国20ヶ所のメガソーラー発電所の運転状況を把握する必要があった。クラウドベースの監視・遠隔制御システムを導入し、ビジュアル化された画面で一目で発電所の状態を把握でき、障害発生時の迅速な対応が可能になった。",
+    "vendor": "mki.co.jp",
+    "product": "太陽光発電監視サービス",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mitsuiplant_mb-f.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井物産プラントシステム株式会社/三井物産ファシリティーズ株式会社",
+      "industry": "energy",
+      "size": "",
+      "dept": "オペレーション・メンテナンス部門"
+    },
+    "challenges": [
+      "efficiency",
+      "leadtime"
+    ],
+    "challengeDetail": "全国に点在する複数のメガソーラー発電所の刻々と変わる運転状況を把握し、トラブル発生時に発生箇所と影響度を即座に把握・確認する必要があった。",
+    "actions": "クラウドシステムを用いたモニタリングおよび遠隔制御システムを導入。ビジュアル化された表示メニューを作成し、ユーザ（事業主・運用者）ごとに表示情報を分けた。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "発電所数",
+        "value": "20ヶ所"
+      },
+      {
+        "metric": "建設中の発電所",
+        "value": "10ヶ所"
+      }
+    ],
+    "resultsQualitative": "ビジュアル化した表示により素早い対応が可能になった。障害発生時にはメール発報、月次・年次報告書をブラウザから作成できるようになった。遠隔監視だけでなく遠隔操作にも対応し、監視画面からPCSのON/OFF制御や出力変更が可能になった。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180301_MhhF69cF.jpg",
+    "tags": [
+      "多拠点の管理",
+      "進捗が見えない",
+      "リアルタイムに把握できない"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-miyazaki-u-html",
+    "title": "1000台規模のWi-Fi環境構築で医療現場のモバイル活用を実現",
+    "summary": "宮崎大学医学部附属病院は、移動中の接続断や電波の不安定さという課題を抱えていた。シスコ社のアクセスポイント1000台規模を導入し、サイトサーベイと24時間監視サービスを提供することで、電子カルテのモバイル活用と業務効率化を実現した。",
+    "vendor": "mki.co.jp",
+    "product": "Wi-Fiソリューション（Cisco Aironet 2700シリーズ）",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/miyazaki-u.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "宮崎大学医学部附属病院",
+      "industry": "medical",
+      "size": "病床数632床、職員約1000名",
+      "dept": "医療情報部"
+    },
+    "challenges": [
+      "efficiency",
+      "quality"
+    ],
+    "challengeDetail": "モバイル端末での移動中にWi-Fi接続が切れる問題と、病室奥など電波が届かない場所が存在し、電子カルテや音声通話が不安定になっていた。",
+    "actions": "シスコ社のアクセスポイント1000台規模を導入。機器導入前後のサイトサーベイを実施し、24時間365日のネットワーク監視による障害時対応サービスを提供した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "アクセスポイント設置規模",
+        "value": "1000台"
+      },
+      {
+        "metric": "病床数",
+        "value": "632床"
+      },
+      {
+        "metric": "職員数",
+        "value": "約1000名"
+      },
+      {
+        "metric": "診療科数",
+        "value": "22科"
+      }
+    ],
+    "resultsQualitative": "モバイル端末による業務効率化と利便性の向上が実現。電子カルテ閲覧と音声モバイル端末の統合による業務効率化が可能となり、今後の医師労務負荷軽減やテレビ会議配信等の新たな活用方法の検討が開始された。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180418_TdAugYug.png",
+    "tags": [
+      "移動時間の多さ",
+      "情報共有の遅れ",
+      "リアルタイムに把握できない"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mki-html",
+    "title": "SAP基幹システムのクラウド化で導入期間1年を厳守、機器調達期間をほぼゼロに短縮",
+    "summary": "複数パッケージの集合体となっていた社内基幹システムのリプレイスにあたり、Type CLOUD for AWSを導入。AWS上に開発・検証環境を構築することで機器調達期間を短縮し、決められた1年の導入期間を厳守しながらデータ一元化を実現。",
+    "vendor": "mki.co.jp",
+    "product": "Type CLOUD for AWS",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mki.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井情報株式会社",
+      "industry": "other-industry",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "leadtime",
+      "data"
+    ],
+    "challengeDetail": "既存システムが複数パッケージの集合体となっており、各システム間の整合性が担保できず、データが一元化されていなかった。社内システムのリプレイスを1年で実現する必要があった。",
+    "actions": "Type CLOUD for AWSを導入し、開発・検証環境をAWS上に構築。SAP ERPを中心にSAP CRMやSAP BO、SAP BPC等10を超えるSAPの周辺ソリューションをAWS上に構築することで全体最適とデータ一元化を実現。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "SAP製品数",
+        "value": "15製品"
+      },
+      {
+        "metric": "インスタンス数",
+        "value": "50インスタンス"
+      },
+      {
+        "metric": "導入期間",
+        "value": "1年"
+      }
+    ],
+    "resultsQualitative": "機器調達期間をほぼゼロとし、プロジェクト期間中の機器構成の変更に柔軟に対応できた。開発期間中のリソース増強後、本番開始後にダウンサイジングすることでトータルでは機器調達コストを抑制。全体最適とデータ一元化を実現。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_rzEWrSB5.jpg",
+    "tags": [
+      "システムの乱立",
+      "データが分散",
+      "老朽化したシステム"
+    ]
+  },
+  {
     "id": "www-mki-co-jp-solution-case-mki-wordly-html",
     "title": "バイオセミナーでAI翻訳により通訳機材不要で多言語対応を実現",
     "summary": "バイオインフォマティクス分野の国際セミナーで、日英のリアルタイム翻訳が必要だった。AIリアルタイム翻訳サービスWordlyを導入し、専門用語の辞書登録と併用することで、専用通訳機材なしに会場・オンライン混在形式での多言語対応を実現した。",
@@ -313638,6 +315228,281 @@
       "多拠点の管理",
       "社外との情報共有",
       "連絡手段の乱立"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-ncvc-html",
+    "title": "循環器病研究センター、オンプレミスからAWS上へIT基盤をクラウド化し運用負荷を軽減",
+    "summary": "循環器疾患研究機関が、セキュリティ強化と情報量急増への対応、施設移転計画に対応するため、オンプレミスのIT基盤をAWS上にクラウド化。複雑な4階層ネットワーク構造をAWS上で再現し、リモート統合監視・運用で効率化を実現。",
+    "vendor": "mki.co.jp",
+    "product": "MKI クラウドサービス（Type CLOUD for AWS）",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/ncvc.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "国立研究開発法人国立循環器病研究センター",
+      "industry": "medical",
+      "size": "病床数612床",
+      "dept": "情報統括部"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "data"
+    ],
+    "challengeDetail": "情報セキュリティガバナンス課題、循環器病統合情報センター発足による情報量の急増、2018年度の施設移転計画への対応が必要。",
+    "actions": "AWSを基盤としたMKIのクラウドサービスを採用し、既存のTier1～4の4階層ネットワーク構造をAWS上に構築。入札から約3ヶ月で基盤構築を完了し、2015年4月から稼働開始。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "ネットワーク階層",
+        "value": "4階層（Tier1～4）"
+      },
+      {
+        "metric": "基盤構築期間",
+        "value": "約3ヶ月（入札から基盤構築完了まで）"
+      }
+    ],
+    "resultsQualitative": "オンプレミス基盤の運用負荷低減により、情報統括部の業務がより企画を重視したものへ転換可能。リモート統合監視・運用で効率化を実現。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180418_m2fd9eBF.png",
+    "tags": [
+      "老朽化したシステム",
+      "サーバ運用の負担",
+      "情報漏洩リスク",
+      "施設移転への対応"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-nextbeat-html",
+    "title": "急成長ベンチャーの無線LAN環境をクラウドマネージドサービスで解決",
+    "summary": "保育業界向けITサービス企業が、社員数100人超の成長に伴う無線LAN環境の課題を抱えていた。三井情報のMKIマネージドWi-Fiを導入し、クラウドベースのアクセスポイント管理と24時間365日の運用監視を実現。エンジニアリソースをビジネス開発に集中させることができた。",
+    "vendor": "mki.co.jp",
+    "product": "MKIマネージドWi-Fi",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/nextbeat.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社ネクストビート",
+      "industry": "it",
+      "size": "従業員100人超",
+      "dept": "経営管理/インフラ"
+    },
+    "challenges": [
+      "efficiency",
+      "labor"
+    ],
+    "challengeDetail": "社員数増加に伴い無線LAN環境の通信速度悪化と接続不安定性が発生。エンジニアリソースが限られており、自社でのネットワーク構築・管理が困難だった。",
+    "actions": "三井情報のMKIマネージドWi-Fiを導入。シスコシステムズのアクセスポイントのみを購入し、無線LANコントローラー機能をクラウドサービスで提供。24時間365日の運用・監視体制と遠隔管理を実現。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "導入アクセスポイント数",
+        "value": "9台（新オフィス5台、会議室スペース4台）"
+      },
+      {
+        "metric": "拠点数",
+        "value": "5拠点"
+      }
+    ],
+    "resultsQualitative": "ネットワーク環境が安定稼働し、トラブル発生なし。カスタマーポータルでリアルタイム状態確認と月次レポート確認により即時対応が可能になった。エンジニアをビジネス開発に集中させることができ、今後の拠点拡張にも対応しやすくなった。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180301_RC5xDHp9.png",
+    "tags": [
+      "サーバ運用の負担",
+      "業務の属人化",
+      "システムの乱立"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-parco-html",
+    "title": "Boxのクリエイティブな活用推進で、社外コラボレーションが活性化",
+    "summary": "株式会社パルコは、社内外のデータ共有時に容量や拡張子の問題を抱えていた。Boxを導入し、さらに三井情報のカスタマーサクセス支援を受けながらWebブラウザ利用を促進することで、社外ゲストユーザーが約3,000名に達するなど社外とのコラボレーションが活性化した。",
+    "vendor": "mki.co.jp",
+    "product": "Box",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/parco.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社パルコ",
+      "industry": "retail",
+      "size": "",
+      "dept": "情報システム推進部"
+    },
+    "challenges": [
+      "efficiency",
+      "data",
+      "standardize"
+    ],
+    "challengeDetail": "社内外でのデータ共有時に、ファイル容量や拡張子、バージョン違いによるトラブルが頻繁に発生していた。ファイルサーバーの置き換えとしての利用にとどまり、Boxの機能が十分に活用されていなかった。",
+    "actions": "Boxを全社導入し、三井情報のカスタマーサクセス活動の支援を受けながら、従業員向けの勉強会「IT寺子屋 Box編」を開催。WebブラウザからのBox利用を促進し、クリエイティブな活用を推進した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "IT寺子屋 Box編の参加者数",
+        "value": "約200名"
+      },
+      {
+        "metric": "社外ゲストユーザー数",
+        "value": "約3,000名"
+      }
+    ],
+    "resultsQualitative": "Webブラウザからの利用が増加し、社外とのコラボレーションが活性化。現場ユーザーからの問い合わせの質が変わり、Boxの利用が活性化。容量・拡張子・バージョン違いなどの問題が解決され、オンライン会議での資料共有やスマートフォンからの即時共有など新たな使い方が定着。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/c0376374e34ed1709ca26083c221c2a0cd3b3406.JPG",
+    "tags": [
+      "社外との情報共有",
+      "データが分散",
+      "システムの乱立"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-rakuteneagles-html",
+    "title": "屋外球場で初のスタジアムWi-Fi構築、ファンサービスを強化",
+    "summary": "楽天野球団は球場でのスマートデバイス対応ファンサービス実施に向け、スタジアムWi-Fiネットワークを必要としていた。MKIがシスコのソリューションを約3ヶ月で構築し、コンテンツ配信サービス「At Eagles」を開始、ファンへの提供価値を向上させた。",
+    "vendor": "mki.co.jp",
+    "product": "スタジアムWi-Fiソリューション（シスコ社）",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/rakuteneagles.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社楽天野球団",
+      "industry": "other-industry",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "cs"
+    ],
+    "challengeDetail": "球場来場ファンがスマートデバイスを利用したサービスをストレスなく享受できるWi-Fiネットワークインフラが不足していた。",
+    "actions": "シスコ社のスタジアムWi-Fiソリューション「Eagles-Wifi」を楽天Koboスタジアム宮城に構築し、コンテンツ配信サービス「At Eagles」を立ち上げた。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "構築期間",
+        "value": "約3ヶ月"
+      },
+      {
+        "metric": "試合平均来場者数",
+        "value": "20,000人超"
+      }
+    ],
+    "resultsQualitative": "他球場の試合経過情報やプレゼントキャンペーンなど、来場ファンへのサービス提供内容が拡充された。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_pwNMrYff.png",
+    "tags": [
+      "情報共有の遅れ",
+      "顧客体験の向上",
+      "デジタルサービス提供環境の未整備"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-rohm-html",
+    "title": "ローム株式会社、Menlo Securityでゼロトラスト型セキュリティを実現",
+    "summary": "半導体メーカーのロームはリモートワーク対応に伴い、従来の境界型防御からゼロトラストへの転換が必要に。メール・Web無害化とSWG機能を備えたMenlo Securityを導入し、セキュアな環境を実現。マルウェア「Emotet」の複数受信時も被害ゼロで、内部不正防止にも貢献。",
+    "vendor": "mki.co.jp",
+    "product": "Menlo Security",
+    "productCategory": "security",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/rohm.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "ローム株式会社",
+      "industry": "manufacturing",
+      "size": "グループ企業含む10,000名以上のユーザー",
+      "dept": "IT統括本部 ITガバナンス室"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "standardize"
+    ],
+    "challengeDetail": "コロナ禍によるリモートワーク対応で、従来の境界型防御とホワイトリスト方式では業務に支障が出ていた。ネットワーク開放に伴い、セキュリティ対策をゼロトラストに転換する必要があった。",
+    "actions": "NIST サイバーセキュリティフレームワーク（CSF）に準拠すべく、メールおよびWeb無害化機能、SWG（Secure Web Gateway）を備えたMenlo Securityを導入。2022年10月にPoC実施、2023年10月に国内拠点展開、2024年2月に全拠点へ展開完了。",
+    "results": [
+      {
+        "metric": "マルウェア「Emotet」の被害",
+        "value": "ゼロ"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "導入ユーザー数",
+        "value": "10,000名以上"
+      },
+      {
+        "metric": "PoC実施時期",
+        "value": "2022年10月"
+      },
+      {
+        "metric": "国内拠点展開完了",
+        "value": "2023年10月"
+      },
+      {
+        "metric": "全拠点展開完了",
+        "value": "2024年2月"
+      }
+    ],
+    "resultsQualitative": "メール添付ファイルの自動隔離、ファイルアップロード禁止により外部侵入および内部不正を防止。ユーザーがセキュアにメール・Webを利用可能な環境を整備。内部不正防止につながる「見られている」という意識向上。ユーザーからのクレーム皆無でレスポンスに問題なし。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/3ded6b0fea79b48c718c79430a76b4af7438f7aa.jpg",
+    "tags": [
+      "テレワーク対応",
+      "情報漏洩リスク",
+      "アカウント管理の煩雑さ"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-shizuokatyuuou-html",
+    "title": "ネットワーク分離とセキュリティを両立、業務効率を損なわずに導入",
+    "summary": "地方銀行が金融庁ガイドラインのネットワーク分離対応を検討も、物理的・論理的分離では業務効率低下が課題。Menlo Securityをクラウドベースで導入し、システム構成をほぼ変えずにセキュリティと使い勝手を高いレベルで両立させた。",
+    "vendor": "mki.co.jp",
+    "product": "Menlo Security",
+    "productCategory": "security",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/shizuokatyuuou.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社静岡中央銀行",
+      "industry": "finance",
+      "size": "43店舗展開",
+      "dept": "システム部"
+    },
+    "challenges": [
+      "security",
+      "efficiency",
+      "labor"
+    ],
+    "challengeDetail": "金融庁のFISCガイドライン対応としてネットワーク分離の導入を検討していたが、物理的分離では端末調達費用・管理工数増加と業務効率低下が、論理的分離では業務フロー変更と運用負荷増加が不可避であり、セキュリティと使い勝手の両立が課題だった。",
+    "actions": "クラウドベースのMenlo Securityを導入。既存のシステム構成をほぼ変えることなく接続し、2021年2月のPoC実施後、4月に採用決定、全店への展開を完了した。",
+    "results": [
+      {
+        "metric": "導入端末でのウイルス検知",
+        "value": "ゼロ"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "店舗数",
+        "value": "43店舗"
+      },
+      {
+        "metric": "導入から経過期間",
+        "value": "4年"
+      }
+    ],
+    "resultsQualitative": "従来と特に操作は変わらず、ユーザーはMenlo Securityの存在を認識していない。物理的・論理的分離と比べコストと運用負荷が少ない。安定した稼働が継続している。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/1b55f1f03c1bac5ca84b6e2100fc85242f394b08.png",
+    "tags": [
+      "アカウント管理の煩雑さ",
+      "サーバ運用の負担",
+      "監査対応の負担"
     ]
   },
   {
@@ -313810,6 +315675,53 @@
       "多拠点の管理",
       "データが分散",
       "リアルタイムに把握できない"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-unzen-shiyakusho-html",
+    "title": "人事異動時のユーザー情報更新作業を自動化し、深夜残業を解消",
+    "summary": "雲仙市役所は毎年春の人事異動時に、約500名の職員のユーザー情報を3月31日夜間に手作業で更新していた。MKI Smart Auth Suiteのジョブスケジューリング機能を導入し、CSVファイルからWindows Active Directoryユーザー情報を自動更新できるようにした。運用担当者3名の深夜残業が不要になった。",
+    "vendor": "mki.co.jp",
+    "product": "MKI Smart Auth Suite",
+    "productCategory": "security",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/unzen_shiyakusho.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "雲仙市役所",
+      "industry": "public",
+      "size": "職員約500名",
+      "dept": "総務部 行革推進室"
+    },
+    "challenges": [
+      "labor",
+      "efficiency",
+      "security"
+    ],
+    "challengeDetail": "毎年春の人事異動に伴い、市職員約500名のユーザー情報をWindows Active Directoryで更新する必要があり、3月31日夜間に運用担当者3名で手作業対応するため深夜まで残業が発生していた。",
+    "actions": "MKI Smart Auth Suiteのジョブスケジューリング機能を導入し、人事異動情報をCSVファイルで用意することで、Windows Active Directoryのユーザー情報を自動的に更新できる仕組みを構築した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "対象職員数",
+        "value": "約500名"
+      },
+      {
+        "metric": "運用担当者数",
+        "value": "3名"
+      },
+      {
+        "metric": "導入年",
+        "value": "2013年"
+      }
+    ],
+    "resultsQualitative": "事前にスケジューリングできるようになり、精神的な安堵感が高まった。運用担当者がこの業務から解放され、新年度を工数をかけることなく迎えることが可能になった。",
+    "hasNumbers": false,
+    "sample": false,
+    "image": "https://www.mki.co.jp/solution/upload/images/20180302_Vu9atTgs.jpg",
+    "tags": [
+      "手作業の転記",
+      "月末の残業",
+      "アカウント管理の煩雑さ"
     ]
   },
   {
@@ -479783,6 +481695,219 @@
       "老朽化したシステム",
       "サーバ運用の負担",
       "アカウント管理の煩雑さ"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-centrair-alaxala-html",
+    "title": "中部国際空港、ネットワーク機器統一とAX-NM/AX-NV導入で運用管理負荷を大幅軽減",
+    "summary": "中部国際空港は、マルチベンダー環境での運用の複雑さと既存ツールの機能限界を課題としていた。アラクサラネットワークス AXシリーズとネットワーク・マネジメント製品を導入し、機器を一元管理・可視化することで、トラブルの特定と解決時間を短縮し、運用管理負荷を大幅に軽減した。",
+    "vendor": "mki.co.jp",
+    "product": "アラクサラネットワークス AXシリーズ、AX-Network-Manager（AX-NM）、AX-Network-Visualization（AX-NV）",
+    "productCategory": "other-product",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/centrair_alaxala.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "中部国際空港株式会社、中部国際空港情報通信株式会社",
+      "industry": "logistics",
+      "size": "",
+      "dept": "情報システム部 インフラグループ、システム運用部"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize",
+      "labor"
+    ],
+    "challengeDetail": "海外製ネットワーク機器のインターフェースが業界標準でなく操作性に問題があり、マルチベンダー環境での運用属人化と、既存管理ツールの機能限界により、トラブル時の原因把握と切り分けが困難だった。",
+    "actions": "ネットワーク機器をアラクサラ製品に統一し、AX-NMとAX-NVを導入することで、機器の一元管理と3D可視化を実現。トラフィック監視と端末トレーサビリティ機能で障害の特定と調査を高度化した。",
+    "results": [
+      {
+        "metric": "トラブル解決時間",
+        "value": "短時間で解決可能に（従来比改善）"
+      }
+    ],
+    "scale": [
+      {
+        "metric": "接続都市数",
+        "value": "国際線42都市、国内線19都市"
+      }
+    ],
+    "resultsQualitative": "機器の一元管理と3D表示による可視化が実現し、障害リアの特定と影響範囲が俯瞰画面から把握できるようになった。誤検知が減少し、テナント入れ替わり時のメンテナンス漏れもシステム的にカバーできるようになった。",
+    "hasNumbers": false,
+    "sample": false,
+    "tags": [
+      "システムの乱立",
+      "業務の属人化",
+      "老朽化したシステム",
+      "進捗が見えない"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-japan-securities-finance-html",
+    "title": "マルチリージョンDR構成でBCP強化と復旧時間短縮を実現",
+    "summary": "日本証券金融は東京リージョンのみのAWS構成で大規模災害時のリスクを抱えていた。AWS BackupとCloudFormationを活用し大阪リージョンへのマルチリージョンバックアップ環境を構築。自動化による早期復旧と訓練実施により対応体制を強化した。",
+    "vendor": "mki.co.jp",
+    "product": "Type CLOUD for AWS",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/japan_securities_finance.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "日本証券金融株式会社",
+      "industry": "finance",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "security",
+      "efficiency"
+    ],
+    "challengeDetail": "東京リージョンのシングルリージョン構成のため、リージョン単位の障害で重要システムが停止するリスクがあった。障害発生時の復旧手順も十分に整備されていなかった。",
+    "actions": "AWS Backupを活用したマルチリージョンバックアップ構成を構築し、大阪リージョンへのバックアップを段階的に開始。AWS CloudFormationでDRサイト構築を自動化し、リストア訓練を実施して対応手順を明確化した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "バックアップ対象",
+        "value": "東京リージョン稼働システムのうち業務影響度の大きいサーバ"
+      }
+    ],
+    "resultsQualitative": "手動作業から自動化による復旧時間の大幅短縮、運用・管理負担の軽減、リストア訓練による対応手順と課題の明確化、本番環境でのリストア実施に向けた検討事項の事前把握",
+    "hasNumbers": false,
+    "sample": false,
+    "tags": [
+      "サーバ運用の負担",
+      "手順書がない",
+      "老朽化したシステム"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mif-ltd-hr-html",
+    "title": "紙ベースの人事評価をWebシステム化し、評価作業を効率化",
+    "summary": "繊維商社の三井物産インターファッションは、人事制度改定に伴い紙ベースの人事評価をシステム化する必要があった。既存のWebシステム統合基盤「intra-mart」を活用して、短期間かつ低コストで導入。紙のプロセスをほぼ変えずWebシステム化し、自動計算機能などにより評価作業を効率化した。",
+    "vendor": "mki.co.jp",
+    "product": "intra-mart（人事評価ソリューション）",
+    "productCategory": "saas",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mif-ltd_hr.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井物産インターファッション株式会社",
+      "industry": "retail",
+      "size": "",
+      "dept": "人事部門"
+    },
+    "challenges": [
+      "efficiency",
+      "standardize",
+      "hr"
+    ],
+    "challengeDetail": "人事制度改定に伴い、これまで紙ベースで行っていた人事評価をシステム化し、評価結果を給与と能力開発に活かす仕組みが必要だった。",
+    "actions": "既存のWebシステム統合基盤「intra-mart」を活用した人事評価ソリューションを導入。紙ベースのプロセスをほぼ変えずWebシステム化し、Excelインポートによる評価ルート設定、過去文書検索機能、自動計算機能を実装した。",
+    "results": [],
+    "resultsQualitative": "導入・運用コストを抑え短期間で構築。紙のプロセスを維持しつつシステム化でき、使い勝手の良さと評価作業の効率化を実現。",
+    "hasNumbers": false,
+    "sample": false,
+    "tags": [
+      "紙の書類処理",
+      "手作業の転記",
+      "給与計算の手間"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-misco2-html",
+    "title": "協議会運営サイトの運用負荷軽減をマネージドクラウドで実現",
+    "summary": "三井情報システム協議会はAWS上のWebサイト運営における運用・管理の負荷軽減とパッチ・ソフトウェアアップデートの安定化が課題だった。Type CLOUD for AWS Managedを導入し、MKIが一元運用することで、MISCO側の運用負荷を軽減し、更新作業が安定的に実施されるようになった。",
+    "vendor": "mki.co.jp",
+    "product": "Type CLOUD for AWS Managed",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/misco2.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井情報システム協議会（MISCO）",
+      "industry": "other-industry",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "standardize"
+    ],
+    "challengeDetail": "AWS上の協議会運営サイトの定常運用・メンテナンス対応における運用管理の負荷軽減が必要であり、パッチやソフトウェアアップデートを安定的に適用することが課題となっていた。",
+    "actions": "Type CLOUD for AWS Managedを導入し、サーバ、ネットワーク、OS、ミドルウェアまでのITインフラをMKIが一元運用するマネージドサービスとした。大量のコンテンツデータ移行をMISCOおよび制作ベンダーと連携して完遂した。",
+    "results": [],
+    "resultsQualitative": "運用負荷が軽減され、パッチやソフトウェアアップデートが安定的に実施されるようになった。",
+    "hasNumbers": false,
+    "sample": false,
+    "tags": [
+      "サーバ運用の負担",
+      "老朽化したシステム",
+      "システムの乱立"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-mitsui-steel-aws-managed-html",
+    "title": "鉄鋼商社のコーポレートWebサイト運用負荷を軽減、AWSマネージドサービスで一元管理を実現",
+    "summary": "三井物産スチールは、コーポレートWebサイトのサーバ・ネットワーク運用の負荷軽減が課題だった。Type CLOUD for AWS Managedを導入し、インフラ基盤と定常運用・メンテナンスをパッケージで一元化することで、運用負荷を軽減した。",
+    "vendor": "mki.co.jp",
+    "product": "Type CLOUD for AWS Managed",
+    "productCategory": "cloud",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/mitsui-steel_aws-managed.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "三井物産スチール株式会社",
+      "industry": "manufacturing",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "labor",
+      "efficiency",
+      "security"
+    ],
+    "challengeDetail": "コーポレートWebサイトのサーバ・ネットワークの定常運用・メンテナンス対応、証明書/ドメイン管理などの運用・管理の負荷軽減が必要だった。",
+    "actions": "AWSを活用したサーバ、ネットワーク、OS、ミドルウェアを組み合わせたインフラ基盤のパッケージサービスを導入し、既存Webサイトの移行とコンサルティングを実施。導入後は監視、ネットワーク運用、サーバ管理、バックアップ、障害対応などを一元管理。",
+    "results": [],
+    "resultsQualitative": "ネットワーク、サーバ、データベースといったインフラ基盤の運営がアウトソースできるようになり、Webサイト運用負荷が軽減された。",
+    "hasNumbers": false,
+    "sample": false,
+    "tags": [
+      "サーバ運用の負担",
+      "老朽化したシステム",
+      "アカウント管理の煩雑さ"
+    ]
+  },
+  {
+    "id": "www-mki-co-jp-solution-case-tx-direct-mailorder-html",
+    "title": "テレビ東京ダイレクト、多様な販売チャネルに対応した通販基幹システムを構築",
+    "summary": "テレビ通販とEC事業を展開するテレビ東京ダイレクトは、複数の販売チャネルへの対応と在庫管理の効率化が課題だった。Webベースの通販基幹システムを構築し、テレビ・パソコン・モバイル端末など多様な販売手法に柔軟に対応できるシステムを実現した。",
+    "vendor": "mki.co.jp",
+    "product": "通信販売業向け基幹システム：TV通販事業/EC事業向けソリューション",
+    "productCategory": "core-system",
+    "sourceUrl": "https://www.mki.co.jp/solution/case/tx-direct_mailorder.html",
+    "collectedAt": "2026-12-14T00:00:00.000Z",
+    "customer": {
+      "name": "株式会社テレビ東京ダイレクト",
+      "industry": "retail",
+      "size": "",
+      "dept": ""
+    },
+    "challenges": [
+      "efficiency",
+      "standardize"
+    ],
+    "challengeDetail": "テレビ通販とEC事業など多様な販売チャネルが増加する中で、各チャネルに対応した在庫管理と販売業務の効率化が必要だった。",
+    "actions": "Webシステムで構築した通販基幹システムを導入。ブラウザのみで稼働し保守性を高め、テレビ通販やEC、モバイルなど多様な販売手法に対応できる柔軟な在庫管理機能を実装した。",
+    "results": [],
+    "scale": [
+      {
+        "metric": "導入時期",
+        "value": "2012年5月"
+      }
+    ],
+    "resultsQualitative": "保守フェーズにおける追加開発で端末への展開作業が不要になり、日々変化するニーズへ素早く対応できるシステムを実現。在庫確認から受注・発注までの一連のオペレーションがスムーズに行えるようになった。",
+    "hasNumbers": false,
+    "sample": false,
+    "tags": [
+      "在庫の把握不足",
+      "システムの乱立",
+      "多拠点の管理"
     ]
   },
   {
