@@ -10,7 +10,6 @@
     "www-jyot-co-jp-case-case-5",
     "solution-meitetsucom-co-jp-case-03",
     "upward-jp-case-toso",
-    "upward-jp-case-nipponliquor",
     "www-intra-mart-jp-case-study-006448-01-html",
     "classi-jp-case-study-post-2548",
     "www-ctc-eimanager-jp-case-ctc-html",
@@ -44,7 +43,7 @@
     "効果を数字で示した会社": {
       "rule": "hasNumbers",
       "ids": [],
-      "n": 11
+      "n": 10
     },
     "日報を書く時間や集める時間が減った会社": {
       "ids": [
@@ -71,7 +70,6 @@
     "営業の日報を電子にした会社": {
       "ids": [
         "upward-jp-case-toso",
-        "upward-jp-case-nipponliquor",
         "upward-jp-case-hanamaru",
         "www-intra-mart-jp-case-study-006448-01-html",
         "www-takumi-ose-co-jp-products-cases-e3-82-b9-e3-83-9e-e3-83-",
@@ -81,18 +79,17 @@
         "www-salesforce-assistant-com-jirei-c3-82-html",
         "bizmobile-co-jp-case-20170515"
       ],
-      "n": 10
+      "n": 9
     },
     "営業日報を外出先で書ける形にした会社": {
       "ids": [
         "upward-jp-case-toso",
-        "upward-jp-case-nipponliquor",
         "upward-jp-case-hanamaru",
         "si-mitani-corp-co-jp-solution-case-nttwest-bf-html",
         "www-intra-mart-jp-case-study-004424-html",
         "bizmobile-co-jp-case-20170515"
       ],
-      "n": 6
+      "n": 5
     },
     "建設業の会社": {
       "rule": {
@@ -138,11 +135,10 @@
       "ids": [
         "gembahub-co-jp-case-study-ootech",
         "andpad-jp-cases-besthome-oka",
-        "upward-jp-case-nipponliquor",
         "www-salesforce-assistant-com-jirei-c3-82-html",
         "classi-jp-case-study-post-2548"
       ],
-      "n": 5
+      "n": 4
     }
   }
 }
