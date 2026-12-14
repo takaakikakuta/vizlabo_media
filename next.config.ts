@@ -7,6 +7,14 @@ const nextConfig: NextConfig = {
   experimental: {
     serverSourceMaps: false,
   },
+  /* 画像処理ライブラリ sharp（linux・linuxmusl・wasm32 の3種類で約47MB）をサーバーの荷物から外す。
+     sharp を使うのは next/image の画像最適化（/_next/image）だけで、このサイトは next/image を使っていない。
+     Vercel などでは Next.js が自動で外すが、Amplify は対象外なので明示する。
+     2026-12-11〜13 に成果物が Amplify の上限（220MiB）を超えてデプロイが失敗したための対策。
+     もう一つの対策（public/ を fs で見ない）は lib/publicFiles.ts を参照。 */
+  outputFileTracingExcludes: {
+    "next-server": ["node_modules/sharp/**/*", "node_modules/@img/**/*"],
+  },
   /* AmplifyコンソールのENVはビルドにしか届かない（SSR実行時の process.env は空）。
      サーバー専用の値はここでビルド時に焼き込む。値を変えたら再ビルドが必要。 */
   env: {
