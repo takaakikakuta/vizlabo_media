@@ -305,6 +305,10 @@
     "logo": "https://artbrains.co.jp/wp/wp-content/uploads/2022/05/cropped-favicon2205-180x180.png",
     "name": "株式会社アートブレインズ"
   },
+  "artory.co.jp": {
+    "logo": "https://artory.co.jp/images/common/apple-touch-icon.png",
+    "name": "株式会社アートリー"
+  },
   "arukuto.jp": {
     "logo": "https://www.arukuto.jp/wp-content/themes/arukuto/img/apple-touch-icon.png",
     "name": "ONE COMPATH CO., LTD."
@@ -635,6 +639,10 @@
     "logo": "https://www.businessbridge.jp/favicon.ico",
     "name": "ビジネスエンジニアリング株式会社"
   },
+  "businesscall.jp": {
+    "logo": "https://businesscall.jp/favicon.ico",
+    "name": "ビジネスコール株式会社"
+  },
   "businesscoach.co.jp": {
     "logo": "https://www.businesscoach.co.jp/wp-content/uploads/2026/09/cropped-site_icon_512_from_logo-yoko-180x180.png",
     "name": "ビジネスコーチ株式会社"
@@ -661,6 +669,10 @@
   "ca-m.co.jp": {
     "logo": "https://camtech.co.jp/wp-content/uploads/2025/12/logo_symbol.png",
     "name": "株式会社キャムテック"
+  },
+  "cac.co.jp": {
+    "logo": "https://www.cac.co.jp/wordpress/wp-content/themes/cactheme/assets/images/apple-touch-icon.png",
+    "name": "株式会社シーエーシー"
   },
   "cachatto.jp": {
     "logo": "https://www.cachatto.jp/img/portal/common/favicon/apple-touch-icon-180x180.png",
@@ -1196,6 +1208,9 @@
     "logo": "https://dig-group.co.jp/wp-content/uploads/2025/04/cropped-favicon-180x180.png",
     "name": "DIG税理士法人"
   },
+  "digi-co.net": {
+    "logo": "https://digi-co.net/favicon.ico"
+  },
   "digiclue.jp": {
     "logo": "https://digiclue.jp/assets/img/apple-touch-icon.png?20260903020757",
     "name": "株式会社デジクル"
@@ -1608,6 +1623,10 @@
     "logo": "https://fptsoftware.jp/-/media/project/fpt-software/fjp/settings/favicon.png?modified=20240108035435",
     "name": "ＦＰＴジャパンホールディングス株式会社"
   },
+  "freeasy-survey.com": {
+    "logo": "https://freeasy-survey.com/favicon.ico",
+    "name": "iBRIDGE Corporation"
+  },
   "freedom-x.co.jp": {
     "logo": "https://freedom-x.co.jp/wp/wp-content/uploads/2025/12/favicon-400x400.webp",
     "name": "FREEDOM X株式会社"
@@ -1944,6 +1963,9 @@
   "hightech.co.jp": {
     "logo": "https://hightech.co.jp/favicon.ico",
     "name": "株式会社ハイテックシステム"
+  },
+  "hiniarata.jp": {
+    "logo": "https://hiniarata.jp/hiniarata/img/common/favicon_180.png"
   },
   "hitachi-ies.co.jp": {
     "logo": "https://www.hitachi-ies.co.jp/favicon.ico",
@@ -2538,6 +2560,9 @@
     "logo": "https://kamiya-saw.co.jp/wp-content/uploads/2023/06/cropped-favicon-180x180.png",
     "name": "神谷機工株式会社"
   },
+  "kamuitracker.com": {
+    "logo": "https://kamuitracker.com/wp-content/uploads/2023/01/kamui-tracker.png"
+  },
   "kanagawatoyota.co.jp": {
     "logo": "https://kanagawatoyota.co.jp/cms/wp-content/themes/orignal_theme/img/cmn/favicon.png",
     "name": "神奈川トヨタ自動車株式会社"
@@ -2766,6 +2791,10 @@
   "kurabo.co.jp": {
     "logo": "https://www.kurabo.co.jp/favicon.ico",
     "name": "クラボウ株式会社"
+  },
+  "kuraemon.com": {
+    "logo": "https://www.kuraemon.com/favicon.ico",
+    "name": "株式会社ルクレ"
   },
   "kuzen.io": {
     "name": "株式会社クウゼン"
@@ -3809,6 +3838,10 @@
     "logo": "https://www.otoiawase.jp/favicon.ico",
     "name": "クロスセル株式会社"
   },
+  "otoraku.jp": {
+    "logo": "https://otoraku.jp/webclipicon.png",
+    "name": "株式会社USEN"
+  },
   "otsukakj.jp": {
     "logo": "https://www.otsukakj.jp/favicon.ico",
     "name": "大塚製薬工場株式会社"
@@ -3930,6 +3963,10 @@
   "phpquery.jp": {
     "logo": "https://phpquery.jp/other/phpquery-icon.png",
     "name": "株式会社kozokaAI"
+  },
+  "phrase.com": {
+    "logo": "https://phrase.com/wp-content/uploads/2023/09/cropped-phrase-favicon-180x180.png",
+    "name": "Phrase"
   },
   "pigeonhearts.co.jp": {
     "name": "ピジョン株式会社"
@@ -4416,6 +4453,9 @@
   },
   "sato.co.jp": {
     "logo": "https://www.sato.co.jp/apple-touch-icon.png"
+  },
+  "satohshiki-makistove.jp": {
+    "logo": "https://www.satohshiki-makistove.jp/wp-content/themes/satoshiki-makistove/images/apple-touch-icon.png"
   },
   "satori.marketing": {
     "logo": "https://satori.marketing/wp-content/uploads/2020/11/cropped-favicon-180x180.png",
@@ -5290,6 +5330,9 @@
   "tokyo-grand.jp": {
     "logo": "https://tokyo-grand.jp/favicon.ico"
   },
+  "tokyoitschool.jp": {
+    "logo": "https://tokyoitschool.jp/cropped-favicon-180x180.webp"
+  },
   "toma.co.jp": {
     "logo": "https://toma.co.jp/wp-content/themes/toma/assets/images/common/apple-touch-icon-180x180.png",
     "name": "ＴＯＭＡコンサルタンツグループ株式会社"
@@ -5346,6 +5389,10 @@
   "trackrecords.co.jp": {
     "logo": "https://www.trackrecords.co.jp/favicon.svg",
     "name": "株式会社トラックレコード"
+  },
+  "training-c.co.jp": {
+    "logo": "https://www.training-c.co.jp/_cms02_/wp-content/uploads/2026/10/cropped-logo-icon-180x180.png",
+    "name": "株式会社FCE"
   },
   "trans-cosmos-digtec.co.jp": {
     "logo": "https://static.wixstatic.com/media/4d7afd_091808bad54847f9aaf66dcc951d5a28%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/4d7afd_091808bad54847f9aaf66dcc951d5a28%7Emv2.png",
@@ -5516,6 +5563,9 @@
     "logo": "https://urizo.jp/images/common/apple-touch-icon.webp",
     "name": "株式会社フェイスフル"
   },
+  "usen-almex.jp": {
+    "logo": "https://www.usen-almex.jp/assets/img/apple-touch-icon.png"
+  },
   "usen.com": {
     "logo": "https://usen.com/images/common/apple-touch-icon.png",
     "name": "株式会社USEN"
@@ -5685,6 +5735,9 @@
   },
   "workstyling.jp": {
     "logo": "https://www.workstyling.jp/apple-touch-icon.png"
+  },
+  "worldshopping.biz": {
+    "logo": "https://www.worldshopping.biz/hubfs/favicon/apple-touch-icon.png"
   },
   "wota.co.jp": {
     "logo": "https://wota.co.jp/wp-content/themes/my-theme/images/favicon/android-chrome.png",
