@@ -4,10 +4,10 @@
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
 - 連絡済み・削除依頼なし: 349 社（うち連絡日が推定のもの 164 社）
-- 未連絡: 180 社（記事単位で未連絡のものは下の表）
+- 未連絡: 181 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 18 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 2 社
-- 会社名: あり 476 社 ／ 未登録 73 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
+- 会社名: あり 477 社 ／ 未登録 73 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
 
 ## 未連絡（これから掲載連絡する）
 
@@ -81,6 +81,7 @@
 | cstnet.co.jp | 株式会社コンピュータシステム研究所 | ROOK2・ALTA | #066（東レ建設株式会社）<br>用語#044（ジューテックホーム株式会社、株式会社四葉建装） |
 | ctc-eimanager.jp | 伊藤忠テクノソリューションズ株式会社 | EIMANAGER | 用語#032（CTCひなり株式会社）<br>用語#046（PayPay銀行株式会社） |
 | ctc-g.co.jp | 伊藤忠テクノソリューションズ株式会社 | Box | 用語#067（富士製薬工業株式会社） |
+| cuecall.jp | 株式会社ワイドテック | 急コール | 記念日12/20（株式会社ニュージェック 地圏グループ（東京）） |
 | cybozu.co.jp | サイボウズ株式会社 | kintone | #032（株式会社京都紋付、株式会社京屋染物店）<br>用語#003（株式会社京都紋付、株式会社京屋染物店）<br>用語#034（株式会社京屋染物店）<br>用語#060（株式会社京屋染物店） |
 | d-berry.jp | 株式会社デジタルベリー | ホームページ制作・SEO対策サービス | 用語#031（今泉工業株式会社） |
 | daiko-xtech.co.jp | DAIKO XTECH株式会社 | DD-CONNECT | 用語#040（ＩＧＲいわて銀河鉄道株式会社）<br>用語#067（ＩＧＲいわて銀河鉄道株式会社） |
@@ -142,7 +143,7 @@
 | infocom-smart.jp | インフォコム株式会社 | CLOMO MDM | 用語#029（（非公開）） |
 | infocom.co.jp | インフォコム株式会社 | SVF、OpenBOST、NEOSS | 用語#066（株式会社ヤクルト本社） |
 | informationguard.jp | ムラテックフロンティア株式会社 | InformationGuard EX | 用語#047（社会福祉法人小金原福祉会ときわ平保育園） |
-| intra-mart.jp | 株式会社イントラマート | DPS for Sales・intra-mart・imforce/経費精算ソリューション・intra-mart＋皆伝！・intra-mart Accel Platform・BeAd販売管理システム | 用語#022（株式会社ライフドリンク カンパニー、Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社））<br>用語#025（伊藤超短波株式会社）<br>用語#028（ぺんてる株式会社、赤城乳業株式会社）<br>用語#032（株式会社ライフドリンク カンパニー）<br>用語#034（アットホーム株式会社、日精機工株式会社）<br>用語#035（目黒区）<br>用語#046（Thai AirAsia Co., Ltd）<br>用語#062（中部国際空港株式会社） |
+| intra-mart.jp | 株式会社イントラマート | DPS for Sales・intra-mart・imforce/経費精算ソリューション・intra-mart＋皆伝！・intra-mart、Biz∫・intra-mart Accel Platform・BeAd販売管理システム | 用語#022（株式会社ライフドリンク カンパニー、Nクレジットファイナンス株式会社（旧社名 ヤマトクレジットファイナンス株式会社））<br>用語#025（伊藤超短波株式会社）<br>用語#028（ぺんてる株式会社、赤城乳業株式会社）<br>用語#032（株式会社ライフドリンク カンパニー、株式会社NTTデータMSE）<br>用語#034（アットホーム株式会社、日精機工株式会社）<br>用語#035（目黒区）<br>用語#046（Thai AirAsia Co., Ltd）<br>用語#062（中部国際空港株式会社） |
 | invoice.ne.jp | 株式会社インボイス | 請求ABC | 用語#057（株式会社ゼットン） |
 | iodata.jp | 株式会社アイオーデータ | ネットワークカメラ Qwatch | 用語#055（曽田園芸） |
 | iot-robot.jp | 東京都中小企業振興公社（DX推進トータルサポート事業 事務局） | RPA・リコー クラウドOCR・クラウド型受発注サービス、基幹システムカスタマイズ、バーコード読み取り機、クラウド型企業間請求代行サービス | #034（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#023（社会保険労務士法人 アジア経営革新等支援機関）<br>用語#039（株式会社由紀精密）<br>用語#072（株式会社香那ホールセール） |
@@ -297,6 +298,7 @@
 | ssilab.co.jp | 株式会社エスエスアイ・ラボ | SSI Ultra VDI Cloud、UC for BIMcloud | 用語#058（株式会社イチケン） |
 | staple.jp | Staple LLC | Staple | 用語#028（エムエスシージャパン株式会社） |
 | stjg.jp | **未登録** | IP500H、IP500G | 用語#038（佐渡国際トライアスロン大会） |
+| sunnyltd.co.jp | サニー・トレーディング株式会社 | MSA FL500-H2 火炎検知器 | 記念日12/20（（非公開）） |
 | sunplan.co.jp | 株式会社サンプランソフト | TRADING-SD・TRADING-EL | 用語#034（株式会社エス・ティ・ジャパン）<br>用語#066（株式会社ドギーマンハヤシ） |
 | sunplanning.co.jp | 株式会社サン・プラニング・システムズ | UiPath | 用語#023（カルビー株式会社） |
 | supportas.co.jp | サポータス（fmsolution.supportas.co.jp） | FileMaker、ChatGPT API連携、SuperSaas連携・Claris FileMaker | 用語#027（医療法人植谷医院）<br>用語#034（株式会社EFAラボラトリーズ） |
@@ -309,7 +311,7 @@
 | techsword.co.jp | 株式会社TechSword | TechSword Vision | 記念日11/22（株式会社榮太樓總本鋪） |
 | techvan.co.jp | テクバン株式会社 | VMware Workspace ONE・Cariot・Zscaler | 用語#029（アポプラスステーション株式会社）<br>用語#038（協和物産株式会社）<br>用語#053（テクバン株式会社） |
 | timespay.jp | **未登録** | Times PAY | 用語#059（博多居酒屋ばかちん） |
-| tinkermode.jp | MODE, Inc. | MODE BizStack・BizStack・MODE Sensor Cloud | 用語#038（JR東日本スタートアップ株式会社）<br>用語#055（戸田建設株式会社、株式会社ニチレイ・ロジスティクスエンジニアリング） |
+| tinkermode.jp | MODE, Inc. | BizStack・MODE BizStack・MODE Sensor Cloud | 記念日12/20（戸田建設株式会社）<br>用語#038（JR東日本スタートアップ株式会社）<br>用語#055（戸田建設株式会社、株式会社ニチレイ・ロジスティクスエンジニアリング） |
 | tohknet.co.jp | 株式会社トークネット | マネージドUTMレンタルサービス、Think VPN、TOCN、仙台中央データセンター | 用語#047（上野株式会社） |
 | toma.co.jp | ＴＯＭＡコンサルタンツグループ株式会社 | 勤怠管理システム・MVV策定コンサルティングサービス | 用語#009（宮川電気通信工業株式会社）<br>用語#021（ライフサポート株式会社） |
 | tomorui.jp | 株式会社Riparia | ともるい | #069（楯の川酒造） |
@@ -326,7 +328,7 @@
 | uniform-net.jp | **未登録** | オリジナルユニフォーム | 用語#021（神谷建設株式会社） |
 | updata.co.jp | アップデータ株式会社 | Secure Back | 用語#041（和歌山県教育委員会） |
 | upr-net.co.jp | ユーピーアール株式会社 | 遠隔監視ソリューション | #031（（非公開）） |
-| upward.jp | UPWARD株式会社 | UPWARD | 用語#022（日本リカー株式会社）<br>用語#032（トーソー株式会社、日本リカー株式会社）<br>用語#038（トーソー株式会社） |
+| upward.jp | UPWARD株式会社 | UPWARD | 用語#022（日本リカー株式会社、セントケア・ホールディング株式会社）<br>用語#032（トーソー株式会社、日本リカー株式会社）<br>用語#038（トーソー株式会社） |
 | usen.com | 株式会社USEN | USENサイネージ | 用語#049（株式会社パリミキ） |
 | usonar.co.jp | ユーソナー株式会社 | kintone × ユーソナー・ユーソナー | 用語#022（株式会社久世）<br>用語#043（AGC株式会社） |
 | valueagent.co.jp | 株式会社バリューエージェント | SEOに強い集団ホームページ制作、WEBコンサルティング | 用語#031（秀英会） |
