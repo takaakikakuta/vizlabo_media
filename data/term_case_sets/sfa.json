@@ -6,7 +6,6 @@
   "cases": [
     "upward-jp-case-akira",
     "upward-jp-case-daihatsu",
-    "upward-jp-case-nipponliquor",
     "upward-jp-case-saint-care",
     "upward-jp-case-toso",
     "usonar-co-jp-case-20260824-1838-html",
@@ -47,7 +46,7 @@
     "効果を数字で示した会社": {
       "rule": "hasNumbers",
       "ids": [],
-      "n": 18
+      "n": 17
     },
     "手間や時間が減った会社（半数超）": {
       "ids": [
@@ -69,11 +68,10 @@
     "営業の活動量が増えた会社": {
       "ids": [
         "upward-jp-case-akira",
-        "upward-jp-case-nipponliquor",
         "upward-jp-case-toso",
         "upward-jp-case-industry-ads-info-telecommunications"
       ],
-      "n": 4
+      "n": 3
     },
     "受注や売上が伸びた会社": {
       "ids": [
@@ -88,26 +86,24 @@
     "従業員300名以下の会社": {
       "ids": [
         "upward-jp-case-akira",
-        "upward-jp-case-nipponliquor",
         "www-quanz-co-jp-case-implementation-662",
         "upward-jp-case-sansei-landic",
         "www-ccinnovation-co-jp-case-kintone-maruyasu",
         "www-openpage-jp-case-case020-jcs"
       ],
-      "n": 6
+      "n": 5
     },
     "スマートフォンで外出先から記録する会社": {
       "ids": [
         "upward-jp-case-akira",
         "upward-jp-case-daihatsu",
-        "upward-jp-case-nipponliquor",
         "upward-jp-case-saint-care",
         "upward-jp-case-toso",
         "upward-jp-case-industry-ads-info-telecommunications",
         "upward-jp-case-asahikizai",
         "upward-jp-case-hanamaru"
       ],
-      "n": 8
+      "n": 7
     },
     "一度入れたSFAがうまく使われなかった会社": {
       "ids": [
