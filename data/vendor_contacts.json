@@ -4359,8 +4359,8 @@
     {
       "domain": "cuecall.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-15",
       "notifiedAtEstimated": false,
       "products": [
         "急コール"
@@ -4377,7 +4377,8 @@
           "products": [
             "急コール"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-15"
         }
       ],
       "memo": ""
@@ -20516,7 +20517,8 @@
           "products": [
             "MSA FL500-H2 火炎検知器"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "day-2026-12-22",
@@ -21426,7 +21428,8 @@
           "products": [
             "BizStack"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "f61f4fcd-9808-445c-8b23-3dfb39bf62a1",

@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 367 社（うち連絡日が推定のもの 164 社）
-- 未連絡: 168 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 368 社（うち連絡日が推定のもの 164 社）
+- 未連絡: 167 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 18 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 2 社
 - 会社名: あり 481 社 ／ 未登録 74 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
@@ -74,7 +74,6 @@
 | cstnet.co.jp | 株式会社コンピュータシステム研究所 | ALTA | 用語#044（ジューテックホーム株式会社、株式会社四葉建装） |
 | ctc-eimanager.jp | 伊藤忠テクノソリューションズ株式会社 | EIMANAGER | 用語#032（CTCひなり株式会社）<br>用語#046（PayPay銀行株式会社） |
 | ctc-g.co.jp | 伊藤忠テクノソリューションズ株式会社 | Box | 用語#067（富士製薬工業株式会社） |
-| cuecall.jp | 株式会社ワイドテック | 急コール | 記念日12/20（株式会社ニュージェック 地圏グループ（東京）） |
 | cybozu.co.jp | サイボウズ株式会社 | kintone | #032（株式会社京都紋付、株式会社京屋染物店）<br>用語#003（株式会社京都紋付、株式会社京屋染物店）<br>用語#034（株式会社京屋染物店）<br>用語#060（株式会社京屋染物店） |
 | d-berry.jp | 株式会社デジタルベリー | ホームページ制作・SEO対策サービス | 用語#031（今泉工業株式会社） |
 | daiko-xtech.co.jp | DAIKO XTECH株式会社 | DD-CONNECT | 用語#040（ＩＧＲいわて銀河鉄道株式会社）<br>用語#067（ＩＧＲいわて銀河鉄道株式会社） |
@@ -283,7 +282,7 @@
 | stjg.jp | **未登録** | IP500H、IP500G | 用語#038（佐渡国際トライアスロン大会） |
 | stratasys.co.jp | Stratasys | Stratasys Fortus 380mc 3D printer | 記念日12/21（Hager Group） |
 | sunjunior.co.jp | **未登録** | 自家消費型太陽光発電システム・蓄電池システム | 記念日12/25（日穀製粉株式会社 軽井沢工場） |
-| sunnyltd.co.jp | サニー・トレーディング株式会社 | MSA FL500-H2 火炎検知器・サニタリードラムポンプ | 記念日12/20（（非公開））<br>記念日12/22（（非公開）） |
+| sunnyltd.co.jp | サニー・トレーディング株式会社 | サニタリードラムポンプ | 記念日12/22（（非公開）） |
 | sunplan.co.jp | 株式会社サンプランソフト | TRADING-SD・TRADING-EL | 用語#034（株式会社エス・ティ・ジャパン）<br>用語#066（株式会社ドギーマンハヤシ） |
 | supportas.co.jp | サポータス（fmsolution.supportas.co.jp） | FileMaker、ChatGPT API連携、SuperSaas連携・Claris FileMaker | 用語#027（医療法人植谷医院）<br>用語#034（株式会社EFAラボラトリーズ） |
 | takachiho-kk.co.jp | 高千穂交易株式会社 | RFIDシステム | #008（佐川グローバルロジスティクス株式会社） |
@@ -294,7 +293,7 @@
 | techsword.co.jp | 株式会社TechSword | TechSword Vision | 記念日11/22（株式会社榮太樓總本鋪） |
 | techvan.co.jp | テクバン株式会社 | VMware Workspace ONE・Cariot・Zscaler | 用語#029（アポプラスステーション株式会社）<br>用語#038（協和物産株式会社）<br>用語#053（テクバン株式会社） |
 | timespay.jp | **未登録** | Times PAY | 用語#059（博多居酒屋ばかちん） |
-| tinkermode.jp | MODE, Inc. | BizStack・MODE BizStack・MODE Sensor Cloud | 記念日12/20（戸田建設株式会社）<br>用語#038（JR東日本スタートアップ株式会社）<br>用語#055（戸田建設株式会社、株式会社ニチレイ・ロジスティクスエンジニアリング） |
+| tinkermode.jp | MODE, Inc. | MODE BizStack・BizStack・MODE Sensor Cloud | 用語#038（JR東日本スタートアップ株式会社）<br>用語#055（戸田建設株式会社、株式会社ニチレイ・ロジスティクスエンジニアリング） |
 | tohknet.co.jp | 株式会社トークネット | マネージドUTMレンタルサービス、Think VPN、TOCN、仙台中央データセンター | 用語#047（上野株式会社） |
 | toma.co.jp | ＴＯＭＡコンサルタンツグループ株式会社 | 勤怠管理システム | 用語#009（宮川電気通信工業株式会社） |
 | tomorui.jp | 株式会社Riparia | ともるい | #069（楯の川酒造） |
@@ -394,6 +393,7 @@
 | creativehope.co.jp | 株式会社クリエイティブホープ | 2026-12-14 | HubSpot | 用語#022（（非公開）） |
 | crotta.jp | 株式会社ルーツ | 2026-11-20 | crotta | 用語#005（株式会社 池の平ホテル&リゾーツ（白樺リゾート池の平ホテル））<br>#052（株式会社アクアイグニス淡路島（AQUAIGNIS Trailer Park））<br>#067（株式会社良地良宿（渓谷に佇む宿 峡泉）） |
 | cstnet.co.jp | 株式会社コンピュータシステム研究所 | 2026-12-07 | ALTA・ROOK2 | 用語#015（株式会社中村建設、株式会社四葉建装）<br>用語#019（アイランド株式会社）<br>#066（東レ建設株式会社） |
+| cuecall.jp | 株式会社ワイドテック | 2026-12-15 | 急コール | 記念日12/20（株式会社ニュージェック 地圏グループ（東京）） |
 | cybersolutions.co.jp | サイバーソリューションズ株式会社 | 2026-11-18 | CYBERMAIL Σ ST | #047（茨城県五霞町） |
 | daiko-xtech.co.jp | DAIKO XTECH株式会社 | 2026-11-20 | Fujitsu テレフォニーソリューション「ソフトウェアPBX」 | 用語#005（株式会社シャルレ） |
 | datawise.co.jp | 株式会社データワイズ | 2026-11-18 | Datawise Area Marketer | #047（徳島市） |
@@ -641,7 +641,7 @@
 | staple.jp | Staple LLC | 2026-11-05（推定） | Staple | #029（株式会社BANQ） |
 | stratasys.co.jp | Stratasys | 2026-12-02 | Stratasys F370、Fortus 450mc | 記念日12/7（Marshall Aerospace and Defence Group） |
 | subline.jp | 株式会社インターパーク | 2026-11-18 | SUBLINE | #047（常滑市役所 国勢調査事務局（企画部企画課内）） |
-| sunnyltd.co.jp | サニー・トレーディング株式会社 | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・UNIBLOC QuickStrip FoodFirst ポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>記念日12/14（Peco Foods社）<br>#060（大手化学メーカー） |
+| sunnyltd.co.jp | サニー・トレーディング株式会社 | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・UNIBLOC QuickStrip FoodFirst ポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ・MSA FL500-H2 火炎検知器 | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>記念日12/14（Peco Foods社）<br>#060（大手化学メーカー）<br>記念日12/20（（非公開）） |
 | sunplan.co.jp | 株式会社サンプランソフト | 2026-11-26 | 輸出管理システム「TRADING-EX」 | 記念日11/28（河田トレーディング株式会社） |
 | sunplanning.co.jp | 株式会社サン・プラニング・システムズ | 2026-10-19（推定） | SAP Business Suite powered by SAP HANA・UiPath | #016（カルビー株式会社）<br>記念日11/23（カルビー株式会社）<br>用語#002（カルビー株式会社）<br>用語#023（カルビー株式会社） |
 | supportas.co.jp | サポータス（fmsolution.supportas.co.jp） | 2026-11-26 | FileMaker | #049（農事組合法人ECOマッシュ） |
@@ -659,7 +659,7 @@
 | tele-nishi.co.jp | テレニシ株式会社 | 2026-10-14（推定） | IT点呼キーパー | #013（浪速運送株式会社）<br>#039（株式会社タカロジ） |
 | terrasky.co.jp | 株式会社テラスカイ | 2026-10-19（推定） | Salesforce | #016（ゆこゆこホールディングス株式会社） |
 | timerep.jp | 株式会社UsideU | 2026-10-30（推定） | TimeRep | #025（株式会社グレープストーン）<br>#065（クリナップ株式会社） |
-| tinkermode.jp | MODE, Inc. | 2026-11-30 | MODE BizStack・MODEのIoTプラットフォーム | 用語#011（あいおいニッセイ同和損害保険株式会社）<br>用語#013（前田建設工業株式会社、JR東日本スタートアップ株式会社） |
+| tinkermode.jp | MODE, Inc. | 2026-11-30 | MODE BizStack・MODEのIoTプラットフォーム・BizStack | 用語#011（あいおいニッセイ同和損害保険株式会社）<br>用語#013（前田建設工業株式会社、JR東日本スタートアップ株式会社）<br>記念日12/20（戸田建設株式会社） |
 | tisi.jp | TISI株式会社 | 2026-12-02 | 生産管理システム | 記念日12/7（株式会社IHI） |
 | tks-gifu.jp | 株式会社TKS | 2026-10-23（推定） | アリアミスト・意地でも節水 | #020（扇野の里 扇芳閣） |
 | tojogas.co.jp | 東上ガス株式会社 | 2026-11-27 | 太陽光発電システム | #052（株式会社奉徳はないけ） |
