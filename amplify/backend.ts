@@ -144,6 +144,49 @@ exports.handler = async () => {
   new CfnOutput(stack, "DailyReportFunctionName", { value: reporter.functionName });
 }
 
+/* 毎日の再ビルド。公開日を迎えた記事・記念日ページを一覧とトップに並べるため、日本時間 0:05 に本番ブランチのビルドを起こす。
+   - 一覧とトップは revalidate=3600 の ISR だが、Amplify 上では作り直されず、最後のビルド時点の並びのまま止まる
+   - 以前は GitHub Actions の定時実行（.github/workflows/daily-redeploy.yml）で空コミットを push していたが、
+     GitHub の定時実行は半日以上遅れることがあり（2026-12-15・16 は 0:05 の予定が昼〜夜まで走らなかった）、当日朝に出なかった。
+     EventBridge は時刻どおりに動くので、こちらを主にして、GitHub 側は遅れて走ったときの予備に回した
+   - Amplify の StartJob（RELEASE）で main の最新コミットをそのままビルドし直す。空コミットは作らない
+   - 記念日ページは毎日あるので、公開物の有無は見ずに毎日ビルドする（費用は1日1回分） */
+const appId = process.env.AWS_APP_ID;
+if (branch === "main" && appId) {
+  const rebuilder = new LambdaFn(stack, "DailyRebuild", {
+    functionName: `jirei-mania-daily-rebuild-${branch}`,
+    runtime: Runtime.NODEJS_22_X,
+    handler: "index.handler",
+    timeout: Duration.seconds(30),
+    memorySize: 128,
+    environment: { APP_ID: appId, BRANCH: branch },
+    code: Code.fromInline(`
+const { AmplifyClient, StartJobCommand } = require("@aws-sdk/client-amplify");
+exports.handler = async () => {
+  const res = await new AmplifyClient({}).send(new StartJobCommand({
+    appId: process.env.APP_ID,
+    branchName: process.env.BRANCH,
+    jobType: "RELEASE",
+    jobReason: "毎日の再ビルド（公開日を迎えた記事・記念日ページを一覧・トップに反映）",
+  }));
+  console.log("started job", res.jobSummary && res.jobSummary.jobId);
+  return res.jobSummary && res.jobSummary.jobId;
+};
+`),
+  });
+  rebuilder.addToRolePolicy(new PolicyStatement({
+    actions: ["amplify:StartJob"],
+    resources: [stack.formatArn({ service: "amplify", resource: "apps", resourceName: `${appId}/branches/${branch}/jobs/*` })],
+  }));
+  new Rule(stack, "DailyRebuildSchedule", {
+    ruleName: `jirei-mania-daily-rebuild-${branch}`,
+    description: "事例マニア 毎日の再ビルド（0:05 JST = 15:05 UTC）",
+    schedule: Schedule.cron({ minute: "5", hour: "15" }),
+    targets: [new LambdaFunction(rebuilder, { retryAttempts: 2, maxEventAge: Duration.minutes(30) })],
+  });
+  new CfnOutput(stack, "DailyRebuildFunctionName", { value: rebuilder.functionName });
+}
+
 new CfnOutput(stack, "CaseViewsTableName", { value: table.tableName });
 new CfnOutput(stack, "VendorAccountsTableName", { value: accounts.tableName });
 new CfnOutput(stack, "PlannerPlansTableName", { value: plans.tableName });
