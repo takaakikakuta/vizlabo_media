@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 369 社（うち連絡日が推定のもの 164 社）
-- 未連絡: 166 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 367 社（うち連絡日が推定のもの 164 社）
+- 未連絡: 168 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 18 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 2 社
 - 会社名: あり 481 社 ／ 未登録 74 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
@@ -403,10 +403,8 @@
 | dsk-ec.jp | 株式会社電算システム | 2026-11-30 | コンビニ収納代行サービス、ゆうちょ振替MT代行サービス | #055（株式会社日本生物科学） |
 | dts.co.jp | 株式会社ＤＴＳ | 2026-11-20 | SAP SuccessFactors | 用語#007（ホシザキ株式会社） |
 | duplo-seiko.co.jp | デュプロ精工株式会社 | 2026-12-11 | RECOTiO PM-1000 | 記念日12/16（テルモ株式会社） |
-| dxyz.co.jp | DXYZ株式会社 | 2026-12-15 | — | — |
 | ecomeeting.jp | 株式会社STEC | 2026-10-08（推定） | ECO Meeting CLOUD・ECO Meeting PRO・ECO Meeting | #009（学校法人東北学院）<br>#010（日本赤十字社 大津赤十字病院）<br>#020（本庄市役所）<br>#021（京都府立医科大学） |
 | effectual.co.jp | 株式会社エフェクチュアル | 2026-12-14 | Googleマイビジネス | #065（株式会社ヤンサンド） |
-| eightsumarketing.co.jp | eightsuマーケティング株式会社 | 2026-12-15 | — | — |
 | emotion-tech.co.jp | 株式会社エモーションテック | 2026-09-29（推定） | TopicScan・EmotionTech | #002（株式会社インターネットイニシアティブ）<br>#036（株式会社北國銀行（株式会社CCIグループ傘下））<br>用語#018（株式会社北國銀行（株式会社CCIグループ傘下）） |
 | endingcareer.co.jp | 株式会社エンディングキャリア | 2026-11-02（推定） | 組織開発コンサルティング | #026（（非公開））<br>#041（T社（情報通信サービス会社）） |
 | enecloud.co.jp | エネクラウド株式会社 | 2026-11-27 | 電気管理クラウド | 記念日12/1（株式会社相良製作所） |

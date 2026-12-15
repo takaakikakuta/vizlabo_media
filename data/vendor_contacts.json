@@ -4903,8 +4903,8 @@
     {
       "domain": "dxyz.co.jp",
       "company": "",
-      "status": "no-objection",
-      "notifiedAt": "2026-12-15",
+      "status": "pending",
+      "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
         "FreeiD"
@@ -5240,8 +5240,8 @@
     {
       "domain": "eightsumarketing.co.jp",
       "company": "",
-      "status": "no-objection",
-      "notifiedAt": "2026-12-15",
+      "status": "pending",
+      "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
         "DWP講座"
