@@ -2679,7 +2679,8 @@
           "products": [
             "Vポイント"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4158,7 +4159,8 @@
           "products": [
             "crotta"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -4901,8 +4903,8 @@
     {
       "domain": "dxyz.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-15",
       "notifiedAtEstimated": false,
       "products": [
         "FreeiD"
@@ -4919,10 +4921,11 @@
           "products": [
             "FreeiD"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-15 #067: 未送付（理由は未確認）"
     },
     {
       "domain": "dyn.co.jp",
@@ -5237,8 +5240,8 @@
     {
       "domain": "eightsumarketing.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-15",
       "notifiedAtEstimated": false,
       "products": [
         "DWP講座"
@@ -5255,10 +5258,11 @@
           "products": [
             "DWP講座"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         }
       ],
-      "memo": ""
+      "memo": "2026-12-15 #067: 未送付（理由は未確認）"
     },
     {
       "domain": "eizo-system.co.jp",
@@ -7330,7 +7334,8 @@
           "products": [
             "funfo"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "69b1f277-6f27-41fa-af5d-8cd2f616d9fd",
@@ -13687,7 +13692,8 @@
           "products": [
             "介護施設'丸ごと'ICT化パック"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -15526,7 +15532,8 @@
           "products": [
             "openpage"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -16183,7 +16190,8 @@
           "products": [
             "PayPay"
           ],
-          "notified": false
+          "notified": false,
+          "held": true
         },
         {
           "slug": "e9430450-4f70-4e6d-911c-b7f2a219b2ee",
@@ -16199,7 +16207,7 @@
           "notified": false
         }
       ],
-      "memo": ""
+      "memo": "2026-12-15 #067: 問い合わせフォームなし"
     },
     {
       "domain": "pcbrain.co.jp",
@@ -17198,7 +17206,8 @@
           "products": [
             "ルネチェア"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-15"
         }
       ],
       "memo": ""
