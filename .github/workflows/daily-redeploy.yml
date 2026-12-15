@@ -1,7 +1,9 @@
-# 公開日を迎えた記事・記念日ページを一覧／トップに並べるための毎日の再デプロイ。
+# 公開日を迎えた記事・記念日ページを一覧／トップに並べるための毎日の再デプロイ（予備）。
 # 一覧とトップは revalidate=3600 の ISR だが、Amplify 上では作り直されず、
 # 最後のビルド時点の並びのまま止まる（2026-10-26・27 に #21・#22 が当日に出なかった）。
-# そこで日本時間 0:05 に、その日が公開日の記事か記念日ページがあり、かつ当日まだ push が無ければ、
+# 主は amplify/backend.ts の EventBridge（日本時間 0:05 に Amplify のビルドを起こす）。
+# GitHub の定時実行は半日以上遅れることがあり（2026-12-15・16）主には使えないので、ここは予備にした:
+# その日が公開日の記事か記念日ページがあり、本番のトップにまだ今日の記念日ページが出ていなければ、
 # 空コミットを push して Amplify のビルドを起こす。
 name: daily-redeploy
 
@@ -49,6 +51,8 @@ jobs:
             echo "公開日を迎えるものが無いのでスキップ"; echo "run=false" >> "$GITHUB_OUTPUT"
           elif [ "$LAST" -ge "$MIDNIGHT" ]; then
             echo "今日すでに push があり、ビルド済みなのでスキップ"; echo "run=false" >> "$GITHUB_OUTPUT"
+          elif curl -fsS --max-time 30 "https://vizlabo.com/?t=$(date +%s)" | grep -q "days/$TODAY"; then
+            echo "本番のトップに今日の記念日ページが出ている（0:05 の再ビルド済み）のでスキップ"; echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
