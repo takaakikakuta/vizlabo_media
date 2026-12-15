@@ -1293,7 +1293,8 @@
           "products": [
             "Salesforce"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": ""
@@ -3476,8 +3477,8 @@
     {
       "domain": "cocoo.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-15",
       "notifiedAtEstimated": false,
       "products": [
         "Cuenote FC"
@@ -3494,7 +3495,8 @@
           "products": [
             "Cuenote FC"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-15"
         }
       ],
       "memo": ""
@@ -4238,7 +4240,8 @@
           "products": [
             "ROOK2"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "bb1d3514-2841-4285-8744-57a11bd21628",
@@ -7286,7 +7289,8 @@
           "products": [
             "月次支援"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "リンクのみの事例（取り下げ依頼を受けた事例）なので通知しない"
         }
       ],
       "memo": ""
@@ -13669,7 +13673,8 @@
             "こどもOffice、こどもSuite",
             "経営コンサルティング"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "f07d7c8e-7027-4cb2-8775-19a486346ad4",
@@ -13850,8 +13855,8 @@
     {
       "domain": "musubu-consulting.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-15",
       "notifiedAtEstimated": false,
       "products": [
         "銀行・信金を自社の優秀な営業マンに変える仕組みづくり"
@@ -13868,7 +13873,8 @@
           "products": [
             "銀行・信金を自社の優秀な営業マンに変える仕組みづくり"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-15"
         }
       ],
       "memo": ""
@@ -15506,7 +15512,8 @@
           "products": [
             "openpage"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "f07d7c8e-7027-4cb2-8775-19a486346ad4",
@@ -20171,7 +20178,8 @@
           "products": [
             "SPOKES"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-15"
         }
       ],
       "memo": ""
