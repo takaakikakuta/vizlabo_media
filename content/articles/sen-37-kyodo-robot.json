@@ -20,7 +20,11 @@
       "caseId": "www-mujin-co-jp-example-matsudadenki",
       "label": "通い箱の荷下ろし",
       "headline": "向きも大きさも違う通い箱の荷下ろしをロボット2台に渡し、3人の作業がなくなった",
-      "body": "形も向きも毎回違う箱を相手にしているのは、5本でここだけだ。動きを教え込む方式では難しかった荷下ろしを、かんばんを読んで整列させるところまで渡した。採用が難しい入荷の工程を抱える工場の参考になる。"
+      "body": "形も向きも毎回違う箱を相手にしているのは、5本でここだけだ。動きを教え込む方式では難しかった荷下ろしを、かんばんを読んで整列させるところまで渡した。採用が難しい入荷の工程を抱える工場の参考になる。",
+      "linkOnly": {
+        "headline": "向きも大きさも違う通い箱の荷下ろしを、ロボットに渡した事例",
+        "body": "形も向きも毎回違う箱を相手にしているのは、5本でここだけだ。荷下ろしから、かんばんを読んで整列させるところまでを渡した1本として入れた。導入の経緯や成果は、株式会社Mujin様の事例ページで詳しく紹介されています。"
+      }
     },
     {
       "caseId": "www-okuma-co-jp-case-kinrei-php",
@@ -59,15 +63,10 @@
       "www-fa-omron-co-jp-solution-case-col-020",
       "www-sheetmetal-amada-co-jp-column-case-case12",
       "www-sheetmetal-amada-co-jp-column-case-case24",
-      "www-mujin-co-jp-case-aisinaw",
       "www-finetech-ltd-co-jp-casestudy",
       "www-thinker-robotics-co-jp-casestudy",
       "www-parker-eng-co-jp-case-parker-processing",
       "fujisanso-co-jp-smart-factory-case",
-      "www-mujin-co-jp-example-subaru",
-      "www-mujin-co-jp-example-yagikogyo",
-      "www-mujin-co-jp-example-nukabe-binpicking",
-      "www-mujin-co-jp-example-hikawaseiko",
       "www-musashi-engineering-co-jp-case-case-c-html"
     ],
     "query": "ロボット 自動化"

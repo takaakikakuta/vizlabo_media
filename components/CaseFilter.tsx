@@ -12,7 +12,8 @@ export type FacetChallenge = { slug: string; label: string; count: number; color
 export type FacetIndustry = { slug: string; label: string; count: number };
 export type FacetTag = { tag: string; count: number };
 
-export type CaseQuery = { q?: string; ch?: string; ind?: string; tag?: string };
+/* pc（製品カテゴリ）は画面のチップには無く、/product/[slug] の「残りも一覧で見る」から来る */
+export type CaseQuery = { q?: string; ch?: string; ind?: string; tag?: string; pc?: string };
 
 type TabKey = "keyword" | "challenge" | "industry" | "tag";
 
@@ -24,6 +25,7 @@ function href(cur: CaseQuery, patch: Partial<CaseQuery>): string {
   if (next.ch) p.set("ch", next.ch);
   if (next.ind) p.set("ind", next.ind);
   if (next.tag) p.set("tag", next.tag);
+  if (next.pc) p.set("pc", next.pc);
   const s = p.toString();
   return s ? `/cases?${s}` : "/cases";
 }

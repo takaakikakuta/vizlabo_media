@@ -39,7 +39,11 @@
       "caseId": "www-mujin-co-jp-example-toyota-boshoku",
       "label": "完成品の保管搬送",
       "headline": "ロボット1台とAGV7台で、完成品の保管と搬送を自動にした。構想から稼働まで約6か月",
-      "body": "運ぶだけでなく、運んだ先のどこに置くかまで扱う。固定の置き場所をやめて空いた場所に置く保管に切り替え、AGVと倉庫の制御を組み合わせた。搬送の次に保管の管理が要ると分かる事例だ。"
+      "body": "運ぶだけでなく、運んだ先のどこに置くかまで扱う。固定の置き場所をやめて空いた場所に置く保管に切り替え、AGVと倉庫の制御を組み合わせた。搬送の次に保管の管理が要ると分かる事例だ。",
+      "linkOnly": {
+        "headline": "完成品の保管と搬送を、ロボットとAGVで自動にした事例",
+        "body": "運ぶだけでなく、運んだ先のどこに置くかまで扱う1本として入れた。搬送の次に保管の管理が要ると分かる点で、運ぶ区間だけを替えたほかの項目とは違う。導入の経緯や成果は、株式会社Mujin様の事例ページで詳しく紹介されています。"
+      }
     },
     {
       "caseId": "www-optex-co-jp-solutions-cases-foodfactory-hyogo-html",
@@ -82,9 +86,7 @@
       "www-fa-omron-co-jp-solution-case-col-007",
       "www-geekplus-jp-case-3091",
       "www-geekplus-jp-case-as1-poppick",
-      "www-mujin-co-jp-example-sango",
       "hakuou-co-jp-case-logistics-case003",
-      "www-mujin-co-jp-example-screen-ss",
       "www-cognex-com-ja-why-cognex-customer-success-stories-mobile",
       "www-geekplus-jp-case-hitachi"
     ],
