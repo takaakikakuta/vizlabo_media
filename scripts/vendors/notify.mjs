@@ -74,7 +74,9 @@ const dayJa = isDay ? `${Number(a.date.slice(5, 7))}月${Number(a.date.slice(8, 
 const vendorNames = new Map(Object.entries(read("data/vendors.json")).map(([d, e]) => [d, typeof e === "object" ? e?.name : undefined]));  // 社名（見出し用）
 const blocked = new Set(read("data/blocked_vendors.json").vendors.map((v) => v.domain));
 const intro = new Map(read("data/intro_sources.json").sources.map((s) => [s.domain, s.name]));  // 紹介元（提供元ではない）には送らない
-const cases = new Map(read("data/cases.json").map((c) => [c.id, c]));
+/* リンクのみベンダー（data/link_only_vendors.json）の事例は、cases.json に linkOnly が無くてもリンクのみとして扱う（lib/cases.ts と同じ） */
+const linkOnlyVendors = new Map(read("data/link_only_vendors.json").vendors.map((v) => [v.domain, v]));
+const cases = new Map(read("data/cases.json").map((c) => [c.id, !c.linkOnly && linkOnlyVendors.has(c.vendor) ? { ...c, linkOnly: true, linkOnlyVendor: true } : c]));
 const contacts = fs.existsSync(path.join(ROOT, "data/vendor_contacts.json")) ? read("data/vendor_contacts.json").vendors : [];
 const contact = (domain) => contacts.find((v) => v.domain === domain);
 const RESEND_DAYS = 60;  // 前回の連絡からこれだけ空いたら再送の目安
@@ -99,7 +101,12 @@ for (const id of new Set(caseIds(a).filter(Boolean))) {
   const c = cases.get(id);
   if (!c) { unknown.push(`${id}（事例データが見つからない）`); continue; }
   if (c.hidden || blocked.has(c.vendor)) continue;  // 削除依頼を受けた先には送らない
-  if (c.linkOnly) { unknown.push(`${c.vendor}：${id} はリンクのみ（取り下げ依頼を受けた事例）なので文面に含めていない`); continue; }
+  if (c.linkOnly) {
+    unknown.push(c.linkOnlyVendor
+      ? `${c.vendor}（${linkOnlyVendors.get(c.vendor).name}）：リンクのみの提供元（${linkOnlyVendors.get(c.vendor).since} から・data/link_only_vendors.json）。${strip(c.customer?.name || "") || id} の事例はリンクのみで載せているので連絡は不要（文面を作っていない）`
+      : `${c.vendor}：${id} はリンクのみ（取り下げ依頼を受けた事例）なので文面に含めていない`);
+    continue;
+  }
   if (!c.vendor) { unknown.push(`${id}（提供元不明）`); continue; }
   const g = groups.get(c.vendor) ?? { domain: c.vendor, customers: [], anonymous: 0 };
   if (c.customer?.name && !/非公開/.test(c.customer.name)) {  // 「社名非公開」などは名前として出さない

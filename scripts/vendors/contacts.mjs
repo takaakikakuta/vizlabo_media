@@ -36,7 +36,9 @@ const list = (k) => (typeof flag(k) === "string" ? flag(k).split(",").map((s) =>
 const blocked = read("data/blocked_vendors.json").vendors;
 const intro = new Map(read("data/intro_sources.json").sources.map((s) => [s.domain, s]));
 const blockedMap = new Map(blocked.map((v) => [v.domain, v]));
-const cases = read("data/cases.json");
+/* リンクのみベンダー（data/link_only_vendors.json）の事例は、cases.json に linkOnly が無くてもリンクのみとして扱う（lib/cases.ts と同じ） */
+const linkOnlyVendorSet = new Set(read("data/link_only_vendors.json").vendors.map((v) => v.domain));
+const cases = read("data/cases.json").map((c) => (!c.linkOnly && linkOnlyVendorSet.has(c.vendor) ? { ...c, linkOnly: true } : c));
 const byId = new Map(cases.map((c) => [c.id, c]));
 /* 会社名：vendor_contacts.json の company（手で書いたもの）を優先し、無ければ data/vendors.json の name（各社トップページから取得）。
    どちらも無い提供元は一覧で「未登録」と出す。掲載通知の文面には使わない（一覧と notify の見出しだけ） */
