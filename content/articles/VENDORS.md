@@ -3,8 +3,8 @@
 `node scripts/vendors/contacts.mjs` で公開中の記事から提供元を足し、この一覧を書き直す。連絡したら `node scripts/vendors/contacts.mjs --notified <記事slug|no> [日付]`。削除依頼は `data/blocked_vendors.json` に足せば自動で「削除依頼あり」に移る。
 元データは `data/vendor_contacts.json`（会社名・メモ・正確な連絡日はそこに手で書く）。
 
-- 連絡済み・削除依頼なし: 368 社（うち連絡日が推定のもの 164 社）
-- 未連絡: 167 社（記事単位で未連絡のものは下の表）
+- 連絡済み・削除依頼なし: 369 社（うち連絡日が推定のもの 164 社）
+- 未連絡: 166 社（記事単位で未連絡のものは下の表）
 - 削除依頼あり: 18 社
 - 紹介元（提供元ではないので掲載連絡はしない）: 2 社
 - 会社名: あり 481 社 ／ 未登録 74 社（会社名は vendor_contacts.json の company、無ければ data/vendors.json の name）
@@ -193,7 +193,6 @@
 | mks.jp | **未登録** | 社労夢 | 用語#030（社会保険労務士法人 山本労務） |
 | mmeg.co.jp | 三菱電機メカトロニクスエンジニアリング株式会社 | iQ Care Remote4U | 記念日12/23（株式会社三髙製作所） |
 | mobilus.co.jp | モビルス株式会社 | MOBI BOT GenAI | 用語#045（株式会社ファンケル） |
-| mori.co.jp | 森ビル株式会社 | 3Dプリンタ | 記念日12/21（森ビル株式会社メディア事業グループ） |
 | mr-m.co.jp | 株式会社ミスターマーケティング | ミスターマーケティングのコンサルティング | #017（三和ロボティクス株式会社） |
 | msd-net.co.jp | 株式会社MINUTES | Medical Web. | 用語#031（株式会社シー・エム・シー） |
 | mujin.co.jp | 株式会社Mujin | 通い箱パレタイズロボット、AGV、WCS・MujinOS搭載通い箱デパレタイズロボット・MujinRobotピースピッカー | #033（トヨタ紡織株式会社、（リンクのみ））<br>#037（株式会社松田電機工業所、（リンクのみ））<br>用語#050（エレコム株式会社、（リンクのみ）） |
@@ -242,7 +241,7 @@
 | rolanddg.co.jp | ローランド ディー.ジー. 株式会社 | Roland DG Assemble | #032（合資会社菅沼製作所）<br>用語#032（モリマーコンポジット株式会社）<br>用語#060（株式会社河合光機） |
 | ryobi.co.jp | 株式会社両備システムズ | ARCACLAVIS Ways | 用語#058（富士市） |
 | ryogeisya.co.jp | 株式会社凌芸舎 | LINE WORKS | 用語#026（株式会社フィール・アド） |
-| saeilo.co.jp | 株式会社セイロジャパン | Cimatron、Pform・Cimatron・GO2cam、NCSIMUL | 記念日12/21（株式会社伊吹機械）<br>用語#044（TKモールド&エンジニアリング社、株式会社オオツカハイテック） |
+| saeilo.co.jp | 株式会社セイロジャパン | Cimatron・GO2cam、NCSIMUL | 用語#044（TKモールド&エンジニアリング社、株式会社オオツカハイテック） |
 | saireco.jp | Active and Company Ltd. | sai*reco | 用語#030（おはようキッズ株式会社） |
 | sales-marker.jp | 株式会社Sales Marker | Sales Marker | 用語#051（株式会社ネオキャリア） |
 | salesrenovation.jp | 株式会社エムエム総研 | インサイドセールス人材派遣・育成サービス | 用語#043（キューアンドエー株式会社） |
@@ -280,7 +279,6 @@
 | ssilab.co.jp | 株式会社エスエスアイ・ラボ | SSI Ultra VDI Cloud、UC for BIMcloud | 用語#058（株式会社イチケン） |
 | staple.jp | Staple LLC | Staple | 用語#028（エムエスシージャパン株式会社） |
 | stjg.jp | **未登録** | IP500H、IP500G | 用語#038（佐渡国際トライアスロン大会） |
-| stratasys.co.jp | Stratasys | Stratasys Fortus 380mc 3D printer | 記念日12/21（Hager Group） |
 | sunjunior.co.jp | **未登録** | 自家消費型太陽光発電システム・蓄電池システム | 記念日12/25（日穀製粉株式会社 軽井沢工場） |
 | sunnyltd.co.jp | サニー・トレーディング株式会社 | サニタリードラムポンプ | 記念日12/22（（非公開）） |
 | sunplan.co.jp | 株式会社サンプランソフト | TRADING-SD・TRADING-EL | 用語#034（株式会社エス・ティ・ジャパン）<br>用語#066（株式会社ドギーマンハヤシ） |
@@ -531,6 +529,7 @@
 | mks.jp | **未登録** | 2026-11-10 | eNEN | #034（（非公開）） |
 | mmeg.co.jp | 三菱電機メカトロニクスエンジニアリング株式会社 | 2026-12-02 | TSフィルタ・個別注文復元リニューアル、高速ワイヤ、サポート契約 | 記念日12/8（ミック工業株式会社）<br>記念日12/18（株式会社ブローチ研削工業所） |
 | mobilus.co.jp | モビルス株式会社 | 2026-09-29（推定） | MOBI VOICE | #002（株式会社マイアクア） |
+| mori.co.jp | 森ビル株式会社 | 2026-12-15 | 3Dプリンタ | 記念日12/21（森ビル株式会社メディア事業グループ） |
 | mr-m.co.jp | 株式会社ミスターマーケティング | 2026-11-16 | カテゴリーキラーづくりコンサルティング、展示会・新規販路開拓コンサルティング、ブランディングツール制作・ブランディング・マーケティングコンサルティング・マーケティングコンサルティング・こどもOffice、こどもSuite・経営コンサルティング・介護施設'丸ごと'ICT化パック | #042（ミズタニバルブ工業株式会社）<br>記念日11/24（株式会社石崎電機製作所）<br>#065（株式会社タケノ）<br>#066（ゼッタリンクス株式会社、ベストプラネット株式会社）<br>#067（株式会社チュウセツシステム） |
 | mujin.co.jp | 株式会社Mujin | 2026-12-04 | MujinRobotデパレタイザー・MujinRCP | 記念日12/15（協和紙工株式会社、（リンクのみ））<br>#060（株式会社カインズ、株式会社PALTAC、東電物流株式会社、（リンクのみ）） |
 | musashi-engineering.co.jp | 武蔵エンジニアリング株式会社 | 2026-11-27 | 自動メスアップシステム・プランジャポンプ方式ディスペンサー、スクリュー方式ディスペンサー | 記念日12/4（（非公開））<br>#053（（非公開）） |
@@ -604,7 +603,7 @@
 | rolanddg.co.jp | ローランド ディー.ジー. 株式会社 | 2026-12-01 | Roland DG Assemble | 記念日12/6（三和ロボティクス株式会社）<br>用語#013（株式会社浜松パルス） |
 | rpa-technologies.com | オープン株式会社 | 2026-10-09（推定） | BizRobo! mini・BizRobo! DX Cloud | #010（浅川学園台在宅クリニック）<br>用語#023（株式会社フェリシモ、浅川学園台在宅クリニック） |
 | ryobi.co.jp | 株式会社両備システムズ | 2026-11-26 | ARCACLAVIS Ways | 用語#008（共立蒲原総合病院） |
-| saeilo.co.jp | 株式会社セイロジャパン | 2026-11-09 | Cimatron、Pform・GO2cam、NCSIMUL・Cimatron、GO2cam、Moldex3D | #040（株式会社伊吹機械）<br>記念日11/24（株式会社オオツカハイテック）<br>記念日12/9（株式会社シマファインプレス）<br>記念日12/10（タイコーテクニクス株式会社） |
+| saeilo.co.jp | 株式会社セイロジャパン | 2026-11-09 | Cimatron、Pform・GO2cam、NCSIMUL・Cimatron、GO2cam、Moldex3D | #040（株式会社伊吹機械）<br>記念日11/24（株式会社オオツカハイテック）<br>記念日12/9（株式会社シマファインプレス）<br>記念日12/10（タイコーテクニクス株式会社）<br>記念日12/21（株式会社伊吹機械） |
 | sagawa-exp.co.jp | 佐川急便株式会社 | 2026-12-07 | GOAL® | 記念日12/12（野見漁協協同組合） |
 | salesforce-assistant.com | 株式会社NIコンサルティング | 2026-12-14 | Sales Force Assistant | 用語#022（株式会社三井三池製作所） |
 | saleslab.jp | 株式会社Sales Lab | 2026-11-19 | オールインワンBPO型営業支援サービス | 用語#004（リコージャパン株式会社） |
@@ -639,7 +638,7 @@
 | sparkresearch.jp | Spark Research, Inc. | 2026-12-02 | Spark Research | #058（アサヒビール株式会社） |
 | spokes-online.jp | 株式会社Bloom Act | 2026-10-30（推定） | SPOKES | #025（茨城県土浦市）<br>#045（株式会社ペイロール）<br>#050（株式会社コアコンセプトテクノロジー）<br>用語#015（株式会社M&A DX）<br>#064（税理士法人ブラザシップ）<br>#066（日本通運株式会社） |
 | staple.jp | Staple LLC | 2026-11-05（推定） | Staple | #029（株式会社BANQ） |
-| stratasys.co.jp | Stratasys | 2026-12-02 | Stratasys F370、Fortus 450mc | 記念日12/7（Marshall Aerospace and Defence Group） |
+| stratasys.co.jp | Stratasys | 2026-12-02 | Stratasys F370、Fortus 450mc・Stratasys Fortus 380mc 3D printer | 記念日12/7（Marshall Aerospace and Defence Group）<br>記念日12/21（Hager Group） |
 | subline.jp | 株式会社インターパーク | 2026-11-18 | SUBLINE | #047（常滑市役所 国勢調査事務局（企画部企画課内）） |
 | sunnyltd.co.jp | サニー・トレーディング株式会社 | 2026-11-17 | 高粘度用サニタリードラムポンプ+リフター・ATI 過酸化水素水計・Dynasonics超音波流量計DXN-5P・UNIBLOC サニタリーロータリーローブポンプ・UNIBLOC QuickStrip FoodFirst ポンプ・STANDARD PUMP ハンディ型高粘度サニタリードラムポンプ・MSA FL500-H2 火炎検知器 | 記念日11/17（（非公開））<br>記念日11/19（（非公開））<br>記念日12/3（（非公開））<br>#053（オークリー社）<br>記念日12/14（Peco Foods社）<br>#060（大手化学メーカー）<br>記念日12/20（（非公開）） |
 | sunplan.co.jp | 株式会社サンプランソフト | 2026-11-26 | 輸出管理システム「TRADING-EX」 | 記念日11/28（河田トレーディング株式会社） |

@@ -13572,8 +13572,8 @@
     {
       "domain": "mori.co.jp",
       "company": "",
-      "status": "pending",
-      "notifiedAt": "",
+      "status": "no-objection",
+      "notifiedAt": "2026-12-15",
       "notifiedAtEstimated": false,
       "products": [
         "3Dプリンタ"
@@ -13590,7 +13590,8 @@
           "products": [
             "3Dプリンタ"
           ],
-          "notified": false
+          "notified": true,
+          "notifiedAt": "2026-12-15"
         }
       ],
       "memo": ""
@@ -17643,7 +17644,8 @@
           "products": [
             "Cimatron、Pform"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         },
         {
           "slug": "bb1d3514-2841-4285-8744-57a11bd21628",
@@ -20347,7 +20349,8 @@
           "products": [
             "Stratasys Fortus 380mc 3D printer"
           ],
-          "notified": false
+          "notified": true,
+          "skipped": "以前の記事で連絡済みの提供元のため、この記事の通知は省略"
         }
       ],
       "memo": "2026-12-02 記念日12/7: 事前連絡を送ったあと、Marshall Aerospace の事例ページが404になったため記念日ポストから外した（事例は非表示）"
