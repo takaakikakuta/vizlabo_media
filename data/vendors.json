@@ -96,6 +96,10 @@
     "logo": "https://ad-nagata.com/hubfs/raw_assets/public/nagata-corporate/images/homeicon.png",
     "name": "長田広告株式会社"
   },
+  "ad.abematv.co.jp": {
+    "logo": "https://ad.abematv.co.jp/wp-content/themes/abematv-ads/assets/imgs/apple-touch-icon-precomposed.png",
+    "name": "株式会社AbemaTV"
+  },
   "add-more.co.jp": {
     "logo": "https://www.add-more.co.jp/wp-content/themes/add-more/images/apple-touch-icon.png",
     "name": "株式会社add more"
@@ -4667,6 +4671,10 @@
     "logo": "https://www.shiroyama.co.jp/favicon.ico",
     "name": "城山ホールディングス株式会社"
   },
+  "shopcounter.jp": {
+    "logo": "https://shopcounter.jp/snuffy/images/apple-touch-icon.png",
+    "name": "COUNTERWORKS Inc."
+  },
   "shoplive.jp": {
     "logo": "https://shoplive.jp/wp/wp-content/themes/shoplive_jp/img/_favicon/apple-touch-icon-114x114.png",
     "name": "株式会社クローバーテック"
@@ -4754,6 +4762,9 @@
   "smart-stage.jp": {
     "logo": "https://smart-stage.jp/images_2026/common/apple-touch-icon.png",
     "name": "CREO株式会社"
+  },
+  "smartboarding.net": {
+    "logo": "https://www.smartboarding.net/favicon.ico"
   },
   "smartenergy.co.jp": {
     "logo": "https://www.smartenergy.co.jp/favicon.ico",
@@ -5687,6 +5698,10 @@
   "where123.jp": {
     "logo": "https://where123.jp/assets/images/common/apple-touch-icon.png",
     "name": "株式会社WHERE"
+  },
+  "white-link.com": {
+    "logo": "https://white-link.com/app/themes/white-link/assets/favicons/apple-touch-icon-180x180.png",
+    "name": "オルグロー株式会社"
   },
   "willseed.co.jp": {
     "logo": "https://www.willseed.co.jp/apple-touch-icon.png",
