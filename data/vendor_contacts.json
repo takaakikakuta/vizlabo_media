@@ -13571,8 +13571,8 @@
     },
     {
       "domain": "mori.co.jp",
-      "company": "",
-      "status": "pending",
+      "company": "森ビル株式会社",
+      "status": "removed",
       "notifiedAt": "",
       "notifiedAtEstimated": false,
       "products": [
@@ -13593,7 +13593,9 @@
           "notified": false
         }
       ],
-      "memo": ""
+      "memo": "",
+      "removedAt": "2026-12-16",
+      "removedReason": "記念日12/21の掲載連絡に対し、同社から社内で検討した結果として掲載を見送りたいとの返信を受けた（2026-12-16）。理由の記載はなし。同社の2事例（都市模型の3Dプリンタ・対馬市厳原町のVR・AR）を hidden にした。記念日12/21の2件目を外して2件にし、用語#019 の事例一覧と件数（52社→51社ほか）を直し、#080 のもっと見るから外した"
     },
     {
       "domain": "mr-m.co.jp",
